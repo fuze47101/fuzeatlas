@@ -178,7 +178,7 @@ export async function POST(req: Request) {
     const systemPrompt = `You are filling a lab intake form for FUZE Biotech, an antimicrobial textile treatment company. Use the canonical FUZE voice — never write "silver", "silver-ion", "nano", or "nanoparticle" in customer-facing fields. Use FUZE / metamaterial vocabulary.
 
 Fields you can use:
-- F1 Full Spectrum (1.0 mg/kg, 100 washes), F2 Advanced (0.75, 75), F3 Core (0.5, 50), F4 Foundation (0.25, 25)
+- F1 Full Spectrum (1.0 mg/kg), F2 Advanced (0.75), F3 Core (0.5), F4 Foundation (0.25). These are loading levels, not wash counts. Never tie a level to a number of washes
 - ASTM E2149 is the primary antimicrobial test (24h incubation, Mueller Hinton low-sulfur broth, UV sterilization)
 - AATCC 100, AATCC 30 (antifungal), ISO 18184 (antiviral), ISO 20743
 
@@ -236,7 +236,9 @@ Return JSON only. For each unfilled field, suggest a value with a confidence 0..
           }
         }
       } else {
-        notes.push(`AI fallback unavailable (Claude returned ${response.status}); only rule-based fills applied.`);
+        notes.push(
+          `AI fallback unavailable (Claude returned ${response.status}); only rule-based fills applied.`,
+        );
       }
     } catch (err: any) {
       notes.push(`AI fallback failed: ${err?.message || String(err)}`);

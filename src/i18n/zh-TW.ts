@@ -32,7 +32,8 @@ const zhTW: Translations = {
     groupLabPortal: "實驗室門戶",
     allModules: "全部模組(首頁)",
     module: "模組",
-    pickModuleHint: "從右側卡片選擇一個模組。側邊欄將僅顯示該模組的工具。點擊「首頁」可隨時切換模組。",
+    pickModuleHint:
+      "從右側卡片選擇一個模組。側邊欄將僅顯示該模組的工具。點擊「首頁」可隨時切換模組。",
     viewAs: "以...身分檢視",
     exitViewAs: "退出檢視",
     viewAsSwitching: "切換中...",
@@ -699,7 +700,8 @@ const zhTW: Translations = {
   // ─── CSV 匯入 ──────────────────────────────────
   ingest: {
     title: "匯入 CSV",
-    subtitle: "上傳 CSV 匯出檔案。我們將建立/更新面料，在 FUZE 編號存在時建立提交，並將每行儲存在來源記錄中以便追溯。",
+    subtitle:
+      "上傳 CSV 匯出檔案。我們將建立/更新面料，在 FUZE 編號存在時建立提交，並將每行儲存在來源記錄中以便追溯。",
     sourceLabel: "來源表標籤",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp 等",
     csvFile: "CSV 檔案",
@@ -736,7 +738,6 @@ const zhTW: Translations = {
     trim: "名稱（已修剪）",
   },
 
-
   // ─── 登入 ──────────────────────────────────────
   login: {
     loading: "載入中...",
@@ -758,10 +759,12 @@ const zhTW: Translations = {
     signInBtn: "登入",
     setupHelp: "這將建立第一個管理員賬戶。您可以稍後在設定中新增更多使用者。",
     brandAccessTitle: "品牌合作伙伴入口",
-    brandAccessDesc: "您是尋找抗菌紡織解決方案的品牌嗎？申請訪問許可權以檢視您的面料、測試結果並管理您的 FUZE 專案。",
+    brandAccessDesc:
+      "您是尋找抗菌紡織解決方案的品牌嗎？申請訪問許可權以檢視您的面料、測試結果並管理您的 FUZE 專案。",
     requestBrandAccess: "申請品牌訪問",
     factoryAccessTitle: "工廠 / 紡織廠入口",
-    factoryAccessDesc: "您是紡織廠或工廠合作伙伴嗎？註冊以提交面料、申請 FUZE 測試、跟蹤結果並管理生產。",
+    factoryAccessDesc:
+      "您是紡織廠或工廠合作伙伴嗎？註冊以提交面料、申請 FUZE 測試、跟蹤結果並管理生產。",
     requestFactoryAccess: "申請工廠訪問",
     faqTitle: "FUZE 常見問題與知識庫",
     faqDesc: "對 FUZE 抗菌技術有疑問？搜尋我們的知識庫。",
@@ -776,7 +779,8 @@ const zhTW: Translations = {
   requestAccess: {
     title: "申請門戶訪問",
     subtitle: "品牌門戶訪問申請",
-    description: "填寫以下表格以申請 FUZE 品牌門戶的訪問許可權。您將可以跟蹤布料提交、測試結果和專案進度。",
+    description:
+      "填寫以下表格以申請 FUZE 品牌門戶的訪問許可權。您將可以跟蹤布料提交、測試結果和專案進度。",
     section1: "個人資訊",
     section2: "公司詳情",
     section3: "專案興趣",
@@ -1268,7 +1272,8 @@ const zhTW: Translations = {
       aiVisionBlurb:
         "該 PDF 文字層很少或沒有(影象掃描件)。Claude AI 視覺直接讀取文件並抽取了下列欄位。請仔細核對——AI 抽取可能在質量差的掃描件上漏讀或誤讀數字。",
       confidence: "{count}% 置信度",
-      lowConfidence: "低置信度解析。報告可能使用我們解析器尚未識別的格式。管理員會複核所上傳的檔案。",
+      lowConfidence:
+        "低置信度解析。報告可能使用我們解析器尚未識別的格式。管理員會複核所上傳的檔案。",
       fieldTestType: "檢測型別",
       fieldReportNumber: "報告號",
       fieldLab: "實驗室",
@@ -1292,7 +1297,8 @@ const zhTW: Translations = {
       factoryLabel: "工廠:{code}",
       download: "↓ 下載",
       awaitingReview: "等待管理員稽核",
-      footerNote: "報告在解析器自動關聯到品牌或面料前顯示為「未關聯」。若報告等待稽核超過 24 小時,請聯絡 {email},我們將手動關聯。",
+      footerNote:
+        "報告在解析器自動關聯到品牌或面料前顯示為「未關聯」。若報告等待稽核超過 24 小時,請聯絡 {email},我們將手動關聯。",
     },
     network: {
       crumbCurrent: "品牌網路",
@@ -1319,7 +1325,8 @@ const zhTW: Translations = {
     specs: {
       crumbCurrent: "品牌規格",
       pageTitle: "品牌規格",
-      pageSubtitle: "從您工廠採購面料的每個品牌,以及他們的 FUZE 等級與 ICP 頻次要求。把這裡當成各品牌期望值的對照表。",
+      pageSubtitle:
+        "從您工廠採購面料的每個品牌,以及他們的 FUZE 等級與 ICP 頻次要求。把這裡當成各品牌期望值的對照表。",
       loading: "載入規格中…",
       noBrands: "暫無品牌規格——當前沒有品牌關聯到這家工廠。",
       tierLabel: "需求等級:",
@@ -1334,7 +1341,8 @@ const zhTW: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE 庫存",
       pageTitle: "FUZE 庫存",
-      pageSubtitle: "您工廠的 FUZE 現有庫存,以及 30 天消耗速率和預計剩餘天數。現存量 = 已收訂單 − 已記錄消耗。",
+      pageSubtitle:
+        "您工廠的 FUZE 現有庫存,以及 30 天消耗速率和預計剩餘天數。現存量 = 已收訂單 − 已記錄消耗。",
       loading: "載入庫存中…",
       onHandLabel: "現有量(升)",
       orderedLabel: "累計接收(升)",
@@ -1352,7 +1360,8 @@ const zhTW: Translations = {
     },
     recipeRequests: {
       pageTitle: "配方申請",
-      pageSubtitle: "品牌就您的面料發起 FUZE 配方申請。確認接受後開始工作;研發完成後 FUZE Ops 會附上經過驗證的配方。",
+      pageSubtitle:
+        "品牌就您的面料發起 FUZE 配方申請。確認接受後開始工作;研發完成後 FUZE Ops 會附上經過驗證的配方。",
       loading: "載入申請中…",
       empty: "暫無配方申請。",
       emptyBlurb: "當品牌就您的某塊面料請求配方時,會在此處顯示。",
@@ -1593,7 +1602,8 @@ const zhTW: Translations = {
       additionalNotesLabel: "其他備註",
       additionalNotesPlaceholder: "本訂單的任何特殊說明…",
       sampleSubsidyTitle: "FUZE 樣品支援",
-      sampleSubsidyBlurb: "FUZE 補貼 50% 的樣品訂單成本,助您開發新客戶、測試新面料。報價中已自動反映補貼。",
+      sampleSubsidyBlurb:
+        "FUZE 補貼 50% 的樣品訂單成本,助您開發新客戶、測試新面料。報價中已自動反映補貼。",
       getQuote: "獲取報價",
       generatingQuote: "生成報價中…",
       cancel: "取消",
@@ -1702,7 +1712,8 @@ const zhTW: Translations = {
     testsList: {
       crumbCurrent: "檢測結果",
       pageTitle: "檢測結果",
-      pageSubtitle: "您工廠提交的每塊面料的實驗室驗證結果。報告在實驗室加蓋品牌可見印記後重新整理。",
+      pageSubtitle:
+        "您工廠提交的每塊面料的實驗室驗證結果。報告在實驗室加蓋品牌可見印記後重新整理。",
       emptyTitle: "暫無檢測結果",
       emptyBody: "提交面料並申請檢測後,結果將在此顯示。",
       colDate: "日期",
@@ -2011,7 +2022,8 @@ const zhTW: Translations = {
       edit: "編輯",
       del: "刪除",
       emptyTitle: "暫無模板",
-      emptyBlurb: "新建您的第一個模板——例如 ICP 入庫表——ICP 樣品準備嚮導在選擇該實驗室時會自動使用。",
+      emptyBlurb:
+        "新建您的第一個模板——例如 ICP 入庫表——ICP 樣品準備嚮導在選擇該實驗室時會自動使用。",
       save: "儲存",
       saving: "儲存中…",
       cancel: "取消",
@@ -2125,7 +2137,8 @@ const zhTW: Translations = {
       totalOpenRequests: "未結申請",
       totalFuzeConsumed: "FUZE 總消耗",
       noFactoriesTitle: "暫無工廠",
-      noFactoriesBlurb: "當您的供應商首次以您品牌名義提交面料接受 FUZE 處理時,他們將出現在這裡,幷包含全部提交與檢測歷史。",
+      noFactoriesBlurb:
+        "當您的供應商首次以您品牌名義提交面料接受 FUZE 處理時,他們將出現在這裡,幷包含全部提交與檢測歷史。",
       colFactory: "工廠",
       colFabrics: "面料",
       colSubmissions: "提交單",
@@ -2139,13 +2152,13 @@ const zhTW: Translations = {
       statusNoTests: "暫無檢測",
       statusPassRateOk: "✓ {pct}% 透過率",
       statusPassRate: "{pct}% 透過率",
-      footerNote: "需要為各工廠設定檢測頻次,或批准新提交?這些控制即將上線——目前可點選任一工廠檢視底層資料。",
+      footerNote:
+        "需要為各工廠設定檢測頻次,或批准新提交?這些控制即將上線——目前可點選任一工廠檢視底層資料。",
     },
     approvals: {
       crumbCurrent: "審批",
       pageTitle: "審批",
-      pageSubtitle:
-        "等待您決定的事項:面料提交、檢測結果、生產訂單。批准以放行;拒絕須填寫理由。",
+      pageSubtitle: "等待您決定的事項:面料提交、檢測結果、生產訂單。批准以放行;拒絕須填寫理由。",
       loading: "載入佇列中…",
       statSubmissions: "提交單",
       statTests: "檢測結果",
@@ -2349,7 +2362,8 @@ const zhTW: Translations = {
       unableToLoad: "無法載入品牌規格",
       savedAt: "已於 {time} 儲存。",
       tierLabel: "需求 FUZE 等級",
-      tierBlurb: "您供應鏈上的任何工廠下單都必須使用此等級。偏離等級的訂單將被標記複核,並通知您的團隊。",
+      tierBlurb:
+        "您供應鏈上的任何工廠下單都必須使用此等級。偏離等級的訂單將被標記複核,並通知您的團隊。",
       tierPlaceholder: "— 無等級要求 —",
       tierF1: "F1 全譜(1.0 mg/kg)",
       tierF2: "F2 增強效能(0.75 mg/kg)",
@@ -2379,7 +2393,8 @@ const zhTW: Translations = {
       newChat: "新對話",
       onlineLabel: "線上",
       greetingTitle: "嗨!我是 FUZE AI",
-      greetingBlurb: "我學習了 FUZE 的全部產品文件。可問我關於抗菌等級、檢測標準、定價、安全認證、應用方法等。",
+      greetingBlurb:
+        "我學習了 FUZE 的全部產品文件。可問我關於抗菌等級、檢測標準、定價、安全認證、應用方法等。",
       qTiers: "FUZE 有哪些等級可選?",
       qBaby: "FUZE 對嬰幼兒產品安全嗎?",
       qCost: "每米處理成本是多少?",
@@ -2564,8 +2579,7 @@ const zhTW: Translations = {
     icpCorrelation: {
       crumbCurrent: "ICP × 抗菌相關性",
       pageTitle: "ICP × 抗菌相關性",
-      pageSubtitle:
-        "面料 ICP 含量與實測抗菌減少量的散點圖。驗證您供應鏈上劑量—響應曲線的穩定性。",
+      pageSubtitle: "面料 ICP 含量與實測抗菌減少量的散點圖。驗證您供應鏈上劑量—響應曲線的穩定性。",
     },
   },
 
@@ -2720,7 +2734,8 @@ const zhTW: Translations = {
   // ─── 產品文件 ───────────────────────────────
   productDocs: {
     title: "產品文件",
-    subtitle: "適用於全產品的文件(TDS、SDS、應用指南)。這些文件為靜態,適用於每個批次。批次專屬 COA 在「生產批次」中按批次上傳。",
+    subtitle:
+      "適用於全產品的文件(TDS、SDS、應用指南)。這些文件為靜態,適用於每個批次。批次專屬 COA 在「生產批次」中按批次上傳。",
     upload: "上傳",
     update: "更新",
     cancel: "取消",
@@ -2873,12 +2888,10 @@ const zhTW: Translations = {
 
   verifySku: {
     errorTitle: "無法驗證此代碼",
-    errorBlurb:
-      "連線至驗證資料庫時發生問題。請稍候再試。",
+    errorBlurb: "連線至驗證資料庫時發生問題。請稍候再試。",
     notCertifiedTitle: "非 FUZE 認證 SKU",
     notCertifiedBlurbPrefix: "代碼",
-    notCertifiedBlurbSuffix:
-      "未登錄於我們的驗證資料庫。若此代碼來自 FUZE 吊牌,請直接聯絡該品牌。",
+    notCertifiedBlurbSuffix: "未登錄於我們的驗證資料庫。若此代碼來自 FUZE 吊牌,請直接聯絡該品牌。",
     whatIsFuze: "什麼是 FUZE? →",
     fuzeVerified: "FUZE 已驗證",
     pageTitle: "本布料已採用 FUZE 處理",
@@ -2905,8 +2918,7 @@ const zhTW: Translations = {
   verifyBatch: {
     authRequired: "需要 Atlas 登入",
     authBatchPrefix: "批次",
-    authBlurb:
-      "詳情 — 包括 COA、TDS、SDS — 僅開放 Atlas 使用者查看。",
+    authBlurb: "詳情 — 包括 COA、TDS、SDS — 僅開放 Atlas 使用者查看。",
     loginCta: "登入 Atlas →",
     noAccountQuestion: "尚未開通帳號?請聯絡",
     notFoundTitle: "找不到此批次",
@@ -3222,14 +3234,16 @@ const zhTW: Translations = {
   educationMain: {
     kicker: "FUZE 基礎",
     pageTitle: "FUZE 的實際運作原理 — 以及與其他技術的差異",
-    pageIntro: "四節入門課:FUZE 在布料上的物質形態、如何殺菌、哪些測試能正確量測、以及品牌在 FUZE 與其他競品(離子釋出型抗菌劑 / 鋅 / QAC)之間抉擇時的意義。",
+    pageIntro:
+      "四節入門課:FUZE 在布料上的物質形態、如何殺菌、哪些測試能正確量測、以及品牌在 FUZE 與其他競品(離子釋出型抗菌劑 / 鋅 / QAC)之間抉擇時的意義。",
     forBrands: "品牌端",
     forFactories: "工廠端",
     forDistributors: "經銷商端",
     forSalesReps: "業務代表端",
     segmentKicker: "依產業別切入",
     segmentTitle: "FUZE 對應你的產業",
-    segmentIntro: "上方科學原理為通用內容。下方各產業區段提供建議的 FUZE 等級階梯、測試組合、法規認證項目,以及針對該客群量身打造的開發切入點。",
+    segmentIntro:
+      "上方科學原理為通用內容。下方各產業區段提供建議的 FUZE 等級階梯、測試組合、法規認證項目,以及針對該客群量身打造的開發切入點。",
     openSegment: "開啟產業頁 →",
     dosageKicker: "第 1 節 — 用量足跡",
     mechanismKicker: "第 2 節 — 殺菌機制",
@@ -3647,20 +3661,24 @@ const zhTW: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE 認證測試協定",
-    metaDescription: "FUZE 處理布料的必備測試協定。ICP 優先驗證、僅限 UV 滅菌、低硫培養基、ASTM E2149 為主要測試。",
+    metaDescription:
+      "FUZE 處理布料的必備測試協定。ICP 優先驗證、僅限 UV 滅菌、低硫培養基、ASTM E2149 為主要測試。",
     breadcrumbEducation: "教育中心",
     breadcrumbCurrent: "認證測試協定",
     requiredReadingBadge: "必讀",
     pageTitle: "FUZE 認證測試協定",
-    heroBlurb: "這是 FUZE Technologies 唯一支援的測試協定。任何偏離 — 不同的滅菌方式、不同的培養基、不同的接觸時間,或跳過 ICP 驗證 — 都會使結果失效,浪費所有人的時間與金錢。在申請測試、申請 Atlas 存取權限或將樣品寄送至任何實驗室之前,請完整閱讀本頁。",
+    heroBlurb:
+      "這是 FUZE Technologies 唯一支援的測試協定。任何偏離 — 不同的滅菌方式、不同的培養基、不同的接觸時間,或跳過 ICP 驗證 — 都會使結果失效,浪費所有人的時間與金錢。在申請測試、申請 Atlas 存取權限或將樣品寄送至任何實驗室之前,請完整閱讀本頁。",
     sevenRulesLabel: "七大守則",
     rule1: "ICP 優先。任何抗菌測試開始前,必須以 ICP 確認布料載量(mg/kg)。",
     rule2: "滅菌僅限 UV。120°C 高壓蒸氣滅菌會打開尼龍、聚酯與合成纖維混紡 — 摧毀測試。",
     rule3: "培養基須為低硫。建議使用 Mueller Hinton Broth。",
     rule4: "ASTM E2149 接觸時間至少 24 小時。使用大腸桿菌(E. coli)為測試菌株。",
     rule5: "ASTM E2149 為所有 FUZE 等級的主要建議測試。",
-    rule6: "AATCC 100、ISO 20743、JIS L 1902 僅在 ICP ≥ 1.0 mg/kg(F1 全方位等級)並搭配 UV 滅菌時支援。",
-    rule7: "每種方法搭配正確的測試菌株(參見 §4b 表格)。抗異味 / 機能服訴求請使用 Moraxella osloensis。",
+    rule6:
+      "AATCC 100、ISO 20743、JIS L 1902 僅在 ICP ≥ 1.0 mg/kg(F1 全方位等級)並搭配 UV 滅菌時支援。",
+    rule7:
+      "每種方法搭配正確的測試菌株(參見 §4b 表格)。抗異味 / 機能服訴求請使用 Moraxella osloensis。",
     section1Title: "ICP 優先 — 無例外",
     section2Title: "滅菌 — 僅限 UV",
     section3Title: "培養基 — 低硫",
@@ -3685,9 +3703,11 @@ const zhTW: Translations = {
     antiOdorBadge: "抗異味定位 — 為何 Moraxella 至關重要",
     runItLabel: "如何進行:",
     questionsCardTitle: "對協定有疑問?",
-    questionsCardBlurb: "至 FUZE AI FAQ 聊天室詢問 — 已將本協定建立索引,可回答 ICP 門檻、實驗室挑選、樣品準備、測試順序,或如何要求實驗室採用正確條件等具體問題。",
+    questionsCardBlurb:
+      "至 FUZE AI FAQ 聊天室詢問 — 已將本協定建立索引,可回答 ICP 門檻、實驗室挑選、樣品準備、測試順序,或如何要求實驗室採用正確條件等具體問題。",
     openFaqBtn: "開啟 FUZE AI FAQ →",
-    versionFooter: "協定 v1.0 · 發布 2026-05-20 · 依據 BV 香港驗證樣品組(2026 年 5 月)與 CAI-Textile 失敗調查。每季更新發布。",
+    versionFooter:
+      "協定 v1.0 · 發布 2026-05-20 · 依據 BV 香港驗證樣品組(2026 年 5 月)與 CAI-Textile 失敗調查。每季更新發布。",
   },
 
   educationLifecycle: {
@@ -3698,7 +3718,8 @@ const zhTW: Translations = {
     heroTitle: "FUZE — 從搖籃到墳墓",
     heroBlurbPrefix: "依循下列標準對 FUZE 抗菌處理進行結構化的五階段環境概況分析:",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA 架構。功能單位:一平方公尺 F1 處理針織布料(200 g/m²,工業水洗 100 次)。系統邊界:搖籃到墳墓,無排除項。",
+    heroBlurbSuffix:
+      " LCA 架構。功能單位:一平方公尺 F1 處理針織布料(200 g/m²,工業水洗 100 次)。系統邊界:搖籃到墳墓,無排除項。",
     badgeBrandTeams: "供品牌永續團隊使用",
     badgeFramework: "ISO 14040 / 14044 架構",
     badgeCradle: "搖籃到墳墓",
@@ -3713,13 +3734,15 @@ const zhTW: Translations = {
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "最重要的差異在於布料上的活性成分載量。FUZE 在相當或更優的抗菌效能下,活性成分載量比既有離子釋出型化學品低 50–500 倍 — 這是 FUZE 在後續每一個生命週期階段環境表現的根本驅動因素。",
+    compareFooter:
+      "最重要的差異在於布料上的活性成分載量。FUZE 在相當或更優的抗菌效能下,活性成分載量比既有離子釋出型化學品低 50–500 倍 — 這是 FUZE 在後續每一個生命週期階段環境表現的根本驅動因素。",
     headlineEyebrow: "關鍵數字",
     headlineNumber: "50–500×",
     headlineMid: " 更低的布料活性載量,並達到 ",
     headlineEquivalent: "相當或更優",
     headlineSuffix: " 的抗菌效能",
-    headlineBlurb: "相較於既有離子釋出型抗菌劑、氯化銀化學品與四級銨後整理。更少的活性成分代表更少的原料投入、更少的水洗放流、更少的廢水處理負荷,以及在後續每一個生命週期階段更少的環境釋出。",
+    headlineBlurb:
+      "相較於既有離子釋出型抗菌劑、氯化銀化學品與四級銨後整理。更少的活性成分代表更少的原料投入、更少的水洗放流、更少的廢水處理負荷,以及在後續每一個生命週期階段更少的環境釋出。",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® 認證",
     badgeEPA: "EPA 聯邦註冊",
@@ -3739,11 +3762,15 @@ const zhTW: Translations = {
     esgBullet6Text: " — 無禁用物質。相容於 ZDHC 符合等級 3。",
     methodologyEyebrow: "方法學說明",
     methodologyTitle: "為何 ASTM E2149 是 FUZE 的主要效能測試",
-    methodologyPara1: "品牌永續團隊常問:為何 FUZE 在 F3 與 F4 等級的主要效能測試是 ASTM E2149 而非 AATCC 100。簡答:ASTM E2149 是為非離子釋出、接觸殺菌型化學品設計的動態接觸測試。它鼓勵細菌細胞與元材料結合的纖維表面直接物理接觸 — 這正是 FUZE 的機制。",
-    methodologyPara2Lead: "AATCC 100 將布料層層堆疊於接菌的試片周圍,測量存活的菌落形成單位。這是為 ",
+    methodologyPara1:
+      "品牌永續團隊常問:為何 FUZE 在 F3 與 F4 等級的主要效能測試是 ASTM E2149 而非 AATCC 100。簡答:ASTM E2149 是為非離子釋出、接觸殺菌型化學品設計的動態接觸測試。它鼓勵細菌細胞與元材料結合的纖維表面直接物理接觸 — 這正是 FUZE 的機制。",
+    methodologyPara2Lead:
+      "AATCC 100 將布料層層堆疊於接菌的試片周圍,測量存活的菌落形成單位。這是為 ",
     methodologyPara2Em: "離子釋出型",
-    methodologyPara2Suffix: " 抗菌劑設計 — 這些化學品會將離子釋放至周圍水分中,並透過離子場殺菌。堆疊式的幾何結構對離子釋出型化學品有利;釋出的離子會飽和於層間空間。",
-    methodologyPara3: "FUZE 於較高等級(F1 與 F2)能通過 AATCC 100,此時元材料密度足以克服測試幾何結構。在 F3 與 F4 等級,適合的主要效能測試為 ASTM E2149。品牌稽核時會收到四個等級的 ASTM E2149 結果,並於 F1、F2 加上 AATCC 100 作為互補檢視。",
+    methodologyPara2Suffix:
+      " 抗菌劑設計 — 這些化學品會將離子釋放至周圍水分中,並透過離子場殺菌。堆疊式的幾何結構對離子釋出型化學品有利;釋出的離子會飽和於層間空間。",
+    methodologyPara3:
+      "FUZE 於較高等級(F1 與 F2)能通過 AATCC 100,此時元材料密度足以克服測試幾何結構。在 F3 與 F4 等級,適合的主要效能測試為 ASTM E2149。品牌稽核時會收到四個等級的 ASTM E2149 結果,並於 F1、F2 加上 AATCC 100 作為互補檢視。",
     ctaBack: "← 返回 FUZE 基礎",
     ctaStory: "FUZE 故事 →",
     ctaApplication: "施用方法 →",
@@ -3832,12 +3859,14 @@ const zhTW: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "申請已送出",
-    submittedBlurb: "感謝你有意成為 FUZE 合作工廠。我們的團隊將審核你的申請,並於 2-3 個工作天內聯絡你。",
+    submittedBlurb:
+      "感謝你有意成為 FUZE 合作工廠。我們的團隊將審核你的申請,並於 2-3 個工作天內聯絡你。",
     alreadyHaveAccount: "已有帳號?",
     signIn: "登入",
     pageEyebrow: "工廠入口存取申請",
     cardTitle: "申請入口存取",
-    cardBlurb: "請填寫下方表單以申請 FUZE 工廠入口存取權限。管理布料送樣、追蹤 FUZE 處理進度,並與品牌協作。",
+    cardBlurb:
+      "請填寫下方表單以申請 FUZE 工廠入口存取權限。管理布料送樣、追蹤 FUZE 處理進度,並與品牌協作。",
     section1Title: "你的資料",
     section2Title: "工廠詳情",
     section3Title: "工廠能力",
@@ -3993,7 +4022,8 @@ const zhTW: Translations = {
     cancelBtn: "取消",
     addUserBtn: "+ 新增使用者",
     unassignedHeaderTemplate: "{count} 位有效 {label} 尚未指派實體",
-    unassignedBlurb: "這些使用者的角色需要連結品牌/工廠/經銷商/實驗室,但目前未設定。他們可以登入,但入口頁面會是空的,直到你指派實體為止。",
+    unassignedBlurb:
+      "這些使用者的角色需要連結品牌/工廠/經銷商/實驗室,但目前未設定。他們可以登入,但入口頁面會是空的,直到你指派實體為止。",
     missingLabel: " — 缺少 {entity}",
     fixBtn: "修正 →",
     addFormTitle: "新增使用者",
@@ -4088,10 +4118,12 @@ const zhTW: Translations = {
     statusLabel: "狀態",
     timezoneLabel: "時區(IANA,例如 America/Denver、Asia/Taipei)",
     timezonePlaceholder: "America/Denver",
-    timezoneHint: "當地時間 22:00 至 07:00 之間的非緊急通知將延後至隔日 08:00 發送。錯誤訊息與需審批的訊號不論時間皆會立即觸發。",
+    timezoneHint:
+      "當地時間 22:00 至 07:00 之間的非緊急通知將延後至隔日 08:00 發送。錯誤訊息與需審批的訊號不論時間皆會立即觸發。",
     outboundHeader: "對外 Email 身分",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "透過 BD Wizard 寄送外發信件時,Email 將以此位址顯示為寄件人。回覆會正常導回你的收件匣。每次寄送也會收到 BCC 副本,讓你掌握實際寄出的內容。",
+    outboundBlurb:
+      "透過 BD Wizard 寄送外發信件時,Email 將以此位址顯示為寄件人。回覆會正常導回你的收件匣。每次寄送也會收到 BCC 副本,讓你掌握實際寄出的內容。",
     fromEmailLabel: "寄件人:Email",
     allowedDomainsLabel: "允許的網域:",
     fromDisplayNameLabel: "寄件人:顯示名稱",
@@ -4099,12 +4131,14 @@ const zhTW: Translations = {
     previewLabel: "預覽",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com>(預設)",
     signatureHeader: "Email 簽名檔",
-    signatureBlurb: "附加於透過 BD Wizard 寄出的 Email。純文字即可 — 請保持精簡。若留空,則不附加任何簽名。",
+    signatureBlurb:
+      "附加於透過 BD Wizard 寄出的 Email。純文字即可 — 請保持精簡。若留空,則不附加任何簽名。",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 字元",
     calendarHeader: "行事曆訂閱",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "於你的行事曆 App 訂閱 Atlas 會議與待處理 CRM 任務的唯讀疊層。更新自動同步 — 無需 IT 權限。網址包含私密 token,請勿分享。",
+    calendarBlurb:
+      "於你的行事曆 App 訂閱 Atlas 會議與待處理 CRM 任務的唯讀疊層。更新自動同步 — 無需 IT 權限。網址包含私密 token,請勿分享。",
     copyUrl: "複製網址",
     copiedCheck: "已複製 ✓",
     subscribeBtn: "訂閱 →",
@@ -4174,7 +4208,8 @@ const zhTW: Translations = {
     noteHeader: "備註:",
     noteBody: " 所有自動產生的資料都會標記 ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: "(FUZE 輸入)記號,在用於對客戶的報告前應先審核。豐富化動作可逆 — 於備註中以「[FI]」篩選即可找到所有自動填入的紀錄。",
+    noteAfterCode:
+      "(FUZE 輸入)記號,在用於對客戶的報告前應先審核。豐富化動作可逆 — 於備註中以「[FI]」篩選即可找到所有自動填入的紀錄。",
     confirmEnrichApply: "此動作將以 FI 估算值更新面料紀錄。繼續嗎?",
     confirmIcpApply: "此動作將為無 ICP 資料的面料建立 FI 估算的 ICP 測試紀錄。繼續嗎?",
   },
@@ -4231,7 +4266,8 @@ const zhTW: Translations = {
     tierLadderSubtitle: "每一階都在抗菌基準之上再加一層 FUZE 效能",
     validatedByLabel: "驗證單位",
     selectedBadge: "已選",
-    tierLadderFooter: "點擊任一等級即可作為下方主動比較基準。無論選擇哪一等級,每公尺成本在整個水洗壽命期間皆保持固定 — FUZE 沒有按次水洗或週期計價。",
+    tierLadderFooter:
+      "點擊任一等級即可作為下方主動比較基準。無論選擇哪一等級,每公尺成本在整個水洗壽命期間皆保持固定 — FUZE 沒有按次水洗或週期計價。",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
     millAppliedNote: "兩項產品皆為織造廠端施用。對已出貨至客戶的成衣無法再次施用。差異在於",
@@ -4311,7 +4347,8 @@ const zhTW: Translations = {
     competitorAppsTemplate: "{product} — 須施用 {n} 次{s}",
     appLabel: "施用",
     lifetimeProtection: "終身 EPA 防護 — 單次施用",
-    retreatmentNote: "每次重複處理皆需先去除舊化學品、再次施用化學品與黏合劑並重新固化 — 增加工廠成本、廢棄物與環境排放",
+    retreatmentNote:
+      "每次重複處理皆需先去除舊化學品、再次施用化學品與黏合劑並重新固化 — 增加工廠成本、廢棄物與環境排放",
 
     saveTemplate: "節省 {amount}/m",
     trueCostWinner: "真實成本贏家",
@@ -4337,7 +4374,8 @@ const zhTW: Translations = {
     curingRequiredLabel: "需要固化:",
     heavyMetalLeachLabel: "重金屬釋出:",
     zeroValue: "零",
-    fuzeEpaNote: "FUZE 是唯一具備 EPA 驗證終身耐久性的抗菌紡織品處理。單次施用、無黏合劑、無固化、無環境排放。",
+    fuzeEpaNote:
+      "FUZE 是唯一具備 EPA 驗證終身耐久性的抗菌紡織品處理。單次施用、無黏合劑、無固化、無環境排放。",
     regContextHeader: "法規背景",
 
     fullCompetitorTitle: "完整競品 EPA 註冊資料",
@@ -4406,7 +4444,8 @@ const zhTW: Translations = {
     recyclableLabel: "可回收",
     notRecyclableLabel: "不可回收",
     sb707Header: "加州 SB 707 — 紡織品負責回收法",
-    sb707Body: "要求紡織品生產者出資並執行回收與再利用計畫。化學黏合劑與固化劑會阻礙潔淨纖維回收,構成合規風險並提高生產者責任費用。FUZE 處理的紡織品仍維持完全可回收。",
+    sb707Body:
+      "要求紡織品生產者出資並執行回收與再利用計畫。化學黏合劑與固化劑會阻礙潔淨纖維回收,構成合規風險並提高生產者責任費用。FUZE 處理的紡織品仍維持完全可回收。",
 
     stage1Nav: "化學品廠",
     stage2Nav: "工廠施用",
@@ -4463,7 +4502,8 @@ const zhTW: Translations = {
     treatmentEnergyNote: "泵浦、反應器、過濾",
     whatThisCovers: "本項涵蓋:",
     aboutWashTemplate: "關於那 {n} 次水洗的數字:",
-    epaRegistersBody: "EPA 將活性成分註冊為農藥。EPA 並未驗證或認證任何水洗次數。{product} 的 {n} 次水洗訴求是由 {company} 自行公告 —",
+    epaRegistersBody:
+      "EPA 將活性成分註冊為農藥。EPA 並未驗證或認證任何水洗次數。{product} 的 {n} 次水洗訴求是由 {company} 自行公告 —",
     noEpaRegHeader: "無 EPA 註冊。",
     noEpaRegBody: "並未於聯邦註冊為抗菌劑。品牌若於行銷中將此產品稱為「抗菌」,將面臨 FIFRA 風險。",
     competitorTrueCost: "{product} 每公尺真實成本",
@@ -4492,7 +4532,8 @@ const zhTW: Translations = {
     zeroLeaching: "零釋出。",
     zeroMicroplastic: "零微塑膠。",
     zeroMunicipalBurden: "零市政負擔。",
-    fuzeConsumerBody: "FUZE 元材料不會釋入家庭洗衣水。無黏合劑 = 無高分子脫落。市政水處理廠零處理成本。",
+    fuzeConsumerBody:
+      "FUZE 元材料不會釋入家庭洗衣水。無黏合劑 = 無高分子脫落。市政水處理廠零處理成本。",
 
     per10kHeaderTemplate: "每 10,000 件衣物 — 從 {product} 切換至 FUZE",
     kgCo2: "kg CO₂",
@@ -4516,7 +4557,8 @@ const zhTW: Translations = {
     laserSynthesis: "雷射合成",
     laserSynthesisNote: "30 安培雷射是元材料生產的唯一能源。無熱、無壓、無化學反應。純物理。",
     pureWater: "99.98% 純水",
-    pureWaterNote: "產品為 99.98% 去離子水搭配 FUZE 元材料懸浮液。無黏合劑、無界面活性劑、無穩定劑、無任何添加物。",
+    pureWaterNote:
+      "產品為 99.98% 去離子水搭配 FUZE 元材料懸浮液。無黏合劑、無界面活性劑、無穩定劑、無任何添加物。",
     closedLoopPackaging: "封閉迴圈包裝",
     closedLoopNote: "PET-1 可回收瓶身回收後重複使用。生產唯一廢棄物:定期更換的 DI 水濾芯(非有害)。",
     producesZeroHeader: "FUZE 製造過程零產生的項目:",
@@ -4532,7 +4574,8 @@ const zhTW: Translations = {
     backLink: "← 返回 FUZE 基礎",
     eyebrow: "你可以宣稱的內容",
     pageTitle: "FUZE 處理布料可站得住腳的品牌訴求",
-    pageIntro: "供合規團隊、品牌行銷與吊牌文案參考。三大類:產品訴求、永續訴求與認證訴求。每一項皆評等為",
+    pageIntro:
+      "供合規團隊、品牌行銷與吊牌文案參考。三大類:產品訴求、永續訴求與認證訴求。每一項皆評等為",
     introCiteFreely: "可自由引用",
     introWithData: "需搭配等級對應資料引用",
     introAvoid: "避免使用",
@@ -4544,7 +4587,8 @@ const zhTW: Translations = {
     badgeWithData: "需搭配資料",
     badgeAvoid: "避免",
     fifraTitle: "關於 FIFRA",
-    fifraBody: "FIFRA(美國聯邦殺蟲劑、殺菌劑與滅鼠劑法)管制美國境內的抗菌訴求。處理物件豁免允許「經抗菌處理」等描述性訴求,無需另行進行產品層級的 EPA 註冊;但特定病原體訴求(如「殺滅 99.9% 大腸桿菌」)須有與活性成分註冊掛鉤的測試資料佐證。本頁為指引,非法律意見 — 任何擬訂的行銷文案上線前,請與貴司內部合規團隊一同檢視。",
+    fifraBody:
+      "FIFRA(美國聯邦殺蟲劑、殺菌劑與滅鼠劑法)管制美國境內的抗菌訴求。處理物件豁免允許「經抗菌處理」等描述性訴求,無需另行進行產品層級的 EPA 註冊;但特定病原體訴求(如「殺滅 99.9% 大腸桿菌」)須有與活性成分註冊掛鉤的測試資料佐證。本頁為指引,非法律意見 — 任何擬訂的行銷文案上線前,請與貴司內部合規團隊一同檢視。",
     backToBasics: "返回 FUZE 基礎",
     seeCerts: "查看認證組合",
   },
@@ -4558,7 +4602,8 @@ const zhTW: Translations = {
 
     coverEyebrow: "FUZE Biotech · 應用與驗證報告",
     coverTitle: "FUZE 處理配方與驗證",
-    issuedTemplate: "發行日期 {date} · 本文件涵蓋建議浴比配方、廠內 pad/dry 驗證,以及獨立實驗室 ICP 驗證。",
+    issuedTemplate:
+      "發行日期 {date} · 本文件涵蓋建議浴比配方、廠內 pad/dry 驗證,以及獨立實驗室 ICP 驗證。",
 
     preparedForHeader: "提供對象",
     brandLabel: "品牌",
@@ -4579,12 +4624,15 @@ const zhTW: Translations = {
     summaryFuzeTier: "可相容於 FUZE",
     summaryTreatmentSuffix: "處理使用專有的 metamaterial 抗菌整理系統。下方配方依據實測帶液率推算:",
     summaryOnBenchTest: "於台架測試中",
-    summaryApplicationDetails: "可使用一般紡織整理設備(pad-dry-cure)於室溫施作,無需助劑、黏合劑或水洗步驟。",
+    summaryApplicationDetails:
+      "可使用一般紡織整理設備(pad-dry-cure)於室溫施作,無需助劑、黏合劑或水洗步驟。",
     summaryBenchDepositPrefix: "廠內台架驗證沉積量為",
     summaryBenchExpectedPrefix: "對應預期目標為",
     summaryBenchAffinityTemplate: "於布料上({n}% 親和率),確認配方落於標準操作公差內的階別。",
-    summaryThirdPartyLab: "第三方實驗室獨立量測處理後樣品上的 FUZE 沉積量,驗證配方已可量產(詳見第 5 節)。",
-    summaryComplianceLine: "FUZE 通過 OEKO-TEX Standard 100 Class I、bluesign® 認可、EPA 註冊,且不含 PFAS。FUZE metamaterial 於一般紡織整理過程中與纖維元素級鍵結。",
+    summaryThirdPartyLab:
+      "第三方實驗室獨立量測處理後樣品上的 FUZE 沉積量,驗證配方已可量產(詳見第 5 節)。",
+    summaryComplianceLine:
+      "FUZE 通過 OEKO-TEX Standard 100 Class I、bluesign® 認可、EPA 註冊,且不含 PFAS。FUZE metamaterial 於一般紡織整理過程中與纖維元素級鍵結。",
 
     recommendedRecipeHeader: "建議配方",
     recipeFor100L: "每",
@@ -4608,14 +4656,17 @@ const zhTW: Translations = {
     noBenchTestBody: "請執行 Recipe Calculator 取得實測帶液率 %,完成後本區段才能填入。",
 
     productionScaleHeader: "FUZE 需求量(量產浴比尺寸)",
-    productionScaleNoteTemplate: "FUZE 母液濃度 {stock} mg/L。數值依實測帶液率 {pickup}% 精算 — 若量產線狀況導致帶液率變動超過 ±2 個百分點,請重新計算。",
+    productionScaleNoteTemplate:
+      "FUZE 母液濃度 {stock} mg/L。數值依實測帶液率 {pickup}% 精算 — 若量產線狀況導致帶液率變動超過 ±2 個百分點,請重新計算。",
     colBathSize: "浴比尺寸",
     fuzeStockLabel: "FUZE 母液",
     bathPpmLabel: "浴比:",
     fabricPpmLabel: "布料:",
-    bathTopupNote: "以 DI 水補滿至欄位標示之浴比體積。範例:F1 之 200 L 浴比,將欄位所列毫升數的 FUZE 母液與 DI 水混合,直至總體積達 200 L。",
+    bathTopupNote:
+      "以 DI 水補滿至欄位標示之浴比體積。範例:F1 之 200 L 浴比,將欄位所列毫升數的 FUZE 母液與 DI 水混合,直至總體積達 200 L。",
     unitReference: "單位參考:",
-    unitReferenceBody: "浴比 ppm = 每公升浴水中之 FUZE metamaterial 毫克數。布料 ppm = 每公斤乾布之毫克數(OWF,以布料重量計)。1 ppm = 1 mg/kg = 0.0001%。",
+    unitReferenceBody:
+      "浴比 ppm = 每公升浴水中之 FUZE metamaterial 毫克數。布料 ppm = 每公斤乾布之毫克數(OWF,以布料重量計)。1 ppm = 1 mg/kg = 0.0001%。",
     matrixUnavailable: "FUZE 需求量矩陣無法顯示 — 需要由已驗證台架測試取得實測帶液率 %。",
 
     inHouseValidationHeader: "廠內驗證",
@@ -4640,7 +4691,8 @@ const zhTW: Translations = {
     colFuzeOnFabric: "布料上 FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "方法",
-    icpExplainer: "ICP-OES 結果以元素 FUZE metamaterial 表示。於固態布料上,ppm 與 mg/kg 在數值上相等(1 ppm = 每公斤布料 1 毫克)。",
+    icpExplainer:
+      "ICP-OES 結果以元素 FUZE metamaterial 表示。於固態布料上,ppm 與 mg/kg 在數值上相等(1 ppm = 每公斤布料 1 毫克)。",
     noLabResults: "本布料尚無第三方實驗室 ICP 結果。台架驗證(第 5 節)為目前的配方佐證。",
     antibacterialHeader: "抗菌效能(第三方)",
     reductionLabel: "減菌率",
@@ -4658,18 +4710,23 @@ const zhTW: Translations = {
     portalStep2c: "我們將寄送一次性連結至您的信箱。",
     portalStep3: "於側邊欄開啟",
     portalStep3Tail: "— 您的報告依最新優先排序,並可使用客戶參考號、品號或 FUZE 編號搜尋。",
-    portalStep4: "本報告寄送郵件中的下載連結將維持 90 天可用;之後請登入下載最新版本(內含任何新增之實驗室結果)。",
-    troubleLoggingIn: "登入遇到問題?請直接回覆本報告寄送來源的郵件 — 將自動轉至您的 FUZE 客戶經理。",
+    portalStep4:
+      "本報告寄送郵件中的下載連結將維持 90 天可用;之後請登入下載最新版本(內含任何新增之實驗室結果)。",
+    troubleLoggingIn:
+      "登入遇到問題?請直接回覆本報告寄送來源的郵件 — 將自動轉至您的 FUZE 客戶經理。",
 
     appendixHeader: "附錄",
     fuzeCompliance: "FUZE 合規認證",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® 認可 · EPA 註冊(聯邦) · 加州 EPA 核准(2026 Q1) · 不含 PFAS。",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® 認可 · EPA 註冊(聯邦) · 加州 EPA 核准(2026 Q1) · 不含 PFAS。",
     testStandards: "測試標準",
     testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES(依實驗室方法)。",
     issuedBy: "發行單位",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "文件版本",
-    documentVersionTemplate: "即時報告 — 每次下載皆由 Atlas 資料庫重新產生。台架測試 {testNum} · 帶液率 {pickup}%。",
+    documentVersionTemplate:
+      "即時報告 — 每次下載皆由 Atlas 資料庫重新產生。台架測試 {testNum} · 帶液率 {pickup}%。",
     footerTemplate: "FUZE Atlas · 應用報告 ·",
     printedTemplate: "列印日期 {date}",
   },
@@ -4720,7 +4777,8 @@ const zhTW: Translations = {
     liquorRatioLabel: "浴比",
 
     pickupHeader: "💧 乾轉濕帶液率 — 三次重複試驗",
-    pickupRunHelp: "* 第 1 次為必填。第 2、3 次強烈建議執行 — 任一次與平均值相差超過 10% 將標記該樣品。",
+    pickupRunHelp:
+      "* 第 1 次為必填。第 2、3 次強烈建議執行 — 任一次與平均值相差超過 10% 將標記該樣品。",
     meanPickupTemplate: "平均帶液率({n} 次試驗)",
     meanPickupNote: "用於所有浴比配方計算",
     maxDeviationLabel: "最大試驗偏差",
@@ -4778,7 +4836,8 @@ const zhTW: Translations = {
     skipBrand: "略過此品牌 →",
 
     setFromAddressHeader: "寄送前請先設定您的寄件人地址",
-    setFromAddressBody: "若未設定,系統將使用通用的 FUZE Atlas 通知信箱寄出,客戶回覆將無法送達您的信箱。",
+    setFromAddressBody:
+      "若未設定,系統將使用通用的 FUZE Atlas 通知信箱寄出,客戶回覆將無法送達您的信箱。",
     currentlyLabel: "目前:",
     openProfile: "開啟個人檔案",
   },
@@ -5106,7 +5165,8 @@ const zhTW: Translations = {
     errorFailedCreate: "無法建立文件",
 
     formHeading: "建立文件項目",
-    formHelp: "直接輸入文件詳情。此將建立經銷商可檢視的資料庫紀錄。可附上已上傳檔案的網址,或留白以填入列印/寄送所需的詳情。",
+    formHelp:
+      "直接輸入文件詳情。此將建立經銷商可檢視的資料庫紀錄。可附上已上傳檔案的網址,或留白以填入列印/寄送所需的詳情。",
     labelDistributor: "經銷商 *",
     placeholderDistributor: "選擇經銷商...",
     labelDocType: "文件類型 *",
@@ -5334,7 +5394,8 @@ const zhTW: Translations = {
     crumbWizard: "BD 精靈",
     crumbHere: "品牌探索",
     pageTitle: "🌎 全球品牌探索",
-    pageSubtitle: "多 AI 引擎 — 跨 Anthropic、OpenAI、Grok 尋找並驗證紡織品牌,並自動為每個新品牌附加 Apollo 聯絡人,BD 精靈即可立即使用。",
+    pageSubtitle:
+      "多 AI 引擎 — 跨 Anthropic、OpenAI、Grok 尋找並驗證紡織品牌,並自動為每個新品牌附加 Apollo 聯絡人,BD 精靈即可立即使用。",
 
     statTotalLabel: "資料庫品牌總數",
     backToWizard: "← 返回精靈",
@@ -5345,7 +5406,8 @@ const zhTW: Translations = {
     statsNetworkError: "載入探索統計時發生網路錯誤。",
 
     autoEnrichTitle: "自動補強已啟用",
-    autoEnrichBody: "於此建立的每個新品牌,皆透過 Apollo 依網域進行人員搜尋,最多附加 8 位資深聯絡人(創辦人 / C 級主管 / VP / 主管 / 總監)。BD 精靈的篩選器將立即放行這些品牌 — 無需另行補強。",
+    autoEnrichBody:
+      "於此建立的每個新品牌,皆透過 Apollo 依網域進行人員搜尋,最多附加 8 位資深聯絡人(創辦人 / C 級主管 / VP / 主管 / 總監)。BD 精靈的篩選器將立即放行這些品牌 — 無需另行補強。",
 
     settingsHeading: "探索設定",
     labelCategory: "類別",
@@ -5409,7 +5471,8 @@ const zhTW: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "申請測試項目",
-    requestedTestsBody: "ICP-MS 定量測定處理後布料之 FUZE metamaterial 含量。微波輔助王水消解。每次消解 0.5 g。請依各布料送樣編號回報 mg/kg (ppm) 之布重基準含量。",
+    requestedTestsBody:
+      "ICP-MS 定量測定處理後布料之 FUZE metamaterial 含量。微波輔助王水消解。每次消解 0.5 g。請依各布料送樣編號回報 mg/kg (ppm) 之布重基準含量。",
     billingLabel: "計費:",
     billingBody: "請依各布料送樣編號開立發票,以便與 Atlas 上述 PO 項目對帳。",
 
@@ -5839,7 +5902,8 @@ const zhTW: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · 品管與實驗室",
     headerTitle: "ICP 樣品製備",
-    headerSubtitle: "建立 CTLA 送樣包裝,可含一或多塊經 FUZE 處理之布料樣品。一筆 PO 涵蓋整批次;CTLA 依各布料送樣編號開立發票。",
+    headerSubtitle:
+      "建立 CTLA 送樣包裝,可含一或多塊經 FUZE 處理之布料樣品。一筆 PO 涵蓋整批次;CTLA 依各布料送樣編號開立發票。",
     btnHowTo: "📋 操作說明 (SOP)",
 
     stepPick: "挑選布料",
@@ -5869,10 +5933,12 @@ const zhTW: Translations = {
     btnBack: "← 返回",
 
     step3Heading: "3. 施作 FUZE — 配製浴比、壓延、烘乾",
-    step3Sub: "直接從本布料最新的 Recipe 台架測試帶出配方。選擇 FUZE 階別與浴比體積 — 系統將即時計算 30 ppm FUZE 母液之 mL 數與 DI 水之 mL 數。依儲存設定通過垂直微型 padder 壓延、烘乾,完成後按下「壓延 + 烘乾完成」以紀錄 SampleApplication。",
+    step3Sub:
+      "直接從本布料最新的 Recipe 台架測試帶出配方。選擇 FUZE 階別與浴比體積 — 系統將即時計算 30 ppm FUZE 母液之 mL 數與 DI 水之 mL 數。依儲存設定通過垂直微型 padder 壓延、烘乾,完成後按下「壓延 + 烘乾完成」以紀錄 SampleApplication。",
     sampleFallback: "樣品",
     noRecipeTitle: "本布料未連結 Recipe 台架測試。",
-    noRecipeBody: "您必須先執行配方計算器 — 該處才會量測帶液率 % 並儲存各階別之稀釋資料。沒有它就無法配製浴比。",
+    noRecipeBody:
+      "您必須先執行配方計算器 — 該處才會量測帶液率 % 並儲存各階別之稀釋資料。沒有它就無法配製浴比。",
     openRecipeCalc: "開啟配方計算器 →",
     labelRecipeBench: "Recipe 台架測試",
     pickupPrefix: "帶液率:",
@@ -5906,7 +5972,8 @@ const zhTW: Translations = {
     errorBathVolume: "浴比體積必須大於 0 L。",
 
     step4Heading: "4. 秤量每個樣品並確認階別",
-    step4SubTpl: "使用 {wheel} cm² 圓盤裁切,碎成約 5 mm 小塊,整袋秤重。每塊布料需多於 {ship} g — CTLA 每次消解 {digest} g。",
+    step4SubTpl:
+      "使用 {wheel} cm² 圓盤裁切,碎成約 5 mm 小塊,整袋秤重。每塊布料需多於 {ship} g — CTLA 每次消解 {digest} g。",
     labelSampleMass: "樣品質量 (g)",
     massBelow: "⚠ 低於 {ship} g 出貨最低值 — 請多裁切。",
     labelTierLocked: "FUZE 階別(於步驟 3 鎖定)",
@@ -5918,7 +5985,8 @@ const zhTW: Translations = {
     underSummary: "不足",
 
     step5Heading: "5. 檢視並送至 CTLA",
-    step5Sub: "送出將建立 FUZE PO,並依每塊布料自動新增明細(以便 CTLA 依送樣編號開立發票),並開啟可列印之包裝以放入貨運袋中。",
+    step5Sub:
+      "送出將建立 FUZE PO,並依每塊布料自動新增明細(以便 CTLA 依送樣編號開立發票),並開啟可列印之包裝以放入貨運袋中。",
     labelPriority: "優先順序",
     priorityNormal: "一般",
     priorityHigh: "高",
@@ -5942,7 +6010,8 @@ const zhTW: Translations = {
     crumbAdmin: "管理",
     crumbHere: "聯絡人清理",
     pageTitle: "聯絡人清理",
-    pageSubtitle: "標記預留位置、角色信箱與格式錯誤的聯絡人,避免業務浪費精力在 Jane Doe 之類的假聯絡人上。可還原 — 取消隱藏即可讓聯絡人回到精靈中。",
+    pageSubtitle:
+      "標記預留位置、角色信箱與格式錯誤的聯絡人,避免業務浪費精力在 Jane Doe 之類的假聯絡人上。可還原 — 取消隱藏即可讓聯絡人回到精靈中。",
 
     btnPreviewScan: "🔍 預覽掃描",
     btnAutoHide: "🙈 掃描 + 自動隱藏",
@@ -5950,7 +6019,8 @@ const zhTW: Translations = {
     btnHiding: "隱藏中…",
     titlePreviewScan: "重新對每位聯絡人執行清理快照,不變更可見性",
     titleAutoHide: "掃描並自動於 BD 精靈中隱藏預留位置聯絡人",
-    confirmAutoHide: "自動隱藏會將掃描標記為預留位置或無效信箱的每位聯絡人之 hiddenFromWizard 設為 true。此動作可還原(您可從本頁取消隱藏),但會立即影響每位業務的 BD 精靈。是否繼續?",
+    confirmAutoHide:
+      "自動隱藏會將掃描標記為預留位置或無效信箱的每位聯絡人之 hiddenFromWizard 設為 true。此動作可還原(您可從本頁取消隱藏),但會立即影響每位業務的 BD 精靈。是否繼續?",
     promptHide: "從 BD 精靈隱藏此聯絡人?原因(選填):",
     promptUnhide: "取消隱藏此聯絡人?原因(選填,將寫入其備註):",
     failedPrefix: "失敗:",
@@ -6005,7 +6075,8 @@ const zhTW: Translations = {
     actionHide: "隱藏",
     actionUnhide: "取消隱藏",
 
-    helpFooter: "掃描將走訪每位聯絡人,將判定與標記快照寫入該列。預覽僅紀錄判定;掃描 + 自動隱藏還會為預留位置與無效信箱聯絡人翻轉 hiddenFromWizard。兩者皆可還原 — 點選「取消隱藏」即可恢復聯絡人,並重新執行快照,以防資料已修正。",
+    helpFooter:
+      "掃描將走訪每位聯絡人,將判定與標記快照寫入該列。預覽僅紀錄判定;掃描 + 自動隱藏還會為預留位置與無效信箱聯絡人翻轉 hiddenFromWizard。兩者皆可還原 — 點選「取消隱藏」即可恢復聯絡人,並重新執行快照,以防資料已修正。",
 
     verdictReal: "真實",
     verdictSuspect: "可疑",
@@ -6048,7 +6119,8 @@ const zhTW: Translations = {
     previewBodyLabel: "內文",
 
     slotsHeading: "BD 精靈快選插槽",
-    slotsHelp: "可將最多 10 個範本釘選至編號插槽。在精靈草稿步驟中,您會看到 1–10 按鈕列,一鍵即可填入主旨與內文。",
+    slotsHelp:
+      "可將最多 10 個範本釘選至編號插槽。在精靈草稿步驟中,您會看到 1–10 按鈕列,一鍵即可填入主旨與內文。",
     openBdWizard: "開啟 BD 精靈 →",
     slotEmptyTitle: "空插槽 — 請於下方指派。",
     slotEmpty: "空",
@@ -6112,7 +6184,8 @@ const zhTW: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE 面料庫",
-    pageSubtitle: "瀏覽我們全球網絡中經 FUZE 處理的面料及已驗證的測試結果。所有數據均已匿名化 — 工廠和品牌身份保密。",
+    pageSubtitle:
+      "瀏覽我們全球網絡中經 FUZE 處理的面料及已驗證的測試結果。所有數據均已匿名化 — 工廠和品牌身份保密。",
 
     statFabrics: "已測試面料",
     statTests: "總測試數",
@@ -6235,25 +6308,32 @@ const zhTW: Translations = {
     backLink: "← 返回 FUZE 基礎知識",
     kicker: "施加方法",
     heroTitle: "FUZE 可在您現有的整理生產線上運作",
-    heroBody: "施加 FUZE 不需要新槽體、新烘箱或新設備。三種施加路徑涵蓋當今所有的紡織生產配置。F4 Essential Protection 在許多基材上完全無需固化烘箱。",
+    heroBody:
+      "施加 FUZE 不需要新槽體、新烘箱或新設備。三種施加路徑涵蓋當今所有的紡織生產配置。F4 Essential Protection 在許多基材上完全無需固化烘箱。",
     methodExhaustName: "浸軋法 (染浴)",
-    methodExhaustDesc: "將 FUZE 加入染浴中。元材料在現有的染料吸盡製程中鍵結。無需新槽體、新容器或新生產線。",
+    methodExhaustDesc:
+      "將 FUZE 加入染浴中。元材料在現有的染料吸盡製程中鍵結。無需新槽體、新容器或新生產線。",
     methodExhaustWhen: "最適合大量連續染色。元材料與染料固色步驟整合。",
     methodPdcName: "浸軋-烘乾-固化",
-    methodPdcDesc: "將面料通過裝有稀釋 FUZE 浴的標準浸軋機。如同平常般擠壓、烘乾、固化。固化溫度為 150-170°C。",
+    methodPdcDesc:
+      "將面料通過裝有稀釋 FUZE 浴的標準浸軋機。如同平常般擠壓、烘乾、固化。固化溫度為 150-170°C。",
     methodPdcWhen: "最常見的施加路徑。相容於當今所有運作中的紡織整理生產線。",
     methodSprayName: "噴塗法 (頭部間距)",
-    methodSprayDesc: "6 英吋頭部間距,15 m/min 線速。將稀釋的 FUZE 霧化噴灑於面料表面,然後烘乾/固化。適合成衣或非織造基材。",
+    methodSprayDesc:
+      "6 英吋頭部間距,15 m/min 線速。將稀釋的 FUZE 霧化噴灑於面料表面,然後烘乾/固化。適合成衣或非織造基材。",
     methodSprayWhen: "已裁剪/縫製的成衣,或不適用浸軋/PDC 的特殊基材。",
     whenToUseLabel: "適用時機",
     operatorTitle: "為何這對工廠操作員至關重要",
     operatorBullet1: "✓ 無需新資本設備。FUZE 可直接整合至您現有的浸軋/染色/噴塗生產線。",
     operatorBullet2: "✓ 無黏合劑、無交聯劑、無甲醛。庫存管理更簡單,無需致癌物質處理程序。",
-    operatorBullet3: "✓ F4 無需固化烘箱。較低層級可空氣乾燥;F1-F3 使用 150-170°C,與標準 PDC 整理範圍相同。",
+    operatorBullet3:
+      "✓ F4 無需固化烘箱。較低層級可空氣乾燥;F1-F3 使用 150-170°C,與標準 PDC 整理範圍相同。",
     operatorBullet4: "✓ 儲存的 FUZE 無保存期限。整理車間中的桶裝與大瓶可無限期存放而不會劣化。",
-    operatorBullet5: "✓ 標準 19L 大瓶為最小訂購單位。需要精確匹配時可訂購自訂體積 (47L、285L、1300L)。",
+    operatorBullet5:
+      "✓ 標準 19L 大瓶為最小訂購單位。需要精確匹配時可訂購自訂體積 (47L、285L、1300L)。",
     runNumbersTitle: "計算您的數字",
-    runNumbersBody: "施加計算器可依您選擇的層級計算每平方米面料所需的精確 FUZE 體積。輸入面料克重 (gsm)、幅寬與目標層級 — 即可獲得 FUZE 浴公升數、原液毫升數,以及每線性米的成本。",
+    runNumbersBody:
+      "施加計算器可依您選擇的層級計算每平方米面料所需的精確 FUZE 體積。輸入面料克重 (gsm)、幅寬與目標層級 — 即可獲得 FUZE 浴公升數、原液毫升數,以及每線性米的成本。",
     runNumbersCta: "開啟施加計算器 →",
     backBasicsBtn: "返回 FUZE 基礎知識",
     seePricingBtn: "查看定價與層級",
@@ -6290,7 +6370,8 @@ const zhTW: Translations = {
     healthyBadge: "✓ 健康",
     neverLabel: "從未",
     burnSuffix: "L/天",
-    footerNote: "排序方式:低庫存優先,然後閒置,再依剩餘庫存天數遞增。「日消耗」= 出貨給工廠的 90 天滾動平均公升數。「剩餘天數」= 當前庫存 ÷ 日消耗。「閒置」= 過去 90 天無工廠訂單。「無定價」表示 FUZE 批發費率尚未設定;分銷商無法下補貨單。請於每個分銷商頁面編輯。",
+    footerNote:
+      "排序方式:低庫存優先,然後閒置,再依剩餘庫存天數遞增。「日消耗」= 出貨給工廠的 90 天滾動平均公升數。「剩餘天數」= 當前庫存 ÷ 日消耗。「閒置」= 過去 90 天無工廠訂單。「無定價」表示 FUZE 批發費率尚未設定;分銷商無法下補貨單。請於每個分銷商頁面編輯。",
   },
 
   conversionTracking: {
@@ -6623,8 +6704,10 @@ const zhTW: Translations = {
     sentAtTpl: "於 {when} 傳送",
     noPriorSent: "此序列中沒有先前傳送的郵件。",
     summaryLabel: "他們說了什麼?(回覆摘要)",
-    summaryPlaceholder: "他們有興趣,但想知道 FUZE F1 與他們現有的處理方式相比如何。也詢問了樣品量產的 MOQ。",
-    summaryHint: "這會輸入到草稿產生器 — 草稿會以他們的回覆開頭,而非以 FUZE 開頭。請保持對話式,1-3 句。",
+    summaryPlaceholder:
+      "他們有興趣,但想知道 FUZE F1 與他們現有的處理方式相比如何。也詢問了樣品量產的 MOQ。",
+    summaryHint:
+      "這會輸入到草稿產生器 — 草稿會以他們的回覆開頭,而非以 FUZE 開頭。請保持對話式,1-3 句。",
     draftingBtn: "草擬中…",
     regenerateBtn: "重新產生草稿",
     generateBtn: "產生草稿",
@@ -6642,7 +6725,8 @@ const zhTW: Translations = {
 
   productDocumentsAdmin: {
     title: "產品文件",
-    introPrefix: "產品通用文件 (TDS、SDS、應用指南)。這些是靜態的且適用於每個批次。批次專屬的 COA 在 ",
+    introPrefix:
+      "產品通用文件 (TDS、SDS、應用指南)。這些是靜態的且適用於每個批次。批次專屬的 COA 在 ",
     introLink: "生產批次",
     introSuffix: " 中按批次上傳。",
     docTypeTDSLabel: "技術資料表 (TDS)",
@@ -6715,7 +6799,8 @@ const zhTW: Translations = {
     colPipeline: "管道 $",
     colRefs: "推薦",
     colWon: "成交 (90 天)",
-    footerTpl: "時段從 {date} 開始。每 5 分鐘更新。「郵件」= 業務代表傳送的每封外發郵件 (Wizard + 品牌頁面 + 聯絡人頁面)。「序列」是執行多步驟節奏的子集。「聯絡人」是業務代表透過郵件或 LinkedIn 接觸的不同人員數。「已轉換」= 在時段內超出 PRESENTATION 階段的品牌。ACM 交接保留來源業務代表為帳戶經理 — 佣金歸屬會保留。",
+    footerTpl:
+      "時段從 {date} 開始。每 5 分鐘更新。「郵件」= 業務代表傳送的每封外發郵件 (Wizard + 品牌頁面 + 聯絡人頁面)。「序列」是執行多步驟節奏的子集。「聯絡人」是業務代表透過郵件或 LinkedIn 接觸的不同人員數。「已轉換」= 在時段內超出 PRESENTATION 階段的品牌。ACM 交接保留來源業務代表為帳戶經理 — 佣金歸屬會保留。",
   },
 
   brandPricingTiers: {
@@ -6761,7 +6846,8 @@ const zhTW: Translations = {
     configuredHintSuffix: " 將某列載入上方表單。",
     emptyEmoji: "📊",
     emptyTitle: "尚未設定用量定價",
-    emptyBody: "在上方新增第一個級別。沒有任何啟用定價的品牌會在其定價頁面上看到友善的標準定價訊息。",
+    emptyBody:
+      "在上方新增第一個級別。沒有任何啟用定價的品牌會在其定價頁面上看到友善的標準定價訊息。",
     colThreshold: "門檻",
     colDiscount: "折扣",
     colLabel: "標籤",
@@ -6844,11 +6930,13 @@ const zhTW: Translations = {
     crumbAdmin: "管理",
     crumbCurrent: "HubSpot 匯入",
     title: "HubSpot → Atlas 遷移",
-    intro: "第 1 天 — 將您 HubSpot 帳戶中的每個 Company 和 Contact 拉入 Atlas。冪等:重新執行會從上次停止處接續,並更新現有列而非重複建立。第 2 天將新增 Notes + Engagements。",
+    intro:
+      "第 1 天 — 將您 HubSpot 帳戶中的每個 Company 和 Contact 拉入 Atlas。冪等:重新執行會從上次停止處接續,並更新現有列而非重複建立。第 2 天將新增 Notes + Engagements。",
     authChecking: "正在檢查 HubSpot 連線…",
     authReady: "✓ HubSpot 金鑰有效。可以開始匯入。",
     authFailed: "HubSpot 連線失敗:",
-    authHint: "請於 Vercel 設定 → 環境變數 (Production 範圍) 中設定 HUBSPOT_API_KEY。權杖為私有應用程式存取權杖 (HubSpot 中的 設定 → 整合 → 私有應用程式)。新增後請重新部署或強制重新整理。",
+    authHint:
+      "請於 Vercel 設定 → 環境變數 (Production 範圍) 中設定 HUBSPOT_API_KEY。權杖為私有應用程式存取權杖 (HubSpot 中的 設定 → 整合 → 私有應用程式)。新增後請重新部署或強制重新整理。",
     previewTitle: "來源預覽",
     previewRefresh: "↻ 重新整理",
     previewRefreshing: "重新整理中…",
@@ -6860,13 +6948,17 @@ const zhTW: Translations = {
     previewNoCompanies: "無公司",
     previewMostRecent: "最近 5 筆",
     previewNoName: "(無名稱)",
-    previewFooter: "這些是在執行下方兩個階段後您應該預期到達 Atlas 的總數。樣本列是最近修改的 5 筆 — 對於發現欄位漂移 (缺少電子郵件、垃圾網域、過時的表單提交聯絡人) 很有用。",
+    previewFooter:
+      "這些是在執行下方兩個階段後您應該預期到達 Atlas 的總數。樣本列是最近修改的 5 筆 — 對於發現欄位漂移 (缺少電子郵件、垃圾網域、過時的表單提交聯絡人) 很有用。",
     apiPathLabel: "API 路徑 (傳統 — 需要可用的 HubSpot 權杖)",
-    apiPathHint: "如果您在 HUBSPOT_API_KEY 中有私有應用程式存取權杖,請使用此路徑。如果驗證失敗,將轉到上述 CSV 路徑。",
+    apiPathHint:
+      "如果您在 HUBSPOT_API_KEY 中有私有應用程式存取權杖,請使用此路徑。如果驗證失敗,將轉到上述 CSV 路徑。",
     step1Title: "1. 拉取 Companies → 品牌",
-    step1Description: "先執行。HubSpot Companies 成為 Atlas Brand 列,處於 LEAD 階段。透過 hubspotId → 網站網域 → 名稱進行配對。後續聯絡人將透過此配對連結到品牌。",
+    step1Description:
+      "先執行。HubSpot Companies 成為 Atlas Brand 列,處於 LEAD 階段。透過 hubspotId → 網站網域 → 名稱進行配對。後續聯絡人將透過此配對連結到品牌。",
     step2Title: "2. 拉取聯絡人",
-    step2Description: "在公司之後執行,以便每個聯絡人可以透過 HubSpot 公司關聯連結到其品牌。透過 hubspotId → 電子郵件進行配對。其公司尚未匯入的聯絡人將以未連結狀態到達 — 重新執行公司然後執行聯絡人即可修正。",
+    step2Description:
+      "在公司之後執行,以便每個聯絡人可以透過 HubSpot 公司關聯連結到其品牌。透過 hubspotId → 電子郵件進行配對。其公司尚未匯入的聯絡人將以未連結狀態到達 — 重新執行公司然後執行聯絡人即可修正。",
     pullNext50: "拉取下 50 筆",
     pullUntilDone: "拉取直到完成",
     pullingState: "⏳ 拉取中…",
@@ -6875,7 +6967,8 @@ const zhTW: Translations = {
     allPulled: "✓ 所有 HubSpot 列已拉取",
     resumeNote: "已儲存恢復游標 — 下次點擊將從您離開的地方繼續。",
     requireCompaniesFirst: "請先拉取公司,以便聯絡人可以連結到其品牌。",
-    day2Note: "第 2 天 (下次發佈): Notes + Engagements (通話、電子郵件、會議) → 在正確的 brandId 上成為 Atlas Note 列,保留原始作者 + 時間戳記。",
+    day2Note:
+      "第 2 天 (下次發佈): Notes + Engagements (通話、電子郵件、會議) → 在正確的 brandId 上成為 Atlas Note 列,保留原始作者 + 時間戳記。",
     statPulled: "已拉取",
     statBatches: "批次",
     statBrandsCreated: "已建立品牌",
@@ -6913,7 +7006,7 @@ const zhTW: Translations = {
     triageNotesLabel: "分類備註 (內部)",
     triageNotesPlaceholder: "僅限內部 — 為何此項有效 / 該做什麼 / 誰負責",
     resolutionLabel: "解決方案 (顯示給使用者在通知電子郵件中)",
-    resolutionPlaceholder: '例如「工廠下拉選單現在顯示所有已核准的工廠。請在同一頁面再次嘗試。」',
+    resolutionPlaceholder: "例如「工廠下拉選單現在顯示所有已核准的工廠。請在同一頁面再次嘗試。」",
     changeStatusLabel: "變更狀態 →",
     fixPromptMessage: "新增一行解決備註 (顯示給使用者在電子郵件中):",
     catBroken: "損壞",
@@ -7081,9 +7174,11 @@ const zhTW: Translations = {
     colPerLab: "每實驗室結果",
     emptyTitle: "尚無多實驗室面料",
     emptyBodyBefore: "實驗室間變異比較在最近",
-    emptyBodyAfter: "天內由 ≥2 個實驗室測試過的面料。一旦您有同一面料在合作實驗室和 FUZE USA (或任意 2 個實驗室組合) 測試過,就會顯示於此。",
+    emptyBodyAfter:
+      "天內由 ≥2 個實驗室測試過的面料。一旦您有同一面料在合作實驗室和 FUZE USA (或任意 2 個實驗室組合) 測試過,就會顯示於此。",
     biasTitle: "每實驗室校準偏差",
-    biasHint: "在每個共享面料上的 (此實驗室結果 − 群組平均) 平均值。正值 = 高於同儕實驗室;負值 = 低於。",
+    biasHint:
+      "在每個共享面料上的 (此實驗室結果 − 群組平均) 平均值。正值 = 高於同儕實驗室;負值 = 低於。",
     emptyBias: "尚無偏差資料。",
   },
 
@@ -7112,7 +7207,8 @@ const zhTW: Translations = {
     crumbSalesPipeline: "銷售與管線",
     crumbBdFunnel: "BD 漏斗",
     title: "管線漏斗",
-    subtitle: "過去 30 / 60 / 90 天的流入 / 流出，以及階段間的轉換率。資料來源為每次 Brand.pipelineStage 變更時寫入的 BrandStageTransition 紀錄。",
+    subtitle:
+      "過去 30 / 60 / 90 天的流入 / 流出，以及階段間的轉換率。資料來源為每次 Brand.pipelineStage 變更時寫入的 BrandStageTransition 紀錄。",
     colStage: "階段",
     colCurrent: "目前",
     colIn30: "30 天流入",
@@ -7123,7 +7219,8 @@ const zhTW: Translations = {
     colOut90: "90 天流出",
     colAvgDwell: "平均停留",
     colToNext: "→ 下一個",
-    footerHint: "轉換率 = 進入規範下一階段的流出 / 過去 90 天觀察到的總流出。視窗期間無流出的階段顯示 n=0 — 代表進度緩慢或穩定，並非不佳。",
+    footerHint:
+      "轉換率 = 進入規範下一階段的流出 / 過去 90 天觀察到的總流出。視窗期間無流出的階段顯示 n=0 — 代表進度緩慢或穩定，並非不佳。",
     errLoadFailed: "載入漏斗失敗",
   },
 
@@ -7203,7 +7300,8 @@ const zhTW: Translations = {
 
   accountsAdmin: {
     title: "客戶帳號",
-    subtitleBefore: "已超過 Lead 階段的品牌 — 已接收簡報、測試中、生產中或已成為客戶。若要管理新潛在客戶，請至",
+    subtitleBefore:
+      "已超過 Lead 階段的品牌 — 已接收簡報、測試中、生產中或已成為客戶。若要管理新潛在客戶，請至",
     brandPipelineLink: "品牌管線",
     allFilter: "全部",
     stagePresentation: "簡報",
@@ -7257,7 +7355,8 @@ const zhTW: Translations = {
     crumbDistributors: "經銷商",
     crumbTiers: "等級",
     headerPrefix: "定價等級 —",
-    subtitle: "為此經銷商設定最多 5 個定價等級。等級名稱為通用（Tier 1…Tier 5）；經銷商自行決定每個等級的意義 — 地理區域、運費／關稅級距、終端用途毛利、或在供應鏈中的位置。指派給此經銷商的工廠會被歸入下方某個等級。",
+    subtitle:
+      "為此經銷商設定最多 5 個定價等級。等級名稱為通用（Tier 1…Tier 5）；經銷商自行決定每個等級的意義 — 地理區域、運費／關稅級距、終端用途毛利、或在供應鏈中的位置。指派給此經銷商的工廠會被歸入下方某個等級。",
     subDistNoteBefore: "備註：此經銷商為下列上層經銷商的子經銷商：",
     subDistNoteAfter: "他們的補貨向上層經銷商下單，而非直接向 FUZE 下單。",
     distributorNotFound: "找不到經銷商。",
@@ -7296,7 +7395,8 @@ const zhTW: Translations = {
     crumbAdmin: "管理",
     crumbSampleRequests: "樣品請求",
     title: "工廠樣品請求",
-    subtitle: "工廠提出的 FUZE 樣品 / 試用請求。需採取行動的列（SUBMITTED、UNDER_REVIEW、ICP_PENDING）會浮現至最上方，避免被遺漏。",
+    subtitle:
+      "工廠提出的 FUZE 樣品 / 試用請求。需採取行動的列（SUBMITTED、UNDER_REVIEW、ICP_PENDING）會浮現至最上方，避免被遺漏。",
     tileTotal: "總計",
     tileSubmitted: "已送出",
     tileUnderReview: "審核中",
@@ -7334,7 +7434,8 @@ const zhTW: Translations = {
     crumbSOWs: "工作說明書",
     crumbDashboard: "儀表板",
     title: "SOW 儀表板",
-    subtitle: "客戶組合中每一份進行中的工作說明書（SOW）。停滯及已簽署但無進度的合作會浮現至最上方，避免被忽略。點選品牌即可採取行動。",
+    subtitle:
+      "客戶組合中每一份進行中的工作說明書（SOW）。停滯及已簽署但無進度的合作會浮現至最上方，避免被忽略。點選品牌即可採取行動。",
     cardTotal: "SOW 總數",
     cardStale: "停滯 14+ 天",
     cardSignedNoProgress: "已簽署、無進度",
@@ -7360,7 +7461,8 @@ const zhTW: Translations = {
     duePrefix: "到期",
     daysAgoSuffix: "天前",
     healthyLabel: "✓ 健康",
-    footerHint: "停滯 = 仍處於 DRAFT/SENT/SIGNED/ACTIVE 狀態，但 14+ 天無活動。已簽署無進度 = 已 SIGNED 或 ACTIVE 30+ 天，定義了里程碑但無任一完成。上次活動取 SOW 編輯、里程碑完成或測試請求送出三者中最近的時間。",
+    footerHint:
+      "停滯 = 仍處於 DRAFT/SENT/SIGNED/ACTIVE 狀態，但 14+ 天無活動。已簽署無進度 = 已 SIGNED 或 ACTIVE 30+ 天，定義了里程碑但無任一完成。上次活動取 SOW 編輯、里程碑完成或測試請求送出三者中最近的時間。",
   },
 
   acmTasks: {
@@ -7455,13 +7557,17 @@ const zhTW: Translations = {
     page1TitleBold: "第 1 頁 — 載體貼紙：",
     page1Body: "5 張不同標籤垂直堆疊。沿虛線剪下，每張貼到一片裁切樣品上。",
     page2TitleBold: "第 2 頁 — 樣品袋貼紙：",
-    page2Body: "單張完整 4×6，含面料資訊與 ICP 請求資料（PO#、等級、實驗室）。貼在裝有裁切樣品的塑膠袋外側。",
-    paperHint: "兩頁均使用相同 4×6 紙張尺寸 — 將標籤印表機設為 4 × 6 英吋並以實際大小縮放，作為同一個列印工作執行。",
+    page2Body:
+      "單張完整 4×6，含面料資訊與 ICP 請求資料（PO#、等級、實驗室）。貼在裝有裁切樣品的塑膠袋外側。",
+    paperHint:
+      "兩頁均使用相同 4×6 紙張尺寸 — 將標籤印表機設為 4 × 6 英吋並以實際大小縮放，作為同一個列印工作執行。",
     multiRequestsTitleBefore: "此面料有",
     multiRequestsTitleAfter: "個測試請求紀錄",
-    multiRequestsBody: "樣品袋貼紙會從所選請求中擷取資料。預設為最近一個。選擇不同請求可重新列印過去 ICP 跑批的標籤：",
+    multiRequestsBody:
+      "樣品袋貼紙會從所選請求中擷取資料。預設為最近一個。選擇不同請求可重新列印過去 ICP 跑批的標籤：",
     noRequestWarn: "⚠ 此面料尚未連結任何 ICP 請求。",
-    noRequestBody: "樣品袋貼紙會印出面料身分，但不會有 PO#、等級或實驗室。若要送到實驗室，請先執行 ICP 樣品準備精靈：",
+    noRequestBody:
+      "樣品袋貼紙會印出面料身分，但不會有 PO#、等級或實驗室。若要送到實驗室，請先執行 ICP 樣品準備精靈：",
     noRequestSuffix: "。",
     ofLabel: "／",
     icpSampleSubmission: "ICP 樣品提交",
@@ -7558,7 +7664,8 @@ const zhTW: Translations = {
     crumbPublicDocs: "公開文件",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE 產品線之公開參考文件",
-    headerLeadAfter: "。若需私密文件（完整 TDS/SDS、內部定價、應用指引），請以您的角色登入 FUZE Atlas 入口網站。",
+    headerLeadAfter:
+      "。若需私密文件（完整 TDS/SDS、內部定價、應用指引），請以您的角色登入 FUZE Atlas 入口網站。",
     catTdsSds: "TDS / SDS",
     catToxicology: "毒理學",
     catPricing: "定價",
@@ -7608,21 +7715,29 @@ const zhTW: Translations = {
     backLink: "← 返回 FUZE 基礎",
     kicker: "FUZE 故事",
     heroTitle: "從回收電子產品到永久性抗菌",
-    heroBody: "FUZE metamaterial 透過液態雷射剝蝕技術生產：30 安培雷射、1 平方公尺的生產台，以及來自回收電子產品的原料。整個生產單元可由太陽能驅動。我們不只是抗菌 — 我們是一條從電子廢棄物升級再造、最終進入您面料的生產線。",
+    heroBody:
+      "FUZE metamaterial 透過液態雷射剝蝕技術生產：30 安培雷射、1 平方公尺的生產台，以及來自回收電子產品的原料。整個生產單元可由太陽能驅動。我們不只是抗菌 — 我們是一條從電子廢棄物升級再造、最終進入您面料的生產線。",
     card1Title: "回收原料",
-    card1Body: "FUZE 活性成分的每一克都來自從報廢電子產品中回收的元素貴金屬。我們不開採礦藏、不精煉原生材料，只把原本要進垃圾掩埋場或焚化爐的金屬重新拉出來使用。",
+    card1Body:
+      "FUZE 活性成分的每一克都來自從報廢電子產品中回收的元素貴金屬。我們不開採礦藏、不精煉原生材料，只把原本要進垃圾掩埋場或焚化爐的金屬重新拉出來使用。",
     card2Title: "液態雷射剝蝕",
-    card2Body: "在 99.998% 超純 18 兆歐姆 DI 水中，以 30 安培雷射脈衝氣化金屬原料。凝結出的是 FUZE metamaterial — 一種高密度元素同素異形體，於交付濃度中為 20 ppm。無溶劑、無前驅化學品、無界面活性劑。",
+    card2Body:
+      "在 99.998% 超純 18 兆歐姆 DI 水中，以 30 安培雷射脈衝氣化金屬原料。凝結出的是 FUZE metamaterial — 一種高密度元素同素異形體，於交付濃度中為 20 ppm。無溶劑、無前驅化學品、無界面活性劑。",
     card3Title: "可由太陽能生產",
-    card3Body: "1 平方公尺的生產單元所需電力，大約等同於住宅級太陽能板在晴天一天的發電量。承諾使用 FUZE 的品牌，便承諾了一條在生產環節可達淨零的抗菌供應鏈 — 這是任何傳統抗菌競品都做不到的。",
+    card3Body:
+      "1 平方公尺的生產單元所需電力，大約等同於住宅級太陽能板在晴天一天的發電量。承諾使用 FUZE 的品牌，便承諾了一條在生產環節可達淨零的抗菌供應鏈 — 這是任何傳統抗菌競品都做不到的。",
     esgTitle: "這在您的 ESG 報告中代表什麼",
     esgBullet1: "✓ 循環原料聲明 — FUZE 由報廢電子產品製成，支持貴公司的循環經濟承諾。",
-    esgBullet2: "✓ 可達淨零的生產 — 生產單元相容於太陽能。搭配再生能源供應合約，抗菌處理環節可達零範疇 2 排放。",
+    esgBullet2:
+      "✓ 可達淨零的生產 — 生產單元相容於太陽能。搭配再生能源供應合約，抗菌處理環節可達零範疇 2 排放。",
     esgBullet3: "✓ 零原生開採貢獻 — 無需與衝突礦產或採礦衍生供應鏈協調。",
-    esgBullet4: "✓ 不含 PFAS、不含甲醛、無黏合劑、無需固化爐 — 競品所需的每項石化投入，FUZE 都已剔除。",
-    esgBullet5: "✓ 經記錄的水質潔淨度 — FUZE 不會釋出任何物質至洗滌水中。您對下游市政污水處理負擔的貢獻 = 0。",
+    esgBullet4:
+      "✓ 不含 PFAS、不含甲醛、無黏合劑、無需固化爐 — 競品所需的每項石化投入，FUZE 都已剔除。",
+    esgBullet5:
+      "✓ 經記錄的水質潔淨度 — FUZE 不會釋出任何物質至洗滌水中。您對下游市政污水處理負擔的貢獻 = 0。",
     differentTitle: "一家不一樣的抗菌公司",
-    differentBody: "多數抗菌紡織品公司本質上是化學公司。他們混合、稀釋、配製，並將桶裝的合成化學品運送到紡織廠。我們則是材料科學的營運模式：在水中剝蝕金屬，然後出貨成品。簡潔即差異化。面料上更少化學、洗滌水中更少化學、生產線上更少化學、您的 ESG 報告中更少化學。",
+    differentBody:
+      "多數抗菌紡織品公司本質上是化學公司。他們混合、稀釋、配製，並將桶裝的合成化學品運送到紡織廠。我們則是材料科學的營運模式：在水中剝蝕金屬，然後出貨成品。簡潔即差異化。面料上更少化學、洗滌水中更少化學、生產線上更少化學、您的 ESG 報告中更少化學。",
     backBasicsBtn: "返回 FUZE 基礎",
     seeSustainabilityBtn: "查看永續影響",
   },
@@ -7631,8 +7746,10 @@ const zhTW: Translations = {
     heroTitle: "媒體資料包",
     heroSubtitle: "FUZE Biotech 的標誌、影像、新聞稿與公司背景資料。",
     aboutTitle: "關於 FUZE Biotech",
-    aboutBody1: "FUZE Biotech 總部位於美國猶他州鹽湖城，以 FUZE metamaterial 為核心，開發專有抗菌紡織品處理技術。此處理在標準紡織品後加工過程中永久結合於纖維 — 不含 PFAS、無黏合劑、不會改變面料手感或透氣性。",
-    aboutBody2: "本產品已取得美國 EPA 聯邦登記、加州 EPA 核准（2026 Q1）、OEKO-TEX Standard 100 Class I、以及 bluesign® 認可。效能由獨立第三方實驗室依據 ASTM E2149、AATCC 100、AATCC 30、ISO 18184 及 ISO 20743 驗證。",
+    aboutBody1:
+      "FUZE Biotech 總部位於美國猶他州鹽湖城，以 FUZE metamaterial 為核心，開發專有抗菌紡織品處理技術。此處理在標準紡織品後加工過程中永久結合於纖維 — 不含 PFAS、無黏合劑、不會改變面料手感或透氣性。",
+    aboutBody2:
+      "本產品已取得美國 EPA 聯邦登記、加州 EPA 核准（2026 Q1）、OEKO-TEX Standard 100 Class I、以及 bluesign® 認可。效能由獨立第三方實驗室依據 ASTM E2149、AATCC 100、AATCC 30、ISO 18184 及 ISO 20743 驗證。",
     foundedLabel: "創立地",
     foundedValue: "美國猶他州鹽湖城",
     addressLabel: "地址",
@@ -7677,9 +7794,12 @@ const zhTW: Translations = {
     heroTitle: "聲明、認證與方法論",
     heroSubtitle: "FUZE 如何運作、它取得哪些認證，以及我們為何選擇這種方式進行測試。",
     techTitle: "FUZE 技術",
-    techBody1: "FUZE 是一款圍繞 FUZE metamaterial 打造的專有抗菌紡織品處理產品 — 於鹽湖城自有廠房，透過液態雷射剝蝕技術從回收電子產品中製造。此處理在標準紡織品後加工過程中（吸盡法、軋染—烘乾—固化、或噴塗法）永久結合於纖維，不改變面料的手感、染色、垂墜或透氣性。",
-    techBody2: "FUZE 設計上即為非溶出型。減菌效能源自細菌與纖維表面上已結合 FUZE metamaterial 的直接物理接觸 — 沒有任何化學物質釋出至洗滌水、無 PFAS、無黏合劑、無固化化學。此姿態使 FUZE 在每一陣法規順風中（德州總檢察長 PFAS 調查、加州 SB-707）皆站在正確的一邊。",
-    techBody3: "處理等級：F1 Full Spectrum（1.0 mg/kg，驗證 100 次水洗）· F2 Advanced（0.75 mg/kg，75 次水洗）· F3 Core（0.5 mg/kg，50 次水洗）· F4 Foundation（0.25 mg/kg，25 次水洗）。水洗次數透過獨立實驗室 AATCC 100 + ISO 20743 測試文件化，可應要求提供。",
+    techBody1:
+      "FUZE 是一款圍繞 FUZE metamaterial 打造的專有抗菌紡織品處理產品 — 於鹽湖城自有廠房，透過液態雷射剝蝕技術從回收電子產品中製造。此處理在標準紡織品後加工過程中（吸盡法、軋染—烘乾—固化、或噴塗法）永久結合於纖維，不改變面料的手感、染色、垂墜或透氣性。",
+    techBody2:
+      "FUZE 設計上即為非溶出型。減菌效能源自細菌與纖維表面上已結合 FUZE metamaterial 的直接物理接觸 — 沒有任何化學物質釋出至洗滌水、無 PFAS、無黏合劑、無固化化學。此姿態使 FUZE 在每一陣法規順風中（德州總檢察長 PFAS 調查、加州 SB-707）皆站在正確的一邊。",
+    techBody3:
+      "處理等級：F1 Full Spectrum（1.0 mg/kg）· F2 Advanced（0.75 mg/kg）· F3 Core（0.5 mg/kg）· F4 Foundation（0.25 mg/kg）。每個等級都永久附著於纖維上；等級決定的是織物上的負載量，而非水洗次數。可應要求提供獨立實驗室針對水洗後織物出具的 AATCC 100 與 ISO 20743 報告。",
     certsTitle: "認證",
     certEpaTitle: "美國 EPA 聯邦登記",
     certEpaBody: "FUZE 化學配方已於美國環境保護署登記為抗菌類農藥。",
@@ -7692,12 +7812,16 @@ const zhTW: Translations = {
     certPfasTitle: "不含 PFAS",
     certPfasBody: "配方中任何位置皆不含全氟與多氟烷基物質。無黏合劑、無固化助劑。",
     certStandardsTitle: "已驗證之標準",
-    certStandardsBody: "AATCC 100、ASTM E2149、AATCC 30、ISO 18184、ISO 20743 — 第三方報告可應要求提供。",
+    certStandardsBody:
+      "AATCC 100、ASTM E2149、AATCC 30、ISO 18184、ISO 20743 — 第三方報告可應要求提供。",
     standardsTitle: "測試標準",
-    standardsBody: "紡織品抗菌效能不是單一數字 — 它高度取決於您採用哪個測試標準，以及該標準是否適合該化學機制。以下是 FUZE 在各種測試方法上的對應方式。",
+    standardsBody:
+      "紡織品抗菌效能不是單一數字 — 它高度取決於您採用哪個測試標準，以及該標準是否適合該化學機制。以下是 FUZE 在各種測試方法上的對應方式。",
     jabTitle: "我們為何以 ASTM E2149 為主",
-    jabBody: "我們以 ASTM E2149 為主，因為它是為非溶出型抗菌劑而設計的測試。其他依賴 AATCC 100 的競品之所以這麼做，是因為 AATCC 100 的多層堆疊幾何有利於溶出離子飽和層間空間 — 該測試從架構上就偏好溶出型機制。FUZE 設計上即不溶出。請在對的測試上見真章。",
-    jabFootnote: "（競品對應：層疊測試的注意事項適用於溶出型離子處理劑與四級銨類處理劑 — 不適用於 FUZE。）",
+    jabBody:
+      "我們以 ASTM E2149 為主，因為它是為非溶出型抗菌劑而設計的測試。其他依賴 AATCC 100 的競品之所以這麼做，是因為 AATCC 100 的多層堆疊幾何有利於溶出離子飽和層間空間 — 該測試從架構上就偏好溶出型機制。FUZE 設計上即不溶出。請在對的測試上見真章。",
+    jabFootnote:
+      "（競品對應：層疊測試的注意事項適用於溶出型離子處理劑與四級銨類處理劑 — 不適用於 FUZE。）",
     documentsTitle: "文件",
     pressKitLink: "媒體資料包",
   },
@@ -7706,10 +7830,12 @@ const zhTW: Translations = {
     backLink: "← 返回 FUZE 基礎",
     kicker: "法規與認證",
     heroTitle: "品牌會詢問的每一張認證",
-    heroBody: "供應商問卷一張截圖搞定。EPA 聯邦 + 加州、OEKO-TEX Standard 100 Class I、bluesign® 認可、不含 PFAS、不含甲醛、符合 ZDHC。四個等級皆有抗菌／抗病毒／抗真菌測試資料 — 報告可應要求提供。",
+    heroBody:
+      "供應商問卷一張截圖搞定。EPA 聯邦 + 加州、OEKO-TEX Standard 100 Class I、bluesign® 認可、不含 PFAS、不含甲醛、符合 ZDHC。四個等級皆有抗菌／抗病毒／抗真菌測試資料 — 報告可應要求提供。",
     activeBadge: "啟用中 ✓",
     docCopiesTitle: "需要文件正本嗎？",
-    docCopiesBody: "文件中心保存每一份認證、SDS、TDS 與 COA 的最新 PDF 副本。法規團隊可直接下載供供應商問卷使用。",
+    docCopiesBody:
+      "文件中心保存每一份認證、SDS、TDS 與 COA 的最新 PDF 副本。法規團隊可直接下載供供應商問卷使用。",
     docCenterCta: "開啟文件中心 →",
     backBasicsBtn: "返回 FUZE 基礎",
     whatYouCanClaimBtn: "您可宣告哪些內容 →",
@@ -7745,7 +7871,8 @@ const zhTW: Translations = {
     batchPlaceholder: "批次代碼",
     mintBtn: "鑄造",
     mintingBusy: "鑄造中…",
-    mintFootnote: "每次鑄造上限 500 個。請使用您慣用的 QR 產生器，將產生出的權杖以 QR 碼形式印在吊牌上（每個網址即為驗證頁面網址）。",
+    mintFootnote:
+      "每次鑄造上限 500 個。請使用您慣用的 QR 產生器，將產生出的權杖以 QR 碼形式印在吊牌上（每個網址即為驗證頁面網址）。",
     mintFailedError: "鑄造失敗",
     tokenSingular: "個權杖",
     tokenPlural: "個權杖",
@@ -7898,7 +8025,8 @@ const zhTW: Translations = {
 
   recipeSearch: {
     heading: "配方搜尋",
-    subtitle: "全網路 FUZE 配方資料庫。在 Atlas 中每一塊已驗證的布料中搜尋——將您手邊的布料對應到經驗證的配方，即使該布料不屬於您。範圍外的列已匿名化，但配方物性仍可見。",
+    subtitle:
+      "全網路 FUZE 配方資料庫。在 Atlas 中每一塊已驗證的布料中搜尋——將您手邊的布料對應到經驗證的配方，即使該布料不屬於您。範圍外的列已匿名化，但配方物性仍可見。",
     keywordPlaceholder: "關鍵字（棉、針織、斜紋…）",
     anyCategory: "任何類別",
     knit: "針織",
@@ -7912,17 +8040,19 @@ const zhTW: Translations = {
     searchingBtn: "搜尋中...",
     searchBtn: "搜尋",
     emptyTitle: "目前沒有符合的配方。",
-    emptyBody: "請嘗試放寬篩選條件——或如果您想看到仍在開發中的布料，可移除「已驗證實驗室測試」篩選。",
+    emptyBody:
+      "請嘗試放寬篩選條件——或如果您想看到仍在開發中的布料，可移除「已驗證實驗室測試」篩選。",
   },
 
   importBrands: {
     title: "批次匯入 — 品牌",
-    subtitle: "貼上或上傳來自展會、清單或研究資料的候選品牌 CSV。系統會自動對應欄位、預覽驗證結果，並透過 CLI 使用的同一個 seed-brand 輔助程式以冪等方式寫入。",
+    subtitle:
+      "貼上或上傳來自展會、清單或研究資料的候選品牌 CSV。系統會自動對應欄位、預覽驗證結果，並透過 CLI 使用的同一個 seed-brand 輔助程式以冪等方式寫入。",
     backLabel: "品牌業務流",
     brandNameLabel: "品牌名稱",
     brandNameHint: "（自然鍵——以此進行 upsert）",
     domainLabel: "電子郵件網域",
-    domainHint: '例如「rhone.com」',
+    domainHint: "例如「rhone.com」",
     repEmailLabel: "主要客戶經理電子郵件",
     repEmailHint: "必須已存在於 Atlas 使用者中",
     tierLabel: "指定 FUZE 層級",
@@ -7935,7 +8065,8 @@ const zhTW: Translations = {
 
   importContacts: {
     title: "批次匯入 — 聯絡人",
-    subtitle: "貼上或上傳聯絡人 CSV。電子郵件為自然鍵——有電子郵件時依電子郵件 upsert。沒有電子郵件但有 LinkedIn 網址的列會以「缺少電子郵件」匯入，讓現有的 Apollo 補強任務追蹤。兩者皆無的列會被拒絕。",
+    subtitle:
+      "貼上或上傳聯絡人 CSV。電子郵件為自然鍵——有電子郵件時依電子郵件 upsert。沒有電子郵件但有 LinkedIn 網址的列會以「缺少電子郵件」匯入，讓現有的 Apollo 補強任務追蹤。兩者皆無的列會被拒絕。",
     backLabel: "潛在客戶管理",
     firstNameLabel: "名字",
     lastNameLabel: "姓氏",
@@ -7953,7 +8084,8 @@ const zhTW: Translations = {
 
   importFactories: {
     title: "批次匯入 — 工廠",
-    subtitle: "貼上或上傳工廠 CSV。系統會依名稱（自然鍵）upsert，若您提供經銷商則連結至該經銷商，並為 Atlas 中已存在的每個品牌建立 SupplyChainLink 列。尚未存在的品牌會回報為「遺失」，您可以先執行品牌匯入。",
+    subtitle:
+      "貼上或上傳工廠 CSV。系統會依名稱（自然鍵）upsert，若您提供經銷商則連結至該經銷商，並為 Atlas 中已存在的每個品牌建立 SupplyChainLink 列。尚未存在的品牌會回報為「遺失」，您可以先執行品牌匯入。",
     backLabel: "工廠",
     factoryNameLabel: "工廠名稱",
     factoryNameHint: "（自然鍵——以此進行 upsert）",
@@ -8054,10 +8186,13 @@ const zhTW: Translations = {
     afterWashesPrefix: "經",
     afterWashesSuffix: "次水洗後",
     whatDoesThisMean: "這代表什麼？",
-    explainerP1: "FUZE 是專有的抗菌紡織品處理。FUZE 元材料在標準紡織品後處理過程中永久鍵結於纖維表面——無溶出、無 PFAS、不改變布料的手感或透氣性。",
-    explainerP2: "細菌減量透過與已鍵結之元材料的直接接觸發生——這也是 FUZE 以 ASTM E2149（為非溶出型抗菌劑設計的接觸式殺菌測試）為主要測試，並輔以 AATCC 100 進行層疊幾何驗證的原因。",
+    explainerP1:
+      "FUZE 是專有的抗菌紡織品處理。FUZE 元材料在標準紡織品後處理過程中永久鍵結於纖維表面——無溶出、無 PFAS、不改變布料的手感或透氣性。",
+    explainerP2:
+      "細菌減量透過與已鍵結之元材料的直接接觸發生——這也是 FUZE 以 ASTM E2149（為非溶出型抗菌劑設計的接觸式殺菌測試）為主要測試，並輔以 AATCC 100 進行層疊幾何驗證的原因。",
     certificationsLabel: "認證：",
-    certificationsBody: "OEKO-TEX Standard 100 Class I、bluesign® approved、EPA 註冊、加州 EPA 核准（2026 Q1）、無 PFAS。",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I、bluesign® approved、EPA 註冊、加州 EPA 核准（2026 Q1）、無 PFAS。",
     sustainabilityTitle: "永續性",
     sustainabilityBody: "至今應用在此布料上的 FUZE 用量。",
     seeMorePrefix: "查看更多",
@@ -8110,7 +8245,8 @@ const zhTW: Translations = {
     headingMiddle: "邀請",
     headingSuffix: "加入其 FUZE 供應鏈",
     heroSubtitleFallbackPrefix: "使用 FUZE Atlas 協調其供應鏈中的抗菌紡織品計畫。",
-    heroSubtitleFallbackSuffix: "加入後，工廠即可送驗布料、下 FUZE 訂單，並追蹤 ICP 結果——全部直接連結至品牌。",
+    heroSubtitleFallbackSuffix:
+      "加入後，工廠即可送驗布料、下 FUZE 訂單，並追蹤 ICP 結果——全部直接連結至品牌。",
     notePrefix: "來自",
     closedPrefix: "此邀請已",
     closedReachOutPrefix: "請聯絡",
@@ -8130,7 +8266,8 @@ const zhTW: Translations = {
     bdCrumb: "BD",
     crumb: "劇本",
     heading: "BD 劇本",
-    subtitle: "依類別標記的外展指引。將您常用的加入收藏；品牌會根據 Brand.textileCategory 顯示建議劇本。",
+    subtitle:
+      "依類別標記的外展指引。將您常用的加入收藏；品牌會根據 Brand.textileCategory 顯示建議劇本。",
     failedFallback: "失敗",
     emptyBody: "此類別尚無劇本。",
     emptySeedHint: "觸發",
@@ -8143,12 +8280,14 @@ const zhTW: Translations = {
     adminCrumb: "管理員",
     crumb: "ICP 相關性",
     heading: "ICP × AB 相關性",
-    subtitle: "Joseph（KUIU）詢問的圖表。布料上的 FUZE 殘留量（ICP 量測）對應 Atlas 中所有品牌可見測試批次的抗菌殺菌率。疊加最佳擬合線與 R²。",
+    subtitle:
+      "Joseph（KUIU）詢問的圖表。布料上的 FUZE 殘留量（ICP 量測）對應 Atlas 中所有品牌可見測試批次的抗菌殺菌率。疊加最佳擬合線與 R²。",
     errorContext: "載入 ICP 相關性",
     couldntLoadPrefix: "無法載入相關性資料",
     networkError: "網路錯誤。",
     loadingState: "正在載入相關性資料…",
-    footnote: "對客戶的文案使用「FUZE 殘留量」——即實驗室 ICP 報告中的元材料量測值。在所有交付給客戶的文件中皆標示為 FUZE／元材料（CLAUDE.md 品牌語調規範）。",
+    footnote:
+      "對客戶的文案使用「FUZE 殘留量」——即實驗室 ICP 報告中的元材料量測值。在所有交付給客戶的文件中皆標示為 FUZE／元材料（CLAUDE.md 品牌語調規範）。",
   },
 
   engagementDebug: {
@@ -8170,7 +8309,6 @@ const zhTW: Translations = {
     loading: "載入中…",
     failedToLoad: "載入失敗",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {

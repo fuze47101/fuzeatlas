@@ -22,19 +22,19 @@ const DICTIONARY: Record<string, { title: string; body: string }> = {
   },
   "f1-tier": {
     title: "F1 Full Spectrum",
-    body: "Highest treatment tier — 1.0 mg of FUZE metamaterial per kg of fabric. Third-party validated to 100 washes.",
+    body: "Highest treatment level — 1.0 mg of FUZE metamaterial per kg of fabric. Permanently attached to the fiber.",
   },
   "f2-tier": {
     title: "F2 Advanced",
-    body: "0.75 mg/kg loading — 75 washes validated. Common for activewear performance fabric.",
+    body: "0.75 mg/kg loading. Common for activewear performance fabric.",
   },
   "f3-tier": {
     title: "F3 Core",
-    body: "0.5 mg/kg loading — 50 washes validated. The hospitality / linen sweet spot.",
+    body: "0.5 mg/kg loading. The hospitality / linen sweet spot.",
   },
   "f4-tier": {
     title: "F4 Foundation",
-    body: "0.25 mg/kg loading — 25 washes validated. Entry-tier antimicrobial protection.",
+    body: "0.25 mg/kg loading. Entry-level antimicrobial protection.",
   },
   "wastage-factor": {
     title: "Wastage factor %",

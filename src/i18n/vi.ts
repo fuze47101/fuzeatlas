@@ -88,7 +88,8 @@ const vi: Translations = {
     groupLabPortal: "Cổng Phòng thí nghiệm",
     allModules: "Tất cả mô-đun (Trang chính)",
     module: "Mô-đun",
-    pickModuleHint: "Chọn một mô-đun từ các thẻ bên phải. Thanh bên sẽ chỉ hiển thị các công cụ của mô-đun đó. Nhấn \"Trang chính\" bất cứ lúc nào để chuyển mô-đun.",
+    pickModuleHint:
+      'Chọn một mô-đun từ các thẻ bên phải. Thanh bên sẽ chỉ hiển thị các công cụ của mô-đun đó. Nhấn "Trang chính" bất cứ lúc nào để chuyển mô-đun.',
     viewAs: "Xem dưới dạng...",
     exitViewAs: "Thoát Xem dưới dạng",
     viewAsSwitching: "Đang chuyển...",
@@ -565,7 +566,8 @@ const vi: Translations = {
   // ─── Research ───
   research: {
     title: "AI Phân Tích Thương Hiệu",
-    subtitle: "Nghiên cứu bằng AI về {name} — tìm người ra quyết định, thông tin công ty và cơ hội bán hàng",
+    subtitle:
+      "Nghiên cứu bằng AI về {name} — tìm người ra quyết định, thông tin công ty và cơ hội bán hàng",
     lastResearched: "Nghiên cứu lần cuối: {date} lúc {time}",
     runResearch: "Chạy Nghiên Cứu",
     rerunResearch: "Chạy Lại Nghiên Cứu",
@@ -573,7 +575,8 @@ const vi: Translations = {
     saveContacts: "Lưu Liên Hệ Vào Thương Hiệu",
     dualAiResearching: "Dual-AI đang nghiên cứu {name}...",
     readyToResearch: "Sẵn sàng nghiên cứu {name}",
-    readyDescription: "Nhấn 'Chạy Nghiên Cứu' để AI phân tích thương hiệu này và tìm liên hệ chính, cơ hội và góc bán hàng.",
+    readyDescription:
+      "Nhấn 'Chạy Nghiên Cứu' để AI phân tích thương hiệu này và tìm liên hệ chính, cơ hội và góc bán hàng.",
     companyOverview: "Tổng Quan Công Ty",
     keyDecisionMakers: "Người Ra Quyết Định Chính",
     opportunityAnalysis: "Phân Tích Cơ Hội",
@@ -616,7 +619,8 @@ const vi: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "Nhập CSV",
-    subtitle: "Tải lên bản xuất CSV. Chúng tôi sẽ tạo/cập nhật Vải, tạo Đệ trình khi có FUZE # và lưu mọi hàng vào SourceRecord để truy vết.",
+    subtitle:
+      "Tải lên bản xuất CSV. Chúng tôi sẽ tạo/cập nhật Vải, tạo Đệ trình khi có FUZE # và lưu mọi hàng vào SourceRecord để truy vết.",
     sourceLabel: "Nhãn bảng nguồn",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "Tệp CSV",
@@ -672,15 +676,19 @@ const vi: Translations = {
     pleaseWait: "Vui lòng chờ...",
     createAdminBtn: "Tạo tài khoản quản trị",
     signInBtn: "Đăng nhập",
-    setupHelp: "Thao tác này tạo tài khoản quản trị đầu tiên. Bạn có thể thêm người dùng khác sau trong Cài đặt.",
+    setupHelp:
+      "Thao tác này tạo tài khoản quản trị đầu tiên. Bạn có thể thêm người dùng khác sau trong Cài đặt.",
     brandAccessTitle: "Truy cập đối tác thương hiệu",
-    brandAccessDesc: "Bạn là thương hiệu tìm kiếm giải pháp dệt kháng khuẩn? Yêu cầu quyền truy cập để xem vải, kết quả thử nghiệm và quản lý chương trình FUZE.",
+    brandAccessDesc:
+      "Bạn là thương hiệu tìm kiếm giải pháp dệt kháng khuẩn? Yêu cầu quyền truy cập để xem vải, kết quả thử nghiệm và quản lý chương trình FUZE.",
     requestBrandAccess: "Yêu cầu truy cập thương hiệu",
     factoryAccessTitle: "Truy cập nhà máy / xưởng dệt",
-    factoryAccessDesc: "Bạn là nhà máy dệt hoặc đối tác sản xuất? Đăng ký để gửi mẫu vải, yêu cầu thử nghiệm FUZE, theo dõi kết quả và quản lý sản xuất.",
+    factoryAccessDesc:
+      "Bạn là nhà máy dệt hoặc đối tác sản xuất? Đăng ký để gửi mẫu vải, yêu cầu thử nghiệm FUZE, theo dõi kết quả và quản lý sản xuất.",
     requestFactoryAccess: "Yêu cầu truy cập nhà máy",
     labAccessTitle: "Truy cập phòng thí nghiệm",
-    labAccessDesc: "Bạn có phải là phòng thí nghiệm thử nghiệm? Đăng ký để quản lý danh mục thử nghiệm, giá cả và nhận yêu cầu thử nghiệm từ khách hàng FUZE.",
+    labAccessDesc:
+      "Bạn có phải là phòng thí nghiệm thử nghiệm? Đăng ký để quản lý danh mục thử nghiệm, giá cả và nhận yêu cầu thử nghiệm từ khách hàng FUZE.",
     requestLabAccess: "Yêu cầu truy cập phòng thí nghiệm",
     faqTitle: "Câu hỏi thường gặp & Cơ sở kiến thức FUZE",
     faqDesc: "Có câu hỏi về công nghệ kháng khuẩn FUZE? Tìm kiếm trong cơ sở kiến thức.",
@@ -747,7 +755,8 @@ const vi: Translations = {
     websitePlaceholder: "https://acmeclothing.com",
     fabricTypesPlaceholder: "Đồ thể thao, đồng phục khách sạn, vải y tế...",
     antimicrobialPlaceholder: "ví dụ Silvadur, Ultra-Fresh, Sanitized, không có",
-    notesPlaceholder: "Bất cứ điều gì khác bạn muốn cho chúng tôi biết về nhu cầu chương trình của bạn...",
+    notesPlaceholder:
+      "Bất cứ điều gì khác bạn muốn cho chúng tôi biết về nhu cầu chương trình của bạn...",
     footer: "FUZE Biotech Inc. · Nền tảng Trí tuệ Dệt may",
   },
 
@@ -756,7 +765,8 @@ const vi: Translations = {
     goodMorning: "Chào buổi sáng",
     goodAfternoon: "Chào buổi chiều",
     goodEvening: "Chào buổi tối",
-    subtitle: "Chọn một mô-đun để bắt đầu. Thanh điều hướng bên trái sẽ tự động chuyển theo mô-đun bạn chọn.",
+    subtitle:
+      "Chọn một mô-đun để bắt đầu. Thanh điều hướng bên trái sẽ tự động chuyển theo mô-đun bạn chọn.",
     quickJump: "Chuyển nhanh",
     bizDev: "Phát triển kinh doanh",
     bizDevBlurb: "Lead, khách hàng, tiếp cận, doanh thu",
@@ -889,10 +899,12 @@ const vi: Translations = {
   // ─── Tài khoản ─────────────────────────────
   accounts: {
     title: "Tài khoản",
-    subtitle: "Thương hiệu đã qua giai đoạn Lead — đã trình bày, đang thử nghiệm, đang sản xuất hoặc đã là khách hàng.",
+    subtitle:
+      "Thương hiệu đã qua giai đoạn Lead — đã trình bày, đang thử nghiệm, đang sản xuất hoặc đã là khách hàng.",
     searchPlaceholder: "Tìm tài khoản theo tên hoặc người liên hệ…",
     empty: "Chưa có tài khoản nào trong khung nhìn này",
-    emptyBlurb: "Tài khoản hiện ra khi một thương hiệu chuyển từ LEAD sang PRESENTATION hoặc giai đoạn sau.",
+    emptyBlurb:
+      "Tài khoản hiện ra khi một thương hiệu chuyển từ LEAD sang PRESENTATION hoặc giai đoạn sau.",
     backToPipeline: "Đến Pipeline thương hiệu",
     backToLead: "← Quay lại Lead",
     stagePresentation: "Trình bày",
@@ -907,7 +919,8 @@ const vi: Translations = {
   // ─── Bảng đơn hàng ─────────────────────────
   ordersDashboard: {
     title: "Bảng đơn hàng",
-    subtitle: "Cái nhìn tổng thể về pipeline đơn hàng FUZE — đơn nhà máy, bổ sung nhà phân phối, tiêu thụ và kho.",
+    subtitle:
+      "Cái nhìn tổng thể về pipeline đơn hàng FUZE — đơn nhà máy, bổ sung nhà phân phối, tiêu thụ và kho.",
     activeOrders: "Đơn đang hoạt động",
     pendingApproval: "đang chờ duyệt",
     shippedWeek: "Đã giao tuần này",
@@ -1084,8 +1097,7 @@ const vi: Translations = {
     restock: {
       crumbCurrent: "Bổ sung",
       pageTitle: "Bổ sung từ FUZE",
-      pageSubtitle:
-        "Đặt thùng carboy, gaylord hoặc container từ FUZE Direct tại Salt Lake City.",
+      pageSubtitle: "Đặt thùng carboy, gaylord hoặc container từ FUZE Direct tại Salt Lake City.",
     },
     restockNew: {
       crumbCurrent: "Mới",
@@ -1124,8 +1136,7 @@ const vi: Translations = {
     documentsPage: {
       crumbCurrent: "Tài liệu",
       pageTitle: "Tài liệu",
-      pageSubtitle:
-        "Gói tuân thủ, C of A, BOL, hải quan và tài liệu xuất nhập khẩu.",
+      pageSubtitle: "Gói tuân thủ, C of A, BOL, hải quan và tài liệu xuất nhập khẩu.",
     },
     testRequestPage: {
       crumbCurrent: "Đăng ký thử nghiệm",
@@ -1329,13 +1340,14 @@ const vi: Translations = {
       uploadFailed: "Tải lên không thành công. Vui lòng thử lại.",
       savedBanner: "✓ Tệp đã tải lên và lưu",
       savedBlurb:
-        "Tệp của bạn ở trong hệ thống. Độ tin cậy phân tích cho thấy chúng tôi có thể trích xuất bao nhiêu dữ liệu tự động — ngay cả ở 0%, PDF được lưu và một quản trị viên sẽ xem xét. Nó sẽ hiển thị trong bảng với nhãn ⏳ \"Đang chờ xem xét\".",
+        'Tệp của bạn ở trong hệ thống. Độ tin cậy phân tích cho thấy chúng tôi có thể trích xuất bao nhiêu dữ liệu tự động — ngay cả ở 0%, PDF được lưu và một quản trị viên sẽ xem xét. Nó sẽ hiển thị trong bảng với nhãn ⏳ "Đang chờ xem xét".',
       parsedReport: "Báo cáo đã phân tích",
       aiVisionBadge: "🧠 AI Vision",
       aiVisionBlurb:
         "PDF có ít hoặc không có lớp văn bản (quét hình ảnh). Claude AI vision đã đọc trực tiếp tài liệu và trích xuất các trường sau. Xem xét cẩn thận — trích xuất có thể bỏ sót hoặc hiểu sai số trong các bản quét chất lượng thấp.",
       confidence: "{count}% độ tin cậy",
-      lowConfidence: "Phân tích độ tin cậy thấp. Định dạng có thể chưa được hỗ trợ. Một quản trị viên sẽ xem xét tệp đã tải lên.",
+      lowConfidence:
+        "Phân tích độ tin cậy thấp. Định dạng có thể chưa được hỗ trợ. Một quản trị viên sẽ xem xét tệp đã tải lên.",
       fieldTestType: "Loại thử nghiệm",
       fieldReportNumber: "Số báo cáo",
       fieldLab: "Phòng thí nghiệm",
@@ -1352,19 +1364,22 @@ const vi: Translations = {
       colLab: "Phòng thí nghiệm · Ngày",
       colAction: "Hành động",
       statusPending: "⏳ Đang chờ xem xét",
-      statusPendingTitle: "Đã lưu thành công nhưng trình phân tích không thể trích xuất dữ liệu. Một quản trị viên sẽ xem xét và liên kết.",
+      statusPendingTitle:
+        "Đã lưu thành công nhưng trình phân tích không thể trích xuất dữ liệu. Một quản trị viên sẽ xem xét và liên kết.",
       statusConfirmed: "✓ Đã xác nhận",
       unlinked: "chưa liên kết",
       washes: "{count} lần giặt",
       factoryLabel: "nhà máy: {code}",
       download: "↓ Tải xuống",
       awaitingReview: "Đang chờ xem xét của quản trị viên",
-      footerNote: "Các báo cáo xuất hiện là \"chưa liên kết\" cho đến khi trình phân tích tự động liên kết. Nếu một báo cáo đã chờ hơn 24 giờ, hãy viết thư cho {email} và chúng tôi sẽ liên kết thủ công.",
+      footerNote:
+        'Các báo cáo xuất hiện là "chưa liên kết" cho đến khi trình phân tích tự động liên kết. Nếu một báo cáo đã chờ hơn 24 giờ, hãy viết thư cho {email} và chúng tôi sẽ liên kết thủ công.',
     },
     network: {
       crumbCurrent: "Mạng lưới thương hiệu",
       pageTitle: "Mạng lưới thương hiệu",
-      pageSubtitle: "Các thương hiệu bạn cung cấp qua Atlas, cộng với lời mời đang chờ. Chấp nhận lời mời để tham gia chuỗi cung ứng thương hiệu.",
+      pageSubtitle:
+        "Các thương hiệu bạn cung cấp qua Atlas, cộng với lời mời đang chờ. Chấp nhận lời mời để tham gia chuỗi cung ứng thương hiệu.",
       loading: "Đang tải mạng lưới...",
       statBrands: "Thương hiệu",
       statPending: "Đang chờ",
@@ -1386,9 +1401,11 @@ const vi: Translations = {
     specs: {
       crumbCurrent: "Thông số thương hiệu",
       pageTitle: "Thông số thương hiệu",
-      pageSubtitle: "Mọi thương hiệu lấy vải từ nhà máy của bạn với các yêu cầu cấp FUZE và nhịp độ ICP. Sử dụng như một tờ tham khảo cho những gì mỗi thương hiệu mong đợi.",
+      pageSubtitle:
+        "Mọi thương hiệu lấy vải từ nhà máy của bạn với các yêu cầu cấp FUZE và nhịp độ ICP. Sử dụng như một tờ tham khảo cho những gì mỗi thương hiệu mong đợi.",
       loading: "Đang tải thông số...",
-      noBrands: "Chưa có thông số nào — không có thương hiệu nào hiện được liên kết với nhà máy này.",
+      noBrands:
+        "Chưa có thông số nào — không có thương hiệu nào hiện được liên kết với nhà máy này.",
       tierLabel: "Cấp yêu cầu:",
       cadenceHeader: "Nhịp độ ICP",
       cadenceEveryOrders: "Mỗi {n} đơn hàng",
@@ -1401,7 +1418,8 @@ const vi: Translations = {
     inventoryView: {
       crumbCurrent: "Tồn kho FUZE",
       pageTitle: "Tồn kho FUZE",
-      pageSubtitle: "FUZE có sẵn của bạn tại nhà máy này cộng với tỷ lệ tiêu thụ 30 ngày và số ngày còn lại dự kiến. Có sẵn = đơn hàng nhận − tiêu thụ ghi nhận.",
+      pageSubtitle:
+        "FUZE có sẵn của bạn tại nhà máy này cộng với tỷ lệ tiêu thụ 30 ngày và số ngày còn lại dự kiến. Có sẵn = đơn hàng nhận − tiêu thụ ghi nhận.",
       loading: "Đang tải tồn kho...",
       onHandLabel: "Có sẵn (L)",
       orderedLabel: "Tổng đơn (L)",
@@ -1419,10 +1437,12 @@ const vi: Translations = {
     },
     recipeRequests: {
       pageTitle: "Yêu cầu công thức",
-      pageSubtitle: "Các thương hiệu gửi yêu cầu công thức FUZE trên vải của bạn. Xác nhận để bắt đầu công việc; khi phát triển hoàn tất, FUZE Ops sẽ đính kèm công thức được xác minh.",
+      pageSubtitle:
+        "Các thương hiệu gửi yêu cầu công thức FUZE trên vải của bạn. Xác nhận để bắt đầu công việc; khi phát triển hoàn tất, FUZE Ops sẽ đính kèm công thức được xác minh.",
       loading: "Đang tải yêu cầu...",
       empty: "Chưa có yêu cầu công thức nào.",
-      emptyBlurb: "Khi một thương hiệu yêu cầu công thức cho một trong các vải của bạn, nó sẽ xuất hiện ở đây.",
+      emptyBlurb:
+        "Khi một thương hiệu yêu cầu công thức cho một trong các vải của bạn, nó sẽ xuất hiện ở đây.",
       statusOpen: "Mở",
       statusInDevelopment: "Đang phát triển",
       statusRecipeProvided: "Công thức đã cung cấp",
@@ -1564,18 +1584,20 @@ const vi: Translations = {
       acceptQuote: "Chấp nhận báo giá & Gửi",
       acceptingQuote: "Đang chấp nhận...",
       reviewLater: "Xem xét sau",
-      acceptInfoBlurb: "Chấp nhận sẽ gửi đơn hàng này cho người quản lý tài khoản FUZE của bạn để phê duyệt và hoàn thành.",
+      acceptInfoBlurb:
+        "Chấp nhận sẽ gửi đơn hàng này cho người quản lý tài khoản FUZE của bạn để phê duyệt và hoàn thành.",
       orderTypePrompt: "Bạn muốn đặt gì?",
       calcToggle: "Tính từ thông số vải",
       calcRecommended: "(khuyến nghị)",
-      calcIntro: "Nhập thông số vải của bạn và chúng tôi sẽ tính chính xác khối lượng FUZE cần thiết — bao gồm đệm hao hụt của bạn.",
+      calcIntro:
+        "Nhập thông số vải của bạn và chúng tôi sẽ tính chính xác khối lượng FUZE cần thiết — bao gồm đệm hao hụt của bạn.",
       calcMethodLabel: "Phương pháp xử lý",
       methodExhaustLabel: "Cạn (bồn nhuộm)",
       methodExhaustDesc: "Phương pháp cạn bồn",
       methodPadDryCureLabel: "Pad-Khô-Cure",
       methodPadDryCureDesc: "Foulard + khô + cure",
       methodSprayLabel: "Phun",
-      methodSprayDesc: "Khoảng cách đầu 6\", 15 m/min",
+      methodSprayDesc: 'Khoảng cách đầu 6", 15 m/min',
       calcMassLabel: "Tổng khối lượng vải (kg)",
       calcMassPlaceholder: "Nếu bạn đã biết tổng khối lượng, nhập ở đây",
       calcOrCompute: "HOẶC tính từ kích thước",
@@ -1631,26 +1653,30 @@ const vi: Translations = {
       brandsAttributionLabel: "Thương hiệu cho đơn hàng này",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ Thêm thương hiệu khác",
-      brandsAttributionBlurb: "Mọi đơn hàng phải được liên kết với ít nhất một thương hiệu. Điều này theo dõi việc sử dụng cho quản lý tài khoản, hoa hồng và hoàn tiền thương hiệu.",
+      brandsAttributionBlurb:
+        "Mọi đơn hàng phải được liên kết với ít nhất một thương hiệu. Điều này theo dõi việc sử dụng cho quản lý tài khoản, hoa hồng và hoàn tiền thương hiệu.",
       brandsAttributionSplit: " Chia tỷ lệ khối lượng giữa các thương hiệu.",
       brandSelectPlaceholder: "Chọn thương hiệu...",
       brandNotListed: "Thương hiệu không có trong danh sách? Yêu cầu thêm",
       requestNewBrand: "Yêu cầu thương hiệu mới",
-      requestNewBrandBlurb: "Gửi yêu cầu và FUZE sẽ liên hệ với thương hiệu và thêm vào hệ thống. Bạn có thể tiếp tục đặt đơn hàng khi thương hiệu được phê duyệt.",
+      requestNewBrandBlurb:
+        "Gửi yêu cầu và FUZE sẽ liên hệ với thương hiệu và thêm vào hệ thống. Bạn có thể tiếp tục đặt đơn hàng khi thương hiệu được phê duyệt.",
       requestBrandNamePlaceholder: "Tên thương hiệu *",
       requestBrandWebsitePlaceholder: "Trang web (tùy chọn)",
       requestBrandContactPlaceholder: "Liên hệ của bạn tại đó (tùy chọn)",
       requestBrandSubmit: "Gửi yêu cầu thương hiệu",
       requestBrandSubmitting: "Đang gửi...",
-      requestBrandSuccess: "Yêu cầu thương hiệu \"{name}\" đã được gửi! FUZE sẽ xem xét và liên hệ.",
+      requestBrandSuccess: 'Yêu cầu thương hiệu "{name}" đã được gửi! FUZE sẽ xem xét và liên hệ.',
       requestBrandFailed: "Không gửi được yêu cầu thương hiệu",
-      atLeastOneBrand: "Vui lòng chọn ít nhất một thương hiệu cho đơn hàng này. Nếu thương hiệu không có trong danh sách, sử dụng 'Yêu cầu thương hiệu mới' để thêm.",
+      atLeastOneBrand:
+        "Vui lòng chọn ít nhất một thương hiệu cho đơn hàng này. Nếu thương hiệu không có trong danh sách, sử dụng 'Yêu cầu thương hiệu mới' để thêm.",
       allocationsTotalError: "Phân bổ khối lượng thương hiệu phải tổng 100%. Hiện tại: {pct}%",
       fabricLabelOptional: "Vải (tùy chọn)",
       fabricSelectPlaceholder: "Chọn vải...",
       fabricHint: "Vải nào đang được xử lý?",
       purposeLabel: "Mục đích / Ghi chú",
-      purposePlaceholderSample: "VD Phát triển tài khoản mới — thử FUZE trên jersey polyester cho Rhone",
+      purposePlaceholderSample:
+        "VD Phát triển tài khoản mới — thử FUZE trên jersey polyester cho Rhone",
       purposePlaceholderHangtag: "VD Hangtag chứng nhận FUZE cho lần sản xuất Q3",
       purposePlaceholderDefault: "VD Lần sản xuất cho Thương hiệu X — giao hàng Q3",
       shippingAddressHeader: "Địa chỉ giao hàng",
@@ -1660,13 +1686,15 @@ const vi: Translations = {
       additionalNotesLabel: "Ghi chú bổ sung",
       additionalNotesPlaceholder: "Bất kỳ hướng dẫn đặc biệt nào cho đơn hàng này...",
       sampleSubsidyTitle: "Hỗ trợ mẫu FUZE",
-      sampleSubsidyBlurb: "FUZE trợ cấp 50% chi phí đơn mẫu để giúp bạn phát triển tài khoản mới và thử nghiệm vải mới. Báo giá của bạn sẽ phản ánh trợ cấp tự động.",
+      sampleSubsidyBlurb:
+        "FUZE trợ cấp 50% chi phí đơn mẫu để giúp bạn phát triển tài khoản mới và thử nghiệm vải mới. Báo giá của bạn sẽ phản ánh trợ cấp tự động.",
       getQuote: "Lấy báo giá",
       generatingQuote: "Đang tạo báo giá...",
       cancel: "Hủy",
       createSuccess: "Đơn hàng {orderNumber} đã tạo với báo giá {quoteNumber}!",
       createFailed: "Không tạo được đơn hàng",
-      acceptedSuccess: "Báo giá được chấp nhận! Người quản lý tài khoản của bạn sẽ xem xét và phê duyệt.",
+      acceptedSuccess:
+        "Báo giá được chấp nhận! Người quản lý tài khoản của bạn sẽ xem xét và phê duyệt.",
       acceptFailed: "Không chấp nhận được báo giá",
       cancelConfirm: "Bạn có chắc muốn hủy đơn hàng này?",
       cancelSuccess: "Đơn hàng đã hủy.",
@@ -2014,7 +2042,8 @@ const vi: Translations = {
   library: {
     crumbCurrent: "Thư viện",
     pageTitle: "Thư viện tài liệu",
-    pageSubtitle: "Tài liệu tham khảo FUZE — TDS, SDS, hướng dẫn áp dụng, dữ liệu bền vững và nhiều hơn. Lọc theo vai trò của bạn.",
+    pageSubtitle:
+      "Tài liệu tham khảo FUZE — TDS, SDS, hướng dẫn áp dụng, dữ liệu bền vững và nhiều hơn. Lọc theo vai trò của bạn.",
     loading: "Đang tải thư viện…",
     catAll: "Tất cả",
     catTdsSds: "TDS / SDS",
@@ -2039,8 +2068,7 @@ const vi: Translations = {
   admin: {
     commandCenter: {
       pageTitle: "Trung tâm chỉ huy",
-      pageSubtitle:
-        "Mọi thứ đang chuyển động trên mạng FUZE. Tự động làm mới mỗi 30 giây.",
+      pageSubtitle: "Mọi thứ đang chuyển động trên mạng FUZE. Tự động làm mới mỗi 30 giây.",
       loading: "Đang tải…",
       mActiveBrands: "Thương hiệu hoạt động (30 ngày)",
       mShippingFactories: "Nhà máy đang giao hàng (30 ngày)",
@@ -2101,7 +2129,7 @@ const vi: Translations = {
       save: "Lưu",
       saving: "Đang lưu…",
       cancel: "Hủy",
-      delConfirm: "Xóa mẫu \"{name}\"?",
+      delConfirm: 'Xóa mẫu "{name}"?',
       saveFailed: "Lưu thất bại",
     },
     inventory: {
@@ -2179,13 +2207,12 @@ const vi: Translations = {
       gettingStartedTitle: "Bắt đầu",
       gettingStarted1Title: "Thêm vải của bạn",
       gettingStarted1Body:
-        "Đến Vải và nhấp \"+ Thêm vải\" để đăng ký vải với thành phần, trọng lượng và chi tiết kết cấu.",
+        'Đến Vải và nhấp "+ Thêm vải" để đăng ký vải với thành phần, trọng lượng và chi tiết kết cấu.',
       gettingStarted2Title: "Yêu cầu thử nghiệm",
       gettingStarted2Body:
-        "Nhấp \"Yêu cầu thử nghiệm\" trên bất kỳ vải nào để chọn thử nghiệm và gửi yêu cầu thử nghiệm đến FUZE hoặc phòng thí nghiệm đối tác.",
+        'Nhấp "Yêu cầu thử nghiệm" trên bất kỳ vải nào để chọn thử nghiệm và gửi yêu cầu thử nghiệm đến FUZE hoặc phòng thí nghiệm đối tác.',
       gettingStarted3Title: "Theo dõi tiến độ",
-      gettingStarted3Body:
-        "Giám sát các đệ trình của bạn qua pipeline ở trang Đệ trình.",
+      gettingStarted3Body: "Giám sát các đệ trình của bạn qua pipeline ở trang Đệ trình.",
       yourFabricsHeader: "Vải của bạn",
       viewAll: "Xem tất cả →",
       colFuzeNumber: "FUZE #",
@@ -2270,8 +2297,7 @@ const vi: Translations = {
       approveFailed: "Phê duyệt thất bại",
       rejectFailed: "Từ chối thất bại",
       rejectTitle: "Từ chối — cần lý do",
-      rejectHint:
-        "Nói với nhà máy (và FUZE Ops) lý do bạn từ chối. Họ sẽ thấy nguyên văn.",
+      rejectHint: "Nói với nhà máy (và FUZE Ops) lý do bạn từ chối. Họ sẽ thấy nguyên văn.",
       reasonPlaceholder: "Giải thích ngắn gọn — có gì sai, cần gì, v.v.",
       submitReject: "Từ chối",
       cancel: "Hủy",
@@ -2428,7 +2454,8 @@ const vi: Translations = {
       supportPhonePlaceholder: "+1-555-0100",
       publicSlugLabel: "Slug công khai",
       publicSlugPlaceholder: "kuiu",
-      publicSlugHint: "Chữ thường, không khoảng trắng. Dành cho trang công khai /b/<slug> trong tương lai.",
+      publicSlugHint:
+        "Chữ thường, không khoảng trắng. Dành cho trang công khai /b/<slug> trong tương lai.",
       save: "Lưu hồ sơ",
       saving: "Đang lưu…",
     },
@@ -2645,8 +2672,7 @@ const vi: Translations = {
     testsList: {
       crumbCurrent: "Thử nghiệm",
       pageTitle: "Kết quả thử nghiệm",
-      pageSubtitle:
-        "Kết quả được lab xác minh cho vải trong chuỗi cung ứng của bạn.",
+      pageSubtitle: "Kết quả được lab xác minh cho vải trong chuỗi cung ứng của bạn.",
     },
     libraryPage: {
       crumbCurrent: "Thư viện",
@@ -2661,8 +2687,7 @@ const vi: Translations = {
     documentsPage: {
       crumbCurrent: "Tài liệu",
       pageTitle: "Tài liệu",
-      pageSubtitle:
-        "Gói tuân thủ, ảnh chụp ESG, tài liệu giao thức bạn đã chia sẻ với nhà máy.",
+      pageSubtitle: "Gói tuân thủ, ảnh chụp ESG, tài liệu giao thức bạn đã chia sẻ với nhà máy.",
     },
     testRequestNew: {
       crumbCurrent: "Yêu cầu thử nghiệm mới",
@@ -2716,7 +2741,8 @@ const vi: Translations = {
       pageSubtitle:
         "Thông số từ mọi thương hiệu mà bạn thử nghiệm vải. Sử dụng cái này để chấm điểm kết quả theo đúng bậc và nhịp độ.",
       loading: "Đang tải thông số…",
-      noBrands: "Chưa có thông số thương hiệu — không có nhà máy nào bạn xử lý hiện liên kết với một thương hiệu có thông số quy định.",
+      noBrands:
+        "Chưa có thông số thương hiệu — không có nhà máy nào bạn xử lý hiện liên kết với một thương hiệu có thông số quy định.",
       tierLabel: "Bậc yêu cầu:",
       cadenceHeader: "Nhịp ICP",
       cadenceEveryOrders: "Mỗi {n} đơn hàng",
@@ -2749,7 +2775,8 @@ const vi: Translations = {
       quickProfileLabel: "Hồ sơ phòng thí nghiệm",
       quickProfileDesc: "Cập nhật thông tin của bạn",
       recentRequestsHeader: "Yêu cầu thử nghiệm gần đây",
-      noRequests: "Chưa có yêu cầu thử nghiệm. Chúng sẽ xuất hiện ở đây khi khách hàng gửi đơn hàng.",
+      noRequests:
+        "Chưa có yêu cầu thử nghiệm. Chúng sẽ xuất hiện ở đây khi khách hàng gửi đơn hàng.",
       colPoNumber: "Số PO",
       colBrand: "Thương hiệu",
       colFabric: "Vải",
@@ -2845,7 +2872,8 @@ const vi: Translations = {
   // ─── Tài liệu sản phẩm ─────────────────────
   productDocs: {
     title: "Tài liệu sản phẩm",
-    subtitle: "Tài liệu chung cho toàn bộ sản phẩm (TDS, SDS, hướng dẫn áp dụng). Tĩnh và áp dụng cho mọi lô. COA theo lô được tải lên trong Lô sản xuất.",
+    subtitle:
+      "Tài liệu chung cho toàn bộ sản phẩm (TDS, SDS, hướng dẫn áp dụng). Tĩnh và áp dụng cho mọi lô. COA theo lô được tải lên trong Lô sản xuất.",
     upload: "Tải lên",
     update: "Cập nhật",
     cancel: "Hủy",
@@ -2874,7 +2902,8 @@ const vi: Translations = {
     method: "Phương pháp",
     measuredPickup: "Pickup đo được",
     dryToWetBasis: "khô-sang-ướt · trung bình ba lần",
-    pickupDataUnusable: "⚠ Dữ liệu pickup không sử dụng được — không dựa vào các giá trị công thức bên dưới.",
+    pickupDataUnusable:
+      "⚠ Dữ liệu pickup không sử dụng được — không dựa vào các giá trị công thức bên dưới.",
     pickupRerun:
       "Không có bản ghi pickup khô-sang-ướt hợp lệ. Chạy lại thử nghiệm này với mẫu khô được cân trước và sau lần đi qua FUZE pad.",
     fourTierTitle: "Công thức bể bốn cấp — g FUZE mỗi L bể",
@@ -2894,8 +2923,7 @@ const vi: Translations = {
     cookbookNote1:
       "Nồng độ không thay đổi theo kích thước bể — xem giá trị g/L trên mỗi thẻ cấp. Bảng trên hiển thị",
     cookbookNote2: "tổng khối lượng FUZE stock",
-    cookbookNote3:
-      "cần thêm cho bể có thể tích đó, sau đó đổ đầy với nước DI đến thể tích bể.",
+    cookbookNote3: "cần thêm cho bể có thể tích đó, sau đó đổ đầy với nước DI đến thể tích bể.",
     pickupShort: "Pickup",
     stockShort: "Stock FUZE",
     adjustmentTitle: "Điều chỉnh sản xuất cho vải ẩm đầu vào — g FUZE mỗi L bể",
@@ -2912,7 +2940,7 @@ const vi: Translations = {
     effectivePickup: "Pickup hiệu dụng",
     tooWet: "quá ướt",
     adjustmentFooter:
-      "\"quá ướt\" có nghĩa là độ ẩm đầu vào bằng hoặc cao hơn pickup cân bằng của padder — vải không thể nhận thêm bể FUZE ở mục tiêu cấp đó. Sấy vải thêm trước khi xử lý, hoặc sử dụng bể có nồng độ cao hơn (cấp thấp hơn → công thức mg/kg cơ sở cao hơn).",
+      '"quá ướt" có nghĩa là độ ẩm đầu vào bằng hoặc cao hơn pickup cân bằng của padder — vải không thể nhận thêm bể FUZE ở mục tiêu cấp đó. Sấy vải thêm trước khi xử lý, hoặc sử dụng bể có nồng độ cao hơn (cấp thấp hơn → công thức mg/kg cơ sở cao hơn).',
     measurements: "Đo lường",
     triplicateRuns: "Ba lần chạy mẫu",
     run: "Lần",
@@ -3033,8 +3061,7 @@ const vi: Translations = {
   verifyBatch: {
     authRequired: "Yêu cầu đăng nhập Atlas",
     authBatchPrefix: "Lô",
-    authBlurb:
-      "thông tin chi tiết — bao gồm COA, TDS, SDS — chỉ dành cho người dùng Atlas.",
+    authBlurb: "thông tin chi tiết — bao gồm COA, TDS, SDS — chỉ dành cho người dùng Atlas.",
     loginCta: "Đăng nhập vào Atlas →",
     noAccountQuestion: "Chưa có tài khoản? Liên hệ",
     notFoundTitle: "Không tìm thấy lô",
@@ -3116,7 +3143,8 @@ const vi: Translations = {
     sampleConditionPlaceholder: "Tốt, Hư hỏng, v.v.",
     saveChanges: "Lưu thay đổi",
     advanceTo: "Chuyển sang {status}?",
-    advanceMessage: "Thao tác này sẽ cập nhật trạng thái lô gửi và ghi lại sự kiện chuỗi giám hộ. Hành động có thể được quản trị viên hoàn tác.",
+    advanceMessage:
+      "Thao tác này sẽ cập nhật trạng thái lô gửi và ghi lại sự kiện chuỗi giám hộ. Hành động có thể được quản trị viên hoàn tác.",
     updateTo: "Cập nhật sang {status}",
     statusUpdated: "Trạng thái lô gửi đã được cập nhật thành {status}",
     failedUpdateStatus: "Không cập nhật được trạng thái lô gửi",
@@ -3177,7 +3205,8 @@ const vi: Translations = {
     invoiceMarkedAs: "Hóa đơn được đánh dấu là {status}",
     markPaidPrompt: "Đánh dấu hóa đơn này đã thanh toán?",
     cancelInvoicePrompt: "Hủy hóa đơn này?",
-    paidConfirmMsg: "Hành động này sẽ ghi nhận hóa đơn là đã thanh toán và cập nhật tính toán doanh thu. Bạn có chắc không?",
+    paidConfirmMsg:
+      "Hành động này sẽ ghi nhận hóa đơn là đã thanh toán và cập nhật tính toán doanh thu. Bạn có chắc không?",
     cancelConfirmMsg: "Hành động này sẽ hủy hóa đơn. Bạn có thể thay đổi trạng thái sau nếu cần.",
     markAsPaid: "Đánh dấu đã thanh toán",
     cancelInvoice: "Hủy hóa đơn",
@@ -3199,7 +3228,8 @@ const vi: Translations = {
     activity: "Hoạt động",
     itemSingular: "mục",
     itemPlural: "mục",
-    noActivity: "Chưa có hoạt động nào. Gửi email hoặc ghi nhận cuộc gọi để bắt đầu dòng thời gian.",
+    noActivity:
+      "Chưa có hoạt động nào. Gửi email hoặc ghi nhận cuộc gọi để bắt đầu dòng thời gian.",
     logCallTitle: "Ghi nhận cuộc gọi",
     logCallPlaceholder: "Bạn đã trao đổi về vấn đề gì? Kết quả, phản đối, bước tiếp theo...",
     addNoteTitle: "Thêm ghi chú",
@@ -3207,7 +3237,8 @@ const vi: Translations = {
     moveBrandHint: "Chuyển liên hệ này sang thương hiệu khác (thay đổi công việc, M&A, v.v.)",
     moveBrandBtn: "↪ Chuyển sang thương hiệu khác",
     moveContactTitle: "Chuyển liên hệ sang thương hiệu khác",
-    moveContactDesc: "Một ghi chú sẽ được ghi trên cả dòng thời gian thương hiệu cũ và mới để giữ vết kiểm toán sạch.",
+    moveContactDesc:
+      "Một ghi chú sẽ được ghi trên cả dòng thời gian thương hiệu cũ và mới để giữ vết kiểm toán sạch.",
     searchBrands: "Tìm kiếm thương hiệu...",
     noMatches: "Không có kết quả phù hợp.",
     current: "(hiện tại)",
@@ -3229,7 +3260,8 @@ const vi: Translations = {
     subject: "Chủ đề",
     message: "Nội dung",
     attachments: "Tệp đính kèm",
-    attachmentsHint: "Kéo thả tệp vào đây hoặc nhấp để đính kèm (PDF, DOCX, hình ảnh, v.v. — tối đa 25 MB)",
+    attachmentsHint:
+      "Kéo thả tệp vào đây hoặc nhấp để đính kèm (PDF, DOCX, hình ảnh, v.v. — tối đa 25 MB)",
     attachmentsExceed: "Tệp đính kèm vượt quá 25 MB — Resend sẽ không chấp nhận.",
     removeFile: "Xóa {name}",
     sending: "Đang gửi…",
@@ -3337,7 +3369,7 @@ const vi: Translations = {
     days: "Ngày",
     rush: "Khẩn",
     preferredLabel: "Ưu tiên",
-    deletePrompt: "Xóa \"{name}\"?",
+    deletePrompt: 'Xóa "{name}"?',
     uploadedToast: "Đã tải lên {name}",
     deletedToast: "Đã xóa {name}",
     labAdded: "Đã thêm phòng lab thành công",
@@ -3350,14 +3382,16 @@ const vi: Translations = {
   educationMain: {
     kicker: "Kiến thức FUZE cơ bản",
     pageTitle: "FUZE thực sự hoạt động như thế nào — và tại sao nó khác biệt",
-    pageIntro: "Bài giới thiệu bốn phần về những gì FUZE phủ lên vải, cách tiêu diệt vi khuẩn, các thử nghiệm nào đo lường chính xác, và điều đó có ý nghĩa gì khi một thương hiệu chọn giữa chúng tôi và đối thủ cạnh tranh (công nghệ ion kim loại / kẽm / QAC).",
+    pageIntro:
+      "Bài giới thiệu bốn phần về những gì FUZE phủ lên vải, cách tiêu diệt vi khuẩn, các thử nghiệm nào đo lường chính xác, và điều đó có ý nghĩa gì khi một thương hiệu chọn giữa chúng tôi và đối thủ cạnh tranh (công nghệ ion kim loại / kẽm / QAC).",
     forBrands: "Cho thương hiệu",
     forFactories: "Cho nhà máy",
     forDistributors: "Cho nhà phân phối",
     forSalesReps: "Cho đại diện bán hàng",
     segmentKicker: "Bài thuyết trình theo phân khúc",
     segmentTitle: "FUZE cho ngành công nghiệp cụ thể của bạn",
-    segmentIntro: "Kiến thức khoa học bên trên là phổ quát. Mỗi phân khúc bên dưới có thang hạng FUZE được đề xuất, bộ thử nghiệm, các tiêu chí pháp lý và móc tiếp cận được điều chỉnh cho từng đối tượng.",
+    segmentIntro:
+      "Kiến thức khoa học bên trên là phổ quát. Mỗi phân khúc bên dưới có thang hạng FUZE được đề xuất, bộ thử nghiệm, các tiêu chí pháp lý và móc tiếp cận được điều chỉnh cho từng đối tượng.",
     openSegment: "Mở trang phân khúc →",
     dosageKicker: "Phần 1 — Lượng phủ",
     mechanismKicker: "Phần 2 — Cơ chế",
@@ -3429,7 +3463,8 @@ const vi: Translations = {
     deleteMeetingMsg: "Hành động này sẽ xóa vĩnh viễn cuộc họp này. Không thể hoàn tác.",
     deleteMeetingConfirm: "Xóa cuộc họp",
     cancelMeetingTitle: "Hủy cuộc họp?",
-    cancelMeetingMsg: "Hành động này sẽ đánh dấu cuộc họp là đã hủy. Bạn vẫn có thể xem trong bộ lọc đã hủy.",
+    cancelMeetingMsg:
+      "Hành động này sẽ đánh dấu cuộc họp là đã hủy. Bạn vẫn có thể xem trong bộ lọc đã hủy.",
     cancelMeetingConfirm: "Hủy cuộc họp",
     scheduleFromTpl: "Đặt lịch: {tpl}",
     newMeetingTitle: "Cuộc họp mới",
@@ -3500,7 +3535,8 @@ const vi: Translations = {
     notes: "Ghi chú",
     saveChanges: "Lưu thay đổi",
     deleteRecipeTitle: "Xóa công thức?",
-    deleteRecipeMsg: "Hành động này sẽ xóa vĩnh viễn công thức này khỏi thư viện. Không thể hoàn tác.",
+    deleteRecipeMsg:
+      "Hành động này sẽ xóa vĩnh viễn công thức này khỏi thư viện. Không thể hoàn tác.",
     deleteRecipeConfirm: "Xóa công thức",
     recipeCreated: "Đã tạo công thức",
     failedCreate: "Không tạo được công thức",
@@ -3508,7 +3544,7 @@ const vi: Translations = {
     failedUpdate: "Không cập nhật được công thức",
     recipeDeleted: "Đã xóa công thức",
     failedDelete: "Không xóa được công thức",
-    recipeCloned: "Đã sao chép công thức thành \"{name}\"",
+    recipeCloned: 'Đã sao chép công thức thành "{name}"',
     failedClone: "Không sao chép được công thức",
     copySuffix: "(Sao chép)",
   },
@@ -3569,7 +3605,7 @@ const vi: Translations = {
     estimatedTotal: "Tổng ước tính:",
     cancelBtn: "Hủy",
     createBtn: "Tạo PO & Lưu nháp",
-    noRequestsWithStatus: "Không có yêu cầu thử nghiệm nào với trạng thái \"{label}\"",
+    noRequestsWithStatus: 'Không có yêu cầu thử nghiệm nào với trạng thái "{label}"',
     noRequestsYet: "Chưa có yêu cầu thử nghiệm nào",
     createFirst: "Tạo yêu cầu thử nghiệm đầu tiên",
     returnedForRevision: "Trả lại để chỉnh sửa",
@@ -3686,7 +3722,7 @@ const vi: Translations = {
     manageCategoryTooltip: "Quản lý danh mục",
     noDocsThisCategory: "Không có tài liệu trong danh mục này.",
     noDocsYet: "Chưa có tài liệu tuân thủ nào được tải lên.",
-    getStartedHint: "Nhấp \"Tải lên tài liệu\" để bắt đầu.",
+    getStartedHint: 'Nhấp "Tải lên tài liệu" để bắt đầu.',
     colDocument: "Tài liệu",
     colCategory: "Danh mục",
     colVersion: "Phiên bản",
@@ -3724,7 +3760,8 @@ const vi: Translations = {
     saveChanges: "Lưu thay đổi",
     cancel: "Hủy",
     deleteDocConfirmTitle: "Xóa tài liệu?",
-    deleteDocConfirmMsg: "Hành động này sẽ xóa vĩnh viễn tài liệu tuân thủ này khỏi thư viện. Không thể hoàn tác.",
+    deleteDocConfirmMsg:
+      "Hành động này sẽ xóa vĩnh viễn tài liệu tuân thủ này khỏi thư viện. Không thể hoàn tác.",
     deleteDocConfirmBtn: "Xóa tài liệu",
     manageHeaderTemplate: "Quản lý: {icon} {label}",
     inCategoryCount: "{count} {label} trong danh mục này",
@@ -3775,20 +3812,26 @@ const vi: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "Quy trình thử nghiệm FUZE đã chứng nhận",
-    metaDescription: "Quy trình thử nghiệm bắt buộc cho vải đã xử lý FUZE. Xác minh ICP trước, khử trùng chỉ bằng UV, môi trường nuôi cấy ít lưu huỳnh, ASTM E2149 là thử nghiệm chính.",
+    metaDescription:
+      "Quy trình thử nghiệm bắt buộc cho vải đã xử lý FUZE. Xác minh ICP trước, khử trùng chỉ bằng UV, môi trường nuôi cấy ít lưu huỳnh, ASTM E2149 là thử nghiệm chính.",
     breadcrumbEducation: "Đào tạo",
     breadcrumbCurrent: "Quy trình thử nghiệm đã chứng nhận",
     requiredReadingBadge: "Đọc bắt buộc",
     pageTitle: "Quy trình thử nghiệm FUZE đã chứng nhận",
-    heroBlurb: "Đây là quy trình thử nghiệm duy nhất mà FUZE Technologies sẽ hỗ trợ. Bất kỳ sai lệch nào — khử trùng khác, môi trường nuôi cấy khác, thời gian tiếp xúc khác, hoặc bỏ qua xác minh ICP — đều làm vô hiệu kết quả và lãng phí thời gian và tiền của mọi người. Đọc trang này đầy đủ trước khi yêu cầu thử nghiệm, đăng ký truy cập Atlas, hoặc gửi mẫu đến bất kỳ phòng lab nào.",
+    heroBlurb:
+      "Đây là quy trình thử nghiệm duy nhất mà FUZE Technologies sẽ hỗ trợ. Bất kỳ sai lệch nào — khử trùng khác, môi trường nuôi cấy khác, thời gian tiếp xúc khác, hoặc bỏ qua xác minh ICP — đều làm vô hiệu kết quả và lãng phí thời gian và tiền của mọi người. Đọc trang này đầy đủ trước khi yêu cầu thử nghiệm, đăng ký truy cập Atlas, hoặc gửi mẫu đến bất kỳ phòng lab nào.",
     sevenRulesLabel: "Bảy quy tắc",
-    rule1: "ICP trước. Không thử nghiệm kháng khuẩn nào bắt đầu mà không có xác nhận ICP về lượng tải trên vải tính bằng mg/kg.",
-    rule2: "Khử trùng CHỈ bằng UV. Hấp tiệt trùng (autoclave) ở 120°C làm hỏng nylon, polyester và pha trộn tổng hợp — phá hủy thử nghiệm.",
+    rule1:
+      "ICP trước. Không thử nghiệm kháng khuẩn nào bắt đầu mà không có xác nhận ICP về lượng tải trên vải tính bằng mg/kg.",
+    rule2:
+      "Khử trùng CHỈ bằng UV. Hấp tiệt trùng (autoclave) ở 120°C làm hỏng nylon, polyester và pha trộn tổng hợp — phá hủy thử nghiệm.",
     rule3: "Môi trường nuôi cấy ít lưu huỳnh. Ưu tiên Mueller Hinton Broth.",
     rule4: "Thời gian tiếp xúc ASTM E2149 tối thiểu 24 giờ. Dùng E. coli làm sinh vật thử nghiệm.",
     rule5: "ASTM E2149 là thử nghiệm chính được khuyến nghị cho mọi hạng FUZE.",
-    rule6: "AATCC 100, ISO 20743 và JIS L 1902 CHỈ được hỗ trợ ở ICP ≥ 1.0 mg/kg (F1 Phổ đầy đủ) với khử trùng UV.",
-    rule7: "Dùng sinh vật thử nghiệm phù hợp theo phương pháp (xem bảng tại §4b). Đối với tuyên bố chống mùi / đồ thể thao, chạy Moraxella osloensis.",
+    rule6:
+      "AATCC 100, ISO 20743 và JIS L 1902 CHỈ được hỗ trợ ở ICP ≥ 1.0 mg/kg (F1 Phổ đầy đủ) với khử trùng UV.",
+    rule7:
+      "Dùng sinh vật thử nghiệm phù hợp theo phương pháp (xem bảng tại §4b). Đối với tuyên bố chống mùi / đồ thể thao, chạy Moraxella osloensis.",
     section1Title: "ICP trước — Không có ngoại lệ",
     section2Title: "Khử trùng — Chỉ UV",
     section3Title: "Môi trường nuôi cấy — Ít lưu huỳnh",
@@ -3813,20 +3856,25 @@ const vi: Translations = {
     antiOdorBadge: "Định vị chống mùi — vì sao Moraxella quan trọng",
     runItLabel: "Cách chạy:",
     questionsCardTitle: "Câu hỏi về quy trình?",
-    questionsCardBlurb: "Hỏi trong cuộc trò chuyện FUZE AI FAQ — đã được lập chỉ mục quy trình này và có thể trả lời các câu hỏi cụ thể về ngưỡng ICP, lựa chọn phòng lab, chuẩn bị mẫu, trình tự thử nghiệm, hoặc cách yêu cầu phòng lab cho các điều kiện đúng.",
+    questionsCardBlurb:
+      "Hỏi trong cuộc trò chuyện FUZE AI FAQ — đã được lập chỉ mục quy trình này và có thể trả lời các câu hỏi cụ thể về ngưỡng ICP, lựa chọn phòng lab, chuẩn bị mẫu, trình tự thử nghiệm, hoặc cách yêu cầu phòng lab cho các điều kiện đúng.",
     openFaqBtn: "Mở FUZE AI FAQ →",
-    versionFooter: "Quy trình v1.0 · Xuất bản 2026-05-20 · Dựa trên bộ xác thực BV Hong Kong (tháng 5/2026) và điều tra thất bại CAI-Textile. Cập nhật được phát hành hàng quý.",
+    versionFooter:
+      "Quy trình v1.0 · Xuất bản 2026-05-20 · Dựa trên bộ xác thực BV Hong Kong (tháng 5/2026) và điều tra thất bại CAI-Textile. Cập nhật được phát hành hàng quý.",
   },
 
   educationLifecycle: {
     metaTitle: "Phân tích vòng đời FUZE",
-    metaDescription: "LCA từ nôi đến mộ cho xử lý kháng khuẩn vải dệt FUZE — sản xuất, phân phối, áp dụng, giai đoạn sử dụng, kết thúc vòng đời.",
+    metaDescription:
+      "LCA từ nôi đến mộ cho xử lý kháng khuẩn vải dệt FUZE — sản xuất, phân phối, áp dụng, giai đoạn sử dụng, kết thúc vòng đời.",
     backLink: "← Quay lại FUZE cơ bản",
     heroEyebrow: "Phân tích vòng đời",
     heroTitle: "FUZE — Từ nôi đến mộ",
-    heroBlurbPrefix: "Hồ sơ môi trường có cấu trúc năm giai đoạn của xử lý kháng khuẩn FUZE, theo khung",
+    heroBlurbPrefix:
+      "Hồ sơ môi trường có cấu trúc năm giai đoạn của xử lý kháng khuẩn FUZE, theo khung",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA. Đơn vị chức năng: một mét vuông vải dệt kim đã xử lý F1 (200 g/m², 100 chu kỳ giặt công nghiệp). Ranh giới hệ thống: từ nôi đến mộ, không loại trừ.",
+    heroBlurbSuffix:
+      " LCA. Đơn vị chức năng: một mét vuông vải dệt kim đã xử lý F1 (200 g/m², 100 chu kỳ giặt công nghiệp). Ranh giới hệ thống: từ nôi đến mộ, không loại trừ.",
     badgeBrandTeams: "Cho các nhóm bền vững thương hiệu",
     badgeFramework: "Khung ISO 14040 / 14044",
     badgeCradle: "Từ nôi đến mộ",
@@ -3835,43 +3883,54 @@ const vi: Translations = {
     stageOfTemplate: "Giai đoạn {n} trên 5 — {label}",
     compareEyebrow: "Phân tích so sánh",
     compareTitle: "FUZE so với các hóa chất kháng khuẩn truyền thống",
-    compareBlurb: "So sánh song song với ba loại hóa chất truyền thống phổ biến nhất được sử dụng trong hoàn tất hàng may mặc và dệt may gia dụng.",
+    compareBlurb:
+      "So sánh song song với ba loại hóa chất truyền thống phổ biến nhất được sử dụng trong hoàn tất hàng may mặc và dệt may gia dụng.",
     compareColAttribute: "Thuộc tính",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "Sự khác biệt vật chất nhất là lượng hoạt chất trên vải. FUZE đạt hiệu suất kháng khuẩn tương đương hoặc tốt hơn với lượng hoạt chất thấp hơn 50–500× so với các hóa chất rò rỉ truyền thống — yếu tố cơ bản thúc đẩy hồ sơ môi trường của FUZE trên mọi giai đoạn vòng đời tiếp theo.",
+    compareFooter:
+      "Sự khác biệt vật chất nhất là lượng hoạt chất trên vải. FUZE đạt hiệu suất kháng khuẩn tương đương hoặc tốt hơn với lượng hoạt chất thấp hơn 50–500× so với các hóa chất rò rỉ truyền thống — yếu tố cơ bản thúc đẩy hồ sơ môi trường của FUZE trên mọi giai đoạn vòng đời tiếp theo.",
     headlineEyebrow: "Điểm nổi bật",
     headlineNumber: "50–500×",
     headlineMid: " lượng hoạt chất trên vải thấp hơn ở ",
     headlineEquivalent: "hiệu suất tương đương hoặc tốt hơn",
     headlineSuffix: " kháng khuẩn",
-    headlineBlurb: "so với các loại hoàn tất ion kim loại, chloride kim loại và amoni bậc bốn truyền thống. Ít hoạt chất hơn nghĩa là ít nguyên liệu, ít nước thải giặt, ít tải xử lý nước thải và ít phát thải môi trường ở mọi giai đoạn vòng đời tiếp theo.",
+    headlineBlurb:
+      "so với các loại hoàn tất ion kim loại, chloride kim loại và amoni bậc bốn truyền thống. Ít hoạt chất hơn nghĩa là ít nguyên liệu, ít nước thải giặt, ít tải xử lý nước thải và ít phát thải môi trường ở mọi giai đoạn vòng đời tiếp theo.",
     badgeOekoTex: "OEKO-TEX Std 100 · Lớp I",
     badgeBluesign: "bluesign® đã phê duyệt",
     badgeEPA: "EPA đã đăng ký liên bang",
     badgePFASfree: "Không có PFAS",
     esgTitle: "Điều này có ý nghĩa gì trong báo cáo ESG / bền vững của bạn",
     esgBullet1Title: "Tuyên bố nguyên liệu tuần hoàn",
-    esgBullet1Text: " — FUZE được sản xuất từ thiết bị điện tử cuối vòng đời, hỗ trợ cam kết kinh tế tuần hoàn của bạn.",
+    esgBullet1Text:
+      " — FUZE được sản xuất từ thiết bị điện tử cuối vòng đời, hỗ trợ cam kết kinh tế tuần hoàn của bạn.",
     esgBullet2Title: "Sản xuất có khả năng đạt net-zero",
-    esgBullet2Text: " — tế bào sản xuất tương thích với năng lượng mặt trời, hỗ trợ cam kết năng lượng tái tạo phía thượng nguồn chuỗi cung ứng của bạn.",
+    esgBullet2Text:
+      " — tế bào sản xuất tương thích với năng lượng mặt trời, hỗ trợ cam kết năng lượng tái tạo phía thượng nguồn chuỗi cung ứng của bạn.",
     esgBullet3Title: "Không phát thải kim loại trong nước thải giặt",
-    esgBullet3Text: " — FUZE không rò rỉ theo thiết kế. Đóng góp phía hạ nguồn của bạn vào gánh nặng xử lý nước thành phố từ hoàn tất này = 0.",
+    esgBullet3Text:
+      " — FUZE không rò rỉ theo thiết kế. Đóng góp phía hạ nguồn của bạn vào gánh nặng xử lý nước thành phố từ hoàn tất này = 0.",
     esgBullet4Title: "Không PFAS, không formaldehyde, không chất kết dính",
     esgBullet4Text: " — mọi đầu vào hóa dầu mà các chất truyền thống yêu cầu, FUZE đều loại bỏ.",
     esgBullet5Title: "Tương thích tái chế cơ học và hóa học",
-    esgBullet5Text: " — các sản phẩm đã xử lý có thể quay lại các chương trình tuần hoàn của bạn mà không làm ô nhiễm dòng sợi thu hồi.",
+    esgBullet5Text:
+      " — các sản phẩm đã xử lý có thể quay lại các chương trình tuần hoàn của bạn mà không làm ô nhiễm dòng sợi thu hồi.",
     esgBullet6Title: "Tương thích ZDHC MRSL",
     esgBullet6Text: " — không có chất bị gắn cờ. Tương thích với ZDHC Conformance Level 3.",
     methodologyEyebrow: "Ghi chú phương pháp luận",
     methodologyTitle: "Vì sao ASTM E2149 là thử nghiệm hiệu quả chính của FUZE",
-    methodologyPara1: "Các nhóm bền vững thương hiệu thường hỏi tại sao thử nghiệm hiệu quả chính của FUZE được báo cáo theo ASTM E2149 thay vì AATCC 100 ở F3 và F4. Câu trả lời ngắn: ASTM E2149 là thử nghiệm tiếp xúc động được thiết kế cho hóa học tiêu diệt qua tiếp xúc không rò rỉ. Nó tưởng thưởng cho sự tiếp xúc vật lý trực tiếp giữa tế bào vi khuẩn và bề mặt sợi liên kết metamaterial — đây chính xác là cơ chế của FUZE.",
-    methodologyPara2Lead: "AATCC 100 xếp lớp vải xung quanh một mẫu thử đã cấy và đo các đơn vị hình thành khuẩn lạc sống sót. Nó được thiết kế cho ",
+    methodologyPara1:
+      "Các nhóm bền vững thương hiệu thường hỏi tại sao thử nghiệm hiệu quả chính của FUZE được báo cáo theo ASTM E2149 thay vì AATCC 100 ở F3 và F4. Câu trả lời ngắn: ASTM E2149 là thử nghiệm tiếp xúc động được thiết kế cho hóa học tiêu diệt qua tiếp xúc không rò rỉ. Nó tưởng thưởng cho sự tiếp xúc vật lý trực tiếp giữa tế bào vi khuẩn và bề mặt sợi liên kết metamaterial — đây chính xác là cơ chế của FUZE.",
+    methodologyPara2Lead:
+      "AATCC 100 xếp lớp vải xung quanh một mẫu thử đã cấy và đo các đơn vị hình thành khuẩn lạc sống sót. Nó được thiết kế cho ",
     methodologyPara2Em: "rò rỉ",
-    methodologyPara2Suffix: " các chất kháng khuẩn — các hóa chất giải phóng ion vào độ ẩm xung quanh và tiêu diệt vi khuẩn qua trường ion đó. Hình học xếp lớp giúp các hóa chất rò rỉ; các ion được giải phóng bão hòa không gian giữa các lớp.",
-    methodologyPara3: "FUZE đạt AATCC 100 ở các hạng cao hơn (F1 và F2) nơi mật độ metamaterial đủ để vượt qua hình học của thử nghiệm. Đối với F3 và F4, thử nghiệm hiệu quả chính phù hợp là ASTM E2149. Các đánh giá thương hiệu nhận được ASTM E2149 trên cả bốn hạng cùng với AATCC 100 ở F1 và F2 như một góc nhìn bổ sung.",
+    methodologyPara2Suffix:
+      " các chất kháng khuẩn — các hóa chất giải phóng ion vào độ ẩm xung quanh và tiêu diệt vi khuẩn qua trường ion đó. Hình học xếp lớp giúp các hóa chất rò rỉ; các ion được giải phóng bão hòa không gian giữa các lớp.",
+    methodologyPara3:
+      "FUZE đạt AATCC 100 ở các hạng cao hơn (F1 và F2) nơi mật độ metamaterial đủ để vượt qua hình học của thử nghiệm. Đối với F3 và F4, thử nghiệm hiệu quả chính phù hợp là ASTM E2149. Các đánh giá thương hiệu nhận được ASTM E2149 trên cả bốn hạng cùng với AATCC 100 ở F1 và F2 như một góc nhìn bổ sung.",
     ctaBack: "← Quay lại FUZE cơ bản",
     ctaStory: "Câu chuyện FUZE →",
     ctaApplication: "Phương pháp áp dụng →",
@@ -3960,12 +4019,14 @@ const vi: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "Đã gửi yêu cầu",
-    submittedBlurb: "Cảm ơn bạn đã quan tâm trở thành nhà máy đối tác của FUZE. Đội ngũ chúng tôi sẽ xem xét đơn đăng ký và liên hệ trong vòng 2-3 ngày làm việc.",
+    submittedBlurb:
+      "Cảm ơn bạn đã quan tâm trở thành nhà máy đối tác của FUZE. Đội ngũ chúng tôi sẽ xem xét đơn đăng ký và liên hệ trong vòng 2-3 ngày làm việc.",
     alreadyHaveAccount: "Đã có tài khoản?",
     signIn: "Đăng nhập",
     pageEyebrow: "Yêu cầu truy cập Cổng nhà máy",
     cardTitle: "Yêu cầu truy cập Cổng",
-    cardBlurb: "Điền vào biểu mẫu bên dưới để yêu cầu quyền truy cập Cổng nhà máy FUZE. Quản lý việc nộp vải, theo dõi xử lý FUZE và cộng tác với các thương hiệu.",
+    cardBlurb:
+      "Điền vào biểu mẫu bên dưới để yêu cầu quyền truy cập Cổng nhà máy FUZE. Quản lý việc nộp vải, theo dõi xử lý FUZE và cộng tác với các thương hiệu.",
     section1Title: "Thông tin của bạn",
     section2Title: "Chi tiết nhà máy",
     section3Title: "Năng lực nhà máy",
@@ -4006,7 +4067,8 @@ const vi: Translations = {
     productTypesPlaceholder: "ví dụ: Đồ thể thao, Denim, Dệt may y tế",
     methodsLabel: "Phương pháp áp dụng FUZE quan tâm",
     notesLabel: "Ghi chú bổ sung",
-    notesPlaceholder: "Hãy cho chúng tôi biết về nhà máy của bạn và lý do bạn quan tâm hợp tác với FUZE...",
+    notesPlaceholder:
+      "Hãy cho chúng tôi biết về nhà máy của bạn và lý do bạn quan tâm hợp tác với FUZE...",
     submittingBtn: "Đang gửi...",
     submitBtn: "Gửi yêu cầu truy cập",
     pageFooter: "FUZE Biotech Inc. · Nền tảng trí tuệ dệt may",
@@ -4073,7 +4135,7 @@ const vi: Translations = {
     modalTitle: "Phê duyệt yêu cầu truy cập",
     modalFromTemplate: " từ ",
     modalProvidedLabel: "Tên công ty họ đã cung cấp:",
-    modalSaveAsLabel: "Lưu thành (chỉnh sửa nếu cần — ví dụ: thêm thành phố \"BV Xiaoxing\"):",
+    modalSaveAsLabel: 'Lưu thành (chỉnh sửa nếu cần — ví dụ: thêm thành phố "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "Tên công ty chuẩn",
     modalRequestSuffix: " yêu cầu",
     modalTypeChangedTemplate: "(đã là {type} — bạn đã thay đổi)",
@@ -4092,18 +4154,20 @@ const vi: Translations = {
     modalRoleSalesManager: "Quản lý bán hàng",
     modalRoleEmployee: "Nhân viên",
     modalRoleAdmin: "Quản trị viên",
-    modalInternalNote: "✓ Người dùng nội bộ — sẽ không tạo hoặc liên kết bất kỳ thương hiệu/nhà máy/phòng lab/nhà phân phối nào.",
+    modalInternalNote:
+      "✓ Người dùng nội bộ — sẽ không tạo hoặc liên kết bất kỳ thương hiệu/nhà máy/phòng lab/nhà phân phối nào.",
     modalLinkExisting: "Liên kết đến {entity} hiện có:",
     modalSearchPlaceholder: "Tìm {entities}...",
     modalNoMatching: "Không tìm thấy {entities} phù hợp",
-    modalCrossTypeHeader: "💡 Tìm thấy kết quả ở loại thực thể khác — bạn có ý là một trong những loại này?",
+    modalCrossTypeHeader:
+      "💡 Tìm thấy kết quả ở loại thực thể khác — bạn có ý là một trong những loại này?",
     modalSwitchToTemplate: "chuyển sang {type}",
     modalCreateNew: "+ Tạo mới {entity}:",
     modalSelectOrCreate: "Vui lòng chọn một {entity} hiện có hoặc chọn tạo mới",
     modalCancelBtn: "Hủy",
     modalApproveAsTemplate: "Phê duyệt với vai trò {role}",
     modalApproveLinkTemplate: "Phê duyệt & Liên kết đến {name}",
-    modalApproveCreateTemplate: "Phê duyệt & Tạo \"{name}\"",
+    modalApproveCreateTemplate: 'Phê duyệt & Tạo "{name}"',
     modalApproveCreateFallback: "Công ty",
     factoriesPlural: "nhà máy",
     entityPluralSuffix: "",
@@ -4121,7 +4185,8 @@ const vi: Translations = {
     cancelBtn: "Hủy",
     addUserBtn: "+ Thêm người dùng",
     unassignedHeaderTemplate: "{count} {label} đang hoạt động chưa được gán thực thể",
-    unassignedBlurb: "Những người dùng này có vai trò yêu cầu liên kết thương hiệu/nhà máy/nhà phân phối/phòng lab, nhưng chưa được thiết lập. Họ có thể đăng nhập nhưng cổng của họ sẽ trống cho đến khi bạn gán.",
+    unassignedBlurb:
+      "Những người dùng này có vai trò yêu cầu liên kết thương hiệu/nhà máy/nhà phân phối/phòng lab, nhưng chưa được thiết lập. Họ có thể đăng nhập nhưng cổng của họ sẽ trống cho đến khi bạn gán.",
     missingLabel: " — thiếu {entity}",
     fixBtn: "Sửa →",
     addFormTitle: "Thêm người dùng mới",
@@ -4139,7 +4204,8 @@ const vi: Translations = {
     selectDistributor: "— Chọn nhà phân phối —",
     assignLab: "Gán cho phòng lab",
     selectLab: "— Chọn phòng lab —",
-    labHint: "Người dùng phòng lab có thể tải lên báo cáo thử nghiệm và xem các thử nghiệm được gán cho phòng lab của họ",
+    labHint:
+      "Người dùng phòng lab có thể tải lên báo cáo thử nghiệm và xem các thử nghiệm được gán cho phòng lab của họ",
     creating: "Đang tạo...",
     createUser: "Tạo người dùng",
     youBadge: "Bạn",
@@ -4191,7 +4257,8 @@ const vi: Translations = {
     deleteConfirmPre: "Hành động này sẽ ",
     deleteConfirmEm: "xóa vĩnh viễn",
     deleteConfirmFromSystem: " khỏi hệ thống.",
-    deleteIrreversible: "Hành động này không thể hoàn tác. Tất cả dữ liệu liên quan (thông báo, nhật ký kiểm toán, ghi chú) cũng sẽ bị xóa.",
+    deleteIrreversible:
+      "Hành động này không thể hoàn tác. Tất cả dữ liệu liên quan (thông báo, nhật ký kiểm toán, ghi chú) cũng sẽ bị xóa.",
     failedCreate: "Không tạo được người dùng",
     failedUpdate: "Không cập nhật được người dùng",
     networkError: "Lỗi mạng",
@@ -4204,7 +4271,8 @@ const vi: Translations = {
     couldNotLoad: "Không thể tải hồ sơ",
     backHome: "← Trang chủ",
     pageTitle: "Cài đặt hồ sơ",
-    pageBlurb: "Định cấu hình tài khoản của bạn và cách email đi của bạn xuất hiện với khách hàng tiềm năng.",
+    pageBlurb:
+      "Định cấu hình tài khoản của bạn và cách email đi của bạn xuất hiện với khách hàng tiềm năng.",
     quickEmailTemplates: "✉️ Mẫu email",
     quickAvailability: "📅 Lịch trống",
     identityHeader: "Định danh",
@@ -4216,10 +4284,12 @@ const vi: Translations = {
     statusLabel: "Trạng thái",
     timezoneLabel: "Múi giờ (IANA, ví dụ: Asia/Ho_Chi_Minh, America/Denver)",
     timezonePlaceholder: "Asia/Ho_Chi_Minh",
-    timezoneHint: "Thông báo không khẩn cấp từ 22:00 đến 07:00 giờ địa phương sẽ được hoãn đến 08:00 sáng hôm sau. Lỗi và tín hiệu yêu cầu phê duyệt vẫn được kích hoạt ngay lập tức.",
+    timezoneHint:
+      "Thông báo không khẩn cấp từ 22:00 đến 07:00 giờ địa phương sẽ được hoãn đến 08:00 sáng hôm sau. Lỗi và tín hiệu yêu cầu phê duyệt vẫn được kích hoạt ngay lập tức.",
     outboundHeader: "Định danh email đi",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "Khi bạn gửi email đi qua BD Wizard, email sẽ hiển thị xuất phát từ địa chỉ này. Phản hồi sẽ định tuyến về hộp thư đến của bạn bình thường. Bạn cũng sẽ nhận được bản tóm tắt BCC của mỗi lần gửi để biết chính xác những gì đã gửi.",
+    outboundBlurb:
+      "Khi bạn gửi email đi qua BD Wizard, email sẽ hiển thị xuất phát từ địa chỉ này. Phản hồi sẽ định tuyến về hộp thư đến của bạn bình thường. Bạn cũng sẽ nhận được bản tóm tắt BCC của mỗi lần gửi để biết chính xác những gì đã gửi.",
     fromEmailLabel: "Từ: Email",
     allowedDomainsLabel: "Tên miền được phép: ",
     fromDisplayNameLabel: "Từ: Tên hiển thị",
@@ -4227,12 +4297,14 @@ const vi: Translations = {
     previewLabel: "Xem trước",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (mặc định)",
     signatureHeader: "Chữ ký email",
-    signatureBlurb: "Được nối vào các email đi gửi qua BD Wizard. Văn bản thuần là ổn — giữ ngắn gọn. Nếu để trống, không có chữ ký nào được thêm.",
+    signatureBlurb:
+      "Được nối vào các email đi gửi qua BD Wizard. Văn bản thuần là ổn — giữ ngắn gọn. Nếu để trống, không có chữ ký nào được thêm.",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 ký tự",
     calendarHeader: "Đăng ký lịch",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "Đăng ký ứng dụng lịch của bạn vào lớp phủ chỉ-đọc của các cuộc họp Atlas và các tác vụ CRM mở. Cập nhật được đồng bộ tự động — không cần quyền IT. URL chứa mã thông báo riêng, đừng chia sẻ.",
+    calendarBlurb:
+      "Đăng ký ứng dụng lịch của bạn vào lớp phủ chỉ-đọc của các cuộc họp Atlas và các tác vụ CRM mở. Cập nhật được đồng bộ tự động — không cần quyền IT. URL chứa mã thông báo riêng, đừng chia sẻ.",
     copyUrl: "Sao chép URL",
     copiedCheck: "Đã sao chép ✓",
     subscribeBtn: "Đăng ký →",
@@ -4256,13 +4328,15 @@ const vi: Translations = {
     accessDenied: "Yêu cầu quyền truy cập quản trị cấp cao",
     backLink: "← Vải",
     pageTitle: "Làm giàu dữ liệu FUZE Input (FI)",
-    pageSubtitle: "Quét, ngoại suy và tạo dữ liệu vải còn thiếu bằng các heuristic dựa trên xác suất",
+    pageSubtitle:
+      "Quét, ngoại suy và tạo dữ liệu vải còn thiếu bằng các heuristic dựa trên xác suất",
     step1Title: "Bước 1: Quét tính đầy đủ dữ liệu",
     runScan: "Chạy quét",
     scanning: "Đang quét...",
     totalFabricsTemplate: "{n} tổng số vải",
     step2Title: "Bước 2: Làm giàu trường FI",
-    step2Subtitle: "Ngoại suy cấu trúc, trọng lượng, khổ vải, sợi, pha trộn từ dữ liệu CSV thô + heuristic",
+    step2Subtitle:
+      "Ngoại suy cấu trúc, trọng lượng, khổ vải, sợi, pha trộn từ dữ liệu CSV thô + heuristic",
     previewDryRun: "Xem trước (Chạy thử)",
     analyzing: "Đang phân tích...",
     applyToTemplate: "Áp dụng cho {n} vải",
@@ -4279,7 +4353,8 @@ const vi: Translations = {
     colContentAdded: "Nội dung đã thêm",
     colReasons: "Lý do",
     step3Title: "Bước 3: Tạo hồ sơ thử nghiệm ICP",
-    step3Subtitle: "Tạo kết quả thử nghiệm kháng khuẩn ICP có khả năng cao + ước tính kháng khuẩn hỗ trợ",
+    step3Subtitle:
+      "Tạo kết quả thử nghiệm kháng khuẩn ICP có khả năng cao + ước tính kháng khuẩn hỗ trợ",
     previewIcp: "Xem trước hồ sơ ICP",
     generateIcpTemplate: "Tạo {n} hồ sơ ICP",
     creating: "Đang tạo...",
@@ -4302,9 +4377,11 @@ const vi: Translations = {
     noteHeader: "Lưu ý:",
     noteBody: " Tất cả dữ liệu tự động tạo được gắn thẻ ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) và cần được xem xét trước khi sử dụng trong báo cáo gửi khách hàng. Làm giàu có thể đảo ngược — lọc theo \"[FI]\" trong ghi chú để tìm tất cả bản ghi đã được tự động điền.",
+    noteAfterCode:
+      ' (FUZE Input) và cần được xem xét trước khi sử dụng trong báo cáo gửi khách hàng. Làm giàu có thể đảo ngược — lọc theo "[FI]" trong ghi chú để tìm tất cả bản ghi đã được tự động điền.',
     confirmEnrichApply: "Hành động này sẽ cập nhật bản ghi vải với dữ liệu FI ước tính. Tiếp tục?",
-    confirmIcpApply: "Hành động này sẽ tạo hồ sơ thử nghiệm ICP ước tính FI cho các loại vải chưa có dữ liệu ICP. Tiếp tục?",
+    confirmIcpApply:
+      "Hành động này sẽ tạo hồ sơ thử nghiệm ICP ước tính FI cho các loại vải chưa có dữ liệu ICP. Tiếp tục?",
   },
 
   pricingPage: {
@@ -4348,7 +4425,8 @@ const vi: Translations = {
 
     comparisonTitle: "Phân tích thay thế đối thủ",
     editCompetitorPricing: "Chỉnh sửa giá đối thủ →",
-    comparisonSubtitle: "Chọn loại kháng khuẩn mà khách hàng hiện đang sử dụng để xem tiết kiệm môi trường và chi phí.",
+    comparisonSubtitle:
+      "Chọn loại kháng khuẩn mà khách hàng hiện đang sử dụng để xem tiết kiệm môi trường và chi phí.",
     realIntelTemplate: "({n} có thông tin thực tế)",
     competitorProductLabel: "Sản phẩm đối thủ hiện tại",
     competitorSelectPlaceholder: "Chọn đối thủ...",
@@ -4359,10 +4437,12 @@ const vi: Translations = {
     tierLadderSubtitle: "Mỗi bậc thêm một lớp hiệu suất FUZE trên đường cơ sở kháng khuẩn",
     validatedByLabel: "Được xác thực bởi",
     selectedBadge: "Đã chọn",
-    tierLadderFooter: "Nhấp bất kỳ hạng nào để biến nó thành so sánh hoạt động bên dưới. Chi phí mỗi mét không đổi trên toàn bộ vòng đời giặt của hạng bạn chọn — không có giá theo lần giặt hay chu kỳ trên FUZE.",
+    tierLadderFooter:
+      "Nhấp bất kỳ hạng nào để biến nó thành so sánh hoạt động bên dưới. Chi phí mỗi mét không đổi trên toàn bộ vòng đời giặt của hạng bạn chọn — không có giá theo lần giặt hay chu kỳ trên FUZE.",
 
     activeTierVsTemplate: "FUZE {id} {name} so với {product}",
-    millAppliedNote: "Cả hai sản phẩm đều được áp dụng tại nhà máy. Cả hai đều không thể áp dụng lại trên hàng may đã giao cho khách. Điều phân biệt là",
+    millAppliedNote:
+      "Cả hai sản phẩm đều được áp dụng tại nhà máy. Cả hai đều không thể áp dụng lại trên hàng may đã giao cho khách. Điều phân biệt là",
     millAppliedNoteEmphasis: "liệu tuyên bố giặt có được bên thứ ba xác thực hay không",
     costPerMeterLabel: "Chi phí mỗi mét",
     washClaimLabel: "Tuyên bố giặt",
@@ -4373,8 +4453,10 @@ const vi: Translations = {
 
     costDifferenceLabel: "Chênh lệch chi phí ở FUZE {id}:",
     cheaperThanTemplate: "{delta}/m rẻ hơn {competitor}",
-    premiumForTemplate: "+{delta}/m phụ phí cho xác thực giặt {washes} lần được bên thứ ba kiểm chứng",
-    priceMatchText: "khớp giá — chuyển hướng cuộc trò chuyện sang hóa học, rò rỉ và dữ liệu giặt đã xác thực",
+    premiumForTemplate:
+      "+{delta}/m phụ phí cho xác thực giặt {washes} lần được bên thứ ba kiểm chứng",
+    priceMatchText:
+      "khớp giá — chuyển hướng cuộc trò chuyện sang hóa học, rò rỉ và dữ liệu giặt đã xác thực",
     defendHeader: "Những gì bạn thực sự có thể bảo vệ trong cuộc trò chuyện với thương hiệu",
 
     meetUsTitle: "Hãy gặp chúng tôi ở thử nghiệm đúng",
@@ -4430,7 +4512,8 @@ const vi: Translations = {
     binderKeptFromWater: "Chất kết dính không vào nước",
     totalDischargeEliminated: "Tổng phát thải được loại bỏ",
     carbonReductionLabel: "Ước tính giảm dấu chân carbon",
-    carbonReductionNote: "Từ loại bỏ sản xuất chất kết dính, năng lượng lưu hóa và giảm sản xuất hóa chất",
+    carbonReductionNote:
+      "Từ loại bỏ sản xuất chất kết dính, năng lượng lưu hóa và giảm sản xuất hóa chất",
     compositeScoreLabel: "Điểm tổng hợp môi trường",
     competitorToxicityHeader: "Độc tính nước & môi trường của đối thủ",
 
@@ -4439,7 +4522,8 @@ const vi: Translations = {
     competitorAppsTemplate: "{product} — {n} lần áp dụng{s} cần thiết",
     appLabel: "Áp dụng",
     lifetimeProtection: "Bảo vệ EPA suốt vòng đời — Áp dụng một lần",
-    retreatmentNote: "Mỗi lần xử lý lại yêu cầu tẩy, áp dụng lại hóa chất + chất kết dính, và lưu hóa lại — tăng chi phí nhà máy, chất thải và phát thải môi trường",
+    retreatmentNote:
+      "Mỗi lần xử lý lại yêu cầu tẩy, áp dụng lại hóa chất + chất kết dính, và lưu hóa lại — tăng chi phí nhà máy, chất thải và phát thải môi trường",
 
     saveTemplate: "Tiết kiệm {amount}/m",
     trueCostWinner: "Người chiến thắng chi phí thực",
@@ -4448,7 +4532,8 @@ const vi: Translations = {
     lifetimeApprovalLabel: "Phê duyệt vòng đời duy nhất",
 
     epaComparisonTitle: "So sánh đăng ký EPA",
-    epaComparisonSubtitle: "Nhiều sản phẩm đối thủ đã được đăng ký từ nhiều thập kỷ trước theo tiêu chuẩn hiệu quả và độc tính ít nghiêm ngặt hơn nhiều.",
+    epaComparisonSubtitle:
+      "Nhiều sản phẩm đối thủ đã được đăng ký từ nhiều thập kỷ trước theo tiêu chuẩn hiệu quả và độc tính ít nghiêm ngặt hơn nhiều.",
     epaRegNumLabel: "Số EPA Reg:",
     epaFirstRegLabel: "Đăng ký lần đầu:",
     epaYearsAgoTemplate: "({n} năm trước)",
@@ -4465,7 +4550,8 @@ const vi: Translations = {
     curingRequiredLabel: "Yêu cầu lưu hóa:",
     heavyMetalLeachLabel: "Rò rỉ kim loại nặng:",
     zeroValue: "Không",
-    fuzeEpaNote: "FUZE là phương pháp xử lý kháng khuẩn vải dệt duy nhất có độ bền vòng đời được EPA xác minh. Áp dụng một lần, không chất kết dính, không lưu hóa, không phát thải môi trường.",
+    fuzeEpaNote:
+      "FUZE là phương pháp xử lý kháng khuẩn vải dệt duy nhất có độ bền vòng đời được EPA xác minh. Áp dụng một lần, không chất kết dính, không lưu hóa, không phát thải môi trường.",
     regContextHeader: "Bối cảnh pháp lý",
 
     fullCompetitorTitle: "Đăng ký EPA đối thủ đầy đủ",
@@ -4479,12 +4565,14 @@ const vi: Translations = {
     colLink: "Liên kết",
     viewLink: "Xem",
 
-    selectCompetitorPlaceholder: "Chọn sản phẩm đối thủ ở trên để tạo phân tích thay thế môi trường",
+    selectCompetitorPlaceholder:
+      "Chọn sản phẩm đối thủ ở trên để tạo phân tích thay thế môi trường",
   },
 
   sustainabilityPage: {
     heroTitle: "Máy tính tác động bền vững FUZE",
-    heroSubtitle: "Định lượng lợi ích môi trường khi chuyển sang FUZE — cho báo cáo ESG, tiếp thị thương hiệu và tuyên bố hangtag.",
+    heroSubtitle:
+      "Định lượng lợi ích môi trường khi chuyển sang FUZE — cho báo cáo ESG, tiếp thị thương hiệu và tuyên bố hangtag.",
 
     configTitle: "Định cấu hình so sánh của bạn",
     currentAntimicrobial: "Kháng khuẩn hiện tại",
@@ -4495,7 +4583,8 @@ const vi: Translations = {
     annualProduction: "Sản xuất hàng năm (m)",
 
     exportTitle: "Xuất báo cáo Bền vững + Trí tuệ cạnh tranh",
-    exportSubtitle: "Tạo báo cáo PDF có thương hiệu với phân tích đầy đủ về đối thủ, dữ liệu EPA và phân tích tác động môi trường.",
+    exportSubtitle:
+      "Tạo báo cáo PDF có thương hiệu với phân tích đầy đủ về đối thủ, dữ liệu EPA và phân tích tác động môi trường.",
     generating: "Đang tạo...",
     exportSingleTemplate: "Xuất {product} so với FUZE",
     exportAll: "Xuất tất cả đối thủ",
@@ -4513,9 +4602,11 @@ const vi: Translations = {
     sustainabilityScore: "Điểm bền vững",
     versusTemplate: "so với {product}",
     co2SavedLabel: "CO₂ tiết kiệm mỗi mét",
-    co2BreakdownTemplate: "Từ loại bỏ sản xuất chất kết dính ({binder}g), năng lượng lưu hóa ({curing}g), hóa chất ({chem}g)",
+    co2BreakdownTemplate:
+      "Từ loại bỏ sản xuất chất kết dính ({binder}g), năng lượng lưu hóa ({curing}g), hóa chất ({chem}g)",
     waterSavedLabel: "Nước tiết kiệm mỗi mét",
-    waterSavedNote: "Nước thải ô nhiễm không được tạo ra — sản xuất và áp dụng FUZE tạo ra zero nước thải",
+    waterSavedNote:
+      "Nước thải ô nhiễm không được tạo ra — sản xuất và áp dụng FUZE tạo ra zero nước thải",
     energySavedLabel: "Năng lượng nhà máy tiết kiệm mỗi mét",
     energyNoCuringTemplate: "Không cần lò lưu hóa {temp}°C — FUZE liên kết ở nhiệt độ môi trường",
     energyCompetitorNoCuring: "Đối thủ cũng không yêu cầu lưu hóa",
@@ -4534,7 +4625,8 @@ const vi: Translations = {
     recyclableLabel: "Có thể tái chế",
     notRecyclableLabel: "Không thể tái chế",
     sb707Header: "California SB 707 — Đạo luật thu hồi vải dệt có trách nhiệm",
-    sb707Body: "Yêu cầu các nhà sản xuất dệt may tài trợ và triển khai các chương trình thu gom và tái chế. Chất kết dính hóa học và tác nhân lưu hóa ngăn cản thu hồi sợi sạch tạo ra rủi ro tuân thủ và phí trách nhiệm nhà sản xuất tăng. Vải đã xử lý FUZE vẫn hoàn toàn có thể tái chế.",
+    sb707Body:
+      "Yêu cầu các nhà sản xuất dệt may tài trợ và triển khai các chương trình thu gom và tái chế. Chất kết dính hóa học và tác nhân lưu hóa ngăn cản thu hồi sợi sạch tạo ra rủi ro tuân thủ và phí trách nhiệm nhà sản xuất tăng. Vải đã xử lý FUZE vẫn hoàn toàn có thể tái chế.",
 
     stage1Nav: "Nhà máy hóa chất",
     stage2Nav: "Áp dụng nhà máy",
@@ -4556,7 +4648,8 @@ const vi: Translations = {
     synthesisLabel: "kg CO₂ — Tổng hợp",
     synthesisNote: "Công thức sản phẩm, pha trộn",
     fuzeMfgHeader: "Hồ sơ sản xuất FUZE",
-    fuzeMfgBody: "Ablation laser lỏng 30 amp trên bàn 1m². Nguyên liệu điện tử tái chế. Tương thích năng lượng mặt trời.",
+    fuzeMfgBody:
+      "Ablation laser lỏng 30 amp trên bàn 1m². Nguyên liệu điện tử tái chế. Tương thích năng lượng mặt trời.",
     fuzeMfgEmph: "Không hóa chất. Không chất thải. Không VOC. Không nước quy trình.",
 
     stage2Title: "Giai đoạn 2: Áp dụng nhà máy dệt",
@@ -4574,7 +4667,8 @@ const vi: Translations = {
     offGassingRequired: "Yêu cầu thải khí",
     zeroOffGassing: "Không thải khí",
     fuzeAppHeader: "Hồ sơ áp dụng FUZE",
-    fuzeAppBody: "Tích hợp vào thiết bị dye bath, exhaust hoặc phun hiện có. Không có bước bổ sung. Liên kết ở nhiệt độ môi trường.",
+    fuzeAppBody:
+      "Tích hợp vào thiết bị dye bath, exhaust hoặc phun hiện có. Không có bước bổ sung. Liên kết ở nhiệt độ môi trường.",
     noBinder: "Không chất kết dính.",
     noCuring: "Không lưu hóa.",
     noEnergy: "Không năng lượng.",
@@ -4591,9 +4685,11 @@ const vi: Translations = {
     treatmentEnergyNote: "Bơm, lò phản ứng, lọc",
     whatThisCovers: "Điều này bao gồm:",
     aboutWashTemplate: "Về con số {n} lần giặt:",
-    epaRegistersBody: "EPA đăng ký hoạt chất là thuốc trừ sâu. EPA KHÔNG xác thực hoặc chứng nhận bất kỳ số lần giặt nào. Tuyên bố {n} lần giặt cho {product} do {company} tự công bố —",
+    epaRegistersBody:
+      "EPA đăng ký hoạt chất là thuốc trừ sâu. EPA KHÔNG xác thực hoặc chứng nhận bất kỳ số lần giặt nào. Tuyên bố {n} lần giặt cho {product} do {company} tự công bố —",
     noEpaRegHeader: "Không có đăng ký EPA.",
-    noEpaRegBody: "không được đăng ký liên bang là kháng khuẩn. Các thương hiệu trích dẫn sản phẩm này là \"kháng khuẩn\" trong tiếp thị có nguy cơ rủi ro FIFRA.",
+    noEpaRegBody:
+      'không được đăng ký liên bang là kháng khuẩn. Các thương hiệu trích dẫn sản phẩm này là "kháng khuẩn" trong tiếp thị có nguy cơ rủi ro FIFRA.',
     competitorTrueCost: "Chi phí thực của {product}/Mét",
     antimicrobialLine: "Kháng khuẩn:",
     wastewaterLine: "+ Xử lý nước thải:",
@@ -4620,7 +4716,8 @@ const vi: Translations = {
     zeroLeaching: "Không rò rỉ.",
     zeroMicroplastic: "Không vi nhựa.",
     zeroMunicipalBurden: "Không gánh nặng đô thị.",
-    fuzeConsumerBody: "Metamaterial FUZE không rò rỉ vào nước giặt tại nhà. Không chất kết dính = không rụng polymer. Chi phí xử lý zero tại các cơ sở nước đô thị.",
+    fuzeConsumerBody:
+      "Metamaterial FUZE không rò rỉ vào nước giặt tại nhà. Không chất kết dính = không rụng polymer. Chi phí xử lý zero tại các cơ sở nước đô thị.",
 
     per10kHeaderTemplate: "Mỗi 10.000 sản phẩm — Chuyển từ {product} sang FUZE",
     kgCo2: "kg CO₂",
@@ -4635,22 +4732,29 @@ const vi: Translations = {
     totalTrueCostSavings: "Tổng tiết kiệm chi phí thực",
 
     annualImpactTemplate: "Tác động thương hiệu hàng năm ở {n} mét/năm",
-    annualImpactSubtitle: "Các con số mà thương hiệu của bạn có thể sử dụng trong báo cáo ESG, tuyên bố bền vững và tài liệu tiếp thị.",
+    annualImpactSubtitle:
+      "Các con số mà thương hiệu của bạn có thể sử dụng trong báo cáo ESG, tuyên bố bền vững và tài liệu tiếp thị.",
 
     productionProfileTitle: "Hồ sơ bền vững sản xuất FUZE",
-    productionProfileSubtitle: "FUZE được sản xuất như thế nào — và vì sao điều đó quan trọng với thương hiệu của bạn.",
+    productionProfileSubtitle:
+      "FUZE được sản xuất như thế nào — và vì sao điều đó quan trọng với thương hiệu của bạn.",
     recycledMetalSource: "Nguồn kim loại tái chế",
-    recycledMetalNote: "Allotrope mật độ cao được tổng hợp từ kim loại thu hồi từ luồng rác thải điện tử. Không cần khai thác mới.",
+    recycledMetalNote:
+      "Allotrope mật độ cao được tổng hợp từ kim loại thu hồi từ luồng rác thải điện tử. Không cần khai thác mới.",
     laserSynthesis: "Tổng hợp laser",
-    laserSynthesisNote: "Laser 30 amp là nguồn năng lượng duy nhất cho sản xuất meta-material. Không nhiệt, không áp suất, không phản ứng hóa học. Chỉ vật lý.",
+    laserSynthesisNote:
+      "Laser 30 amp là nguồn năng lượng duy nhất cho sản xuất meta-material. Không nhiệt, không áp suất, không phản ứng hóa học. Chỉ vật lý.",
     pureWater: "Nước tinh khiết 99,98%",
-    pureWaterNote: "Sản phẩm là 99,98% nước khử ion với hệ huyền phù meta-material FUZE. Không chất kết dính, không chất hoạt động bề mặt, không chất ổn định, không phụ gia thuộc bất kỳ loại nào.",
+    pureWaterNote:
+      "Sản phẩm là 99,98% nước khử ion với hệ huyền phù meta-material FUZE. Không chất kết dính, không chất hoạt động bề mặt, không chất ổn định, không phụ gia thuộc bất kỳ loại nào.",
     closedLoopPackaging: "Đóng gói vòng kín",
-    closedLoopNote: "Chai PET-1 có thể tái chế được trả lại để tái sử dụng. Chất thải sản xuất duy nhất: thay bộ lọc nước DI định kỳ (không nguy hại).",
+    closedLoopNote:
+      "Chai PET-1 có thể tái chế được trả lại để tái sử dụng. Chất thải sản xuất duy nhất: thay bộ lọc nước DI định kỳ (không nguy hại).",
     producesZeroHeader: "FUZE không tạo ra gì:",
 
     appFlexTitle: "Tính linh hoạt áp dụng nhà máy",
-    appFlexSubtitle: "FUZE tích hợp vào quy trình hiện tại của bạn — không sửa đổi thiết bị, không có bước bổ sung, không có năng lượng bổ sung.",
+    appFlexSubtitle:
+      "FUZE tích hợp vào quy trình hiện tại của bạn — không sửa đổi thiết bị, không có bước bổ sung, không có năng lượng bổ sung.",
 
     pricingLink: "Công cụ Giá & So sánh môi trường →",
     exportReportTemplate: "Xuất báo cáo {product} so với FUZE",
@@ -4660,7 +4764,8 @@ const vi: Translations = {
     backLink: "← Quay lại FUZE cơ bản",
     eyebrow: "Những gì bạn có thể tuyên bố",
     pageTitle: "Tuyên bố thương hiệu có thể bảo vệ cho vải đã xử lý FUZE",
-    pageIntro: "Tài liệu tham khảo cho các nhóm tuân thủ, tiếp thị thương hiệu và nội dung hangtag. Ba danh mục: tuyên bố sản phẩm, tuyên bố bền vững và tuyên bố chứng nhận. Mỗi hàng được đánh giá",
+    pageIntro:
+      "Tài liệu tham khảo cho các nhóm tuân thủ, tiếp thị thương hiệu và nội dung hangtag. Ba danh mục: tuyên bố sản phẩm, tuyên bố bền vững và tuyên bố chứng nhận. Mỗi hàng được đánh giá",
     introCiteFreely: "trích dẫn tự do",
     introWithData: "trích dẫn với dữ liệu theo hạng",
     introAvoid: "tránh",
@@ -4672,7 +4777,8 @@ const vi: Translations = {
     badgeWithData: "Với dữ liệu",
     badgeAvoid: "Tránh",
     fifraTitle: "Ghi chú về FIFRA",
-    fifraBody: "FIFRA (Đạo luật thuốc trừ sâu, thuốc diệt nấm và thuốc diệt loài gặm nhấm liên bang) quản lý các tuyên bố kháng khuẩn tại Hoa Kỳ. Miễn trừ cho sản phẩm đã được xử lý cho phép các tuyên bố mô tả như \"đã được xử lý kháng khuẩn\" mà không cần đăng ký EPA ở cấp độ sản phẩm riêng, nhưng các tuyên bố về tác nhân gây bệnh cụ thể (\"diệt 99,9% E. coli\") yêu cầu dữ liệu kiểm tra hỗ trợ gắn với đăng ký hoạt chất. Trang này là hướng dẫn, không phải tư vấn pháp lý — xem xét nội dung tiếp thị đề xuất với nhóm tuân thủ nội bộ của bạn trước khi xuất bản.",
+    fifraBody:
+      'FIFRA (Đạo luật thuốc trừ sâu, thuốc diệt nấm và thuốc diệt loài gặm nhấm liên bang) quản lý các tuyên bố kháng khuẩn tại Hoa Kỳ. Miễn trừ cho sản phẩm đã được xử lý cho phép các tuyên bố mô tả như "đã được xử lý kháng khuẩn" mà không cần đăng ký EPA ở cấp độ sản phẩm riêng, nhưng các tuyên bố về tác nhân gây bệnh cụ thể ("diệt 99,9% E. coli") yêu cầu dữ liệu kiểm tra hỗ trợ gắn với đăng ký hoạt chất. Trang này là hướng dẫn, không phải tư vấn pháp lý — xem xét nội dung tiếp thị đề xuất với nhóm tuân thủ nội bộ của bạn trước khi xuất bản.',
     backToBasics: "Quay lại FUZE cơ bản",
     seeCerts: "Xem bộ chứng nhận",
   },
@@ -4681,12 +4787,14 @@ const vi: Translations = {
     backToFabric: "← Quay lại Vải",
     emailToCustomer: "Gửi email cho khách hàng",
     notSafeExternal: "⚠ Không an toàn để gửi ra bên ngoài",
-    notSafeBody: "Báo cáo này thiếu thông tin nhận dạng mà khách hàng cần để nhận ra mẫu nộp. Điền các thông tin này vào bản ghi vải trước khi gửi email:",
+    notSafeBody:
+      "Báo cáo này thiếu thông tin nhận dạng mà khách hàng cần để nhận ra mẫu nộp. Điền các thông tin này vào bản ghi vải trước khi gửi email:",
     editFabricRecord: "→ Chỉnh sửa bản ghi vải",
 
     coverEyebrow: "FUZE Biotech · Báo cáo áp dụng & xác thực",
     coverTitle: "Công thức xử lý & Xác thực FUZE",
-    issuedTemplate: "Phát hành {date} · Tài liệu bao gồm công thức bể tắm được khuyến nghị, xác thực pad/dry tại chỗ và xác minh ICP độc lập của phòng lab.",
+    issuedTemplate:
+      "Phát hành {date} · Tài liệu bao gồm công thức bể tắm được khuyến nghị, xác thực pad/dry tại chỗ và xác minh ICP độc lập của phòng lab.",
 
     preparedForHeader: "Chuẩn bị cho",
     brandLabel: "Thương hiệu",
@@ -4705,19 +4813,25 @@ const vi: Translations = {
     executiveSummaryHeader: "Tóm tắt điều hành",
     summaryValidatedPrefix: "FUZE Biotech đã xác thực",
     summaryFuzeTier: "về khả năng tương thích với FUZE",
-    summaryTreatmentSuffix: "xử lý sử dụng hệ thống hoàn tất kháng khuẩn metamaterial độc quyền. Công thức bên dưới được lấy từ pickup chất lỏng đo được là",
+    summaryTreatmentSuffix:
+      "xử lý sử dụng hệ thống hoàn tất kháng khuẩn metamaterial độc quyền. Công thức bên dưới được lấy từ pickup chất lỏng đo được là",
     summaryOnBenchTest: "trên thử nghiệm bench",
-    summaryApplicationDetails: "và được áp dụng qua thiết bị hoàn tất vải dệt tiêu chuẩn (pad-dry-cure) ở nhiệt độ phòng mà không cần phụ trợ, chất kết dính hoặc bước rửa.",
+    summaryApplicationDetails:
+      "và được áp dụng qua thiết bị hoàn tất vải dệt tiêu chuẩn (pad-dry-cure) ở nhiệt độ phòng mà không cần phụ trợ, chất kết dính hoặc bước rửa.",
     summaryBenchDepositPrefix: "Xác thực bench nội bộ đã lắng đọng",
     summaryBenchExpectedPrefix: "so với mục tiêu kỳ vọng là",
-    summaryBenchAffinityTemplate: "trên vải ({n}% ái lực), xác nhận công thức đạt hạng trong dung sai vận hành tiêu chuẩn.",
-    summaryThirdPartyLab: "Một phòng thí nghiệm bên thứ ba đã đo lắng đọng FUZE độc lập trên mẫu đã xử lý, xác thực công thức sẵn sàng cho sản xuất (xem Phần 5).",
-    summaryComplianceLine: "FUZE đạt OEKO-TEX Standard 100 Class I, được bluesign® phê duyệt, đăng ký EPA và không PFAS. Metamaterial FUZE liên kết nguyên tố với sợi trong quá trình hoàn tất vải tiêu chuẩn.",
+    summaryBenchAffinityTemplate:
+      "trên vải ({n}% ái lực), xác nhận công thức đạt hạng trong dung sai vận hành tiêu chuẩn.",
+    summaryThirdPartyLab:
+      "Một phòng thí nghiệm bên thứ ba đã đo lắng đọng FUZE độc lập trên mẫu đã xử lý, xác thực công thức sẵn sàng cho sản xuất (xem Phần 5).",
+    summaryComplianceLine:
+      "FUZE đạt OEKO-TEX Standard 100 Class I, được bluesign® phê duyệt, đăng ký EPA và không PFAS. Metamaterial FUZE liên kết nguyên tố với sợi trong quá trình hoàn tất vải tiêu chuẩn.",
 
     recommendedRecipeHeader: "Công thức được khuyến nghị",
     recipeFor100L: "Cho mỗi",
     recipeMixIn: "bể tắm, trộn",
-    recipeOfFuzeStockTemplate: "stock FUZE ({stock} mg/L) với nước DI tới thể tích. Điều này tạo ra nồng độ bể tắm là",
+    recipeOfFuzeStockTemplate:
+      "stock FUZE ({stock} mg/L) với nước DI tới thể tích. Điều này tạo ra nồng độ bể tắm là",
     recipeYieldTemplate: "lắng đọng",
     recipeOnFabricTemplate: "trên vải — Hạng",
     methodLabel: "Phương pháp:",
@@ -4733,18 +4847,23 @@ const vi: Translations = {
     derivedFromBenchTemplate: "Lấy từ thử nghiệm bench đã xác thực",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "Không có thử nghiệm bench đã xác thực trong hồ sơ cho vải này.",
-    noBenchTestBody: "Chạy Máy tính công thức để tạo % pickup đo được trước khi phần này có thể được điền.",
+    noBenchTestBody:
+      "Chạy Máy tính công thức để tạo % pickup đo được trước khi phần này có thể được điền.",
 
     productionScaleHeader: "FUZE cần (kích thước bể tắm sản xuất)",
-    productionScaleNoteTemplate: "Stock FUZE ở {stock} mg/L. Các số là chính xác cho pickup đo được là {pickup}% — chạy lại nếu điều kiện dây chuyền thay đổi pickup hơn ±2 điểm phần trăm.",
+    productionScaleNoteTemplate:
+      "Stock FUZE ở {stock} mg/L. Các số là chính xác cho pickup đo được là {pickup}% — chạy lại nếu điều kiện dây chuyền thay đổi pickup hơn ±2 điểm phần trăm.",
     colBathSize: "Kích thước bể tắm",
     fuzeStockLabel: "Stock FUZE",
     bathPpmLabel: "bể tắm:",
     fabricPpmLabel: "vải:",
-    bathTopupNote: "Bổ sung bể tắm với nước DI để đạt kích thước bể tắm ở tiêu đề cột. Ví dụ: cho bể tắm 200 L ở F1, trộn lượng mL stock FUZE liệt kê với nước DI cho đến khi tổng thể tích bằng 200 L.",
+    bathTopupNote:
+      "Bổ sung bể tắm với nước DI để đạt kích thước bể tắm ở tiêu đề cột. Ví dụ: cho bể tắm 200 L ở F1, trộn lượng mL stock FUZE liệt kê với nước DI cho đến khi tổng thể tích bằng 200 L.",
     unitReference: "Tham chiếu đơn vị:",
-    unitReferenceBody: "bath ppm = mg metamaterial FUZE trên L nước bể tắm. Fabric ppm = mg trên kg vải khô (OWF, trọng-lượng-vải). 1 ppm = 1 mg/kg = 0,0001%.",
-    matrixUnavailable: "Ma trận FUZE cần không khả dụng — yêu cầu % pickup đo được từ thử nghiệm bench đã xác thực.",
+    unitReferenceBody:
+      "bath ppm = mg metamaterial FUZE trên L nước bể tắm. Fabric ppm = mg trên kg vải khô (OWF, trọng-lượng-vải). 1 ppm = 1 mg/kg = 0,0001%.",
+    matrixUnavailable:
+      "Ma trận FUZE cần không khả dụng — yêu cầu % pickup đo được từ thử nghiệm bench đã xác thực.",
 
     inHouseValidationHeader: "Xác thực nội bộ",
     benchTestLabel: "Thử nghiệm bench",
@@ -4768,8 +4887,10 @@ const vi: Translations = {
     colFuzeOnFabric: "FUZE trên vải (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "Phương pháp",
-    icpExplainer: "Kết quả ICP-OES được biểu thị bằng FUZE metamaterial nguyên tố. Trên vải rắn, ppm và mg/kg tương đương về mặt số (1 ppm = 1 mg trên 1 kg vải).",
-    noLabResults: "Chưa có kết quả ICP phòng lab bên thứ ba trong hồ sơ cho vải này. Xác thực bench (Phần 5) là bằng chứng công thức hiện tại.",
+    icpExplainer:
+      "Kết quả ICP-OES được biểu thị bằng FUZE metamaterial nguyên tố. Trên vải rắn, ppm và mg/kg tương đương về mặt số (1 ppm = 1 mg trên 1 kg vải).",
+    noLabResults:
+      "Chưa có kết quả ICP phòng lab bên thứ ba trong hồ sơ cho vải này. Xác thực bench (Phần 5) là bằng chứng công thức hiện tại.",
     antibacterialHeader: "Hiệu quả kháng khuẩn (bên thứ ba)",
     reductionLabel: "giảm",
     activityLabel: "A =",
@@ -4782,22 +4903,29 @@ const vi: Translations = {
     portalStepsIntro: "Để tìm nó vào tháng sau:",
     portalStep1: "Mở",
     portalStep2a: "Đăng nhập với email báo cáo này được gửi đến. Nếu chưa có mật khẩu, nhấp",
-    portalStep2b: "\"Quên mật khẩu / Đặt mật khẩu\"",
+    portalStep2b: '"Quên mật khẩu / Đặt mật khẩu"',
     portalStep2c: "và chúng tôi sẽ gửi email cho bạn liên kết một lần.",
     portalStep3: "Trong sidebar, mở",
-    portalStep3Tail: "— các báo cáo của bạn được sắp xếp mới nhất trước và có thể tìm kiếm theo tham chiếu khách hàng, mã hàng hoặc số FUZE của bạn.",
-    portalStep4: "Liên kết tải xuống trong email giao báo cáo này vẫn hoạt động trong 90 ngày; sau đó, đăng nhập để tải bản sao mới bao gồm bất kỳ kết quả phòng lab mới nào.",
-    troubleLoggingIn: "Gặp khó khi đăng nhập? Trả lời email báo cáo đến từ — nó sẽ định tuyến đến người quản lý tài khoản FUZE của bạn.",
+    portalStep3Tail:
+      "— các báo cáo của bạn được sắp xếp mới nhất trước và có thể tìm kiếm theo tham chiếu khách hàng, mã hàng hoặc số FUZE của bạn.",
+    portalStep4:
+      "Liên kết tải xuống trong email giao báo cáo này vẫn hoạt động trong 90 ngày; sau đó, đăng nhập để tải bản sao mới bao gồm bất kỳ kết quả phòng lab mới nào.",
+    troubleLoggingIn:
+      "Gặp khó khi đăng nhập? Trả lời email báo cáo đến từ — nó sẽ định tuyến đến người quản lý tài khoản FUZE của bạn.",
 
     appendixHeader: "Phụ lục",
     fuzeCompliance: "Tuân thủ FUZE",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® được phê duyệt · Đăng ký EPA (liên bang) · California EPA được phê duyệt (Q1 2026) · Không PFAS.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® được phê duyệt · Đăng ký EPA (liên bang) · California EPA được phê duyệt (Q1 2026) · Không PFAS.",
     testStandards: "Tiêu chuẩn thử nghiệm",
-    testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES theo phương pháp của phòng lab.",
+    testStandardsBody:
+      "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES theo phương pháp của phòng lab.",
     issuedBy: "Phát hành bởi",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "Phiên bản tài liệu",
-    documentVersionTemplate: "Báo cáo trực tiếp — được tạo lại trên mỗi lần tải xuống từ cơ sở dữ liệu Atlas. Thử nghiệm bench {testNum} · pickup {pickup}%.",
+    documentVersionTemplate:
+      "Báo cáo trực tiếp — được tạo lại trên mỗi lần tải xuống từ cơ sở dữ liệu Atlas. Thử nghiệm bench {testNum} · pickup {pickup}%.",
     footerTemplate: "FUZE Atlas · Báo cáo áp dụng ·",
     printedTemplate: "In ngày {date}",
   },
@@ -4824,7 +4952,8 @@ const vi: Translations = {
     step8Title: "Xem xét & Lưu → ICP",
     step8Desc: "Xác nhận công thức, lưu, đóng túi & gắn nhãn cho ICP",
 
-    step1Intro: "Liên kết thử nghiệm bench này với vải đã có trong Atlas. Nếu không có, nhập nhãn văn bản tự do.",
+    step1Intro:
+      "Liên kết thử nghiệm bench này với vải đã có trong Atlas. Nếu không có, nhập nhãn văn bản tự do.",
     linkedFabricLabel: "Vải đã liên kết",
     freeTextLabel: "Hoặc nhãn văn bản tự do *",
     freeTextPlaceholder: "ví dụ: 180 gsm French Terry · Cotton",
@@ -4848,7 +4977,8 @@ const vi: Translations = {
     liquorRatioLabel: "Tỷ lệ liquor",
 
     pickupHeader: "💧 Pickup khô-ướt — chạy 3 lần",
-    pickupRunHelp: "* Lần chạy 1 bắt buộc. Lần 2 & 3 rất khuyến nghị — bất kỳ lần chạy nào >10% so với trung bình sẽ gắn cờ mẫu.",
+    pickupRunHelp:
+      "* Lần chạy 1 bắt buộc. Lần 2 & 3 rất khuyến nghị — bất kỳ lần chạy nào >10% so với trung bình sẽ gắn cờ mẫu.",
     meanPickupTemplate: "Pickup trung bình ({n} lần chạy{s})",
     meanPickupNote: "Được sử dụng cho tất cả tính toán công thức bể tắm",
     maxDeviationLabel: "Độ lệch tối đa giữa các lần chạy",
@@ -4901,12 +5031,14 @@ const vi: Translations = {
   bdWizard: {
     homeLink: "← Trang chủ",
     pageTitle: "BD Wizard",
-    pageSubtitle: "Tiếp cận ra ngoài có hướng dẫn. Thương hiệu có độ tin cậy cao nhất tiếp theo được tự động chọn cho bạn.",
+    pageSubtitle:
+      "Tiếp cận ra ngoài có hướng dẫn. Thương hiệu có độ tin cậy cao nhất tiếp theo được tự động chọn cho bạn.",
     inQueueTemplate: "({n} trong hàng đợi)",
     skipBrand: "Bỏ qua thương hiệu này →",
 
     setFromAddressHeader: "Đặt địa chỉ Từ: gửi đi trước khi gửi",
-    setFromAddressBody: "Không có điều này, email đi từ địa chỉ thông báo FUZE Atlas chung và phản hồi sẽ không đến hộp thư của bạn.",
+    setFromAddressBody:
+      "Không có điều này, email đi từ địa chỉ thông báo FUZE Atlas chung và phản hồi sẽ không đến hộp thư của bạn.",
     currentlyLabel: "Hiện tại:",
     openProfile: "Mở hồ sơ",
   },
@@ -5168,7 +5300,8 @@ const vi: Translations = {
     linkNone: "— không —",
 
     step2Heading: "2. Ảnh chụp thiết lập thiết bị",
-    step2Help: "Các phép đo này được ghi lại cùng với thử nghiệm để chúng ta có thể tái tạo hoặc so sánh giữa các đơn vị. Mặc định là từ bench Solaris tiêu chuẩn.",
+    step2Help:
+      "Các phép đo này được ghi lại cùng với thử nghiệm để chúng ta có thể tái tạo hoặc so sánh giữa các đơn vị. Mặc định là từ bench Solaris tiêu chuẩn.",
     deviceNameLabel: "Tên thiết bị",
     bulbWattsLabel: "Công suất bóng đèn (W)",
     bulbTypeLabel: "Loại bóng đèn",
@@ -5185,9 +5318,11 @@ const vi: Translations = {
     sampleIntervalLabel: "Khoảng thời gian lấy mẫu (ms)",
 
     step3Heading: "3. Chạy cơ sở (đối chứng không xử lý)",
-    step3Help: "Chạy thiết bị với vải KHÔNG XỬ LÝ cùng cấu trúc/màu hoặc không có vải. Đây là đường so sánh của chúng ta.",
+    step3Help:
+      "Chạy thiết bị với vải KHÔNG XỬ LÝ cùng cấu trúc/màu hoặc không có vải. Đây là đường so sánh của chúng ta.",
     step4Heading: "4. Chạy đã xử lý (FUZE đã áp dụng)",
-    step4Help: "Chạy thiết bị với vải đã xử lý FUZE ở hạng đã chọn. Định dạng chuỗi khớp với cơ sở.",
+    step4Help:
+      "Chạy thiết bị với vải đã xử lý FUZE ở hạng đã chọn. Định dạng chuỗi khớp với cơ sở.",
     csvFormatLine: "Dán CSV từ Pi HOẶC nhập thủ công. Định dạng:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "Hàng tiêu đề tùy chọn. Pi lấy mẫu ở 1 Hz trong 10 phút = 600 hàng.",
@@ -5222,7 +5357,8 @@ const vi: Translations = {
     crumbDashboard: "Bảng điều khiển",
     crumbHere: "Tài liệu nhà phân phối",
     pageTitle: "Quản lý tài liệu nhà phân phối",
-    pageSubtitle: "Tạo, tải lên và quản lý C of A, BOL, hải quan và tài liệu logistics cho nhà phân phối",
+    pageSubtitle:
+      "Tạo, tải lên và quản lý C of A, BOL, hải quan và tài liệu logistics cho nhà phân phối",
 
     btnNewDocument: "+ Tài liệu mới",
     btnCancel: "Hủy",
@@ -5234,7 +5370,8 @@ const vi: Translations = {
     errorFailedCreate: "Không tạo được tài liệu",
 
     formHeading: "Tạo mục tài liệu",
-    formHelp: "Nhập chi tiết tài liệu trực tiếp. Điều này tạo bản ghi cơ sở dữ liệu mà nhà phân phối có thể thấy. Đính kèm URL với tệp đã tải lên, hoặc để trống để điền chi tiết để in/email.",
+    formHelp:
+      "Nhập chi tiết tài liệu trực tiếp. Điều này tạo bản ghi cơ sở dữ liệu mà nhà phân phối có thể thấy. Đính kèm URL với tệp đã tải lên, hoặc để trống để điền chi tiết để in/email.",
     labelDistributor: "Nhà phân phối *",
     placeholderDistributor: "Chọn nhà phân phối...",
     labelDocType: "Loại tài liệu *",
@@ -5304,7 +5441,8 @@ const vi: Translations = {
   consumptionAdmin: {
     loading: "Đang tải dữ liệu tiêu thụ...",
     pageTitle: "Tiêu thụ & Đặt hàng lại",
-    pageSubtitle: "Theo dõi việc sử dụng FUZE của nhà máy, ngày dự kiến hết và kích hoạt đặt hàng lại tự động",
+    pageSubtitle:
+      "Theo dõi việc sử dụng FUZE của nhà máy, ngày dự kiến hết và kích hoạt đặt hàng lại tự động",
 
     btnNewOrder: "+ Đơn hàng mới",
     btnLogUsage: "+ Ghi nhận sử dụng",
@@ -5462,7 +5600,8 @@ const vi: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "Khám phá thương hiệu",
     pageTitle: "🌎 Khám phá thương hiệu toàn cầu",
-    pageSubtitle: "Công cụ đa AI — tìm và xác thực các thương hiệu dệt may trên Anthropic, OpenAI và Grok, sau đó tự động đính kèm liên hệ Apollo cho mỗi thương hiệu mới để BD Wizard có thể sử dụng ngay.",
+    pageSubtitle:
+      "Công cụ đa AI — tìm và xác thực các thương hiệu dệt may trên Anthropic, OpenAI và Grok, sau đó tự động đính kèm liên hệ Apollo cho mỗi thương hiệu mới để BD Wizard có thể sử dụng ngay.",
 
     statTotalLabel: "Tổng số thương hiệu trong DB",
     backToWizard: "← Quay lại Wizard",
@@ -5473,7 +5612,8 @@ const vi: Translations = {
     statsNetworkError: "Lỗi mạng khi tải thống kê khám phá.",
 
     autoEnrichTitle: "Tự động làm giàu đang bật",
-    autoEnrichBody: "Mỗi thương hiệu mới được tạo ở đây sẽ nhận được tối đa 8 liên hệ cấp cao (founder / C-suite / VP / head / director) đính kèm qua Apollo people-search theo domain. Bộ lọc BD Wizard cho phép các thương hiệu này đi qua ngay lập tức — không cần pass làm giàu riêng.",
+    autoEnrichBody:
+      "Mỗi thương hiệu mới được tạo ở đây sẽ nhận được tối đa 8 liên hệ cấp cao (founder / C-suite / VP / head / director) đính kèm qua Apollo people-search theo domain. Bộ lọc BD Wizard cho phép các thương hiệu này đi qua ngay lập tức — không cần pass làm giàu riêng.",
 
     settingsHeading: "Cài đặt khám phá",
     labelCategory: "Danh mục",
@@ -5484,7 +5624,8 @@ const vi: Translations = {
     btnRunning: "Đang chạy...",
     btnAllCategories: "🌍 Tất cả danh mục",
 
-    runningBanner: "⏳ Đang chạy khám phá đa AI trên Anthropic + OpenAI + Grok... Mất 30-60 giây mỗi danh mục.",
+    runningBanner:
+      "⏳ Đang chạy khám phá đa AI trên Anthropic + OpenAI + Grok... Mất 30-60 giây mỗi danh mục.",
     errorPrefix: "❌",
     errorDefault: "Khám phá thất bại",
 
@@ -5537,9 +5678,11 @@ const vi: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "Thử nghiệm yêu cầu",
-    requestedTestsBody: "Xác định định lượng ICP-MS Ag trên vải đã xử lý. Phân giải hỗ trợ vi sóng với aqua regia. 0,5 g mỗi lần phân giải. Báo cáo hàm lượng Ag theo mg/kg (ppm) trên trọng lượng vải theo số nộp vải.",
+    requestedTestsBody:
+      "Xác định định lượng ICP-MS Ag trên vải đã xử lý. Phân giải hỗ trợ vi sóng với aqua regia. 0,5 g mỗi lần phân giải. Báo cáo hàm lượng Ag theo mg/kg (ppm) trên trọng lượng vải theo số nộp vải.",
     billingLabel: "Thanh toán:",
-    billingBody: "Vui lòng xuất hóa đơn theo số nộp vải để chúng tôi có thể đối chiếu với các mục PO Atlas ở trên.",
+    billingBody:
+      "Vui lòng xuất hóa đơn theo số nộp vải để chúng tôi có thể đối chiếu với các mục PO Atlas ở trên.",
 
     manifestHeading: "Danh sách mẫu",
     colIndex: "#",
@@ -5599,7 +5742,8 @@ const vi: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "Tồn kho toàn cầu",
-    pageSubtitle: "Mức tồn kho FUZE toàn cầu, xu hướng tiêu thụ, tồn kho hangtag và theo dõi vận chuyển — góc nhìn CFO/dashboard.",
+    pageSubtitle:
+      "Mức tồn kho FUZE toàn cầu, xu hướng tiêu thụ, tồn kho hangtag và theo dõi vận chuyển — góc nhìn CFO/dashboard.",
     sidelineLead: "Muốn kiểm tra ai sắp hết hàng?",
     sidelineLink: "Mở góc nhìn tỷ lệ tiêu hao / ngày tồn kho →",
     updatedPrefix: "Cập nhật:",
@@ -5926,7 +6070,8 @@ const vi: Translations = {
     crumbPartners: "Đối tác thương hiệu",
     crumbHere: "Danh mục vải",
     titleSuffix: "— Danh mục vải",
-    subtitle: "Tất cả các loại vải trên tất cả nhà máy cho thương hiệu này. {shown} trên {total} vải được hiển thị.",
+    subtitle:
+      "Tất cả các loại vải trên tất cả nhà máy cho thương hiệu này. {shown} trên {total} vải được hiển thị.",
     btnExportCsv: "⬇ Xuất CSV",
 
     searchPlaceholder: "Tìm số vải, mã khách hàng, thành phần…",
@@ -5967,7 +6112,8 @@ const vi: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · Chất lượng & Phòng lab",
     headerTitle: "Chuẩn bị mẫu ICP",
-    headerSubtitle: "Tạo gói nộp CTLA với một hoặc nhiều mẫu vải đã xử lý FUZE. Một PO bao gồm cả lô; CTLA xuất hóa đơn theo số nộp vải.",
+    headerSubtitle:
+      "Tạo gói nộp CTLA với một hoặc nhiều mẫu vải đã xử lý FUZE. Một PO bao gồm cả lô; CTLA xuất hóa đơn theo số nộp vải.",
     btnHowTo: "📋 Hướng dẫn (SOP)",
 
     stepPick: "Chọn vải",
@@ -5985,7 +6131,8 @@ const vi: Translations = {
     btnContinue: "Tiếp tục →",
 
     step2Heading: "2. Xác nhận chi tiết vải chúng tôi lấy từ thư viện",
-    step2Sub: "Những thông tin này đến trực tiếp từ bản ghi vải Atlas — không cần nhập lại. Xóa bất kỳ hàng nào không thực sự trong túi, hoặc quay lại để thêm.",
+    step2Sub:
+      "Những thông tin này đến trực tiếp từ bản ghi vải Atlas — không cần nhập lại. Xóa bất kỳ hàng nào không thực sự trong túi, hoặc quay lại để thêm.",
     colFuze: "FUZE #",
     colCustomerCode: "Mã khách hàng",
     colFactoryCode: "Mã nhà máy",
@@ -5997,10 +6144,12 @@ const vi: Translations = {
     btnBack: "← Quay lại",
 
     step3Heading: "3. Áp dụng FUZE — chuẩn bị bể tắm, pad và sấy",
-    step3Sub: "Lấy công thức trực tiếp từ Thử nghiệm bench công thức mới nhất của vải này. Chọn hạng FUZE và thể tích bể tắm — chúng tôi tính mL stock FUZE 30 ppm + mL nước DI nhanh chóng. Pad qua micro-padder dọc với cài đặt đã lưu, sấy trong buồng, rồi nhấn Pad + sấy hoàn tất để ghi SampleApplication.",
+    step3Sub:
+      "Lấy công thức trực tiếp từ Thử nghiệm bench công thức mới nhất của vải này. Chọn hạng FUZE và thể tích bể tắm — chúng tôi tính mL stock FUZE 30 ppm + mL nước DI nhanh chóng. Pad qua micro-padder dọc với cài đặt đã lưu, sấy trong buồng, rồi nhấn Pad + sấy hoàn tất để ghi SampleApplication.",
     sampleFallback: "Mẫu",
     noRecipeTitle: "Không có Thử nghiệm bench công thức được liên kết với vải này.",
-    noRecipeBody: "Bạn phải chạy Máy tính công thức trước — đó là nơi chúng tôi đo % pickup và lưu pha loãng theo hạng. Không có nó chúng tôi không thể tạo bể tắm.",
+    noRecipeBody:
+      "Bạn phải chạy Máy tính công thức trước — đó là nơi chúng tôi đo % pickup và lưu pha loãng theo hạng. Không có nó chúng tôi không thể tạo bể tắm.",
     openRecipeCalc: "Mở Máy tính công thức →",
     labelRecipeBench: "Thử nghiệm bench công thức",
     pickupPrefix: "Pickup:",
@@ -6030,11 +6179,13 @@ const vi: Translations = {
     btnPadDryComplete: "Pad + sấy hoàn tất →",
     recordedCount: "đã ghi nhận",
 
-    errorNoBench: "Không có thử nghiệm bench công thức liên kết với vải này. Chạy Máy tính công thức trước.",
+    errorNoBench:
+      "Không có thử nghiệm bench công thức liên kết với vải này. Chạy Máy tính công thức trước.",
     errorBathVolume: "Thể tích bể tắm phải lớn hơn 0 L.",
 
     step4Heading: "4. Cân từng mẫu + xác nhận hạng",
-    step4SubTpl: "Cắt với khuôn {wheel} cm², phân mảnh thành các mảnh ~5 mm, và cân toàn bộ túi. Chúng tôi cần hơn {ship} g mỗi vải — CTLA phân giải {digest} g mỗi lần.",
+    step4SubTpl:
+      "Cắt với khuôn {wheel} cm², phân mảnh thành các mảnh ~5 mm, và cân toàn bộ túi. Chúng tôi cần hơn {ship} g mỗi vải — CTLA phân giải {digest} g mỗi lần.",
     labelSampleMass: "Khối lượng mẫu (g)",
     massBelow: "⚠ Dưới mức tối thiểu gửi {ship} g — cắt thêm.",
     labelTierLocked: "Hạng FUZE (khóa từ Bước 3)",
@@ -6046,7 +6197,8 @@ const vi: Translations = {
     underSummary: "dưới",
 
     step5Heading: "5. Xem xét & gửi đến CTLA",
-    step5Sub: "Gửi tạo PO FUZE, tự động thêm dòng cho mỗi vải (để CTLA có thể xuất hóa đơn theo số nộp), và mở gói có thể in để bỏ vào túi vận chuyển.",
+    step5Sub:
+      "Gửi tạo PO FUZE, tự động thêm dòng cho mỗi vải (để CTLA có thể xuất hóa đơn theo số nộp), và mở gói có thể in để bỏ vào túi vận chuyển.",
     labelPriority: "Ưu tiên",
     priorityNormal: "Bình thường",
     priorityHigh: "Cao",
@@ -6061,7 +6213,8 @@ const vi: Translations = {
     colConstructionColor: "Cấu trúc / màu",
     totalRow: "Tổng",
     warningShort: "mẫu dưới",
-    warningShortTail: "g. CTLA cần ít nhất {digest} g mỗi lần phân giải — gửi thêm để họ có thể chạy lại nếu cần.",
+    warningShortTail:
+      "g. CTLA cần ít nhất {digest} g mỗi lần phân giải — gửi thêm để họ có thể chạy lại nếu cần.",
     btnSubmitting: "Đang gửi…",
     btnCreatePo: "Tạo PO & Mở gói có thể in →",
   },
@@ -6070,15 +6223,18 @@ const vi: Translations = {
     crumbAdmin: "Quản trị",
     crumbHere: "Vệ sinh liên hệ",
     pageTitle: "Vệ sinh liên hệ",
-    pageSubtitle: "Gắn cờ liên hệ giữ chỗ, hộp thư vai trò và liên hệ sai định dạng để đại diện không lãng phí tiếp cận vào Jane Doe. Có thể hoàn tác — bỏ ẩn để đưa liên hệ trở lại wizard.",
+    pageSubtitle:
+      "Gắn cờ liên hệ giữ chỗ, hộp thư vai trò và liên hệ sai định dạng để đại diện không lãng phí tiếp cận vào Jane Doe. Có thể hoàn tác — bỏ ẩn để đưa liên hệ trở lại wizard.",
 
     btnPreviewScan: "🔍 Quét xem trước",
     btnAutoHide: "🙈 Quét + tự động ẩn",
     btnScanning: "Đang quét…",
     btnHiding: "Đang ẩn…",
-    titlePreviewScan: "Chạy lại ảnh chụp vệ sinh trên mọi liên hệ, không thay đổi khả năng hiển thị",
+    titlePreviewScan:
+      "Chạy lại ảnh chụp vệ sinh trên mọi liên hệ, không thay đổi khả năng hiển thị",
     titleAutoHide: "Quét + tự động ẩn liên hệ giữ chỗ khỏi BD Wizard",
-    confirmAutoHide: "Tự động ẩn sẽ chuyển hiddenFromWizard = true cho mỗi liên hệ mà quét gắn cờ là giữ chỗ hoặc email không hợp lệ. Có thể hoàn tác (bạn có thể bỏ ẩn từ trang này) nhưng ảnh hưởng đến BD Wizard của mọi đại diện ngay lập tức. Tiếp tục?",
+    confirmAutoHide:
+      "Tự động ẩn sẽ chuyển hiddenFromWizard = true cho mỗi liên hệ mà quét gắn cờ là giữ chỗ hoặc email không hợp lệ. Có thể hoàn tác (bạn có thể bỏ ẩn từ trang này) nhưng ảnh hưởng đến BD Wizard của mọi đại diện ngay lập tức. Tiếp tục?",
     promptHide: "Ẩn liên hệ này khỏi BD Wizard? Lý do (tùy chọn):",
     promptUnhide: "Bỏ ẩn liên hệ này? Lý do (tùy chọn, ghi vào ghi chú của họ):",
     failedPrefix: "Thất bại:",
@@ -6114,7 +6270,7 @@ const vi: Translations = {
     searchPlaceholder: "Tìm tên hoặc email…",
 
     emptyTitle: "Không có liên hệ nào khớp với bộ lọc hiện tại.",
-    emptyUnscannedTpl: "{n} liên hệ chưa bao giờ được quét — nhấn \"Quét xem trước\" để điền.",
+    emptyUnscannedTpl: '{n} liên hệ chưa bao giờ được quét — nhấn "Quét xem trước" để điền.',
 
     colContact: "Liên hệ",
     colBrandFactory: "Thương hiệu / Nhà máy",
@@ -6133,7 +6289,8 @@ const vi: Translations = {
     actionHide: "Ẩn",
     actionUnhide: "Bỏ ẩn",
 
-    helpFooter: "Quét đi qua mọi liên hệ và chụp ảnh đánh giá + cờ lên hàng. Xem trước chỉ ghi đánh giá; Quét + tự động ẩn cũng chuyển hiddenFromWizard cho liên hệ giữ chỗ và email không hợp lệ. Cả hai đều có thể hoàn tác — nhấp \"Bỏ ẩn\" để khôi phục một liên hệ, đồng thời chạy lại ảnh chụp trong trường hợp dữ liệu đã được sửa.",
+    helpFooter:
+      'Quét đi qua mọi liên hệ và chụp ảnh đánh giá + cờ lên hàng. Xem trước chỉ ghi đánh giá; Quét + tự động ẩn cũng chuyển hiddenFromWizard cho liên hệ giữ chỗ và email không hợp lệ. Cả hai đều có thể hoàn tác — nhấp "Bỏ ẩn" để khôi phục một liên hệ, đồng thời chạy lại ảnh chụp trong trường hợp dữ liệu đã được sửa.',
 
     verdictReal: "thật",
     verdictSuspect: "nghi ngờ",
@@ -6145,12 +6302,13 @@ const vi: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← Cài đặt",
     pageTitle: "Mẫu email",
-    pageSubtitle: "Khung email có thể tái sử dụng cho tiếp cận. Dùng {firstName}, {company}, v.v. để cá nhân hóa nhanh.",
+    pageSubtitle:
+      "Khung email có thể tái sử dụng cho tiếp cận. Dùng {firstName}, {company}, v.v. để cá nhân hóa nhanh.",
     btnNew: "+ Mẫu mới",
     errorRequired: "Tiêu đề, chủ đề và nội dung là bắt buộc.",
     errorLoadUser: "Không tải được người dùng",
     errorLoadTemplates: "Không tải được mẫu",
-    confirmArchive: "Lưu trữ \"{title}\"? Nó sẽ không còn hiển thị trong trình chọn nữa.",
+    confirmArchive: 'Lưu trữ "{title}"? Nó sẽ không còn hiển thị trong trình chọn nữa.',
 
     formHeadingEdit: "Chỉnh sửa mẫu",
     formHeadingNew: "Mẫu mới",
@@ -6176,7 +6334,8 @@ const vi: Translations = {
     previewBodyLabel: "Nội dung",
 
     slotsHeading: "Vị trí chọn nhanh BD Wizard",
-    slotsHelp: "Ghim tối đa 10 mẫu của bạn vào các vị trí có số. Trên bước Draft của wizard, bạn sẽ thấy dải nút 1-10 để điền chủ đề và nội dung bằng một cú nhấp.",
+    slotsHelp:
+      "Ghim tối đa 10 mẫu của bạn vào các vị trí có số. Trên bước Draft của wizard, bạn sẽ thấy dải nút 1-10 để điền chủ đề và nội dung bằng một cú nhấp.",
     openBdWizard: "Mở BD Wizard →",
     slotEmptyTitle: "Vị trí trống — gán bên dưới.",
     slotEmpty: "trống",
@@ -6240,7 +6399,8 @@ const vi: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "Thư viện vải FUZE",
-    pageSubtitle: "Duyệt các loại vải đã xử lý FUZE và kết quả thử nghiệm đã được xác minh trên mạng lưới toàn cầu của chúng tôi. Tất cả dữ liệu được ẩn danh — danh tính nhà máy và thương hiệu là bảo mật.",
+    pageSubtitle:
+      "Duyệt các loại vải đã xử lý FUZE và kết quả thử nghiệm đã được xác minh trên mạng lưới toàn cầu của chúng tôi. Tất cả dữ liệu được ẩn danh — danh tính nhà máy và thương hiệu là bảo mật.",
 
     statFabrics: "Vải đã thử nghiệm",
     statTests: "Tổng số thử nghiệm",
@@ -6363,25 +6523,38 @@ const vi: Translations = {
     backLink: "← Quay lại FUZE cơ bản",
     kicker: "Phương pháp áp dụng",
     heroTitle: "FUZE hoạt động trong dây chuyền hoàn tất hiện tại của bạn",
-    heroBody: "Bạn không cần bể mới, lò mới, hoặc thiết bị mới để áp dụng FUZE. Ba phương pháp áp dụng bao gồm mọi cài đặt sản xuất dệt may đang hoạt động ngày nay. F4 Bảo vệ thiết yếu không yêu cầu lò lưu hóa nào trên nhiều chất nền.",
+    heroBody:
+      "Bạn không cần bể mới, lò mới, hoặc thiết bị mới để áp dụng FUZE. Ba phương pháp áp dụng bao gồm mọi cài đặt sản xuất dệt may đang hoạt động ngày nay. F4 Bảo vệ thiết yếu không yêu cầu lò lưu hóa nào trên nhiều chất nền.",
     methodExhaustName: "Exhaust (dyebath)",
-    methodExhaustDesc: "Thêm FUZE vào dyebath. Metamaterial liên kết trong quá trình exhaust nhuộm hiện tại. Không bể mới, không bình mới, không dây chuyền mới.",
-    methodExhaustWhen: "Tốt nhất cho nhuộm liên tục khối lượng lớn. Metamaterial tích hợp với bước cố định nhuộm.",
+    methodExhaustDesc:
+      "Thêm FUZE vào dyebath. Metamaterial liên kết trong quá trình exhaust nhuộm hiện tại. Không bể mới, không bình mới, không dây chuyền mới.",
+    methodExhaustWhen:
+      "Tốt nhất cho nhuộm liên tục khối lượng lớn. Metamaterial tích hợp với bước cố định nhuộm.",
     methodPdcName: "Pad-Dry-Cure",
-    methodPdcDesc: "Chạy vải qua padder tiêu chuẩn đã nạp bể tắm FUZE pha loãng. Ép, sấy, lưu hóa như bình thường. Nhiệt độ lưu hóa 150-170°C.",
-    methodPdcWhen: "Phương pháp áp dụng phổ biến nhất. Tương thích với mọi dây chuyền hoàn tất dệt may đang hoạt động ngày nay.",
+    methodPdcDesc:
+      "Chạy vải qua padder tiêu chuẩn đã nạp bể tắm FUZE pha loãng. Ép, sấy, lưu hóa như bình thường. Nhiệt độ lưu hóa 150-170°C.",
+    methodPdcWhen:
+      "Phương pháp áp dụng phổ biến nhất. Tương thích với mọi dây chuyền hoàn tất dệt may đang hoạt động ngày nay.",
     methodSprayName: "Phun (đầu cách)",
-    methodSprayDesc: "Khoảng cách đầu 6-inch, tốc độ dây chuyền 15 m/phút. Phun FUZE pha loãng lên bề mặt vải, sau đó sấy/lưu hóa. Lý tưởng cho hàng may hoàn thiện hoặc chất nền không dệt.",
-    methodSprayWhen: "Hàng may đã cắt/may sẵn, hoặc chất nền đặc biệt nơi exhaust/PDC không áp dụng được.",
+    methodSprayDesc:
+      "Khoảng cách đầu 6-inch, tốc độ dây chuyền 15 m/phút. Phun FUZE pha loãng lên bề mặt vải, sau đó sấy/lưu hóa. Lý tưởng cho hàng may hoàn thiện hoặc chất nền không dệt.",
+    methodSprayWhen:
+      "Hàng may đã cắt/may sẵn, hoặc chất nền đặc biệt nơi exhaust/PDC không áp dụng được.",
     whenToUseLabel: "Khi nào sử dụng",
     operatorTitle: "Vì sao điều này quan trọng với người vận hành nhà máy",
-    operatorBullet1: "✓ Không cần thiết bị vốn mới. FUZE tích hợp vào dây chuyền pad/nhuộm/phun hiện tại của bạn.",
-    operatorBullet2: "✓ Không chất kết dính, không chất liên kết chéo, không formaldehyde. Ít tồn kho cần quản lý, không có quy trình xử lý chất gây ung thư.",
-    operatorBullet3: "✓ Không phụ thuộc vào lò lưu hóa ở F4. Các hạng thấp hơn có thể sấy khô không khí; F1-F3 dùng 150-170°C, cùng dải nhiệt với hoàn tất PDC tiêu chuẩn.",
-    operatorBullet4: "✓ Không có hạn sử dụng cho FUZE lưu trữ. Thùng và bình chứa có thể để trong phòng hoàn tất của bạn vô thời hạn mà không suy giảm.",
-    operatorBullet5: "✓ Bình chứa 19L tiêu chuẩn là đơn vị đặt hàng nhỏ nhất. Đặt khối lượng tùy chỉnh (47L, 285L, 1300L) khi bạn cần khớp chính xác.",
+    operatorBullet1:
+      "✓ Không cần thiết bị vốn mới. FUZE tích hợp vào dây chuyền pad/nhuộm/phun hiện tại của bạn.",
+    operatorBullet2:
+      "✓ Không chất kết dính, không chất liên kết chéo, không formaldehyde. Ít tồn kho cần quản lý, không có quy trình xử lý chất gây ung thư.",
+    operatorBullet3:
+      "✓ Không phụ thuộc vào lò lưu hóa ở F4. Các hạng thấp hơn có thể sấy khô không khí; F1-F3 dùng 150-170°C, cùng dải nhiệt với hoàn tất PDC tiêu chuẩn.",
+    operatorBullet4:
+      "✓ Không có hạn sử dụng cho FUZE lưu trữ. Thùng và bình chứa có thể để trong phòng hoàn tất của bạn vô thời hạn mà không suy giảm.",
+    operatorBullet5:
+      "✓ Bình chứa 19L tiêu chuẩn là đơn vị đặt hàng nhỏ nhất. Đặt khối lượng tùy chỉnh (47L, 285L, 1300L) khi bạn cần khớp chính xác.",
     runNumbersTitle: "Tính toán số liệu của bạn",
-    runNumbersBody: "Máy tính áp dụng tính chính xác thể tích FUZE cần cho mỗi mét vuông vải ở hạng bạn chọn. Nhập trọng lượng vải (gsm), khổ vải và hạng mục tiêu — nhận về số lít bể tắm FUZE, mL nồng độ stock, và đô la mỗi mét dài.",
+    runNumbersBody:
+      "Máy tính áp dụng tính chính xác thể tích FUZE cần cho mỗi mét vuông vải ở hạng bạn chọn. Nhập trọng lượng vải (gsm), khổ vải và hạng mục tiêu — nhận về số lít bể tắm FUZE, mL nồng độ stock, và đô la mỗi mét dài.",
     runNumbersCta: "Mở máy tính áp dụng →",
     backBasicsBtn: "Quay lại FUZE cơ bản",
     seePricingBtn: "Xem giá & hạng",
@@ -6392,8 +6565,10 @@ const vi: Translations = {
     crumbDistributors: "Nhà phân phối",
     crumbInventory: "Tồn kho",
     title: "Tồn kho & Tỷ lệ tiêu hao nhà phân phối",
-    subtitle: "Tồn kho có sẵn, tỷ lệ tiêu hao 90 ngày, dự kiến hết hàng — góc nhìn có thể sắp xếp để kiểm tra trên mọi nhà phân phối đang hoạt động.",
-    worldwideHintPrefix: "Đang tìm tồn kho hangtag, biểu đồ tiêu thụ hàng tuần, hoặc theo dõi lô gửi đang vận chuyển? ",
+    subtitle:
+      "Tồn kho có sẵn, tỷ lệ tiêu hao 90 ngày, dự kiến hết hàng — góc nhìn có thể sắp xếp để kiểm tra trên mọi nhà phân phối đang hoạt động.",
+    worldwideHintPrefix:
+      "Đang tìm tồn kho hangtag, biểu đồ tiêu thụ hàng tuần, hoặc theo dõi lô gửi đang vận chuyển? ",
     worldwideHintLink: "Mở góc nhìn bảng điều khiển toàn cầu →",
     sumDistributors: "Nhà phân phối",
     sumTotalStock: "Tổng tồn kho",
@@ -6418,7 +6593,8 @@ const vi: Translations = {
     healthyBadge: "✓ tốt",
     neverLabel: "chưa bao giờ",
     burnSuffix: "L/ngày",
-    footerNote: "Sắp xếp: tồn kho thấp trước, sau đó không hoạt động, rồi theo số ngày tồn kho còn tăng dần. \"Tiêu hao hàng ngày\" = trung bình cuộn 90 ngày của số lít đã gửi đến nhà máy. \"Số ngày còn\" = tồn kho hiện tại ÷ tiêu hao hàng ngày. \"Không hoạt động\" = không có đơn nhà máy trong 90 ngày qua. \"Không có giá\" nghĩa là tỷ lệ bán buôn FUZE chưa được đặt; nhà phân phối không thể đặt đơn nhập kho. Chỉnh sửa trên trang theo nhà phân phối.",
+    footerNote:
+      'Sắp xếp: tồn kho thấp trước, sau đó không hoạt động, rồi theo số ngày tồn kho còn tăng dần. "Tiêu hao hàng ngày" = trung bình cuộn 90 ngày của số lít đã gửi đến nhà máy. "Số ngày còn" = tồn kho hiện tại ÷ tiêu hao hàng ngày. "Không hoạt động" = không có đơn nhà máy trong 90 ngày qua. "Không có giá" nghĩa là tỷ lệ bán buôn FUZE chưa được đặt; nhà phân phối không thể đặt đơn nhập kho. Chỉnh sửa trên trang theo nhà phân phối.',
   },
 
   conversionTracking: {
@@ -6448,7 +6624,8 @@ const vi: Translations = {
 
   testCatalogAdmin: {
     title: "Danh mục thử nghiệm & Báo giá",
-    subtitle: "Quản lý loại thử nghiệm, giá, thời gian xử lý và yêu cầu mẫu. Thay đổi được phản ánh ngay trên biểu mẫu yêu cầu thử nghiệm của nhà máy.",
+    subtitle:
+      "Quản lý loại thử nghiệm, giá, thời gian xử lý và yêu cầu mẫu. Thay đổi được phản ánh ngay trên biểu mẫu yêu cầu thử nghiệm của nhà máy.",
     sourcePrefix: "Nguồn:",
     sourceDb: "Cơ sở dữ liệu (do quản trị viên quản lý)",
     sourceStatic: "Mặc định tĩnh",
@@ -6518,7 +6695,8 @@ const vi: Translations = {
 
   ongoingTests: {
     title: "Trình theo dõi thử nghiệm đang diễn ra",
-    subtitle: "Khả năng hiển thị thời gian thực vào tất cả yêu cầu thử nghiệm đang hoạt động trên các phòng lab",
+    subtitle:
+      "Khả năng hiển thị thời gian thực vào tất cả yêu cầu thử nghiệm đang hoạt động trên các phòng lab",
     sampleTrialsBtn: "🧪 Thử nghiệm mẫu",
     totalActive: "Tổng đang hoạt động",
     awaitingAccept: "Chờ chấp nhận",
@@ -6613,7 +6791,8 @@ const vi: Translations = {
 
   batchesAdmin: {
     title: "Lô sản xuất",
-    subtitle: "Mỗi lô được in thiết kế sticker QR và áp dụng giống hệt nhau cho mỗi bình 19L từ lô đó.",
+    subtitle:
+      "Mỗi lô được in thiết kế sticker QR và áp dụng giống hệt nhau cho mỗi bình 19L từ lô đó.",
     newBatchBtn: "+ Lô mới",
     formTitle: "Ghi nhận lô sản xuất mới",
     fProductionDate: "Ngày sản xuất",
@@ -6649,7 +6828,8 @@ const vi: Translations = {
 
   competitorPricing: {
     title: "Bối cảnh thị trường",
-    subtitle: "Thị trường xử lý kháng khuẩn vải dệt — giá, hóa học và so sánh sản phẩm giữa các nhà cung cấp.",
+    subtitle:
+      "Thị trường xử lý kháng khuẩn vải dệt — giá, hóa học và so sánh sản phẩm giữa các nhà cung cấp.",
     legendVerified: "Dữ liệu đã xác minh",
     legendEstimated: "Ước tính",
     loading: "Đang tải...",
@@ -6691,9 +6871,10 @@ const vi: Translations = {
     crumbAdmin: "Quản trị",
     crumbCurrent: "Nhập dữ liệu",
     title: "Trung tâm nhập dữ liệu",
-    subtitle: "Mini-form nhanh cho các tác vụ thiết lập thông thường. Mỗi form là đường nhanh; chỉnh sửa phong phú hơn nằm trên trang theo thực thể.",
+    subtitle:
+      "Mini-form nhanh cho các tác vụ thiết lập thông thường. Mỗi form là đường nhanh; chỉnh sửa phong phú hơn nằm trên trang theo thực thể.",
     toastSpecSavedTpl: "Đã lưu thông số cho {name}",
-    toastPricingSavedTpl: "Đã lưu hạng giá \"{label}\"",
+    toastPricingSavedTpl: 'Đã lưu hạng giá "{label}"',
     toastLinkedTpl: "Đã liên kết {brand} → {factory}",
     toastCatalogSavedTpl: "Đã lưu hàng danh mục cho {test}",
     cliHeader: "Hoặc dùng CLI để seed hàng loạt:",
@@ -6701,7 +6882,8 @@ const vi: Translations = {
     fallbackFactory: "nhà máy",
     errSave: "Lưu thất bại",
     secSpecTitle: "Đặt thông số thương hiệu",
-    secSpecHint: "Hạng + nhịp ICP + tài liệu giao thức. Kích hoạt cron nhịp + bảng điều khiển chuỗi cung ứng.",
+    secSpecHint:
+      "Hạng + nhịp ICP + tài liệu giao thức. Kích hoạt cron nhịp + bảng điều khiển chuỗi cung ứng.",
     secSpecDeepLinkPrefix: "Hoặc đi sâu hơn: ",
     pickBrand: "— chọn thương hiệu —",
     cadenceBatchesPlaceholder: "nhịp (lô)",
@@ -6714,7 +6896,8 @@ const vi: Translations = {
     discountPlaceholder: "chiết khấu %",
     pricingLabelPlaceholder: "nhãn (Đồng / Thép / Vàng)",
     secLinkTitle: "Liên kết thương hiệu với nhà máy",
-    secLinkHint: "Thêm SupplyChainLink — thương hiệu sẽ thấy nhà máy này trong bảng điều khiển chuỗi cung ứng.",
+    secLinkHint:
+      "Thêm SupplyChainLink — thương hiệu sẽ thấy nhà máy này trong bảng điều khiển chuỗi cung ứng.",
     pickBrandShort: "— thương hiệu —",
     pickFactory: "— nhà máy —",
     linkBtn: "Liên kết",
@@ -6737,22 +6920,26 @@ const vi: Translations = {
     errDraftFailed: "Soạn thảo thất bại",
     errSendFailed: "Gửi thất bại",
     sentTitle: "Đã gửi phản hồi",
-    sentBodyTpl: "Phản hồi của bạn cho {contact} tại {brand} đã được gửi và ghi vào dòng thời gian liên hệ.",
+    sentBodyTpl:
+      "Phản hồi của bạn cho {contact} tại {brand} đã được gửi và ghi vào dòng thời gian liên hệ.",
     openBrandTpl: "Mở {brand}",
     allSequences: "Tất cả sequences",
     acmTasks: "Tác vụ ACM",
     kicker: "BD Wizard — Phản hồi",
     draftTitleTpl: "Soạn thảo phản hồi cho {contact}",
     exitedRepliedBadge: "✓ Đã thoát sequence — đã trả lời",
-    stillActiveBadge: "Sequence vẫn đang hoạt động — sẽ được thoát là \"đã trả lời\" khi tự động phát hiện lần đầu.",
+    stillActiveBadge:
+      'Sequence vẫn đang hoạt động — sẽ được thoát là "đã trả lời" khi tự động phát hiện lần đầu.',
     originalColdLabel: "Email cold gốc",
     subjectPrefix: "Chủ đề:",
     noSubject: "(không có chủ đề)",
     sentAtTpl: "Đã gửi {when}",
     noPriorSent: "Không có email đã gửi trước đó trong sequence này.",
     summaryLabel: "Họ nói gì? (tóm tắt phản hồi)",
-    summaryPlaceholder: "Họ quan tâm nhưng muốn biết FUZE F1 so sánh với xử lý hiện tại của họ như thế nào. Cũng hỏi về MOQ cho lần chạy mẫu.",
-    summaryHint: "Điều này được đưa vào trình tạo bản nháp — bản nháp sẽ bắt đầu với phản hồi của họ, không phải FUZE. Giữ giọng hội thoại, 1-3 câu.",
+    summaryPlaceholder:
+      "Họ quan tâm nhưng muốn biết FUZE F1 so sánh với xử lý hiện tại của họ như thế nào. Cũng hỏi về MOQ cho lần chạy mẫu.",
+    summaryHint:
+      "Điều này được đưa vào trình tạo bản nháp — bản nháp sẽ bắt đầu với phản hồi của họ, không phải FUZE. Giữ giọng hội thoại, 1-3 câu.",
     draftingBtn: "Đang soạn thảo…",
     regenerateBtn: "Tạo lại bản nháp",
     generateBtn: "Tạo bản nháp",
@@ -6760,7 +6947,8 @@ const vi: Translations = {
     reviewTitle: "Xem xét & gửi",
     subjectFieldLabel: "Chủ đề",
     bodyFieldLabel: "Nội dung",
-    scrubberFlagTpl: "Bộ lọc anti-AI gắn cờ: {list}. Quét nội dung và viết lại bất kỳ cụm từ nào vẫn cảm thấy đóng hộp.",
+    scrubberFlagTpl:
+      "Bộ lọc anti-AI gắn cờ: {list}. Quét nội dung và viết lại bất kỳ cụm từ nào vẫn cảm thấy đóng hộp.",
     sendingBtn: "Đang gửi…",
     sendBtnTpl: "Gửi đến {recipient}",
     clearDraft: "Xóa bản nháp",
@@ -6770,7 +6958,8 @@ const vi: Translations = {
 
   productDocumentsAdmin: {
     title: "Tài liệu sản phẩm",
-    introPrefix: "Tài liệu toàn sản phẩm (TDS, SDS, Hướng dẫn áp dụng). Những tài liệu này là tĩnh và áp dụng cho mọi lô. COA theo lô cụ thể được tải lên theo lô trong ",
+    introPrefix:
+      "Tài liệu toàn sản phẩm (TDS, SDS, Hướng dẫn áp dụng). Những tài liệu này là tĩnh và áp dụng cho mọi lô. COA theo lô cụ thể được tải lên theo lô trong ",
     introLink: "Lô sản xuất",
     introSuffix: ".",
     docTypeTDSLabel: "Bảng dữ liệu kỹ thuật (TDS)",
@@ -6843,7 +7032,8 @@ const vi: Translations = {
     colPipeline: "Pipeline $",
     colRefs: "Tham chiếu",
     colWon: "Thắng (90d)",
-    footerTpl: "Cửa sổ bắt đầu {date}. Làm mới mỗi 5 phút. \"Emails\" = mọi email đi mà đại diện đã gửi (wizard + trang thương hiệu + trang liên hệ). \"Sequences\" là tập con đã chạy qua cadence nhiều bước. \"Contacts\" là số người riêng biệt mà đại diện đã tiếp cận qua email hoặc LinkedIn. \"Converted\" = thương hiệu chuyển qua giai đoạn PRESENTATION trong cửa sổ. Bàn giao ACM giữ đại diện nguồn làm người quản lý tài khoản — phân bổ hoa hồng được giữ nguyên.",
+    footerTpl:
+      'Cửa sổ bắt đầu {date}. Làm mới mỗi 5 phút. "Emails" = mọi email đi mà đại diện đã gửi (wizard + trang thương hiệu + trang liên hệ). "Sequences" là tập con đã chạy qua cadence nhiều bước. "Contacts" là số người riêng biệt mà đại diện đã tiếp cận qua email hoặc LinkedIn. "Converted" = thương hiệu chuyển qua giai đoạn PRESENTATION trong cửa sổ. Bàn giao ACM giữ đại diện nguồn làm người quản lý tài khoản — phân bổ hoa hồng được giữ nguyên.',
   },
 
   brandPricingTiers: {
@@ -6853,9 +7043,11 @@ const vi: Translations = {
     backToBrandTpl: "← Quay lại {name}",
     titlePrefix: "Giá theo khối lượng",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "Ngưỡng tiêu thụ tích lũy và chiết khấu mà thương hiệu đủ điều kiện một khi vượt qua mỗi mức. Hiển thị trên bảng điều khiển ",
+    introPrefix:
+      "Ngưỡng tiêu thụ tích lũy và chiết khấu mà thương hiệu đủ điều kiện một khi vượt qua mỗi mức. Hiển thị trên bảng điều khiển ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " của thương hiệu. Thay đổi giá là theo hợp đồng — chỉ ADMIN / EMPLOYEE / SALES_MANAGER có thể chỉnh sửa.",
+    introSuffix:
+      " của thương hiệu. Thay đổi giá là theo hợp đồng — chỉ ADMIN / EMPLOYEE / SALES_MANAGER có thể chỉnh sửa.",
     formAddTitle: "Thêm mức giá mới",
     formEditTitle: "Chỉnh sửa mức giá",
     fieldThresholdLabel: "Ngưỡng lít",
@@ -6889,7 +7081,8 @@ const vi: Translations = {
     configuredHintSuffix: " để tải một hàng vào biểu mẫu ở trên.",
     emptyEmoji: "📊",
     emptyTitle: "Chưa cấu hình giá theo khối lượng",
-    emptyBody: "Thêm mức đầu tiên ở trên. Các thương hiệu không có giá hoạt động sẽ thấy thông báo giá tiêu chuẩn thân thiện trên trang giá của họ.",
+    emptyBody:
+      "Thêm mức đầu tiên ở trên. Các thương hiệu không có giá hoạt động sẽ thấy thông báo giá tiêu chuẩn thân thiện trên trang giá của họ.",
     colThreshold: "Ngưỡng",
     colDiscount: "Chiết khấu",
     colLabel: "Nhãn",
@@ -6911,7 +7104,8 @@ const vi: Translations = {
     backShort: "← Quay lại",
     printButton: "🖨 In / Lưu thành PDF",
     unsafeBadge: "⚠ Không an toàn để chia sẻ bên ngoài",
-    unsafeIntro: "Báo cáo này thiếu bối cảnh khách hàng mà người nhận cần để nhận diện. Điền những thông tin sau vào bản ghi vải trước khi gửi:",
+    unsafeIntro:
+      "Báo cáo này thiếu bối cảnh khách hàng mà người nhận cần để nhận diện. Điền những thông tin sau vào bản ghi vải trước khi gửi:",
     unsafeEditPrefix: "Chỉnh sửa vải → ",
     unsafeOpenLink: "mở trang vải",
     missingBrand: "Thương hiệu",
@@ -6961,7 +7155,8 @@ const vi: Translations = {
     forKgPrefixTpl: "Cho {kg} kg",
     targetProdTpl: "Sản xuất mục tiêu: {kg} kg vải · Tổng thể tích bể tắm: {volume} L",
     quickBathTitle: "Tham chiếu bể tắm nhanh — Stock FUZE cho mỗi bể tắm",
-    quickBathFootTpl: "Pickup {pickup}% · Stock {stock} mg/L · Bổ sung nước để đạt thể tích bể tắm.",
+    quickBathFootTpl:
+      "Pickup {pickup}% · Stock {stock} mg/L · Bổ sung nước để đạt thể tích bể tắm.",
     notesTitle: "Ghi chú",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "In ngày {when}",
@@ -6972,11 +7167,13 @@ const vi: Translations = {
     crumbAdmin: "Quản trị",
     crumbCurrent: "Nhập HubSpot",
     title: "Di chuyển HubSpot → Atlas",
-    intro: "Ngày 1 — kéo mọi Công ty và Liên hệ từ tài khoản HubSpot của bạn vào Atlas. Idempotent: chạy lại sẽ tiếp tục từ nơi đã dừng và cập nhật các hàng hiện có thay vì trùng lặp. Ngày 2 sẽ thêm Ghi chú + Tương tác.",
+    intro:
+      "Ngày 1 — kéo mọi Công ty và Liên hệ từ tài khoản HubSpot của bạn vào Atlas. Idempotent: chạy lại sẽ tiếp tục từ nơi đã dừng và cập nhật các hàng hiện có thay vì trùng lặp. Ngày 2 sẽ thêm Ghi chú + Tương tác.",
     authChecking: "Đang kiểm tra kết nối HubSpot…",
     authReady: "✓ Khóa HubSpot hoạt động. Sẵn sàng nhập.",
     authFailed: "Kết nối HubSpot thất bại:",
-    authHint: "Đặt HUBSPOT_API_KEY trong Vercel Settings → Environment Variables (phạm vi Production). Token là Private App access token (Settings → Integrations → Private Apps trong HubSpot). Sau khi thêm, deploy lại hoặc làm mới mạnh.",
+    authHint:
+      "Đặt HUBSPOT_API_KEY trong Vercel Settings → Environment Variables (phạm vi Production). Token là Private App access token (Settings → Integrations → Private Apps trong HubSpot). Sau khi thêm, deploy lại hoặc làm mới mạnh.",
     previewTitle: "Xem trước nguồn",
     previewRefresh: "↻ Làm mới",
     previewRefreshing: "Đang làm mới…",
@@ -6988,13 +7185,17 @@ const vi: Translations = {
     previewNoCompanies: "Không có công ty",
     previewMostRecent: "5 gần nhất",
     previewNoName: "(không tên)",
-    previewFooter: "Đây là tổng số bạn nên dự kiến sẽ vào Atlas sau khi chạy cả hai giai đoạn bên dưới. Các hàng mẫu là 5 hàng đã sửa đổi gần nhất — hữu ích để phát hiện trôi dạt trường (thiếu email, tên miền rác, liên hệ submission cũ).",
+    previewFooter:
+      "Đây là tổng số bạn nên dự kiến sẽ vào Atlas sau khi chạy cả hai giai đoạn bên dưới. Các hàng mẫu là 5 hàng đã sửa đổi gần nhất — hữu ích để phát hiện trôi dạt trường (thiếu email, tên miền rác, liên hệ submission cũ).",
     apiPathLabel: "Đường dẫn API (cũ — cần token HubSpot hoạt động)",
-    apiPathHint: "Dùng cái này nếu bạn có Private App access token trong HUBSPOT_API_KEY. Chuyển sang đường dẫn CSV ở trên nếu xác thực thất bại.",
+    apiPathHint:
+      "Dùng cái này nếu bạn có Private App access token trong HUBSPOT_API_KEY. Chuyển sang đường dẫn CSV ở trên nếu xác thực thất bại.",
     step1Title: "1. Kéo Công ty → Thương hiệu",
-    step1Description: "Chạy trước. Các Công ty HubSpot trở thành hàng Brand Atlas ở giai đoạn LEAD. Khớp bằng hubspotId → tên miền website → tên. Các liên hệ tiếp theo sẽ liên kết với thương hiệu qua sự khớp này.",
+    step1Description:
+      "Chạy trước. Các Công ty HubSpot trở thành hàng Brand Atlas ở giai đoạn LEAD. Khớp bằng hubspotId → tên miền website → tên. Các liên hệ tiếp theo sẽ liên kết với thương hiệu qua sự khớp này.",
     step2Title: "2. Kéo Liên hệ",
-    step2Description: "Chạy sau công ty để mỗi liên hệ có thể liên kết với Brand qua liên kết công ty HubSpot. Khớp bằng hubspotId → email. Các liên hệ có công ty chưa được nhập sẽ không có liên kết — chạy lại công ty rồi liên hệ để sửa.",
+    step2Description:
+      "Chạy sau công ty để mỗi liên hệ có thể liên kết với Brand qua liên kết công ty HubSpot. Khớp bằng hubspotId → email. Các liên hệ có công ty chưa được nhập sẽ không có liên kết — chạy lại công ty rồi liên hệ để sửa.",
     pullNext50: "Kéo 50 tiếp theo",
     pullUntilDone: "Kéo cho đến khi xong",
     pullingState: "⏳ Đang kéo…",
@@ -7003,7 +7204,8 @@ const vi: Translations = {
     allPulled: "✓ Đã kéo tất cả các hàng HubSpot",
     resumeNote: "Đã lưu con trỏ tiếp tục — nhấp tiếp theo sẽ tiếp tục từ nơi bạn đã dừng.",
     requireCompaniesFirst: "Kéo công ty trước để liên hệ có thể liên kết với thương hiệu của họ.",
-    day2Note: "Ngày 2 (ship tiếp theo): Ghi chú + Tương tác (cuộc gọi, email, cuộc họp) → trở thành các hàng Note Atlas trên brandId phù hợp với tác giả gốc + dấu thời gian được giữ nguyên.",
+    day2Note:
+      "Ngày 2 (ship tiếp theo): Ghi chú + Tương tác (cuộc gọi, email, cuộc họp) → trở thành các hàng Note Atlas trên brandId phù hợp với tác giả gốc + dấu thời gian được giữ nguyên.",
     statPulled: "Đã kéo",
     statBatches: "Lô",
     statBrandsCreated: "Thương hiệu đã tạo",
@@ -7039,9 +7241,11 @@ const vi: Translations = {
     screenshotLabel: "Ảnh chụp màn hình",
     screenshotAlt: "Ảnh chụp màn hình báo cáo",
     triageNotesLabel: "Ghi chú phân loại (nội bộ)",
-    triageNotesPlaceholder: "Chỉ nội bộ — vì sao điều này hợp lệ / phải làm gì / ai chịu trách nhiệm",
+    triageNotesPlaceholder:
+      "Chỉ nội bộ — vì sao điều này hợp lệ / phải làm gì / ai chịu trách nhiệm",
     resolutionLabel: "Giải pháp (hiển thị cho người dùng trong email thông báo)",
-    resolutionPlaceholder: 'Ví dụ "Dropdown nhà máy giờ hiển thị tất cả nhà máy đã phê duyệt. Hãy thử lại trên cùng trang."',
+    resolutionPlaceholder:
+      'Ví dụ "Dropdown nhà máy giờ hiển thị tất cả nhà máy đã phê duyệt. Hãy thử lại trên cùng trang."',
     changeStatusLabel: "Đổi trạng thái →",
     fixPromptMessage: "Thêm một dòng ghi chú giải pháp (hiển thị cho người dùng trong email):",
     catBroken: "Hỏng",
@@ -7074,7 +7278,8 @@ const vi: Translations = {
     crumbDashboard: "Bảng điều khiển",
     crumbCurrent: "Kiểm toán thương hiệu",
     title: "Xác thực & Dọn dẹp thương hiệu",
-    subtitle: "Xác thực do AI hỗ trợ — mỗi thương hiệu có thật, đang hoạt động và phù hợp với FUZE không?",
+    subtitle:
+      "Xác thực do AI hỗ trợ — mỗi thương hiệu có thật, đang hoạt động và phù hợp với FUZE không?",
     totalBrandsLabel: "Tổng số thương hiệu",
     loadErrorContext: "Tải kiểm toán thương hiệu",
     loadErrorFallback: "Không tải được thống kê xác thực thương hiệu (HTTP {status}).",
@@ -7099,11 +7304,16 @@ const vi: Translations = {
     deleteIrrelevantTpl: "Không liên quan ({count})",
     deleteUnknownTpl: "Không xác định ({count})",
     deleteNote: "Chỉ xóa các thương hiệu không có hoạt động",
-    confirmDeleteDead: "XÓA tất cả thương hiệu đã chết/không tồn tại mà không có hoạt động? Không thể hoàn tác.",
-    confirmDeleteIrrelevant: "XÓA tất cả thương hiệu không liên quan mà không có hoạt động? Không thể hoàn tác.",
-    confirmDeleteUnknown: "XÓA tất cả thương hiệu không xác định mà không có hoạt động? Không thể hoàn tác.",
-    confirmArchiveIrrelevant: "LƯU TRỮ tất cả thương hiệu LEAD không liên quan? Họ sẽ được chuyển sang giai đoạn Lưu trữ.",
-    confirmArchiveUnknown: "LƯU TRỮ tất cả thương hiệu LEAD không xác định? Họ sẽ được chuyển sang giai đoạn Lưu trữ.",
+    confirmDeleteDead:
+      "XÓA tất cả thương hiệu đã chết/không tồn tại mà không có hoạt động? Không thể hoàn tác.",
+    confirmDeleteIrrelevant:
+      "XÓA tất cả thương hiệu không liên quan mà không có hoạt động? Không thể hoàn tác.",
+    confirmDeleteUnknown:
+      "XÓA tất cả thương hiệu không xác định mà không có hoạt động? Không thể hoàn tác.",
+    confirmArchiveIrrelevant:
+      "LƯU TRỮ tất cả thương hiệu LEAD không liên quan? Họ sẽ được chuyển sang giai đoạn Lưu trữ.",
+    confirmArchiveUnknown:
+      "LƯU TRỮ tất cả thương hiệu LEAD không xác định? Họ sẽ được chuyển sang giai đoạn Lưu trữ.",
     confirmGeneric: "Chạy hành động dọn dẹp: {action}?",
     validationLogTitle: "Nhật ký xác thực",
     validationLogClear: "Xóa",
@@ -7163,7 +7373,8 @@ const vi: Translations = {
 
     sectionTimeline: "Dòng thời gian vòng đời",
     viewDocument: "Xem tài liệu →",
-    timelineEmpty: "Chưa ghi nhận sự kiện vòng đời nào. Dòng thời gian sẽ được điền khi lô gửi di chuyển.",
+    timelineEmpty:
+      "Chưa ghi nhận sự kiện vòng đời nào. Dòng thời gian sẽ được điền khi lô gửi di chuyển.",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "Câu hỏi?",
@@ -7208,10 +7419,13 @@ const vi: Translations = {
     colMeanSigma: "Trung bình ± σ",
     colPerLab: "Kết quả theo phòng lab",
     emptyTitle: "Chưa có vải đa phòng lab nào",
-    emptyBodyBefore: "Phương sai liên phòng lab so sánh các vải được thử nghiệm bởi ≥2 phòng lab trong",
-    emptyBodyAfter: "ngày gần nhất. Khi bạn có cùng một vải được thử nghiệm tại phòng lab đối tác VÀ tại FUZE USA (hoặc bất kỳ cặp 2 phòng lab nào), nó sẽ hiển thị ở đây.",
+    emptyBodyBefore:
+      "Phương sai liên phòng lab so sánh các vải được thử nghiệm bởi ≥2 phòng lab trong",
+    emptyBodyAfter:
+      "ngày gần nhất. Khi bạn có cùng một vải được thử nghiệm tại phòng lab đối tác VÀ tại FUZE USA (hoặc bất kỳ cặp 2 phòng lab nào), nó sẽ hiển thị ở đây.",
     biasTitle: "Sai lệch hiệu chuẩn theo phòng lab",
-    biasHint: "Trung bình của (kết quả của phòng lab này − trung bình nhóm) trên mọi vải được chia sẻ. Dương = chạy cao hơn các phòng lab đồng nghiệp; âm = chạy thấp hơn.",
+    biasHint:
+      "Trung bình của (kết quả của phòng lab này − trung bình nhóm) trên mọi vải được chia sẻ. Dương = chạy cao hơn các phòng lab đồng nghiệp; âm = chạy thấp hơn.",
     emptyBias: "Chưa có dữ liệu sai lệch.",
   },
 
@@ -7240,7 +7454,8 @@ const vi: Translations = {
     crumbSalesPipeline: "Bán hàng & Pipeline",
     crumbBdFunnel: "Phễu BD",
     title: "Phễu pipeline",
-    subtitle: "Vào / ra trong 30 / 60 / 90 ngày qua, cộng với tỷ lệ chuyển đổi giai đoạn-sang-giai đoạn. Lấy nguồn từ các hàng BrandStageTransition được ghi trên mỗi lần lật Brand.pipelineStage.",
+    subtitle:
+      "Vào / ra trong 30 / 60 / 90 ngày qua, cộng với tỷ lệ chuyển đổi giai đoạn-sang-giai đoạn. Lấy nguồn từ các hàng BrandStageTransition được ghi trên mỗi lần lật Brand.pipelineStage.",
     colStage: "Giai đoạn",
     colCurrent: "Hiện tại",
     colIn30: "Vào 30d",
@@ -7251,7 +7466,8 @@ const vi: Translations = {
     colOut90: "Ra 90d",
     colAvgDwell: "Lưu trú TB",
     colToNext: "→ tiếp",
-    footerHint: "Chuyển đổi = số lần thoát đến giai đoạn tiếp theo chuẩn / tổng số lần thoát quan sát được trong 90 ngày qua. Các giai đoạn không có lần thoát nào trong cửa sổ hiển thị n=0 — chúng chậm hoặc ổn định, không phải xấu.",
+    footerHint:
+      "Chuyển đổi = số lần thoát đến giai đoạn tiếp theo chuẩn / tổng số lần thoát quan sát được trong 90 ngày qua. Các giai đoạn không có lần thoát nào trong cửa sổ hiển thị n=0 — chúng chậm hoặc ổn định, không phải xấu.",
     errLoadFailed: "Không tải được phễu",
   },
 
@@ -7291,7 +7507,8 @@ const vi: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "Đơn hàng",
     scanToVerifyTitle: "Quét để xác minh",
-    scanToVerifyBody: "Mở nhãn này trên camera điện thoại để tải trạng thái lô gửi, vòng đời, SDS và COA.",
+    scanToVerifyBody:
+      "Mở nhãn này trên camera điện thoại để tải trạng thái lô gửi, vòng đời, SDS và COA.",
     tierLabel: "Hạng",
     volumeLabel: "Khối lượng",
     bottlesSuffix: "chai",
@@ -7308,7 +7525,8 @@ const vi: Translations = {
 
   pressKitAdmin: {
     title: "Bộ tài liệu báo chí",
-    subtitle: "Quản lý nội dung xuất hiện trên trang /press công khai. Chuyển đổi hoạt động sẽ ẩn một hàng mà không xóa.",
+    subtitle:
+      "Quản lý nội dung xuất hiện trên trang /press công khai. Chuyển đổi hoạt động sẽ ẩn một hàng mà không xóa.",
     addItemTitle: "Thêm mục",
     urlPlaceholder: "URL",
     captionPlaceholder: "chú thích",
@@ -7331,7 +7549,8 @@ const vi: Translations = {
 
   accountsAdmin: {
     title: "Tài khoản",
-    subtitleBefore: "Các thương hiệu đã qua giai đoạn Lead — đã nhận trình bày, đang thử nghiệm, đang sản xuất, hoặc đã là khách hàng. Đối với khách hàng tiềm năng mới, hãy đi đến",
+    subtitleBefore:
+      "Các thương hiệu đã qua giai đoạn Lead — đã nhận trình bày, đang thử nghiệm, đang sản xuất, hoặc đã là khách hàng. Đối với khách hàng tiềm năng mới, hãy đi đến",
     brandPipelineLink: "Pipeline thương hiệu",
     allFilter: "Tất cả",
     stagePresentation: "Trình bày",
@@ -7343,7 +7562,8 @@ const vi: Translations = {
     stageCustomerWon: "Đã thắng khách hàng",
     searchPlaceholder: "Tìm tài khoản theo tên hoặc liên hệ...",
     emptyTitle: "Chưa có tài khoản nào trong góc nhìn này",
-    emptyBody: "Tài khoản xuất hiện khi thương hiệu chuyển từ LEAD sang PRESENTATION hoặc muộn hơn.",
+    emptyBody:
+      "Tài khoản xuất hiện khi thương hiệu chuyển từ LEAD sang PRESENTATION hoặc muộn hơn.",
     goToPipelineBtn: "Đi đến Pipeline thương hiệu",
     highRelevanceBadge: "🔥 Liên quan cao",
     amPrefix: "AM:",
@@ -7357,7 +7577,8 @@ const vi: Translations = {
     title: "Địa cầu chuỗi cung ứng",
     emptyTitle: "Chưa có thực thể nào được geocode",
     emptyHint: "Chạy geocoder để điền lat/lng từ thành phố + quốc gia của mỗi thực thể:",
-    emptyFooter: "Nominatim có giới hạn tốc độ 1 req/giây — một lần chạy đầy đủ mất vài phút. Chạy lại sẽ bỏ qua các hàng đã có tọa độ.",
+    emptyFooter:
+      "Nominatim có giới hạn tốc độ 1 req/giây — một lần chạy đầy đủ mất vài phút. Chạy lại sẽ bỏ qua các hàng đã có tọa độ.",
     factoriesLabel: "nhà máy",
     brandsLabel: "thương hiệu",
     labsLabel: "phòng lab",
@@ -7385,14 +7606,16 @@ const vi: Translations = {
     crumbDistributors: "Nhà phân phối",
     crumbTiers: "Hạng",
     headerPrefix: "Hạng giá —",
-    subtitle: "Thiết lập tối đa 5 hạng giá cho nhà phân phối này. Hạng có tên chung (Tier 1…Tier 5); nhà phân phối quyết định mỗi hạng có ý nghĩa gì — địa lý, dải vận chuyển/thuế, biên lợi nhuận sử dụng cuối, vị trí trong chuỗi. Nhà máy được gán cho nhà phân phối này sẽ được đặt vào một hạng bên dưới.",
+    subtitle:
+      "Thiết lập tối đa 5 hạng giá cho nhà phân phối này. Hạng có tên chung (Tier 1…Tier 5); nhà phân phối quyết định mỗi hạng có ý nghĩa gì — địa lý, dải vận chuyển/thuế, biên lợi nhuận sử dụng cuối, vị trí trong chuỗi. Nhà máy được gán cho nhà phân phối này sẽ được đặt vào một hạng bên dưới.",
     subDistNoteBefore: "Lưu ý: nhà phân phối này là cấp dưới của",
     subDistNoteAfter: "Lần nhập kho của họ đặt từ master, không phải từ FUZE.",
     distributorNotFound: "Không tìm thấy nhà phân phối.",
     savedMsg: "Đã lưu.",
     saveBtn: "💾 Lưu bảng hạng",
     savingBtn: "Đang lưu...",
-    saveHint: "$/L trống sẽ xóa hạng đó. Nhà máy được gán cho hạng bị xóa sẽ trở về hàng giá mặc định.",
+    saveHint:
+      "$/L trống sẽ xóa hạng đó. Nhà máy được gán cho hạng bị xóa sẽ trở về hàng giá mặc định.",
     colTier: "Hạng",
     colName: "Tên",
     colPricePerL: "$/L",
@@ -7404,7 +7627,8 @@ const vi: Translations = {
     colFactories: "Nhà máy",
     optionalPlaceholder: "tùy chọn",
     assignTitle: "Gán nhà máy vào hạng",
-    noFactoriesLinked: "Chưa có nhà máy nào được liên kết với nhà phân phối này — gán họ trên trang chỉnh sửa nhà máy.",
+    noFactoriesLinked:
+      "Chưa có nhà máy nào được liên kết với nhà phân phối này — gán họ trên trang chỉnh sửa nhà máy.",
     factorySingularPart: "nhà máy được",
     factoryPluralPart: "nhà máy được",
     linkedToPrefix: "liên kết với",
@@ -7424,7 +7648,8 @@ const vi: Translations = {
     crumbAdmin: "Quản trị",
     crumbSampleRequests: "Yêu cầu mẫu",
     title: "Yêu cầu mẫu nhà máy",
-    subtitle: "Yêu cầu mẫu / thử nghiệm FUZE đến từ các nhà máy. Các hàng cần hành động (SUBMITTED, UNDER_REVIEW, ICP_PENDING) sẽ nổi lên đầu để không bị bỏ sót.",
+    subtitle:
+      "Yêu cầu mẫu / thử nghiệm FUZE đến từ các nhà máy. Các hàng cần hành động (SUBMITTED, UNDER_REVIEW, ICP_PENDING) sẽ nổi lên đầu để không bị bỏ sót.",
     tileTotal: "Tổng cộng",
     tileSubmitted: "Đã gửi",
     tileUnderReview: "Đang xem xét",
@@ -7462,7 +7687,8 @@ const vi: Translations = {
     crumbSOWs: "SOW",
     crumbDashboard: "Bảng điều khiển",
     title: "Bảng điều khiển SOW",
-    subtitle: "Mọi SOW đang hoạt động trên danh mục khách hàng. Các hợp đồng trì trệ và đã ký nhưng không có tiến độ sẽ nổi lên đầu để không bị bỏ lỡ. Nhấp vào thương hiệu để hành động.",
+    subtitle:
+      "Mọi SOW đang hoạt động trên danh mục khách hàng. Các hợp đồng trì trệ và đã ký nhưng không có tiến độ sẽ nổi lên đầu để không bị bỏ lỡ. Nhấp vào thương hiệu để hành động.",
     cardTotal: "Tổng SOW",
     cardStale: "Trì trệ 14+ ngày",
     cardSignedNoProgress: "Đã ký, không có tiến độ",
@@ -7488,12 +7714,14 @@ const vi: Translations = {
     duePrefix: "đến hạn",
     daysAgoSuffix: "ngày trước",
     healthyLabel: "✓ tốt",
-    footerHint: "Trì trệ = 14+ ngày không có hoạt động trong khi vẫn ở DRAFT/SENT/SIGNED/ACTIVE. Đã ký không có tiến độ = SIGNED hoặc ACTIVE trong 30+ ngày với các cột mốc đã định nhưng không có cột mốc nào hoàn thành. Hoạt động cuối là gần đây nhất của chỉnh sửa SOW, hoàn thành cột mốc, hoặc gửi yêu cầu thử nghiệm.",
+    footerHint:
+      "Trì trệ = 14+ ngày không có hoạt động trong khi vẫn ở DRAFT/SENT/SIGNED/ACTIVE. Đã ký không có tiến độ = SIGNED hoặc ACTIVE trong 30+ ngày với các cột mốc đã định nhưng không có cột mốc nào hoàn thành. Hoạt động cuối là gần đây nhất của chỉnh sửa SOW, hoàn thành cột mốc, hoặc gửi yêu cầu thử nghiệm.",
   },
 
   acmTasks: {
     title: "🗓️ Tác vụ ACM",
-    subtitle: "Nhắc nhở trước tuần + trước ngày được gửi tự động qua chuông + email lúc 8 giờ sáng Taipei.",
+    subtitle:
+      "Nhắc nhở trước tuần + trước ngày được gửi tự động qua chuông + email lúc 8 giờ sáng Taipei.",
     tabOpen: "Mở",
     tabCompleted: "Đã hoàn thành",
     onlyMine: "Chỉ của tôi",
@@ -7581,15 +7809,20 @@ const vi: Translations = {
     printBtn: "🖨 In",
     instructionsTitle: "Hai tờ 4×6 sẽ in:",
     page1TitleBold: "Trang 1 — tờ sticker vận chuyển:",
-    page1Body: "5 nhãn riêng biệt xếp theo chiều dọc. Cắt dọc theo các đường đứt và dán một nhãn lên mỗi mẫu đã cắt.",
+    page1Body:
+      "5 nhãn riêng biệt xếp theo chiều dọc. Cắt dọc theo các đường đứt và dán một nhãn lên mỗi mẫu đã cắt.",
     page2TitleBold: "Trang 2 — sticker túi:",
-    page2Body: "một tờ 4×6 đầy đủ với thông tin vải + dữ liệu yêu cầu ICP (PO#, hạng, phòng lab). Dán bên ngoài túi nhựa đựng các mẫu đã cắt.",
-    paperHint: "Cả hai trang đều dùng cùng cỡ giấy 4×6 — đặt máy in nhãn của bạn thành 4 × 6 inch + tỷ lệ kích thước thật và chạy chúng như một công việc duy nhất.",
+    page2Body:
+      "một tờ 4×6 đầy đủ với thông tin vải + dữ liệu yêu cầu ICP (PO#, hạng, phòng lab). Dán bên ngoài túi nhựa đựng các mẫu đã cắt.",
+    paperHint:
+      "Cả hai trang đều dùng cùng cỡ giấy 4×6 — đặt máy in nhãn của bạn thành 4 × 6 inch + tỷ lệ kích thước thật và chạy chúng như một công việc duy nhất.",
     multiRequestsTitleBefore: "Vải này có",
     multiRequestsTitleAfter: "yêu cầu thử nghiệm trong hồ sơ",
-    multiRequestsBody: "Sticker túi lấy từ yêu cầu đã chọn. Mặc định là gần đây nhất. Chọn một yêu cầu khác để in lại nhãn cho lần chạy ICP trước:",
+    multiRequestsBody:
+      "Sticker túi lấy từ yêu cầu đã chọn. Mặc định là gần đây nhất. Chọn một yêu cầu khác để in lại nhãn cho lần chạy ICP trước:",
     noRequestWarn: "⚠ Chưa có yêu cầu ICP nào được liên kết với vải này.",
-    noRequestBody: "Sticker túi sẽ in danh tính vải nhưng sẽ không có PO#, hạng, hoặc phòng lab. Chạy wizard chuẩn bị mẫu ICP tại",
+    noRequestBody:
+      "Sticker túi sẽ in danh tính vải nhưng sẽ không có PO#, hạng, hoặc phòng lab. Chạy wizard chuẩn bị mẫu ICP tại",
     noRequestSuffix: "trước nếu cái này sẽ được gửi đến phòng lab.",
     ofLabel: "trên",
     icpSampleSubmission: "Nộp mẫu ICP",
@@ -7598,7 +7831,8 @@ const vi: Translations = {
     appliedRecipePrefix: "Công thức đã áp dụng:",
     bathSuffix: "bể tắm",
     driedPrefix: "đã sấy",
-    noIcpRequestBox: "Không có yêu cầu ICP liên kết. Chạy wizard chuẩn bị mẫu trước khi gửi hoặc ghi PO# trên nhãn này bằng tay.",
+    noIcpRequestBox:
+      "Không có yêu cầu ICP liên kết. Chạy wizard chuẩn bị mẫu trước khi gửi hoặc ghi PO# trên nhãn này bằng tay.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "Thương hiệu",
     fieldFactory: "Nhà máy",
@@ -7651,10 +7885,12 @@ const vi: Translations = {
     resettingBtn: "Đang đặt lại...",
     backToSignIn: "Quay lại đăng nhập",
     successTitle: "Đặt lại mật khẩu thành công",
-    successBody: "Mật khẩu của bạn đã được đặt lại thành công. Giờ bạn có thể đăng nhập với mật khẩu mới.",
+    successBody:
+      "Mật khẩu của bạn đã được đặt lại thành công. Giờ bạn có thể đăng nhập với mật khẩu mới.",
     signInBtn: "Đăng nhập",
     invalidLinkTitle: "Liên kết đặt lại không hợp lệ",
-    invalidLinkBody: "Liên kết đặt lại không hợp lệ hoặc đã hết hạn. Vui lòng yêu cầu một liên kết mới.",
+    invalidLinkBody:
+      "Liên kết đặt lại không hợp lệ hoặc đã hết hạn. Vui lòng yêu cầu một liên kết mới.",
     requestNewLinkBtn: "Yêu cầu liên kết mới",
     footerCompany: "FUZE Biotech Inc. · v0.5.0",
     loading: "Đang tải...",
@@ -7674,7 +7910,8 @@ const vi: Translations = {
     failedTitle: "Xác minh thất bại",
     resendVerificationBtn: "Gửi lại email xác minh",
     checkEmailTitle: "Kiểm tra email của bạn",
-    checkEmailBody: "Một liên kết xác minh đã được gửi đến địa chỉ email của bạn. Nhấp vào liên kết để xác minh tài khoản.",
+    checkEmailBody:
+      "Một liên kết xác minh đã được gửi đến địa chỉ email của bạn. Nhấp vào liên kết để xác minh tài khoản.",
     resendEmailBtn: "Gửi lại email",
     sendingBtn: "Đang gửi...",
     errVerifyFailed: "Không xác minh được email",
@@ -7686,7 +7923,8 @@ const vi: Translations = {
     crumbPublicDocs: "Tài liệu công khai",
     headerPrefix: "FUZE",
     headerLeadBefore: "Tài liệu tham khảo công khai cho dòng sản phẩm FUZE",
-    headerLeadAfter: ". Đối với tài liệu riêng (TDS/SDS đầy đủ, giá nội bộ, hướng dẫn áp dụng), đăng nhập vào cổng FUZE Atlas cho vai trò của bạn.",
+    headerLeadAfter:
+      ". Đối với tài liệu riêng (TDS/SDS đầy đủ, giá nội bộ, hướng dẫn áp dụng), đăng nhập vào cổng FUZE Atlas cho vai trò của bạn.",
     catTdsSds: "TDS / SDS",
     catToxicology: "Độc tính học",
     catPricing: "Giá cả",
@@ -7736,21 +7974,31 @@ const vi: Translations = {
     backLink: "← Quay lại FUZE cơ bản",
     kicker: "Câu chuyện FUZE",
     heroTitle: "Từ điện tử tái chế đến kháng khuẩn vĩnh viễn",
-    heroBody: "Metamaterial FUZE được sản xuất qua ablation laser lỏng: laser 30 amp, bàn sản xuất 1m², và nguyên liệu từ điện tử tái chế. Toàn bộ tế bào sản xuất có thể được cấp điện bằng năng lượng mặt trời. Chúng tôi không chỉ là kháng khuẩn — chúng tôi là một hoạt động tái sử dụng e-waste kết thúc trong vải của bạn.",
+    heroBody:
+      "Metamaterial FUZE được sản xuất qua ablation laser lỏng: laser 30 amp, bàn sản xuất 1m², và nguyên liệu từ điện tử tái chế. Toàn bộ tế bào sản xuất có thể được cấp điện bằng năng lượng mặt trời. Chúng tôi không chỉ là kháng khuẩn — chúng tôi là một hoạt động tái sử dụng e-waste kết thúc trong vải của bạn.",
     card1Title: "Nguyên liệu tái chế",
-    card1Body: "Mỗi gram hoạt chất FUZE bắt nguồn từ kim loại quý nguyên tố thu hồi từ điện tử cuối vòng đời. Chúng tôi không khai thác. Chúng tôi không tinh chế nguyên liệu mới. Chúng tôi kéo kim loại mà nếu không sẽ nằm trong bãi rác hoặc bị đốt.",
+    card1Body:
+      "Mỗi gram hoạt chất FUZE bắt nguồn từ kim loại quý nguyên tố thu hồi từ điện tử cuối vòng đời. Chúng tôi không khai thác. Chúng tôi không tinh chế nguyên liệu mới. Chúng tôi kéo kim loại mà nếu không sẽ nằm trong bãi rác hoặc bị đốt.",
     card2Title: "Ablation laser lỏng",
-    card2Body: "Một xung laser 30 amp hóa hơi nguyên liệu kim loại ngâm trong nước DI 18-megaohm cực tinh khiết 99,998%. Những gì ngưng tụ ra là metamaterial FUZE — một allotrope nguyên tố mật độ cao, 20 ppm trong nồng độ stock đã giao. Không dung môi. Không hóa học tiền chất. Không chất hoạt động bề mặt.",
+    card2Body:
+      "Một xung laser 30 amp hóa hơi nguyên liệu kim loại ngâm trong nước DI 18-megaohm cực tinh khiết 99,998%. Những gì ngưng tụ ra là metamaterial FUZE — một allotrope nguyên tố mật độ cao, 20 ppm trong nồng độ stock đã giao. Không dung môi. Không hóa học tiền chất. Không chất hoạt động bề mặt.",
     card3Title: "Sản xuất tương thích năng lượng mặt trời",
-    card3Body: "Tế bào sản xuất 1m² chạy bằng khoảng lượng điện mà một mảng pin mặt trời gia đình sản xuất trong một ngày nắng. Các thương hiệu cam kết với FUZE đang cam kết với một chuỗi cung ứng kháng khuẩn có thể đạt net-zero ở bước sản xuất — điều mà không một đối thủ cạnh tranh (ion kim loại / kẽm / QAC) nào có thể tuyên bố.",
+    card3Body:
+      "Tế bào sản xuất 1m² chạy bằng khoảng lượng điện mà một mảng pin mặt trời gia đình sản xuất trong một ngày nắng. Các thương hiệu cam kết với FUZE đang cam kết với một chuỗi cung ứng kháng khuẩn có thể đạt net-zero ở bước sản xuất — điều mà không một đối thủ cạnh tranh (ion kim loại / kẽm / QAC) nào có thể tuyên bố.",
     esgTitle: "Điều này có ý nghĩa gì trong báo cáo ESG của bạn",
-    esgBullet1: "✓ Tuyên bố nguyên liệu tuần hoàn — FUZE được sản xuất từ điện tử cuối vòng đời, hỗ trợ cam kết kinh tế tuần hoàn của bạn.",
-    esgBullet2: "✓ Sản xuất có khả năng net-zero — tế bào sản xuất tương thích năng lượng mặt trời. Kết hợp với hợp đồng cung cấp năng lượng tái tạo và bước kháng khuẩn đóng góp zero phát thải scope-2.",
-    esgBullet3: "✓ Không đóng góp khai thác mới — không cần phối hợp với chuỗi cung ứng khoáng sản xung đột hoặc nguồn cung từ khai thác.",
-    esgBullet4: "✓ Không PFAS, không formaldehyde, không chất kết dính, không lò lưu hóa — mọi đầu vào hóa dầu mà đối thủ yêu cầu, FUZE đều loại bỏ.",
-    esgBullet5: "✓ Sự sạch sẽ của nước được ghi nhận — FUZE không rò rỉ gì vào nước giặt. Đóng góp phía hạ nguồn của bạn vào gánh nặng xử lý nước đô thị = 0.",
+    esgBullet1:
+      "✓ Tuyên bố nguyên liệu tuần hoàn — FUZE được sản xuất từ điện tử cuối vòng đời, hỗ trợ cam kết kinh tế tuần hoàn của bạn.",
+    esgBullet2:
+      "✓ Sản xuất có khả năng net-zero — tế bào sản xuất tương thích năng lượng mặt trời. Kết hợp với hợp đồng cung cấp năng lượng tái tạo và bước kháng khuẩn đóng góp zero phát thải scope-2.",
+    esgBullet3:
+      "✓ Không đóng góp khai thác mới — không cần phối hợp với chuỗi cung ứng khoáng sản xung đột hoặc nguồn cung từ khai thác.",
+    esgBullet4:
+      "✓ Không PFAS, không formaldehyde, không chất kết dính, không lò lưu hóa — mọi đầu vào hóa dầu mà đối thủ yêu cầu, FUZE đều loại bỏ.",
+    esgBullet5:
+      "✓ Sự sạch sẽ của nước được ghi nhận — FUZE không rò rỉ gì vào nước giặt. Đóng góp phía hạ nguồn của bạn vào gánh nặng xử lý nước đô thị = 0.",
     differentTitle: "Một loại công ty kháng khuẩn khác",
-    differentBody: "Hầu hết các công ty kháng khuẩn vải dệt là công ty hóa chất. Họ pha trộn, pha loãng, công thức hóa và vận chuyển thùng hóa chất tổng hợp đến các nhà máy. Chúng tôi là một hoạt động khoa học vật liệu: chúng tôi ablate kim loại trong nước và vận chuyển kết quả. Sự đơn giản chính là yếu tố phân biệt. Ít hóa chất hơn trên vải. Ít hóa chất hơn trong nước giặt. Ít hóa chất hơn trong dây chuyền sản xuất. Ít hóa chất hơn trong báo cáo ESG của bạn.",
+    differentBody:
+      "Hầu hết các công ty kháng khuẩn vải dệt là công ty hóa chất. Họ pha trộn, pha loãng, công thức hóa và vận chuyển thùng hóa chất tổng hợp đến các nhà máy. Chúng tôi là một hoạt động khoa học vật liệu: chúng tôi ablate kim loại trong nước và vận chuyển kết quả. Sự đơn giản chính là yếu tố phân biệt. Ít hóa chất hơn trên vải. Ít hóa chất hơn trong nước giặt. Ít hóa chất hơn trong dây chuyền sản xuất. Ít hóa chất hơn trong báo cáo ESG của bạn.",
     backBasicsBtn: "Quay lại FUZE cơ bản",
     seeSustainabilityBtn: "Xem tác động bền vững",
   },
@@ -7759,8 +8007,10 @@ const vi: Translations = {
     heroTitle: "Bộ tài liệu báo chí",
     heroSubtitle: "Logo, hình ảnh, thông cáo và bối cảnh công ty cho FUZE Biotech.",
     aboutTitle: "Giới thiệu FUZE Biotech",
-    aboutBody1: "FUZE Biotech, trụ sở chính tại Salt Lake City, Utah, phát triển phương pháp xử lý kháng khuẩn vải dệt độc quyền dựa trên metamaterial FUZE. Phương pháp xử lý liên kết vĩnh viễn với sợi trong quá trình hoàn tất vải dệt tiêu chuẩn — không PFAS, không chất kết dính, không thay đổi hóa học đối với cảm giác hoặc độ thoáng khí của vải.",
-    aboutBody2: "Sản phẩm được đăng ký EPA (liên bang), California EPA phê duyệt (Q1 2026), OEKO-TEX Standard 100 Class I, và bluesign® phê duyệt. Hiệu suất được xác thực theo ASTM E2149, AATCC 100, AATCC 30, ISO 18184 và ISO 20743 bởi các phòng lab bên thứ ba độc lập.",
+    aboutBody1:
+      "FUZE Biotech, trụ sở chính tại Salt Lake City, Utah, phát triển phương pháp xử lý kháng khuẩn vải dệt độc quyền dựa trên metamaterial FUZE. Phương pháp xử lý liên kết vĩnh viễn với sợi trong quá trình hoàn tất vải dệt tiêu chuẩn — không PFAS, không chất kết dính, không thay đổi hóa học đối với cảm giác hoặc độ thoáng khí của vải.",
+    aboutBody2:
+      "Sản phẩm được đăng ký EPA (liên bang), California EPA phê duyệt (Q1 2026), OEKO-TEX Standard 100 Class I, và bluesign® phê duyệt. Hiệu suất được xác thực theo ASTM E2149, AATCC 100, AATCC 30, ISO 18184 và ISO 20743 bởi các phòng lab bên thứ ba độc lập.",
     foundedLabel: "Thành lập",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "Địa chỉ",
@@ -7803,29 +8053,42 @@ const vi: Translations = {
 
   claimsLandingPage: {
     heroTitle: "Tuyên bố, chứng nhận & phương pháp luận",
-    heroSubtitle: "Cách FUZE hoạt động, được chứng nhận cho điều gì, và vì sao chúng tôi thử nghiệm nó theo cách này.",
+    heroSubtitle:
+      "Cách FUZE hoạt động, được chứng nhận cho điều gì, và vì sao chúng tôi thử nghiệm nó theo cách này.",
     techTitle: "Công nghệ FUZE",
-    techBody1: "FUZE là phương pháp xử lý kháng khuẩn vải dệt độc quyền dựa trên metamaterial FUZE — được sản xuất qua ablation laser lỏng từ điện tử tái chế tại cơ sở của chúng tôi ở Salt Lake City. Phương pháp xử lý liên kết vĩnh viễn với sợi trong quá trình hoàn tất vải dệt tiêu chuẩn (exhaust, pad-dry-cure, hoặc áp dụng phun) mà không thay đổi cảm giác, nhuộm, độ rủ hoặc độ thoáng khí của vải.",
-    techBody2: "FUZE không rò rỉ theo thiết kế. Việc giảm vi khuẩn xảy ra qua sự tiếp xúc vật lý trực tiếp giữa tế bào vi khuẩn và metamaterial FUZE đã liên kết trên bề mặt sợi — không có hóa chất nào được giải phóng vào nước giặt, không PFAS, không chất kết dính, không hóa học lưu hóa. Vị thế đặt FUZE ở bên phải của mọi luồng quy định thuận lợi (điều tra PFAS của Texas AG, California SB-707).",
-    techBody3: "Hạng xử lý: F1 Phổ đầy đủ (1,0 mg/kg, 100 lần giặt được xác thực) · F2 Nâng cao (0,75 mg/kg, 75 lần giặt) · F3 Cốt lõi (0,5 mg/kg, 50 lần giặt) · F4 Nền tảng (0,25 mg/kg, 25 lần giặt). Số lần giặt được ghi nhận qua thử nghiệm AATCC 100 + ISO 20743 độc lập, công bố theo yêu cầu.",
+    techBody1:
+      "FUZE là phương pháp xử lý kháng khuẩn vải dệt độc quyền dựa trên metamaterial FUZE — được sản xuất qua ablation laser lỏng từ điện tử tái chế tại cơ sở của chúng tôi ở Salt Lake City. Phương pháp xử lý liên kết vĩnh viễn với sợi trong quá trình hoàn tất vải dệt tiêu chuẩn (exhaust, pad-dry-cure, hoặc áp dụng phun) mà không thay đổi cảm giác, nhuộm, độ rủ hoặc độ thoáng khí của vải.",
+    techBody2:
+      "FUZE không rò rỉ theo thiết kế. Việc giảm vi khuẩn xảy ra qua sự tiếp xúc vật lý trực tiếp giữa tế bào vi khuẩn và metamaterial FUZE đã liên kết trên bề mặt sợi — không có hóa chất nào được giải phóng vào nước giặt, không PFAS, không chất kết dính, không hóa học lưu hóa. Vị thế đặt FUZE ở bên phải của mọi luồng quy định thuận lợi (điều tra PFAS của Texas AG, California SB-707).",
+    techBody3:
+      "Hạng xử lý: F1 Phổ đầy đủ (1,0 mg/kg) · F2 Nâng cao (0,75 mg/kg) · F3 Cốt lõi (0,5 mg/kg) · F4 Nền tảng (0,25 mg/kg). Mọi hạng đều bám vĩnh viễn vào xơ sợi; hạng quyết định lượng hoạt chất trên vải, không phải số lần giặt. Báo cáo AATCC 100 và ISO 20743 của phòng thí nghiệm độc lập trên vải đã giặt được cung cấp theo yêu cầu.",
     certsTitle: "Chứng nhận",
     certEpaTitle: "Đăng ký EPA (liên bang)",
-    certEpaBody: "Hóa học FUZE được đăng ký với Cục Bảo vệ Môi trường Hoa Kỳ như một thuốc trừ sâu kháng khuẩn.",
+    certEpaBody:
+      "Hóa học FUZE được đăng ký với Cục Bảo vệ Môi trường Hoa Kỳ như một thuốc trừ sâu kháng khuẩn.",
     certCaEpaTitle: "California EPA phê duyệt (Q1 2026)",
-    certCaEpaBody: "Đã được cấp phép cho đồ thể thao, hàng dệt cho trẻ sơ sinh/trẻ em và các trường hợp sử dụng chăm sóc sức khỏe theo chế độ nghiêm ngặt hơn của California.",
+    certCaEpaBody:
+      "Đã được cấp phép cho đồ thể thao, hàng dệt cho trẻ sơ sinh/trẻ em và các trường hợp sử dụng chăm sóc sức khỏe theo chế độ nghiêm ngặt hơn của California.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
-    certOekoBody: "Đã chứng nhận an toàn cho tiếp xúc trực tiếp với da — bao gồm đồ trẻ sơ sinh và đồ lót.",
+    certOekoBody:
+      "Đã chứng nhận an toàn cho tiếp xúc trực tiếp với da — bao gồm đồ trẻ sơ sinh và đồ lót.",
     certBluesignTitle: "bluesign® được phê duyệt",
-    certBluesignBody: "Hóa học được xác minh an toàn cho công nhân, người tiêu dùng và môi trường theo tiêu chí bluesign.",
+    certBluesignBody:
+      "Hóa học được xác minh an toàn cho công nhân, người tiêu dùng và môi trường theo tiêu chí bluesign.",
     certPfasTitle: "Không PFAS",
-    certPfasBody: "Không có chất per- và polyfluoroalkyl ở bất kỳ đâu trong công thức. Không chất kết dính, không hỗ trợ lưu hóa.",
+    certPfasBody:
+      "Không có chất per- và polyfluoroalkyl ở bất kỳ đâu trong công thức. Không chất kết dính, không hỗ trợ lưu hóa.",
     certStandardsTitle: "Tiêu chuẩn đã được xác thực",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — báo cáo bên thứ ba có sẵn theo yêu cầu.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — báo cáo bên thứ ba có sẵn theo yêu cầu.",
     standardsTitle: "Tiêu chuẩn thử nghiệm",
-    standardsBody: "Hiệu suất kháng khuẩn cho vải dệt không phải là một con số duy nhất — nó phụ thuộc nhiều vào tiêu chuẩn nào bạn chạy thử nghiệm, và liệu tiêu chuẩn đó có phù hợp với hóa học hay không. Đây là cách FUZE ánh xạ vào các phương pháp.",
+    standardsBody:
+      "Hiệu suất kháng khuẩn cho vải dệt không phải là một con số duy nhất — nó phụ thuộc nhiều vào tiêu chuẩn nào bạn chạy thử nghiệm, và liệu tiêu chuẩn đó có phù hợp với hóa học hay không. Đây là cách FUZE ánh xạ vào các phương pháp.",
     jabTitle: "Vì sao chúng tôi dẫn đầu với ASTM E2149",
-    jabBody: "Chúng tôi thử nghiệm trên ASTM E2149 vì đây là thử nghiệm được thiết kế cho các chất kháng khuẩn không rò rỉ. Các hóa chất đối thủ dựa vào AATCC 100 vì hình học xếp lớp của AATCC 100 giúp ion rò rỉ bão hòa không gian giữa các lớp — thử nghiệm ưu ái rò rỉ về mặt cấu trúc. FUZE không rò rỉ, theo thiết kế. Hãy gặp chúng tôi ở thử nghiệm đúng.",
-    jabFootnote: "(Phân loại đối thủ: lưu ý về thử nghiệm xếp lớp áp dụng cho các finisher ion kim loại, chloride kim loại và dựa trên quat — không áp dụng cho FUZE.)",
+    jabBody:
+      "Chúng tôi thử nghiệm trên ASTM E2149 vì đây là thử nghiệm được thiết kế cho các chất kháng khuẩn không rò rỉ. Các hóa chất đối thủ dựa vào AATCC 100 vì hình học xếp lớp của AATCC 100 giúp ion rò rỉ bão hòa không gian giữa các lớp — thử nghiệm ưu ái rò rỉ về mặt cấu trúc. FUZE không rò rỉ, theo thiết kế. Hãy gặp chúng tôi ở thử nghiệm đúng.",
+    jabFootnote:
+      "(Phân loại đối thủ: lưu ý về thử nghiệm xếp lớp áp dụng cho các finisher ion kim loại, chloride kim loại và dựa trên quat — không áp dụng cho FUZE.)",
     documentsTitle: "Tài liệu",
     pressKitLink: "Bộ tài liệu báo chí",
   },
@@ -7834,10 +8097,12 @@ const vi: Translations = {
     backLink: "← Quay lại FUZE cơ bản",
     kicker: "Tuân thủ & Chứng nhận",
     heroTitle: "Mọi bộ chứng nhận mà thương hiệu yêu cầu",
-    heroBody: "Một ảnh chụp màn hình cho bảng câu hỏi nhà cung cấp của bạn. EPA liên bang + California, OEKO-TEX Standard 100 Class I, bluesign® được phê duyệt, không PFAS, không formaldehyde, phù hợp với ZDHC. Dữ liệu thử nghiệm kháng khuẩn / kháng virus / kháng nấm trên cả bốn hạng — báo cáo có sẵn theo yêu cầu.",
+    heroBody:
+      "Một ảnh chụp màn hình cho bảng câu hỏi nhà cung cấp của bạn. EPA liên bang + California, OEKO-TEX Standard 100 Class I, bluesign® được phê duyệt, không PFAS, không formaldehyde, phù hợp với ZDHC. Dữ liệu thử nghiệm kháng khuẩn / kháng virus / kháng nấm trên cả bốn hạng — báo cáo có sẵn theo yêu cầu.",
     activeBadge: "Hoạt động ✓",
     docCopiesTitle: "Cần bản sao tài liệu thực tế?",
-    docCopiesBody: "Trung tâm tài liệu chứa các bản sao PDF trực tiếp của mọi chứng nhận, SDS, TDS và COA. Các nhóm tuân thủ có thể tải xuống trực tiếp cho bảng câu hỏi nhà cung cấp.",
+    docCopiesBody:
+      "Trung tâm tài liệu chứa các bản sao PDF trực tiếp của mọi chứng nhận, SDS, TDS và COA. Các nhóm tuân thủ có thể tải xuống trực tiếp cho bảng câu hỏi nhà cung cấp.",
     docCenterCta: "Mở Trung tâm tài liệu →",
     backBasicsBtn: "Quay lại FUZE cơ bản",
     whatYouCanClaimBtn: "Những gì bạn có thể tuyên bố →",
@@ -7853,7 +8118,8 @@ const vi: Translations = {
     lastPassedLabel: "Đạt lần cuối",
     aboutSummaryTitle: "Về công nghệ FUZE",
     verifyCtaTitle: "Xác minh sản phẩm cụ thể",
-    verifyCtaBody: "Mỗi sản phẩm đã được chứng nhận đều có mã QR duy nhất liên kết với lô sản xuất và lịch sử thử nghiệm của nó.",
+    verifyCtaBody:
+      "Mỗi sản phẩm đã được chứng nhận đều có mã QR duy nhất liên kết với lô sản xuất và lịch sử thử nghiệm của nó.",
     verifyCtaBtn: "Tra cứu sản phẩm →",
     footerCertifiedBy: "Được FUZE Atlas chứng nhận",
     brandSiteLink: "Trang web thương hiệu →",
@@ -7865,7 +8131,8 @@ const vi: Translations = {
     crumb: "QR Hangtag",
     heading: "Token QR Hangtag",
     subtitlePrefix: "Mỗi token phân giải đến trang xác minh công khai tại",
-    subtitleSuffix: "Số lượt quét + dấu thời gian quét đầu tiên / cuối cùng được theo dõi theo từng hàng.",
+    subtitleSuffix:
+      "Số lượt quét + dấu thời gian quét đầu tiên / cuối cùng được theo dõi theo từng hàng.",
     mintTokensTitle: "Tạo token",
     countPlaceholder: "số lượng",
     fabricIdPlaceholder: "fabricId (tùy chọn)",
@@ -7873,7 +8140,8 @@ const vi: Translations = {
     batchPlaceholder: "mã lô",
     mintBtn: "Tạo",
     mintingBusy: "Đang tạo…",
-    mintFootnote: "Tối đa 500 mỗi lần tạo. In các token kết quả dưới dạng mã QR trên hangtag bằng trình tạo QR bạn chọn (mỗi URL chính xác là URL trang xác minh).",
+    mintFootnote:
+      "Tối đa 500 mỗi lần tạo. In các token kết quả dưới dạng mã QR trên hangtag bằng trình tạo QR bạn chọn (mỗi URL chính xác là URL trang xác minh).",
     mintFailedError: "Tạo thất bại",
     tokenSingular: "token",
     tokenPlural: "token",
@@ -7917,7 +8185,8 @@ const vi: Translations = {
     adminCrumb: "Quản trị",
     crumb: "Nhật ký kiểm toán",
     heading: "Nhật ký kiểm toán",
-    subtitle: "Đường mòn kiểm toán đầy đủ trên mọi thực thể. Lọc theo hành động, thực thể, hoặc ngày. Lưu giữ 90 ngày.",
+    subtitle:
+      "Đường mòn kiểm toán đầy đủ trên mọi thực thể. Lọc theo hành động, thực thể, hoặc ngày. Lưu giữ 90 ngày.",
     errorContext: "Tải nhật ký kiểm toán",
     couldntLoadPrefix: "Không tải được nhật ký kiểm toán",
     networkError: "Lỗi mạng khi tải nhật ký kiểm toán.",
@@ -7940,17 +8209,21 @@ const vi: Translations = {
     loadingLabel: "Đang tải quản trị",
     crumb: "Quản trị",
     heading: "Quản trị",
-    subtitle: "Các bề mặt điều khiển FUZE-Ops. Chọn một module để đi sâu, hoặc dùng sidebar để xem điều hướng đầy đủ.",
+    subtitle:
+      "Các bề mặt điều khiển FUZE-Ops. Chọn một module để đi sâu, hoặc dùng sidebar để xem điều hướng đầy đủ.",
     openPrefix: "Mở",
     fastPathLabel: "Đường nhanh",
     dataEntryHubTitle: "Trung tâm nhập dữ liệu",
-    dataEntryHubBody: "Đặt thông số thương hiệu, hạng giá, liên kết chuỗi cung ứng, giá phòng lab — tất cả trong một trang.",
+    dataEntryHubBody:
+      "Đặt thông số thương hiệu, hạng giá, liên kết chuỗi cung ứng, giá phòng lab — tất cả trong một trang.",
     liveStateLabel: "Trạng thái trực tiếp",
     commandCenterTitle: "Trung tâm điều khiển",
-    commandCenterBody: "Sáu ô số liệu, ma trận nhịp thương hiệu × nhà máy, hoạt động gần đây, hàng đợi.",
+    commandCenterBody:
+      "Sáu ô số liệu, ma trận nhịp thương hiệu × nhà máy, hoạt động gần đây, hàng đợi.",
     weeklyLabel: "Hàng tuần",
     mondayReviewTitle: "Hàng đợi đánh giá thứ Hai",
-    mondayReviewBody: "Các lần chạy thử nghiệm và từ chối thương hiệu do AI gắn cờ. Email 22:00 UTC chủ nhật gieo chương trình.",
+    mondayReviewBody:
+      "Các lần chạy thử nghiệm và từ chối thương hiệu do AI gắn cờ. Email 22:00 UTC chủ nhật gieo chương trình.",
   },
 
   brandEngagement: {
@@ -7984,7 +8257,8 @@ const vi: Translations = {
     sendFailedError: "Gửi thất bại",
     sentSuccessPrefix: "✓ Báo cáo đã gửi đến",
     directUrlLabel: "URL tải xuống trực tiếp:",
-    sentSuccessBody: "Khách hàng cũng có thể truy cập mục này dưới Báo cáo của tôi sau khi đăng nhập vào FUZE Atlas.",
+    sentSuccessBody:
+      "Khách hàng cũng có thể truy cập mục này dưới Báo cáo của tôi sau khi đăng nhập vào FUZE Atlas.",
     recipientEmailLabel: "Email người nhận",
     recipientNameLabel: "Tên người nhận",
     optionalSuffix: "(tùy chọn)",
@@ -8026,7 +8300,8 @@ const vi: Translations = {
 
   recipeSearch: {
     heading: "Tìm kiếm công thức",
-    subtitle: "Thư viện công thức FUZE toàn mạng lưới. Tìm kiếm trên mọi loại vải đã xác thực trong Atlas — khớp những gì bạn đang làm với một công thức đã được chứng minh, ngay cả khi vải không phải của bạn. Các hàng ngoài phạm vi được ẩn danh nhưng các thông số vật lý công thức vẫn hiển thị.",
+    subtitle:
+      "Thư viện công thức FUZE toàn mạng lưới. Tìm kiếm trên mọi loại vải đã xác thực trong Atlas — khớp những gì bạn đang làm với một công thức đã được chứng minh, ngay cả khi vải không phải của bạn. Các hàng ngoài phạm vi được ẩn danh nhưng các thông số vật lý công thức vẫn hiển thị.",
     keywordPlaceholder: "Từ khóa (cotton, jersey, twill...)",
     anyCategory: "Bất kỳ danh mục nào",
     knit: "Dệt kim",
@@ -8040,12 +8315,14 @@ const vi: Translations = {
     searchingBtn: "Đang tìm kiếm...",
     searchBtn: "Tìm kiếm",
     emptyTitle: "Chưa có công thức nào khớp.",
-    emptyBody: "Hãy thử mở rộng bộ lọc — hoặc bỏ bộ lọc \"thử nghiệm bench đã xác thực\" nếu bạn muốn xem các vải đang trong quá trình phát triển.",
+    emptyBody:
+      'Hãy thử mở rộng bộ lọc — hoặc bỏ bộ lọc "thử nghiệm bench đã xác thực" nếu bạn muốn xem các vải đang trong quá trình phát triển.',
   },
 
   importBrands: {
     title: "Nhập hàng loạt — Thương hiệu",
-    subtitle: "Dán hoặc tải lên CSV các thương hiệu tiềm năng từ triển lãm thương mại, danh sách, hoặc dump nghiên cứu. Chúng tôi sẽ ánh xạ các cột, xem trước xác thực, và ghi idempotent qua cùng một helper seed-brand mà CLI sử dụng.",
+    subtitle:
+      "Dán hoặc tải lên CSV các thương hiệu tiềm năng từ triển lãm thương mại, danh sách, hoặc dump nghiên cứu. Chúng tôi sẽ ánh xạ các cột, xem trước xác thực, và ghi idempotent qua cùng một helper seed-brand mà CLI sử dụng.",
     backLabel: "Pipeline thương hiệu",
     brandNameLabel: "Tên thương hiệu",
     brandNameHint: "(khóa tự nhiên — upsert được khóa ở đây)",
@@ -8063,7 +8340,8 @@ const vi: Translations = {
 
   importContacts: {
     title: "Nhập hàng loạt — Liên hệ",
-    subtitle: "Dán hoặc tải lên CSV các liên hệ. Email là khóa tự nhiên — chúng tôi upsert theo email khi có. Các hàng không có email nhưng có URL LinkedIn được nhập là 'thiếu email' để công việc làm giàu Apollo hiện có có thể theo đuổi. Các hàng không có cái nào bị từ chối.",
+    subtitle:
+      "Dán hoặc tải lên CSV các liên hệ. Email là khóa tự nhiên — chúng tôi upsert theo email khi có. Các hàng không có email nhưng có URL LinkedIn được nhập là 'thiếu email' để công việc làm giàu Apollo hiện có có thể theo đuổi. Các hàng không có cái nào bị từ chối.",
     backLabel: "Quản lý khách hàng tiềm năng",
     firstNameLabel: "Tên",
     lastNameLabel: "Họ",
@@ -8072,7 +8350,8 @@ const vi: Translations = {
     linkedinLabel: "URL LinkedIn",
     linkedinHint: "định danh dự phòng khi thiếu email",
     brandNameLabel: "Tên thương hiệu",
-    brandNameHint: "khớp không phân biệt hoa thường trên Brand.name; không liên kết nếu không tìm thấy",
+    brandNameHint:
+      "khớp không phân biệt hoa thường trên Brand.name; không liên kết nếu không tìm thấy",
     jobTitleLabel: "Chức danh công việc",
     phoneLabel: "Điện thoại",
     titleLabel: "Tiêu đề (kính ngữ)",
@@ -8081,13 +8360,15 @@ const vi: Translations = {
 
   importFactories: {
     title: "Nhập hàng loạt — Nhà máy",
-    subtitle: "Dán hoặc tải lên CSV các nhà máy. Chúng tôi sẽ upsert theo tên (khóa tự nhiên), liên kết với nhà phân phối nếu bạn cung cấp, và đóng dấu các hàng SupplyChainLink cho mỗi thương hiệu đã tồn tại trong Atlas. Các thương hiệu chưa tồn tại được báo cáo là 'thiếu' để bạn có thể chạy nhập thương hiệu trước.",
+    subtitle:
+      "Dán hoặc tải lên CSV các nhà máy. Chúng tôi sẽ upsert theo tên (khóa tự nhiên), liên kết với nhà phân phối nếu bạn cung cấp, và đóng dấu các hàng SupplyChainLink cho mỗi thương hiệu đã tồn tại trong Atlas. Các thương hiệu chưa tồn tại được báo cáo là 'thiếu' để bạn có thể chạy nhập thương hiệu trước.",
     backLabel: "Nhà máy",
     factoryNameLabel: "Tên nhà máy",
     factoryNameHint: "(khóa tự nhiên — upsert được khóa ở đây)",
     countryLabel: "Quốc gia",
     distributorLabel: "Nhà phân phối",
-    distributorHint: "khớp không phân biệt hoa thường trên Distributor.name; bỏ qua nếu không tìm thấy",
+    distributorHint:
+      "khớp không phân biệt hoa thường trên Distributor.name; bỏ qua nếu không tìm thấy",
     brandsLabel: "Thương hiệu",
     brandsHint: "phân cách bằng dấu phẩy; mỗi tên phải tồn tại là một Brand",
     cityLabel: "Thành phố",
@@ -8098,7 +8379,8 @@ const vi: Translations = {
     unavailableTitle: "Báo cáo không khả dụng",
     unavailableBodyPrefix: "Để truy cập lâu dài, đăng nhập tại",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "và tìm báo cáo dưới Báo cáo của tôi, hoặc trả lời email mà cái này đến.",
+    unavailableBodySuffix:
+      "và tìm báo cáo dưới Báo cáo của tôi, hoặc trả lời email mà cái này đến.",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · Báo cáo áp dụng & xác thực",
     heading: "Công thức xử lý & Xác thực FUZE",
@@ -8182,10 +8464,13 @@ const vi: Translations = {
     afterWashesPrefix: "sau",
     afterWashesSuffix: "lần giặt",
     whatDoesThisMean: "Điều này có ý nghĩa gì?",
-    explainerP1: "FUZE là phương pháp xử lý kháng khuẩn vải dệt độc quyền. Metamaterial FUZE liên kết vĩnh viễn với bề mặt sợi trong quá trình hoàn tất vải dệt tiêu chuẩn — không rò rỉ, không PFAS, không thay đổi hóa học đối với cảm giác hoặc độ thoáng khí của vải.",
-    explainerP2: "Việc giảm vi khuẩn xảy ra qua tiếp xúc trực tiếp với metamaterial đã liên kết — đó là lý do FUZE dẫn đầu với ASTM E2149 (thử nghiệm tiếp xúc-diệt được thiết kế cho các chất kháng khuẩn không rò rỉ), cùng với AATCC 100 cho xác thực hình học xếp lớp.",
+    explainerP1:
+      "FUZE là phương pháp xử lý kháng khuẩn vải dệt độc quyền. Metamaterial FUZE liên kết vĩnh viễn với bề mặt sợi trong quá trình hoàn tất vải dệt tiêu chuẩn — không rò rỉ, không PFAS, không thay đổi hóa học đối với cảm giác hoặc độ thoáng khí của vải.",
+    explainerP2:
+      "Việc giảm vi khuẩn xảy ra qua tiếp xúc trực tiếp với metamaterial đã liên kết — đó là lý do FUZE dẫn đầu với ASTM E2149 (thử nghiệm tiếp xúc-diệt được thiết kế cho các chất kháng khuẩn không rò rỉ), cùng với AATCC 100 cho xác thực hình học xếp lớp.",
     certificationsLabel: "Chứng nhận:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® được phê duyệt, đăng ký EPA, California EPA được phê duyệt (Q1 2026), không PFAS.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® được phê duyệt, đăng ký EPA, California EPA được phê duyệt (Q1 2026), không PFAS.",
     sustainabilityTitle: "Bền vững",
     sustainabilityBody: "FUZE đã tiêu thụ trên vải này đến nay.",
     seeMorePrefix: "Xem thêm",
@@ -8201,8 +8486,10 @@ const vi: Translations = {
     metaDescSuffix: "được FUZE Atlas chứng nhận.",
     backArrowPrefix: "←",
     headingSuffix: "— Tác động ESG",
-    heroSubtitle: "Ảnh chụp hàng quý của vải được chứng nhận FUZE và kết quả thử nghiệm kháng khuẩn.",
-    emptyBody: "Chưa có ảnh chụp nào được xuất bản. Báo cáo hàng quý xuất bản vào đầu quý tiếp theo.",
+    heroSubtitle:
+      "Ảnh chụp hàng quý của vải được chứng nhận FUZE và kết quả thử nghiệm kháng khuẩn.",
+    emptyBody:
+      "Chưa có ảnh chụp nào được xuất bản. Báo cáo hàng quý xuất bản vào đầu quý tiếp theo.",
     statFabricsCertified: "Vải đã chứng nhận",
     statTestsPassed: "Thử nghiệm đạt",
     statFuzeLiters: "Lít FUZE",
@@ -8215,7 +8502,8 @@ const vi: Translations = {
   forgotPassword: {
     brandSubtitle: "Đặt lại mật khẩu của bạn",
     cardTitle: "Quên mật khẩu?",
-    cardBody: "Nhập địa chỉ email của bạn và chúng tôi sẽ gửi cho bạn một liên kết để đặt lại mật khẩu.",
+    cardBody:
+      "Nhập địa chỉ email của bạn và chúng tôi sẽ gửi cho bạn một liên kết để đặt lại mật khẩu.",
     emailLabel: "Địa chỉ email",
     emailPlaceholder: "you@801inc.com",
     sendBtn: "Gửi liên kết đặt lại",
@@ -8225,7 +8513,8 @@ const vi: Translations = {
     failedFallback: "Không xử lý được yêu cầu",
     networkError: "Lỗi mạng",
     checkEmailTitle: "Kiểm tra email của bạn",
-    checkEmailBody: "Nếu một tài khoản tồn tại với email đó, bạn sẽ nhận được liên kết đặt lại mật khẩu trong thời gian ngắn.",
+    checkEmailBody:
+      "Nếu một tài khoản tồn tại với email đó, bạn sẽ nhận được liên kết đặt lại mật khẩu trong thời gian ngắn.",
     backToSignIn: "Quay lại đăng nhập",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -8237,8 +8526,10 @@ const vi: Translations = {
     chipLabel: "Lời mời FUZE Atlas",
     headingMiddle: "đã mời",
     headingSuffix: "vào chuỗi cung ứng FUZE của họ",
-    heroSubtitleFallbackPrefix: "sử dụng FUZE Atlas để phối hợp các chương trình dệt may kháng khuẩn trên toàn chuỗi cung ứng của họ.",
-    heroSubtitleFallbackSuffix: "Tham gia cho phép nhà máy nộp vải để thử nghiệm, đặt đơn FUZE và theo dõi kết quả ICP — tất cả liên kết trực tiếp với thương hiệu.",
+    heroSubtitleFallbackPrefix:
+      "sử dụng FUZE Atlas để phối hợp các chương trình dệt may kháng khuẩn trên toàn chuỗi cung ứng của họ.",
+    heroSubtitleFallbackSuffix:
+      "Tham gia cho phép nhà máy nộp vải để thử nghiệm, đặt đơn FUZE và theo dõi kết quả ICP — tất cả liên kết trực tiếp với thương hiệu.",
     notePrefix: "Ghi chú từ",
     closedPrefix: "Lời mời này đã",
     closedReachOutPrefix: "Liên hệ",
@@ -8258,7 +8549,8 @@ const vi: Translations = {
     bdCrumb: "BD",
     crumb: "Playbook",
     heading: "Playbook BD",
-    subtitle: "Hướng dẫn tiếp cận được gắn thẻ theo danh mục. Yêu thích những cái bạn dùng; các thương hiệu hiển thị playbook được đề xuất dựa trên Brand.textileCategory.",
+    subtitle:
+      "Hướng dẫn tiếp cận được gắn thẻ theo danh mục. Yêu thích những cái bạn dùng; các thương hiệu hiển thị playbook được đề xuất dựa trên Brand.textileCategory.",
     failedFallback: "Thất bại",
     emptyBody: "Chưa có playbook nào cho danh mục này.",
     emptySeedHint: "Kích hoạt",
@@ -8271,12 +8563,14 @@ const vi: Translations = {
     adminCrumb: "Quản trị",
     crumb: "Tương quan ICP",
     heading: "Tương quan ICP × AB",
-    subtitle: "Biểu đồ Joseph (KUIU) đã hỏi về. FUZE còn dư trên vải (đo bằng ICP) được vẽ so với tỷ lệ diệt khuẩn trên mọi lần chạy thử nghiệm có thể nhìn thấy thương hiệu trong Atlas. Đường khớp tốt nhất + R² được phủ lên.",
+    subtitle:
+      "Biểu đồ Joseph (KUIU) đã hỏi về. FUZE còn dư trên vải (đo bằng ICP) được vẽ so với tỷ lệ diệt khuẩn trên mọi lần chạy thử nghiệm có thể nhìn thấy thương hiệu trong Atlas. Đường khớp tốt nhất + R² được phủ lên.",
     errorContext: "Tải tương quan ICP",
     couldntLoadPrefix: "Không tải được dữ liệu tương quan",
     networkError: "Lỗi mạng.",
     loadingState: "Đang tải dữ liệu tương quan…",
-    footnote: "Bản sao hướng khách hàng dùng \"FUZE còn dư\" — phép đo metamaterial từ báo cáo ICP của phòng lab. Luôn được dán nhãn FUZE / metamaterial trong sản phẩm gửi khách hàng (quy tắc giọng thương hiệu CLAUDE.md).",
+    footnote:
+      'Bản sao hướng khách hàng dùng "FUZE còn dư" — phép đo metamaterial từ báo cáo ICP của phòng lab. Luôn được dán nhãn FUZE / metamaterial trong sản phẩm gửi khách hàng (quy tắc giọng thương hiệu CLAUDE.md).',
   },
 
   engagementDebug: {
@@ -8298,7 +8592,6 @@ const vi: Translations = {
     loading: "Đang tải…",
     failedToLoad: "Không tải được",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -8381,9 +8674,11 @@ const vi: Translations = {
     summaryAmRows: "Bản ghi kháng khuẩn",
     summaryAliases: "Bí danh nhà máy đã học",
     unknownHeaderTitle: "Cột chưa ánh xạ",
-    unknownHeaderBlurb: "Các cột này chưa được nhận diện. Giá trị được giữ làm ghi chú trên từng hàng vải.",
+    unknownHeaderBlurb:
+      "Các cột này chưa được nhận diện. Giá trị được giữ làm ghi chú trên từng hàng vải.",
     aliasesUnresolvedTitle: "Ánh xạ mỗi nhà máy vào nhà máy hiện có",
-    aliasesUnresolvedBlurb: "Không khớp được các tên nhà máy này. Chọn nhà máy hiện có hoặc tạo mới trước khi cam kết.",
+    aliasesUnresolvedBlurb:
+      "Không khớp được các tên nhà máy này. Chọn nhà máy hiện có hoặc tạo mới trước khi cam kết.",
     aliasMillLabel: "Tên nhà máy trong CSV",
     aliasFactoryPlaceholder: "Chọn nhà máy…",
     aliasFactorySearch: "Tìm nhà máy",

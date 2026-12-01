@@ -88,7 +88,8 @@ const ta: Translations = {
     groupLabPortal: "ஆய்வக போர்டல்",
     allModules: "அனைத்து தொகுதிகள் (முகப்பு)",
     module: "தொகுதி",
-    pickModuleHint: "வலதுபுறம் உள்ள அட்டைகளில் ஒரு தொகுதியைத் தேர்வுசெய்க. பக்கப்பட்டி அந்த தொகுதியின் கருவிகளை மட்டுமே காட்டும். தொகுதிகளை மாற்ற எப்போது வேண்டுமானாலும் \"முகப்பு\" அழுத்தவும்.",
+    pickModuleHint:
+      'வலதுபுறம் உள்ள அட்டைகளில் ஒரு தொகுதியைத் தேர்வுசெய்க. பக்கப்பட்டி அந்த தொகுதியின் கருவிகளை மட்டுமே காட்டும். தொகுதிகளை மாற்ற எப்போது வேண்டுமானாலும் "முகப்பு" அழுத்தவும்.',
     viewAs: "என பார்க்க...",
     exitViewAs: "பார்வையை விட்டு வெளியேறு",
     viewAsSwitching: "மாற்றுகிறது...",
@@ -207,7 +208,8 @@ const ta: Translations = {
     noBrands: "பிராண்டுகள் இல்லை",
     deleteBrand: "பிராண்ட் நீக்கு",
     deleteConfirm: "{name} நீக்கவா?",
-    deleteHasRecords: "இந்த பிராண்டில் {details} உள்ளது. இணைக்கப்பட்ட பதிவுகள் இருந்தால் நீக்குதல் தோல்வியடையலாம்.",
+    deleteHasRecords:
+      "இந்த பிராண்டில் {details} உள்ளது. இணைக்கப்பட்ட பதிவுகள் இருந்தால் நீக்குதல் தோல்வியடையலாம்.",
     deleteSafe: "இந்த பிராண்டில் இணைக்கப்பட்ட பதிவுகள் இல்லை, பாதுகாப்பாக நீக்கலாம்.",
     adminCode: "நிர்வாகி குறியீடு",
     adminCodePlaceholder: "உறுதிப்படுத்த நிர்வாகி குறியீடு உள்ளிடவும்",
@@ -565,7 +567,8 @@ const ta: Translations = {
   // ─── Research ───
   research: {
     title: "AI பிராண்ட் நுண்ணறிவு",
-    subtitle: "{name} பற்றிய AI-இயக்கப்படும் ஆராய்ச்சி — முடிவெடுப்பவர்கள், நிறுவனத் தகவல் மற்றும் விற்பனை வாய்ப்புகளைக் கண்டறியும்",
+    subtitle:
+      "{name} பற்றிய AI-இயக்கப்படும் ஆராய்ச்சி — முடிவெடுப்பவர்கள், நிறுவனத் தகவல் மற்றும் விற்பனை வாய்ப்புகளைக் கண்டறியும்",
     lastResearched: "கடைசி ஆராய்ச்சி: {date} அன்று {time}",
     runResearch: "ஆராய்ச்சி இயக்கு",
     rerunResearch: "மீண்டும் ஆராய்ச்சி இயக்கு",
@@ -573,7 +576,8 @@ const ta: Translations = {
     saveContacts: "தொடர்புகளை பிராண்டில் சேமி",
     dualAiResearching: "Dual-AI {name} ஆராய்ச்சி செய்கிறது...",
     readyToResearch: "{name} ஆராய்ச்சிக்குத் தயார்",
-    readyDescription: "AI இந்தப் பிராண்டை பகுப்பாய்வு செய்து முக்கிய தொடர்புகள், வாய்ப்புகள் மற்றும் விற்பனை கோணங்களைக் கண்டறிய 'ஆராய்ச்சி இயக்கு' என்பதை கிளிக் செய்யுங்கள்.",
+    readyDescription:
+      "AI இந்தப் பிராண்டை பகுப்பாய்வு செய்து முக்கிய தொடர்புகள், வாய்ப்புகள் மற்றும் விற்பனை கோணங்களைக் கண்டறிய 'ஆராய்ச்சி இயக்கு' என்பதை கிளிக் செய்யுங்கள்.",
     companyOverview: "நிறுவன மேலோட்டம்",
     keyDecisionMakers: "முக்கிய முடிவெடுப்பவர்கள்",
     opportunityAnalysis: "வாய்ப்பு பகுப்பாய்வு",
@@ -616,7 +620,8 @@ const ta: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "CSV உள்ளீடு",
-    subtitle: "CSV ஏற்றுமதியை பதிவேற்றவும். FUZE # இருக்கும்போது துணிகளை உருவாக்கி/புதுப்பிப்போம், சமர்ப்பிப்புகளை உருவாக்குவோம், SourceRecord-இல் ஒவ்வொரு வரியையும் சேமிப்போம்.",
+    subtitle:
+      "CSV ஏற்றுமதியை பதிவேற்றவும். FUZE # இருக்கும்போது துணிகளை உருவாக்கி/புதுப்பிப்போம், சமர்ப்பிப்புகளை உருவாக்குவோம், SourceRecord-இல் ஒவ்வொரு வரியையும் சேமிப்போம்.",
     sourceLabel: "மூல அட்டவணை லேபிள்",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "CSV கோப்பு",
@@ -672,18 +677,23 @@ const ta: Translations = {
     pleaseWait: "தயவுசெய்து காத்திருக்கவும்...",
     createAdminBtn: "நிர்வாகி கணக்கை உருவாக்கு",
     signInBtn: "உள்நுழை",
-    setupHelp: "இது முதல் நிர்வாகி கணக்கை உருவாக்குகிறது. அமைப்புகளில் பின்னர் கூடுதல் பயனர்களை சேர்க்கலாம்.",
+    setupHelp:
+      "இது முதல் நிர்வாகி கணக்கை உருவாக்குகிறது. அமைப்புகளில் பின்னர் கூடுதல் பயனர்களை சேர்க்கலாம்.",
     brandAccessTitle: "பிராண்ட் பங்குதாரர் அணுகல்",
-    brandAccessDesc: "நீங்கள் நுண்ணுயிர் எதிர்ப்பு ஜவுளி தீர்வுகளைத் தேடும் பிராண்டா? உங்கள் துணிகள், சோதனை முடிவுகளைக் காண மற்றும் FUZE திட்டத்தை நிர்வகிக்க அணுகலைக் கோரவும்.",
+    brandAccessDesc:
+      "நீங்கள் நுண்ணுயிர் எதிர்ப்பு ஜவுளி தீர்வுகளைத் தேடும் பிராண்டா? உங்கள் துணிகள், சோதனை முடிவுகளைக் காண மற்றும் FUZE திட்டத்தை நிர்வகிக்க அணுகலைக் கோரவும்.",
     requestBrandAccess: "பிராண்ட் அணுகலைக் கோரு",
     factoryAccessTitle: "தொழிற்சாலை / நெசவாலை அணுகல்",
-    factoryAccessDesc: "நீங்கள் ஜவுளி நெசவாலை அல்லது தொழிற்சாலை பங்குதாரரா? துணிகளைச் சமர்ப்பிக்க, FUZE சோதனைக்குக் கோர, முடிவுகளைக் கண்காணிக்க பதிவு செய்யவும்.",
+    factoryAccessDesc:
+      "நீங்கள் ஜவுளி நெசவாலை அல்லது தொழிற்சாலை பங்குதாரரா? துணிகளைச் சமர்ப்பிக்க, FUZE சோதனைக்குக் கோர, முடிவுகளைக் கண்காணிக்க பதிவு செய்யவும்.",
     requestFactoryAccess: "தொழிற்சாலை அணுகலைக் கோரு",
     labAccessTitle: "ஆய்வக அணுகல்",
-    labAccessDesc: "நீங்கள் ஒரு சோதனை ஆய்வகம்? உங்கள் சோதனை அட்டவணை, விலை நிர்வகிக்க மற்றும் FUZE வாடிக்கையாளர்களிடமிருந்து சோதனை கோரிக்கைகளைப் பெற பதிவு செய்யவும்.",
+    labAccessDesc:
+      "நீங்கள் ஒரு சோதனை ஆய்வகம்? உங்கள் சோதனை அட்டவணை, விலை நிர்வகிக்க மற்றும் FUZE வாடிக்கையாளர்களிடமிருந்து சோதனை கோரிக்கைகளைப் பெற பதிவு செய்யவும்.",
     requestLabAccess: "ஆய்வக அணுகலைக் கோர",
     faqTitle: "FUZE FAQ & அறிவுத் தளம்",
-    faqDesc: "FUZE நுண்ணுயிர் எதிர்ப்பு தொழில்நுட்பம் பற்றி கேள்விகள் உள்ளதா? எங்கள் அறிவுத் தளத்தில் தேடவும்.",
+    faqDesc:
+      "FUZE நுண்ணுயிர் எதிர்ப்பு தொழில்நுட்பம் பற்றி கேள்விகள் உள்ளதா? எங்கள் அறிவுத் தளத்தில் தேடவும்.",
     faqPlaceholder: "எ.கா: FUZE மெட்டாமெட்டீரியல் இழைகளுடன் எவ்வாறு பிணைக்கிறது?",
     faqSearch: "தேடு",
     tagline: "நுண்ணுயிர் எதிர்ப்பு ஜவுளி நுண்ணறிவு தளம்",
@@ -749,17 +759,247 @@ const ta: Translations = {
     notesPlaceholder: "உங்கள் திட்ட தேவைகள் பற்றி எங்களுக்குத் தெரிய வேண்டிய வேறு ஏதேனும்...",
     footer: "FUZE Biotech Inc. · துணி நுண்ணறிவு தளம்",
   },
-  home: { goodMorning: "காலை வணக்கம்", goodAfternoon: "மதிய வணக்கம்", goodEvening: "மாலை வணக்கம்", subtitle: "தொடங்க ஒரு தொகுதியைத் தேர்ந்தெடுக்கவும்.", quickJump: "விரைவு செல்", bizDev: "வணிக மேம்பாடு", bizDevBlurb: "Lead, வாடிக்கையாளர்கள், வருவாய்", salesPipeline: "விற்பனை & பைப்லைன்", salesPipelineBlurb: "BD Wizard, விற்பனை வரிசை", operations: "செயல்பாடுகள்", operationsBlurb: "ஆர்டர்கள், சரக்கு, அனுப்புதல், நுகர்வு", qualityLabs: "தரம் & ஆய்வகங்கள்", qualityLabsBlurb: "துணி, ரெசிபி, சோதனை, சான்றிதழ்", partners: "கூட்டாளிகள்", partnersBlurb: "பிராண்டுகள், தொழிற்சாலைகள், விநியோகஸ்தர்கள்", resources: "வளங்கள் & ஆவணங்கள்", resourcesBlurb: "ஆவண நூலகம், SDS/TDS/COA", admin: "நிர்வாகம்", adminBlurb: "பயனர்கள், அமைப்புகள், தணிக்கை பதிவு" },
-  modules: { bdWizard: "BD Wizard", bdSequences: "BD வரிசை", bdScoreboard: "BD ஸ்கோர்போர்டு", bdFunnel: "BD funnel", bdCalendar: "BD நாட்காட்டி", bdPlaybooks: "BD playbook", brandPipeline: "பிராண்ட் பைப்லைன்", brandDiscovery: "பிராண்ட் கண்டுபிடிப்பு", contactHygiene: "தொடர்பு சுகாதாரம்", conversionTracking: "மாற்ற கண்காணிப்பு", pricingVolume: "விலை & அளவு", invoices: "விலைப்பட்டியல்", myTasks: "என் பணிகள்", meetings: "சந்திப்புகள்", kpiDashboard: "KPI டாஷ்போர்டு", submissions: "சமர்ப்பிப்புகள்", tests: "சோதனைகள்", ordersDashboard: "ஆர்டர் டாஷ்போர்டு", productionBatches: "உற்பத்தி தொகுதிகள்", worldwideInventory: "உலகளாவிய சரக்கு", consumptionReorder: "நுகர்வு & மறுஉத்தரவு", distributorRestocks: "விநியோகஸ்தர் மறுசரக்கு", sampleTracking: "மாதிரி கண்காணிப்பு", shippingDocs: "அனுப்புதல் ஆவணங்கள்", commandCenter: "கட்டுப்பாட்டு மையம்", supplyChainGlobe: "சப்ளை சங்கிலி குளோப்", fabrics: "துணிகள்", fabricIntake: "துணி உள்ளீடு", fuzeFabricLibrary: "FUZE துணி நூலகம்", recipeLibrary: "ரெசிபி நூலகம்", recipeCalculator: "ரெசிபி கால்குலேட்டர்", recipeBenchSop: "ரெசிபி பெஞ்ச் SOP", icpSamplePrep: "ICP மாதிரி தயாரிப்பு", icpPrepSop: "ICP தயாரிப்பு SOP", testRequests: "சோதனை கோரிக்கைகள்", ongoingTests: "நடைபெறும் சோதனைகள்", sampleTrials: "மாதிரி சோதனைகள்", testRepository: "சோதனை களஞ்சியம்", interLabVariance: "ஆய்வக இடைவெளி", labReviewQueue: "ஆய்வக மதிப்பாய்வு வரிசை", testCatalogPricing: "சோதனை பட்டியல் & விலை", solarisIrTest: "Solaris IR சோதனை (FZ-500)", brandPartners: "பிராண்ட் கூட்டாளிகள்", factories: "தொழிற்சாலைகள்", distributors: "விநியோகஸ்தர்கள்", distributorDocuments: "விநியோகஸ்தர் ஆவணங்கள்", labs: "ஆய்வகங்கள்", documentLibrary: "ஆவண நூலகம்", productDocuments: "தயாரிப்பு ஆவணங்கள் (TDS/SDS/COA)", sows: "SOW", pricingCalculator: "விலை கால்குலேட்டர்", applicationCalculator: "பயன்பாட்டு கால்குலேட்டர்", fuzeBasics: "FUZE அடிப்படைகள்", howFuzeWorks: "FUZE எவ்வாறு செயல்படுகிறது", lifeCycleAnalysis: "வாழ்நாள் சுழற்சி பகுப்பாய்வு", testingValidation: "சோதனை & சரிபார்ப்பு", performanceStack: "செயல்திறன் (F1–F4)", fuzeStory: "FUZE கதை", applicationMethods: "பயன்பாட்டு முறைகள்", sustainabilityReport: "நிலைத்தன்மை அறிக்கை", pressKit: "பத்திரிகை கிட் (நிர்வாகம்)", publicClaims: "பொது உரிமைகோரல்கள்", complianceCertifications: "இணக்கம் & சான்றிதழ்கள்", marketLandscape: "சந்தை நிலப்பரப்பு", weeklySummary: "வாராந்திர சுருக்கம்", weeklyExecReview: "வாராந்திர நிர்வாக மதிப்பாய்வு", fuzeAiFaq: "FUZE AI FAQ", myProfile: "என் சுயவிவரம்", notifications: "அறிவிப்புகள்", userManagement: "பயனர் நிர்வாகம்", accessRequests: "அணுகல் கோரிக்கைகள்", availabilitySettings: "கிடைக்கும் அமைப்புகள்", exchangeRates: "மாற்று விகிதங்கள்", emailTemplates: "மின்னஞ்சல் வார்ப்புருக்கள்", auditLog: "தணிக்கை பதிவு", orders: "ஆர்டர்கள்", pipeline: "பைப்லைன்", documents: "ஆவணங்கள்", education: "கல்வி", testResults: "சோதனை முடிவுகள்", contacts: "தொடர்புகள்", documentCenter: "ஆவண மையம்", bookMeeting: "சந்திப்பு பதிவு", factorySearch: "தொழிற்சாலை தேடல்", pricingEnvironment: "விலை & சுற்றுச்சூழல்", sustainability: "நிலைத்தன்மை", esgImpactReport: "ESG தாக்க அறிக்கை", submitFabric: "துணி சமர்ப்பி", fabricsAndSubmissions: "துணி & சமர்ப்பிப்புகள்", uploadTestReport: "சோதனை அறிக்கை பதிவேற்று", requestTest: "சோதனை கோரிக்கை", myRequests: "என் கோரிக்கைகள்", orderFuze: "FUZE ஆர்டர்", pricing: "விலை", restockFromFuze: "FUZE-இலிருந்து மறுசரக்கு", factoryOrders: "தொழிற்சாலை ஆர்டர்கள்", subDistributorOrders: "துணை விநியோகஸ்தர் ஆர்டர்கள்", inventoryPricing: "சரக்கு & விலை", fabricPortfolio: "துணி போர்ட்ஃபோலியோ", applyForTest: "சோதனைக்கு விண்ணப்பி", testReports: "சோதனை அறிக்கைகள்", brandPipelineLeads: "பிராண்ட் பைப்லைன் (Lead)", recipeSearch: "ரெசிபி தேடல்", testCatalog: "சோதனை பட்டியல்", uploadReports: "அறிக்கைகள் பதிவேற்று", uploadHistory: "பதிவேற்ற வரலாறு", formsAndDocuments: "படிவங்கள் & ஆவணங்கள்", labProfile: "ஆய்வக சுயவிவரம்" },
-  accounts: { title: "கணக்குகள்", subtitle: "Lead கட்டத்தை கடந்த பிராண்டுகள்.", searchPlaceholder: "பெயர் அல்லது தொடர்பு மூலம் கணக்கைத் தேடவும்…", empty: "இந்த பார்வையில் இன்னும் கணக்குகள் இல்லை", emptyBlurb: "பிராண்டுகள் LEAD-இலிருந்து PRESENTATION அல்லது பின்னர் நகர்ந்தால் கணக்குகள் தோன்றும்.", backToPipeline: "பிராண்ட் பைப்லைனுக்குச் செல்", backToLead: "← Lead-க்குத் திரும்பு", stagePresentation: "விளக்கக்காட்சி", stageBrandTesting: "பிராண்ட் சோதனை", stageFactoryOnboarding: "தொழிற்சாலை ஆன்போர்டிங்", stageFactoryTesting: "தொழிற்சாலை சோதனை", stageProduction: "உற்பத்தி", stageBrandExpansion: "மீள்-இணைப்பு", stageCustomerWon: "வாடிக்கையாளர் பெற்றது" },
-  ordersDashboard: { title: "ஆர்டர் டாஷ்போர்டு", subtitle: "FUZE ஆர்டர் பைப்லைனின் உலகளாவிய பார்வை.", activeOrders: "செயலில் உள்ள ஆர்டர்கள்", pendingApproval: "ஒப்புதலுக்கு காத்திருக்கிறது", shippedWeek: "இந்த வாரம் அனுப்பப்பட்டது", shippedMonth: "அனுப்பப்பட்டது (30 நாள்)", consumed: "நுகர்வு (30 நாள்)", fabricTreated: "துணி சிகிச்சை", openPipeline: "திறந்த பைப்லைன்", litersInFlight: "L பயணத்தில்", distributorStock: "விநியோகஸ்தர் சரக்கு", globalWarehouses: "உலகளாவிய கிடங்குகள்", restockOpen: "திறந்த மறுசரக்கு ஆர்டர்கள்", lowStock: "குறைந்த சரக்கு விநியோகஸ்தர்கள்", belowReorder: "மறுஉத்தரவு புள்ளிக்கு கீழ்", byStatus: "நிலையின் படி ஆர்டர்கள்", weeklyVolume: "வாராந்திர அனுப்புதல் அளவு", barHeightHint: "பார் உயரம் = அனுப்பப்பட்ட லிட்டர்கள்", topFactories: "முதன்மை தொழிற்சாலைகள் (90 நாள்)", topBrands: "முதன்மை பிராண்டுகள் (90 நாள்)", attention: "கவனம் தேவைப்படும் ஆர்டர்கள்", restockInFlight: "பயணத்தில் மறுசரக்கு", recentEvents: "சமீபத்திய வாழ்க்கைச் சுழற்சி நிகழ்வுகள்", statusDraft: "வரைவு", statusQuoted: "மேற்கோள்", statusPendingApproval: "ஒப்புதல் காத்திருப்பு", statusApproved: "அங்கீகரிக்கப்பட்டது", statusProcessing: "செயலாக்கம்", statusShipped: "அனுப்பப்பட்டது", statusDelivered: "வழங்கப்பட்டது", statusCancelled: "ரத்து", noFactoryOrders: "கடந்த 90 நாட்களில் தொழிற்சாலை ஆர்டர்கள் இல்லை.", noBrandAllocations: "கடந்த 90 நாட்களில் பிராண்ட் ஒதுக்கீடுகள் இல்லை.", noActionable: "திறந்த ஆர்டர்கள் இல்லை. 🎉", aboveReorder: "அனைத்து விநியோகஸ்தர்களும் மறுஉத்தரவு புள்ளிக்கு மேலே. ✓", noRestockInFlight: "திறந்த மறுசரக்கு ஆர்டர்கள் இல்லை.", noRecentEvents: "சமீபத்திய நிகழ்வுகள் இல்லை.", ordersWord: "ஆர்டர்கள்", colOrder: "ஆர்டர்", colFactory: "தொழிற்சாலை", colBrand: "பிராண்ட்", colVolume: "அளவு", colValue: "மதிப்பு", colDistributor: "விநியோகஸ்தர்", colStatus: "நிலை", tagsSuffix: "டேக்குகள்", directUSA: "நேரடியாக USA", reorderAtPrefix: "மறுஉத்தரவு", loadContext: "ஆர்டர் டாஷ்போர்டு ஏற்று", loadFailed: "ஆர்டர் டாஷ்போர்டை ஏற்ற முடியவில்லை", networkError: "ஆர்டர் டாஷ்போர்டை ஏற்றும்போது நெட்வொர்க் பிழை.", noData: "தரவு திரும்ப வரவில்லை." },
-  distributorRestockAdmin: { title: "விநியோகஸ்தர் மறுசரக்கு நிர்வாகம்", subtitle: "FUZE → விநியோகஸ்தர் விலை, சரக்கு மற்றும் ஆர்டர் நிறைவேற்றம்", activeDistributors: "செயலில் உள்ள விநியோகஸ்தர்கள்", openOrders: "திறந்த ஆர்டர்கள்", distributorStockGlobal: "விநியோகஸ்தர் சரக்கு (உலகளாவிய)", openOrderSingular: "திறந்த ஆர்டர்", openOrderPlural: "திறந்த ஆர்டர்கள்", fuzePricing: "FUZE விலை", stockOnHand: "கையில் சரக்கு", openOrdersHeader: "திறந்த ஆர்டர்கள்", edit: "திருத்து", cancel: "ரத்து", save: "சேமி", pricePerL: "L-க்கு விலை", pricingNotesPlaceholder: "விலை குறிப்புகள் (விருப்பம்)", savePricing: "விலை சேமி", noPricingSet: "⚠ விலை அமைக்கப்படவில்லை", perLiter: "/லிட்டர்", litersPh: "லிட்டர்கள்", bottlesPh: "பாட்டில்கள்", reorderAtPh: "மறுஉத்தரவு", saveInventory: "சரக்கு சேமி", bottlesSuffix: "பாட்டில்கள்", reorderAtPrefix: "மறுஉத்தரவு", lowFlag: "· குறைவு", trackingLabel: "கண்காணிப்பு:", cancelBtn: "ரத்து", trackingNumPh: "கண்காணிப்பு #", carrierPh: "கேரியர் (DHL, FedEx…)", markShipped: "அனுப்பப்பட்டதாக குறிக்க" },
+  home: {
+    goodMorning: "காலை வணக்கம்",
+    goodAfternoon: "மதிய வணக்கம்",
+    goodEvening: "மாலை வணக்கம்",
+    subtitle: "தொடங்க ஒரு தொகுதியைத் தேர்ந்தெடுக்கவும்.",
+    quickJump: "விரைவு செல்",
+    bizDev: "வணிக மேம்பாடு",
+    bizDevBlurb: "Lead, வாடிக்கையாளர்கள், வருவாய்",
+    salesPipeline: "விற்பனை & பைப்லைன்",
+    salesPipelineBlurb: "BD Wizard, விற்பனை வரிசை",
+    operations: "செயல்பாடுகள்",
+    operationsBlurb: "ஆர்டர்கள், சரக்கு, அனுப்புதல், நுகர்வு",
+    qualityLabs: "தரம் & ஆய்வகங்கள்",
+    qualityLabsBlurb: "துணி, ரெசிபி, சோதனை, சான்றிதழ்",
+    partners: "கூட்டாளிகள்",
+    partnersBlurb: "பிராண்டுகள், தொழிற்சாலைகள், விநியோகஸ்தர்கள்",
+    resources: "வளங்கள் & ஆவணங்கள்",
+    resourcesBlurb: "ஆவண நூலகம், SDS/TDS/COA",
+    admin: "நிர்வாகம்",
+    adminBlurb: "பயனர்கள், அமைப்புகள், தணிக்கை பதிவு",
+  },
+  modules: {
+    bdWizard: "BD Wizard",
+    bdSequences: "BD வரிசை",
+    bdScoreboard: "BD ஸ்கோர்போர்டு",
+    bdFunnel: "BD funnel",
+    bdCalendar: "BD நாட்காட்டி",
+    bdPlaybooks: "BD playbook",
+    brandPipeline: "பிராண்ட் பைப்லைன்",
+    brandDiscovery: "பிராண்ட் கண்டுபிடிப்பு",
+    contactHygiene: "தொடர்பு சுகாதாரம்",
+    conversionTracking: "மாற்ற கண்காணிப்பு",
+    pricingVolume: "விலை & அளவு",
+    invoices: "விலைப்பட்டியல்",
+    myTasks: "என் பணிகள்",
+    meetings: "சந்திப்புகள்",
+    kpiDashboard: "KPI டாஷ்போர்டு",
+    submissions: "சமர்ப்பிப்புகள்",
+    tests: "சோதனைகள்",
+    ordersDashboard: "ஆர்டர் டாஷ்போர்டு",
+    productionBatches: "உற்பத்தி தொகுதிகள்",
+    worldwideInventory: "உலகளாவிய சரக்கு",
+    consumptionReorder: "நுகர்வு & மறுஉத்தரவு",
+    distributorRestocks: "விநியோகஸ்தர் மறுசரக்கு",
+    sampleTracking: "மாதிரி கண்காணிப்பு",
+    shippingDocs: "அனுப்புதல் ஆவணங்கள்",
+    commandCenter: "கட்டுப்பாட்டு மையம்",
+    supplyChainGlobe: "சப்ளை சங்கிலி குளோப்",
+    fabrics: "துணிகள்",
+    fabricIntake: "துணி உள்ளீடு",
+    fuzeFabricLibrary: "FUZE துணி நூலகம்",
+    recipeLibrary: "ரெசிபி நூலகம்",
+    recipeCalculator: "ரெசிபி கால்குலேட்டர்",
+    recipeBenchSop: "ரெசிபி பெஞ்ச் SOP",
+    icpSamplePrep: "ICP மாதிரி தயாரிப்பு",
+    icpPrepSop: "ICP தயாரிப்பு SOP",
+    testRequests: "சோதனை கோரிக்கைகள்",
+    ongoingTests: "நடைபெறும் சோதனைகள்",
+    sampleTrials: "மாதிரி சோதனைகள்",
+    testRepository: "சோதனை களஞ்சியம்",
+    interLabVariance: "ஆய்வக இடைவெளி",
+    labReviewQueue: "ஆய்வக மதிப்பாய்வு வரிசை",
+    testCatalogPricing: "சோதனை பட்டியல் & விலை",
+    solarisIrTest: "Solaris IR சோதனை (FZ-500)",
+    brandPartners: "பிராண்ட் கூட்டாளிகள்",
+    factories: "தொழிற்சாலைகள்",
+    distributors: "விநியோகஸ்தர்கள்",
+    distributorDocuments: "விநியோகஸ்தர் ஆவணங்கள்",
+    labs: "ஆய்வகங்கள்",
+    documentLibrary: "ஆவண நூலகம்",
+    productDocuments: "தயாரிப்பு ஆவணங்கள் (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "விலை கால்குலேட்டர்",
+    applicationCalculator: "பயன்பாட்டு கால்குலேட்டர்",
+    fuzeBasics: "FUZE அடிப்படைகள்",
+    howFuzeWorks: "FUZE எவ்வாறு செயல்படுகிறது",
+    lifeCycleAnalysis: "வாழ்நாள் சுழற்சி பகுப்பாய்வு",
+    testingValidation: "சோதனை & சரிபார்ப்பு",
+    performanceStack: "செயல்திறன் (F1–F4)",
+    fuzeStory: "FUZE கதை",
+    applicationMethods: "பயன்பாட்டு முறைகள்",
+    sustainabilityReport: "நிலைத்தன்மை அறிக்கை",
+    pressKit: "பத்திரிகை கிட் (நிர்வாகம்)",
+    publicClaims: "பொது உரிமைகோரல்கள்",
+    complianceCertifications: "இணக்கம் & சான்றிதழ்கள்",
+    marketLandscape: "சந்தை நிலப்பரப்பு",
+    weeklySummary: "வாராந்திர சுருக்கம்",
+    weeklyExecReview: "வாராந்திர நிர்வாக மதிப்பாய்வு",
+    fuzeAiFaq: "FUZE AI FAQ",
+    myProfile: "என் சுயவிவரம்",
+    notifications: "அறிவிப்புகள்",
+    userManagement: "பயனர் நிர்வாகம்",
+    accessRequests: "அணுகல் கோரிக்கைகள்",
+    availabilitySettings: "கிடைக்கும் அமைப்புகள்",
+    exchangeRates: "மாற்று விகிதங்கள்",
+    emailTemplates: "மின்னஞ்சல் வார்ப்புருக்கள்",
+    auditLog: "தணிக்கை பதிவு",
+    orders: "ஆர்டர்கள்",
+    pipeline: "பைப்லைன்",
+    documents: "ஆவணங்கள்",
+    education: "கல்வி",
+    testResults: "சோதனை முடிவுகள்",
+    contacts: "தொடர்புகள்",
+    documentCenter: "ஆவண மையம்",
+    bookMeeting: "சந்திப்பு பதிவு",
+    factorySearch: "தொழிற்சாலை தேடல்",
+    pricingEnvironment: "விலை & சுற்றுச்சூழல்",
+    sustainability: "நிலைத்தன்மை",
+    esgImpactReport: "ESG தாக்க அறிக்கை",
+    submitFabric: "துணி சமர்ப்பி",
+    fabricsAndSubmissions: "துணி & சமர்ப்பிப்புகள்",
+    uploadTestReport: "சோதனை அறிக்கை பதிவேற்று",
+    requestTest: "சோதனை கோரிக்கை",
+    myRequests: "என் கோரிக்கைகள்",
+    orderFuze: "FUZE ஆர்டர்",
+    pricing: "விலை",
+    restockFromFuze: "FUZE-இலிருந்து மறுசரக்கு",
+    factoryOrders: "தொழிற்சாலை ஆர்டர்கள்",
+    subDistributorOrders: "துணை விநியோகஸ்தர் ஆர்டர்கள்",
+    inventoryPricing: "சரக்கு & விலை",
+    fabricPortfolio: "துணி போர்ட்ஃபோலியோ",
+    applyForTest: "சோதனைக்கு விண்ணப்பி",
+    testReports: "சோதனை அறிக்கைகள்",
+    brandPipelineLeads: "பிராண்ட் பைப்லைன் (Lead)",
+    recipeSearch: "ரெசிபி தேடல்",
+    testCatalog: "சோதனை பட்டியல்",
+    uploadReports: "அறிக்கைகள் பதிவேற்று",
+    uploadHistory: "பதிவேற்ற வரலாறு",
+    formsAndDocuments: "படிவங்கள் & ஆவணங்கள்",
+    labProfile: "ஆய்வக சுயவிவரம்",
+  },
+  accounts: {
+    title: "கணக்குகள்",
+    subtitle: "Lead கட்டத்தை கடந்த பிராண்டுகள்.",
+    searchPlaceholder: "பெயர் அல்லது தொடர்பு மூலம் கணக்கைத் தேடவும்…",
+    empty: "இந்த பார்வையில் இன்னும் கணக்குகள் இல்லை",
+    emptyBlurb:
+      "பிராண்டுகள் LEAD-இலிருந்து PRESENTATION அல்லது பின்னர் நகர்ந்தால் கணக்குகள் தோன்றும்.",
+    backToPipeline: "பிராண்ட் பைப்லைனுக்குச் செல்",
+    backToLead: "← Lead-க்குத் திரும்பு",
+    stagePresentation: "விளக்கக்காட்சி",
+    stageBrandTesting: "பிராண்ட் சோதனை",
+    stageFactoryOnboarding: "தொழிற்சாலை ஆன்போர்டிங்",
+    stageFactoryTesting: "தொழிற்சாலை சோதனை",
+    stageProduction: "உற்பத்தி",
+    stageBrandExpansion: "மீள்-இணைப்பு",
+    stageCustomerWon: "வாடிக்கையாளர் பெற்றது",
+  },
+  ordersDashboard: {
+    title: "ஆர்டர் டாஷ்போர்டு",
+    subtitle: "FUZE ஆர்டர் பைப்லைனின் உலகளாவிய பார்வை.",
+    activeOrders: "செயலில் உள்ள ஆர்டர்கள்",
+    pendingApproval: "ஒப்புதலுக்கு காத்திருக்கிறது",
+    shippedWeek: "இந்த வாரம் அனுப்பப்பட்டது",
+    shippedMonth: "அனுப்பப்பட்டது (30 நாள்)",
+    consumed: "நுகர்வு (30 நாள்)",
+    fabricTreated: "துணி சிகிச்சை",
+    openPipeline: "திறந்த பைப்லைன்",
+    litersInFlight: "L பயணத்தில்",
+    distributorStock: "விநியோகஸ்தர் சரக்கு",
+    globalWarehouses: "உலகளாவிய கிடங்குகள்",
+    restockOpen: "திறந்த மறுசரக்கு ஆர்டர்கள்",
+    lowStock: "குறைந்த சரக்கு விநியோகஸ்தர்கள்",
+    belowReorder: "மறுஉத்தரவு புள்ளிக்கு கீழ்",
+    byStatus: "நிலையின் படி ஆர்டர்கள்",
+    weeklyVolume: "வாராந்திர அனுப்புதல் அளவு",
+    barHeightHint: "பார் உயரம் = அனுப்பப்பட்ட லிட்டர்கள்",
+    topFactories: "முதன்மை தொழிற்சாலைகள் (90 நாள்)",
+    topBrands: "முதன்மை பிராண்டுகள் (90 நாள்)",
+    attention: "கவனம் தேவைப்படும் ஆர்டர்கள்",
+    restockInFlight: "பயணத்தில் மறுசரக்கு",
+    recentEvents: "சமீபத்திய வாழ்க்கைச் சுழற்சி நிகழ்வுகள்",
+    statusDraft: "வரைவு",
+    statusQuoted: "மேற்கோள்",
+    statusPendingApproval: "ஒப்புதல் காத்திருப்பு",
+    statusApproved: "அங்கீகரிக்கப்பட்டது",
+    statusProcessing: "செயலாக்கம்",
+    statusShipped: "அனுப்பப்பட்டது",
+    statusDelivered: "வழங்கப்பட்டது",
+    statusCancelled: "ரத்து",
+    noFactoryOrders: "கடந்த 90 நாட்களில் தொழிற்சாலை ஆர்டர்கள் இல்லை.",
+    noBrandAllocations: "கடந்த 90 நாட்களில் பிராண்ட் ஒதுக்கீடுகள் இல்லை.",
+    noActionable: "திறந்த ஆர்டர்கள் இல்லை. 🎉",
+    aboveReorder: "அனைத்து விநியோகஸ்தர்களும் மறுஉத்தரவு புள்ளிக்கு மேலே. ✓",
+    noRestockInFlight: "திறந்த மறுசரக்கு ஆர்டர்கள் இல்லை.",
+    noRecentEvents: "சமீபத்திய நிகழ்வுகள் இல்லை.",
+    ordersWord: "ஆர்டர்கள்",
+    colOrder: "ஆர்டர்",
+    colFactory: "தொழிற்சாலை",
+    colBrand: "பிராண்ட்",
+    colVolume: "அளவு",
+    colValue: "மதிப்பு",
+    colDistributor: "விநியோகஸ்தர்",
+    colStatus: "நிலை",
+    tagsSuffix: "டேக்குகள்",
+    directUSA: "நேரடியாக USA",
+    reorderAtPrefix: "மறுஉத்தரவு",
+    loadContext: "ஆர்டர் டாஷ்போர்டு ஏற்று",
+    loadFailed: "ஆர்டர் டாஷ்போர்டை ஏற்ற முடியவில்லை",
+    networkError: "ஆர்டர் டாஷ்போர்டை ஏற்றும்போது நெட்வொர்க் பிழை.",
+    noData: "தரவு திரும்ப வரவில்லை.",
+  },
+  distributorRestockAdmin: {
+    title: "விநியோகஸ்தர் மறுசரக்கு நிர்வாகம்",
+    subtitle: "FUZE → விநியோகஸ்தர் விலை, சரக்கு மற்றும் ஆர்டர் நிறைவேற்றம்",
+    activeDistributors: "செயலில் உள்ள விநியோகஸ்தர்கள்",
+    openOrders: "திறந்த ஆர்டர்கள்",
+    distributorStockGlobal: "விநியோகஸ்தர் சரக்கு (உலகளாவிய)",
+    openOrderSingular: "திறந்த ஆர்டர்",
+    openOrderPlural: "திறந்த ஆர்டர்கள்",
+    fuzePricing: "FUZE விலை",
+    stockOnHand: "கையில் சரக்கு",
+    openOrdersHeader: "திறந்த ஆர்டர்கள்",
+    edit: "திருத்து",
+    cancel: "ரத்து",
+    save: "சேமி",
+    pricePerL: "L-க்கு விலை",
+    pricingNotesPlaceholder: "விலை குறிப்புகள் (விருப்பம்)",
+    savePricing: "விலை சேமி",
+    noPricingSet: "⚠ விலை அமைக்கப்படவில்லை",
+    perLiter: "/லிட்டர்",
+    litersPh: "லிட்டர்கள்",
+    bottlesPh: "பாட்டில்கள்",
+    reorderAtPh: "மறுஉத்தரவு",
+    saveInventory: "சரக்கு சேமி",
+    bottlesSuffix: "பாட்டில்கள்",
+    reorderAtPrefix: "மறுஉத்தரவு",
+    lowFlag: "· குறைவு",
+    trackingLabel: "கண்காணிப்பு:",
+    cancelBtn: "ரத்து",
+    trackingNumPh: "கண்காணிப்பு #",
+    carrierPh: "கேரியர் (DHL, FedEx…)",
+    markShipped: "அனுப்பப்பட்டதாக குறிக்க",
+  },
   distributorPortal: {
     crumb: "விநியோகஸ்தர் போர்டல்",
     landing: {
       crumb: "விநியோகஸ்தர் போர்டல்",
       heading: "மீண்டும் வரவேற்கிறோம்",
-      subheading: "உங்கள் FUZE விநியோக ஆவணங்கள், விலைப்பட்டியல்கள் மற்றும் தளவாடங்களை நிர்வகிக்கவும்",
+      subheading:
+        "உங்கள் FUZE விநியோக ஆவணங்கள், விலைப்பட்டியல்கள் மற்றும் தளவாடங்களை நிர்வகிக்கவும்",
       stockOnHand: "FUZE கையிருப்பு",
       carboysSuffix: "கார்பாய்கள்",
       reorderAt: "மீள்-ஆர்டர் புள்ளி",
@@ -783,7 +1023,8 @@ const ta: Translations = {
       unpaidSuffix: "செலுத்தப்படாதது",
       documents: "ஆவணங்கள்",
       restockTitle: "FUZE-ல் இருந்து மீள்-ஆர்டர்",
-      restockBody: "FUZE தலைமை அலுவலகத்திலிருந்து நேரடியாக கார்பாய்கள், கேலார்ட்கள் அல்லது கொள்கலன்களை ஆர்டர் செய்யவும்",
+      restockBody:
+        "FUZE தலைமை அலுவலகத்திலிருந்து நேரடியாக கார்பாய்கள், கேலார்ட்கள் அல்லது கொள்கலன்களை ஆர்டர் செய்யவும்",
       restockCta: "புதிய ஆர்டர் வைக்க →",
       inventoryTitle: "சரக்கு & விலை நிர்ணயம்",
       inventoryBody: "சரக்கு அளவுகள் மற்றும் தொழிற்சாலை விலை அடுக்குகள்",
@@ -883,8 +1124,7 @@ const ta: Translations = {
     documentsPage: {
       crumbCurrent: "ஆவணங்கள்",
       pageTitle: "ஆவணங்கள்",
-      pageSubtitle:
-        "இணக்க தொகுப்பு, C of A, BOL, சுங்கம் மற்றும் இறக்குமதி/ஏற்றுமதி ஆவணங்கள்.",
+      pageSubtitle: "இணக்க தொகுப்பு, C of A, BOL, சுங்கம் மற்றும் இறக்குமதி/ஏற்றுமதி ஆவணங்கள்.",
     },
     testRequestPage: {
       crumbCurrent: "சோதனைக்கு விண்ணப்பிக்கவும்",
@@ -931,9 +1171,74 @@ const ta: Translations = {
         "குழு உறுப்பினர்களை அழைக்கவும், பாத்திரங்களை நிர்வகிக்கவும், வெளியேறிய உறுப்பினர்களுக்கான அணுகலை ரத்து செய்யவும்.",
     },
   },
-  restock: { title: "FUZE-இலிருந்து மறுசரக்கு", subtitle: "Salt Lake City தலைமையகத்திலிருந்து நேரடியாக FUZE தயாரிப்பு ஆர்டர்", yourPrice: "உங்கள் FUZE விலை", perLiter: "ஒரு லிட்டருக்கு", fobSlc: "FOB Salt Lake City", pricingNotSet: "விலை அமைக்கப்படவில்லை", pricingNotSetBlurb: "விலை அமைக்க andrew@fuze47.com-ஐ தொடர்பு கொள்ளவும்", newOrder: "புதிய மறுசரக்கு ஆர்டர்", selectUnit: "அலகு வகையைத் தேர்ந்தெடு", quantity: "அளவு", shipTo: "பதிவு செய்யப்பட்ட முகவரிக்கு அனுப்பு", notes: "குறிப்புகள் (விருப்பம்)", submit: "ஒப்புதலுக்காக ஆர்டர் சமர்ப்பி", pricingRequired: "விலை அமைக்கப்படவில்லை — FUZE HQ-ஐ தொடர்பு கொள்ளவும்", summary: "ஆர்டர் சுருக்கம்", total: "மொத்தம்", history: "ஆர்டர் வரலாறு", noOrders: "இன்னும் மறுசரக்கு ஆர்டர்கள் இல்லை", confirmReceipt: "பெற்றதை உறுதிப்படுத்து", unitCarboy: "கேர்போய்", unitGaylord: "Gaylord", unit20: "20' கொள்கலன்", unit40: "40' கொள்கலன்", internationalMin: "சர்வதேச விநியோகஸ்தர்கள்: குறைந்தபட்சம் 1 Gaylord (32 கேர்போய் / 608 L)", noShelfLife: "FUZE-க்கு காலாவதி தேதி இல்லை", everyShipment: "ஒவ்வொரு அனுப்புதலும் QR மூலம் SDS மற்றும் COA உள்ளடக்கியது", leadTime: "உற்பத்தி நேரம்: பொதுவாக 10-14 நாட்கள்" },
-  batches: { title: "உற்பத்தி தொகுதிகள்", subtitle: "ஒவ்வொரு தொகுதிக்கும் QR ஸ்டிக்கர் வடிவமைப்பு அச்சிடப்பட்டு வழங்கப்படுகிறது.", newBatch: "+ புதிய தொகுதி", logNew: "புதிய உற்பத்தி தொகுதியை பதிவு செய்", productionDate: "உற்பத்தி தேதி", volumeProduced: "உற்பத்தி அளவு (L)", bottles: "பாட்டில்கள் (19 L)", concentration: "செறிவு (mg/L)", coaUrl: "COA URL (உருவாக்கத்தில் விருப்பம்)", qcPassed: "QC தேர்ச்சி", qcFailed: "QC தோல்வி", coaAttached: "COA இணைக்கப்பட்டது", coaPending: "COA காத்திருக்கிறது", ordersFilled: "ஆர்டர்கள் நிறைவேற்றப்பட்டன", totalScans: "மொத்த ஸ்கேன்கள்", stickerQr: "QR ஸ்டிக்கர்", downloadPng: "PNG பதிவிறக்கம்", editUpload: "திருத்து / COA பதிவேற்று", empty: "இன்னும் தொகுதிகள் பதிவு செய்யப்படவில்லை", emptyHint: "ஒவ்வொரு உற்பத்தியையும் இங்கே பதிவு செய்யவும்." },
-  verify: { authRequired: "Atlas உள்நுழைவு தேவை", authBlurb: "விவரங்கள் Atlas பயனர்களுக்கு மட்டுமே.", logIn: "Atlas-இல் உள்நுழை →", noAccountBlurb: "கணக்கு இல்லையா? தொடர்பு", notFoundTitle: "தொகுதி கிடைக்கவில்லை", returnToAtlas: "Atlas-க்குத் திரும்பு →", batchVerification: "தொகுதி சரிபார்ப்பு", produced: "உற்பத்தி", batchDetails: "தொகுதி விவரங்கள்", bottlesFilled: "நிரப்பப்பட்ட பாட்டில்கள்", documents: "ஆவணங்கள்", coa: "பகுப்பாய்வு சான்றிதழ் (COA)", coaBlurb: "இந்த தொகுதியின் விவரக்குறிப்பு சரிபார்ப்பு", coaPendingNote: "இந்த தொகுதிக்கான பகுப்பாய்வு சான்றிதழ் இன்னும் பதிவேற்றப்படவில்லை.", noDocs: "TDS / SDS இன்னும் பதிவேற்றப்படவில்லை." },
+  restock: {
+    title: "FUZE-இலிருந்து மறுசரக்கு",
+    subtitle: "Salt Lake City தலைமையகத்திலிருந்து நேரடியாக FUZE தயாரிப்பு ஆர்டர்",
+    yourPrice: "உங்கள் FUZE விலை",
+    perLiter: "ஒரு லிட்டருக்கு",
+    fobSlc: "FOB Salt Lake City",
+    pricingNotSet: "விலை அமைக்கப்படவில்லை",
+    pricingNotSetBlurb: "விலை அமைக்க andrew@fuze47.com-ஐ தொடர்பு கொள்ளவும்",
+    newOrder: "புதிய மறுசரக்கு ஆர்டர்",
+    selectUnit: "அலகு வகையைத் தேர்ந்தெடு",
+    quantity: "அளவு",
+    shipTo: "பதிவு செய்யப்பட்ட முகவரிக்கு அனுப்பு",
+    notes: "குறிப்புகள் (விருப்பம்)",
+    submit: "ஒப்புதலுக்காக ஆர்டர் சமர்ப்பி",
+    pricingRequired: "விலை அமைக்கப்படவில்லை — FUZE HQ-ஐ தொடர்பு கொள்ளவும்",
+    summary: "ஆர்டர் சுருக்கம்",
+    total: "மொத்தம்",
+    history: "ஆர்டர் வரலாறு",
+    noOrders: "இன்னும் மறுசரக்கு ஆர்டர்கள் இல்லை",
+    confirmReceipt: "பெற்றதை உறுதிப்படுத்து",
+    unitCarboy: "கேர்போய்",
+    unitGaylord: "Gaylord",
+    unit20: "20' கொள்கலன்",
+    unit40: "40' கொள்கலன்",
+    internationalMin: "சர்வதேச விநியோகஸ்தர்கள்: குறைந்தபட்சம் 1 Gaylord (32 கேர்போய் / 608 L)",
+    noShelfLife: "FUZE-க்கு காலாவதி தேதி இல்லை",
+    everyShipment: "ஒவ்வொரு அனுப்புதலும் QR மூலம் SDS மற்றும் COA உள்ளடக்கியது",
+    leadTime: "உற்பத்தி நேரம்: பொதுவாக 10-14 நாட்கள்",
+  },
+  batches: {
+    title: "உற்பத்தி தொகுதிகள்",
+    subtitle: "ஒவ்வொரு தொகுதிக்கும் QR ஸ்டிக்கர் வடிவமைப்பு அச்சிடப்பட்டு வழங்கப்படுகிறது.",
+    newBatch: "+ புதிய தொகுதி",
+    logNew: "புதிய உற்பத்தி தொகுதியை பதிவு செய்",
+    productionDate: "உற்பத்தி தேதி",
+    volumeProduced: "உற்பத்தி அளவு (L)",
+    bottles: "பாட்டில்கள் (19 L)",
+    concentration: "செறிவு (mg/L)",
+    coaUrl: "COA URL (உருவாக்கத்தில் விருப்பம்)",
+    qcPassed: "QC தேர்ச்சி",
+    qcFailed: "QC தோல்வி",
+    coaAttached: "COA இணைக்கப்பட்டது",
+    coaPending: "COA காத்திருக்கிறது",
+    ordersFilled: "ஆர்டர்கள் நிறைவேற்றப்பட்டன",
+    totalScans: "மொத்த ஸ்கேன்கள்",
+    stickerQr: "QR ஸ்டிக்கர்",
+    downloadPng: "PNG பதிவிறக்கம்",
+    editUpload: "திருத்து / COA பதிவேற்று",
+    empty: "இன்னும் தொகுதிகள் பதிவு செய்யப்படவில்லை",
+    emptyHint: "ஒவ்வொரு உற்பத்தியையும் இங்கே பதிவு செய்யவும்.",
+  },
+  verify: {
+    authRequired: "Atlas உள்நுழைவு தேவை",
+    authBlurb: "விவரங்கள் Atlas பயனர்களுக்கு மட்டுமே.",
+    logIn: "Atlas-இல் உள்நுழை →",
+    noAccountBlurb: "கணக்கு இல்லையா? தொடர்பு",
+    notFoundTitle: "தொகுதி கிடைக்கவில்லை",
+    returnToAtlas: "Atlas-க்குத் திரும்பு →",
+    batchVerification: "தொகுதி சரிபார்ப்பு",
+    produced: "உற்பத்தி",
+    batchDetails: "தொகுதி விவரங்கள்",
+    bottlesFilled: "நிரப்பப்பட்ட பாட்டில்கள்",
+    documents: "ஆவணங்கள்",
+    coa: "பகுப்பாய்வு சான்றிதழ் (COA)",
+    coaBlurb: "இந்த தொகுதியின் விவரக்குறிப்பு சரிபார்ப்பு",
+    coaPendingNote: "இந்த தொகுதிக்கான பகுப்பாய்வு சான்றிதழ் இன்னும் பதிவேற்றப்படவில்லை.",
+    noDocs: "TDS / SDS இன்னும் பதிவேற்றப்படவில்லை.",
+  },
   factoryPortal: {
     crumb: "தொழிற்சாலை போர்டல்",
     welcomeBack: "மீண்டும் வரவேற்கிறோம்",
@@ -1015,13 +1320,14 @@ const ta: Translations = {
       uploadFailed: "பதிவேற்றம் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.",
       savedBanner: "✓ கோப்பு பதிவேற்றப்பட்டு சேமிக்கப்பட்டது",
       savedBlurb:
-        "உங்கள் கோப்பு கணினியில் உள்ளது. பாகுபடுத்தி நம்பிக்கை எவ்வளவு தரவை நாங்கள் தானாக பெறமுடிந்தது என்பதை காட்டுகிறது — 0% இல் கூட, PDF சேமிக்கப்பட்டு ஒரு நிர்வாகி மதிப்பாய்வு செய்வார். ⏳ \"மதிப்பாய்வு நிலுவையில்\" என்ற லேபிளுடன் அட்டவணையில் தோன்றும்.",
+        'உங்கள் கோப்பு கணினியில் உள்ளது. பாகுபடுத்தி நம்பிக்கை எவ்வளவு தரவை நாங்கள் தானாக பெறமுடிந்தது என்பதை காட்டுகிறது — 0% இல் கூட, PDF சேமிக்கப்பட்டு ஒரு நிர்வாகி மதிப்பாய்வு செய்வார். ⏳ "மதிப்பாய்வு நிலுவையில்" என்ற லேபிளுடன் அட்டவணையில் தோன்றும்.',
       parsedReport: "பாகுபடுத்தப்பட்ட அறிக்கை",
       aiVisionBadge: "🧠 AI பார்வை",
       aiVisionBlurb:
         "PDF-இல் சிறிய அல்லது உரை அடுக்கு இல்லை (படம் ஸ்கேன்). Claude AI பார்வை ஆவணத்தை நேரடியாக படித்து பின்வரும் புலங்களை பிரித்தெடுத்தது. கவனமாக மதிப்பாய்வு செய்க — குறைந்த தர ஸ்கேன்களில் பிரித்தெடுத்தல் எண்களை தவறவிடலாம் அல்லது தவறாக விளக்கலாம்.",
       confidence: "{count}% நம்பிக்கை",
-      lowConfidence: "குறைந்த நம்பிக்கை பாகுபடுத்தல். வடிவம் இன்னும் ஆதரிக்கப்படாமல் இருக்கலாம். ஒரு நிர்வாகி பதிவேற்றப்பட்ட கோப்பை மதிப்பாய்வு செய்வார்.",
+      lowConfidence:
+        "குறைந்த நம்பிக்கை பாகுபடுத்தல். வடிவம் இன்னும் ஆதரிக்கப்படாமல் இருக்கலாம். ஒரு நிர்வாகி பதிவேற்றப்பட்ட கோப்பை மதிப்பாய்வு செய்வார்.",
       fieldTestType: "சோதனை வகை",
       fieldReportNumber: "அறிக்கை #",
       fieldLab: "ஆய்வகம்",
@@ -1038,19 +1344,22 @@ const ta: Translations = {
       colLab: "ஆய்வகம் · தேதி",
       colAction: "செயல்",
       statusPending: "⏳ மதிப்பாய்வு நிலுவையில்",
-      statusPendingTitle: "வெற்றிகரமாக சேமிக்கப்பட்டது ஆனால் பாகுபடுத்தி தரவை பெற முடியவில்லை. ஒரு நிர்வாகி மதிப்பாய்வு செய்து இணைப்பார்.",
+      statusPendingTitle:
+        "வெற்றிகரமாக சேமிக்கப்பட்டது ஆனால் பாகுபடுத்தி தரவை பெற முடியவில்லை. ஒரு நிர்வாகி மதிப்பாய்வு செய்து இணைப்பார்.",
       statusConfirmed: "✓ உறுதிப்படுத்தப்பட்டது",
       unlinked: "இணைக்கப்படாதது",
       washes: "{count} சலவைகள்",
       factoryLabel: "தொழிற்சாலை: {code}",
       download: "↓ பதிவிறக்கம்",
       awaitingReview: "நிர்வாக மதிப்பாய்வுக்கு காத்திருக்கிறது",
-      footerNote: "பாகுபடுத்தி அவற்றை தானாக இணைக்கும் வரை அறிக்கைகள் \"இணைக்கப்படாதது\" எனத் தோன்றும். ஒன்று 24 மணி நேரத்திற்கு மேல் நிலுவையில் இருந்தால், {email} க்கு எழுதுங்கள் மற்றும் கைமுறையாக இணைப்போம்.",
+      footerNote:
+        'பாகுபடுத்தி அவற்றை தானாக இணைக்கும் வரை அறிக்கைகள் "இணைக்கப்படாதது" எனத் தோன்றும். ஒன்று 24 மணி நேரத்திற்கு மேல் நிலுவையில் இருந்தால், {email} க்கு எழுதுங்கள் மற்றும் கைமுறையாக இணைப்போம்.',
     },
     network: {
       crumbCurrent: "பிராண்ட் வலையமைப்பு",
       pageTitle: "பிராண்ட் வலையமைப்பு",
-      pageSubtitle: "Atlas வழியாக நீங்கள் வழங்கும் பிராண்டுகள், மேலும் நிலுவையில் உள்ள அழைப்புகள். பிராண்டின் விநியோக சங்கிலியில் சேர அழைப்பை ஏற்றுக்கொள்.",
+      pageSubtitle:
+        "Atlas வழியாக நீங்கள் வழங்கும் பிராண்டுகள், மேலும் நிலுவையில் உள்ள அழைப்புகள். பிராண்டின் விநியோக சங்கிலியில் சேர அழைப்பை ஏற்றுக்கொள்.",
       loading: "வலையமைப்பை ஏற்றுகிறது...",
       statBrands: "பிராண்டுகள்",
       statPending: "நிலுவையில்",
@@ -1072,9 +1381,11 @@ const ta: Translations = {
     specs: {
       crumbCurrent: "பிராண்ட் விவரக்குறிப்பு",
       pageTitle: "பிராண்ட் விவரக்குறிப்பு",
-      pageSubtitle: "உங்கள் தொழிற்சாலையில் இருந்து துணி எடுக்கும் ஒவ்வொரு பிராண்டும் அவர்களின் FUZE அடுக்கு மற்றும் ICP கேடன்ஸ் தேவைகளுடன். ஒவ்வொரு பிராண்டும் என்ன எதிர்பார்க்கிறது என்பதற்கான குறிப்பு தாளாக பயன்படுத்தவும்.",
+      pageSubtitle:
+        "உங்கள் தொழிற்சாலையில் இருந்து துணி எடுக்கும் ஒவ்வொரு பிராண்டும் அவர்களின் FUZE அடுக்கு மற்றும் ICP கேடன்ஸ் தேவைகளுடன். ஒவ்வொரு பிராண்டும் என்ன எதிர்பார்க்கிறது என்பதற்கான குறிப்பு தாளாக பயன்படுத்தவும்.",
       loading: "விவரக்குறிப்புகளை ஏற்றுகிறது...",
-      noBrands: "இன்னும் விவரக்குறிப்பு இல்லை — தற்போது இந்த தொழிற்சாலையுடன் எந்த பிராண்டும் இணைக்கப்படவில்லை.",
+      noBrands:
+        "இன்னும் விவரக்குறிப்பு இல்லை — தற்போது இந்த தொழிற்சாலையுடன் எந்த பிராண்டும் இணைக்கப்படவில்லை.",
       tierLabel: "தேவையான அடுக்கு:",
       cadenceHeader: "ICP கேடன்ஸ்",
       cadenceEveryOrders: "ஒவ்வொரு {n} ஆர்டர்களும்",
@@ -1087,7 +1398,8 @@ const ta: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE சரக்கு",
       pageTitle: "FUZE சரக்கு",
-      pageSubtitle: "இந்த தொழிற்சாலையில் உள்ள உங்கள் FUZE மற்றும் 30-நாள் நுகர்வு வீதம் மற்றும் கணிக்கப்பட்ட மீதமுள்ள நாட்கள். கையில் = பெறப்பட்ட ஆர்டர்கள் − பதிவு செய்யப்பட்ட நுகர்வு.",
+      pageSubtitle:
+        "இந்த தொழிற்சாலையில் உள்ள உங்கள் FUZE மற்றும் 30-நாள் நுகர்வு வீதம் மற்றும் கணிக்கப்பட்ட மீதமுள்ள நாட்கள். கையில் = பெறப்பட்ட ஆர்டர்கள் − பதிவு செய்யப்பட்ட நுகர்வு.",
       loading: "சரக்கை ஏற்றுகிறது...",
       onHandLabel: "கையில் (L)",
       orderedLabel: "மொத்த ஆர்டர் (L)",
@@ -1105,7 +1417,8 @@ const ta: Translations = {
     },
     recipeRequests: {
       pageTitle: "சமையல் கோரிக்கைகள்",
-      pageSubtitle: "பிராண்டுகள் உங்கள் துணிகளில் FUZE சமையலுக்கான கோரிக்கைகளை சமர்ப்பிக்கின்றனர். வேலை தொடங்க ஒப்புக்கொள்க; வளர்ச்சி முடிந்ததும் FUZE Ops சரிபார்க்கப்பட்ட சமையலை இணைக்கும்.",
+      pageSubtitle:
+        "பிராண்டுகள் உங்கள் துணிகளில் FUZE சமையலுக்கான கோரிக்கைகளை சமர்ப்பிக்கின்றனர். வேலை தொடங்க ஒப்புக்கொள்க; வளர்ச்சி முடிந்ததும் FUZE Ops சரிபார்க்கப்பட்ட சமையலை இணைக்கும்.",
       loading: "கோரிக்கைகளை ஏற்றுகிறது...",
       empty: "இன்னும் சமையல் கோரிக்கைகள் இல்லை.",
       emptyBlurb: "ஒரு பிராண்ட் உங்கள் துணிகளில் ஒன்றுக்கான சமையலை கோரும்போது, அது இங்கே தோன்றும்.",
@@ -1121,7 +1434,8 @@ const ta: Translations = {
       notesLabel: "குறிப்புகள்",
       ackButton: "ஒப்புக்கொள்",
       acking: "ஒப்புக்கொள்கிறது...",
-      ackHint: "கோரிக்கையை மேம்பாட்டில் என குறிக்கிறது, இதனால் பிராண்டுக்கு நீங்கள் அதில் வேலை செய்கிறீர்கள் என்று தெரியும்.",
+      ackHint:
+        "கோரிக்கையை மேம்பாட்டில் என குறிக்கிறது, இதனால் பிராண்டுக்கு நீங்கள் அதில் வேலை செய்கிறீர்கள் என்று தெரியும்.",
       ackFailed: "ஒப்புக்கொள்ள முடியவில்லை",
     },
     orderDetail: {
@@ -1154,7 +1468,8 @@ const ta: Translations = {
       shipSubmit: "அனுப்பப்பட்டதாக குறி",
       shipDefaultCarrier: "கேரியர்",
       shipTitleVia: "{carrier} மூலம் அனுப்பப்பட்டது",
-      receivePrompt: "இந்த அனுப்புதல் உங்கள் வசதியில் நல்ல நிலையில் வந்துசேர்ந்ததை உறுதிப்படுத்தவும்.",
+      receivePrompt:
+        "இந்த அனுப்புதல் உங்கள் வசதியில் நல்ல நிலையில் வந்துசேர்ந்ததை உறுதிப்படுத்தவும்.",
       receiveNotesPlaceholder: "பெறுதல் குறிப்புகள் (நிலை, முத்திரைகள், வெப்பநிலை, சேதம்...)",
       receiveSubmit: "பெறுதலை உறுதிப்படுத்து",
       receiveTitle: "தொழிற்சாலையில் பெறப்பட்டது",
@@ -1205,7 +1520,8 @@ const ta: Translations = {
       statDelivered: "வழங்கப்பட்டது",
       filterAll: "அனைத்து ஆர்டர்கள்",
       noOrders: "இன்னும் ஆர்டர்கள் இல்லை",
-      noOrdersBlurb: "FUZE சிகிச்சை, மாதிரிகள் அல்லது ஹேங்டாக்களுக்கான உங்கள் முதல் ஆர்டரை வைக்கவும்.",
+      noOrdersBlurb:
+        "FUZE சிகிச்சை, மாதிரிகள் அல்லது ஹேங்டாக்களுக்கான உங்கள் முதல் ஆர்டரை வைக்கவும்.",
       placeFirstOrder: "முதல் ஆர்டர் வைக்க",
       brandLabel: "பிராண்ட்: {name}",
       brandsLabel: "பிராண்டுகள்: {names}",
@@ -1218,7 +1534,8 @@ const ta: Translations = {
       orderTypeProduction: "உற்பத்தி ஆர்டர்",
       orderTypeProductionDesc: "FUZE சிகிச்சையின் முழு உற்பத்தி அளவு",
       orderTypeSample: "மாதிரி ஆர்டர்",
-      orderTypeSampleDesc: "புதிய கணக்கு அல்லது துணி சோதனைக்கான மாதிரி — FUZE 50% மானியம் வழங்குகிறது",
+      orderTypeSampleDesc:
+        "புதிய கணக்கு அல்லது துணி சோதனைக்கான மாதிரி — FUZE 50% மானியம் வழங்குகிறது",
       orderTypeHangtag: "ஹேங்டாக் ஆர்டர்",
       orderTypeHangtagDesc: "சிகிச்சை அளிக்கப்பட்ட துணிகளுக்கான FUZE-சான்றிதழ் பெற்ற ஹேங்டாக்கள்",
       statusDraft: "வரைவு",
@@ -1250,18 +1567,20 @@ const ta: Translations = {
       acceptQuote: "மேற்கோளை ஏற்று சமர்ப்பி",
       acceptingQuote: "ஏற்றுக்கொள்கிறது...",
       reviewLater: "பின்னர் மதிப்பாய்வு",
-      acceptInfoBlurb: "ஏற்றுக்கொள்வது இந்த ஆர்டரை உங்கள் FUZE கணக்கு மேலாளருக்கு ஒப்புதல் மற்றும் நிறைவேற்றத்திற்காக அனுப்புகிறது.",
+      acceptInfoBlurb:
+        "ஏற்றுக்கொள்வது இந்த ஆர்டரை உங்கள் FUZE கணக்கு மேலாளருக்கு ஒப்புதல் மற்றும் நிறைவேற்றத்திற்காக அனுப்புகிறது.",
       orderTypePrompt: "என்ன ஆர்டர் செய்ய விரும்புகிறீர்கள்?",
       calcToggle: "துணி விவரக்குறிப்பில் இருந்து கணக்கிடு",
       calcRecommended: "(பரிந்துரைக்கப்படுகிறது)",
-      calcIntro: "உங்கள் துணி விவரக்குறிப்புகளை உள்ளிடவும் மற்றும் நாங்கள் தேவையான சரியான FUZE தொகுதியை கணக்கிடுவோம் — உங்கள் வீணாக்கு பஃபர் உட்பட.",
+      calcIntro:
+        "உங்கள் துணி விவரக்குறிப்புகளை உள்ளிடவும் மற்றும் நாங்கள் தேவையான சரியான FUZE தொகுதியை கணக்கிடுவோம் — உங்கள் வீணாக்கு பஃபர் உட்பட.",
       calcMethodLabel: "சிகிச்சை முறை",
       methodExhaustLabel: "எக்ஸாஸ்ட் (சாயக் குளியல்)",
       methodExhaustDesc: "குளியல் வெளியேற்ற முறை",
       methodPadDryCureLabel: "பாட்-உலர்-குணப்படுத்து",
       methodPadDryCureDesc: "ஃபூலார்ட் + உலர்ந்த + குணப்படுத்து",
       methodSprayLabel: "ஸ்ப்ரே",
-      methodSprayDesc: "6\" ஹெட் இடைவெளி, 15 m/min",
+      methodSprayDesc: '6" ஹெட் இடைவெளி, 15 m/min',
       calcMassLabel: "மொத்த துணி நிறை (kg)",
       calcMassPlaceholder: "உங்களுக்கு ஏற்கனவே மொத்த நிறை தெரிந்தால், இங்கே உள்ளிடவும்",
       calcOrCompute: "அல்லது பரிமாணங்களில் இருந்து கணக்கிடு",
@@ -1298,8 +1617,10 @@ const ta: Translations = {
       bottlesLabel: "அல்லது பாட்டில்கள் உள்ளிடவும் (19L)",
       bottlesPlaceholder: "உதா. 10",
       bottlesTotal: "= மொத்தம் {liters}L",
-      bottlesSampleTitle: "மாதிரி ஆர்டர்கள் sub-19L அளவுகளுக்கு மேலே உள்ள தொகுதி புலத்தை பயன்படுத்துகின்றன.",
-      bottlesSampleDisabled: "மாதிரிகளுக்கு முடக்கப்பட்டது — மேலே உள்ள தொகுதி புலத்தை பயன்படுத்தவும்.",
+      bottlesSampleTitle:
+        "மாதிரி ஆர்டர்கள் sub-19L அளவுகளுக்கு மேலே உள்ள தொகுதி புலத்தை பயன்படுத்துகின்றன.",
+      bottlesSampleDisabled:
+        "மாதிரிகளுக்கு முடக்கப்பட்டது — மேலே உள்ள தொகுதி புலத்தை பயன்படுத்தவும்.",
       wastageOutsideLabel: "வீணாக்கு / பாதுகாப்பு பஃபர் —",
       wastageOutsideHint: "QC மற்றும் சரக்கு திட்டமிடலுக்காக ஆர்டரில் சேமிக்கப்பட்டுள்ளது",
       hangtagQtyLabel: "ஹேங்டாக் அளவு",
@@ -1317,26 +1638,32 @@ const ta: Translations = {
       brandsAttributionLabel: "இந்த ஆர்டர் எந்த பிராண்டுக்காக",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ மற்றொரு பிராண்டை சேர்",
-      brandsAttributionBlurb: "ஒவ்வொரு ஆர்டரும் குறைந்தபட்சம் ஒரு பிராண்டுடன் இணைக்கப்பட வேண்டும். இது கணக்கு மேலாண்மை, கமிஷன்கள் மற்றும் பிராண்ட் தள்ளுபடிக்காக பயன்பாட்டை கண்காணிக்கிறது.",
+      brandsAttributionBlurb:
+        "ஒவ்வொரு ஆர்டரும் குறைந்தபட்சம் ஒரு பிராண்டுடன் இணைக்கப்பட வேண்டும். இது கணக்கு மேலாண்மை, கமிஷன்கள் மற்றும் பிராண்ட் தள்ளுபடிக்காக பயன்பாட்டை கண்காணிக்கிறது.",
       brandsAttributionSplit: " பிராண்டுகள் முழுவதும் தொகுதி சதவீதத்தை பிரிக்கவும்.",
       brandSelectPlaceholder: "பிராண்டை தேர்ந்தெடுக்கவும்...",
       brandNotListed: "பிராண்ட் பட்டியலில் இல்லையா? சேர்க்க கோர்",
       requestNewBrand: "புதிய பிராண்ட் கோர்",
-      requestNewBrandBlurb: "ஒரு கோரிக்கையை சமர்ப்பிக்கவும் மற்றும் FUZE பிராண்டை தொடர்பு கொண்டு கணினியில் சேர்க்கும். பிராண்ட் ஒப்புதல் பெற்றதும் உங்கள் ஆர்டரை தொடரலாம்.",
+      requestNewBrandBlurb:
+        "ஒரு கோரிக்கையை சமர்ப்பிக்கவும் மற்றும் FUZE பிராண்டை தொடர்பு கொண்டு கணினியில் சேர்க்கும். பிராண்ட் ஒப்புதல் பெற்றதும் உங்கள் ஆர்டரை தொடரலாம்.",
       requestBrandNamePlaceholder: "பிராண்ட் பெயர் *",
       requestBrandWebsitePlaceholder: "வலைதளம் (விருப்பத்தேர்வு)",
       requestBrandContactPlaceholder: "உங்கள் தொடர்பு (விருப்பத்தேர்வு)",
       requestBrandSubmit: "பிராண்ட் கோரிக்கையை சமர்ப்பி",
       requestBrandSubmitting: "சமர்ப்பிக்கப்படுகிறது...",
-      requestBrandSuccess: "பிராண்ட் \"{name}\" கோரிக்கை சமர்ப்பிக்கப்பட்டது! FUZE மதிப்பாய்வு செய்து தொடர்பு கொள்ளும்.",
+      requestBrandSuccess:
+        'பிராண்ட் "{name}" கோரிக்கை சமர்ப்பிக்கப்பட்டது! FUZE மதிப்பாய்வு செய்து தொடர்பு கொள்ளும்.',
       requestBrandFailed: "பிராண்ட் கோரிக்கையை சமர்ப்பிக்க முடியவில்லை",
-      atLeastOneBrand: "இந்த ஆர்டர் எந்த பிராண்டுக்காக என குறைந்தபட்சம் ஒரு பிராண்டை தேர்ந்தெடுக்கவும். பிராண்ட் பட்டியலில் இல்லையெனில், சேர்க்க 'புதிய பிராண்ட் கோர்' பயன்படுத்தவும்.",
-      allocationsTotalError: "பிராண்ட் தொகுதி ஒதுக்கீடுகள் மொத்தம் 100% இருக்க வேண்டும். தற்போது: {pct}%",
+      atLeastOneBrand:
+        "இந்த ஆர்டர் எந்த பிராண்டுக்காக என குறைந்தபட்சம் ஒரு பிராண்டை தேர்ந்தெடுக்கவும். பிராண்ட் பட்டியலில் இல்லையெனில், சேர்க்க 'புதிய பிராண்ட் கோர்' பயன்படுத்தவும்.",
+      allocationsTotalError:
+        "பிராண்ட் தொகுதி ஒதுக்கீடுகள் மொத்தம் 100% இருக்க வேண்டும். தற்போது: {pct}%",
       fabricLabelOptional: "துணி (விருப்பத்தேர்வு)",
       fabricSelectPlaceholder: "துணியை தேர்ந்தெடுக்கவும்...",
       fabricHint: "எந்த துணி சிகிச்சை அளிக்கப்படுகிறது?",
       purposeLabel: "நோக்கம் / குறிப்புகள்",
-      purposePlaceholderSample: "உதா. புதிய கணக்கு மேம்பாடு — Rhone க்காக பாலியஸ்டர் ஜெர்சியில் FUZE சோதனை",
+      purposePlaceholderSample:
+        "உதா. புதிய கணக்கு மேம்பாடு — Rhone க்காக பாலியஸ்டர் ஜெர்சியில் FUZE சோதனை",
       purposePlaceholderHangtag: "உதா. Q3 உற்பத்தி ஓட்டத்திற்கான FUZE-சான்றிதழ் பெற்ற ஹேங்டாக்கள்",
       purposePlaceholderDefault: "உதா. பிராண்ட் X க்கான உற்பத்தி ஓட்டம் — Q3 விநியோகம்",
       shippingAddressHeader: "அனுப்புதல் முகவரி",
@@ -1346,13 +1673,15 @@ const ta: Translations = {
       additionalNotesLabel: "கூடுதல் குறிப்புகள்",
       additionalNotesPlaceholder: "இந்த ஆர்டருக்கான ஏதேனும் சிறப்பு வழிமுறைகள்...",
       sampleSubsidyTitle: "FUZE மாதிரி ஆதரவு",
-      sampleSubsidyBlurb: "FUZE மாதிரி ஆர்டர் செலவில் 50% மானியம் வழங்குகிறது புதிய கணக்குகளை உருவாக்கி புதிய துணிகளை சோதிக்க உங்களுக்கு உதவும். உங்கள் மேற்கோள் தானாக மானியத்தை பிரதிபலிக்கும்.",
+      sampleSubsidyBlurb:
+        "FUZE மாதிரி ஆர்டர் செலவில் 50% மானியம் வழங்குகிறது புதிய கணக்குகளை உருவாக்கி புதிய துணிகளை சோதிக்க உங்களுக்கு உதவும். உங்கள் மேற்கோள் தானாக மானியத்தை பிரதிபலிக்கும்.",
       getQuote: "மேற்கோள் பெறு",
       generatingQuote: "மேற்கோள் உருவாக்கப்படுகிறது...",
       cancel: "ரத்து செய்",
       createSuccess: "ஆர்டர் {orderNumber} மேற்கோள் {quoteNumber} உடன் உருவாக்கப்பட்டது!",
       createFailed: "ஆர்டர் உருவாக்க முடியவில்லை",
-      acceptedSuccess: "மேற்கோள் ஏற்றுக்கொள்ளப்பட்டது! உங்கள் கணக்கு மேலாளர் மதிப்பாய்வு செய்து ஒப்புதல் அளிப்பார்.",
+      acceptedSuccess:
+        "மேற்கோள் ஏற்றுக்கொள்ளப்பட்டது! உங்கள் கணக்கு மேலாளர் மதிப்பாய்வு செய்து ஒப்புதல் அளிப்பார்.",
       acceptFailed: "மேற்கோள் ஏற்க முடியவில்லை",
       cancelConfirm: "இந்த ஆர்டரை ரத்து செய்ய விரும்புகிறீர்களா?",
       cancelSuccess: "ஆர்டர் ரத்து செய்யப்பட்டது.",
@@ -1382,7 +1711,8 @@ const ta: Translations = {
       cancelOrder: "ஆர்டரை ரத்து செய்",
       close: "மூடு",
       validationHeader: "பயன்பாட்டு சரிபார்ப்பு",
-      validationDetail: "அடுக்கு {tier} இல் {mass} kg க்கு {expected} L எதிர்பார்க்கப்பட்டது. உண்மை: {actual} L.",
+      validationDetail:
+        "அடுக்கு {tier} இல் {mass} kg க்கு {expected} L எதிர்பார்க்கப்பட்டது. உண்மை: {actual} L.",
       validationOk: "தொகுதி பயன்பாட்டுடன் பொருந்துகிறது",
       validationInfo: "தொகுதி எதிர்பார்த்ததில் 10% க்குள் — சரி",
       validationWarn: "தொகுதி எதிர்பார்த்ததில் 10–25% விலகியுள்ளது — மதிப்பாய்வு செய்",
@@ -1515,7 +1845,8 @@ const ta: Translations = {
       section1Title: "1. துணி & சிகிச்சை",
       section2Title: "2. மேற்கோள்",
       section3Title: "3. பிராண்ட் ஒதுக்கீடு",
-      section3Subtitle: "இந்த ஆர்டரை ஒன்று அல்லது அதற்கு மேற்பட்ட பிராண்டுகளுக்கு ஒதுக்கவும். மொத்தம் 100% இருக்க வேண்டும்.",
+      section3Subtitle:
+        "இந்த ஆர்டரை ஒன்று அல்லது அதற்கு மேற்பட்ட பிராண்டுகளுக்கு ஒதுக்கவும். மொத்தம் 100% இருக்க வேண்டும்.",
       section4Title: "4. கொள்முதல் ஆர்டர் & அனுப்புதல்",
       fabricLabel: "துணி",
       fabricSelectPlaceholder: "— துணியை தேர்ந்தெடு —",
@@ -1547,7 +1878,8 @@ const ta: Translations = {
       loadingContext: "ஆர்டர் சூழல் ஏற்றப்படுகிறது…",
       loadErrorTitle: "ஆர்டர் திரையை ஏற்ற முடியவில்லை",
       retryButton: "மீண்டும் முயற்சி",
-      noFabricsHint: "துணிகள் எதுவும் கிடைக்கவில்லை. முதலில் உள்ளீட்டில் ஒரு துணியை சமர்ப்பிக்கவும்.",
+      noFabricsHint:
+        "துணிகள் எதுவும் கிடைக்கவில்லை. முதலில் உள்ளீட்டில் ஒரு துணியை சமர்ப்பிக்கவும்.",
     },
     sampleTrialDetail: {
       breadcrumb: "மாதிரி சோதனைகள்",
@@ -1630,7 +1962,8 @@ const ta: Translations = {
       groupDigest: "சுருக்கங்கள்",
       groupOther: "மற்றவை",
       catFabricSubmission: "துணி சமர்ப்பிப்புகள்",
-      catFabricSubmissionDesc: "ஒரு தொழிற்சாலை துணி சமர்ப்பிப்பை உருவாக்கும் அல்லது புதுப்பிக்கும் போது",
+      catFabricSubmissionDesc:
+        "ஒரு தொழிற்சாலை துணி சமர்ப்பிப்பை உருவாக்கும் அல்லது புதுப்பிக்கும் போது",
       catRecipeGraduated: "செய்முறை பட்டப்படிப்பு",
       catRecipeGraduatedDesc: "ஒரு செய்முறை உற்பத்தி பயன்பாட்டிற்கு தகுதி பெறும் போது",
       catTestRequest: "சோதனை கோரிக்கைகள்",
@@ -1653,9 +1986,11 @@ const ta: Translations = {
       catApprovalPendingDesc:
         "ஒரு சமர்ப்பிப்பு / சோதனை முடிவு / ஆர்டருக்கு உங்கள் அனுமதி தேவைப்படும்போது (முக்கியமானது — இயக்கி வைக்கவும்)",
       catApprovalOverdue: "அனுமதிகள் தாமதம்",
-      catApprovalOverdueDesc: "ஒரு உருப்படி > 5 நாட்களாக உங்கள் அனுமதிக்காக நிலுவையில் இருக்கும்போது",
+      catApprovalOverdueDesc:
+        "ஒரு உருப்படி > 5 நாட்களாக உங்கள் அனுமதிக்காக நிலுவையில் இருக்கும்போது",
       catCrmActivity: "CRM செயல்பாடு",
-      catCrmActivityDesc: "நீங்கள் நிர்வகிக்கும் கணக்குகளில் பதிவு செய்யப்பட்ட குறிப்புகள், அழைப்புகள், கூட்டங்கள்",
+      catCrmActivityDesc:
+        "நீங்கள் நிர்வகிக்கும் கணக்குகளில் பதிவு செய்யப்பட்ட குறிப்புகள், அழைப்புகள், கூட்டங்கள்",
       catWeeklyDigest: "வாராந்திர சுருக்கம்",
       catWeeklyDigestDesc: "திங்கட்கிழமை காலை சுருக்க மின்னஞ்சல்",
       catMonthlyDigest: "மாதாந்திர சுருக்கம்",
@@ -1666,9 +2001,52 @@ const ta: Translations = {
         "நீங்கள் ஒரு நிர்வாகி — இந்த அமைப்புகள் எதுவாக இருந்தாலும் ஒவ்வொரு அறிவிப்பையும் பெறுவீர்கள். அவை இன்னும் உங்கள் சகாக்களுக்கு பொருந்தும்.",
     },
   },
-  fabricTimeline: { crumbCurrent: "காலவரிசை", pageTitle: "FUZE {n} — வாழ்க்கைச் சுழற்சி", pageSubtitle: "FUZE {n}-க்கான ஒவ்வொரு நிகழ்வும்.", loading: "காலவரிசை ஏற்றுகிறது…", notFound: "துணி கிடைக்கவில்லை.", forbidden: "இந்த துணியின் காலவரிசைக்கு அணுகல் இல்லை.", filterAll: "அனைத்தும்", filterSubmissions: "சமர்ப்பிப்புகள்", filterTests: "சோதனைகள்", filterRecipes: "ரெசிபிகள்", filterOrders: "ஆர்டர்கள்", filterConsumption: "நுகர்வு", empty: "வடிகட்டிகளுடன் பொருந்தும் நிகழ்வுகள் இல்லை.", print: "அச்சிடு" },
-  portalFeed: { header: "இப்போது என்ன நடந்தது", blurb: "உங்கள் கணக்கின் சமீபத்திய 10 நிகழ்வுகள்.", empty: "புதிதாக ஒன்றும் இல்லை.", goTo: "திற →", loading: "ஏற்றுகிறது…" },
-  library: { crumbCurrent: "நூலகம்", pageTitle: "ஆவண நூலகம்", pageSubtitle: "FUZE குறிப்பு ஆவணங்கள்.", loading: "நூலகம் ஏற்றுகிறது…", catAll: "அனைத்தும்", catTdsSds: "TDS / SDS", catToxicology: "நச்சுயியல்", catPricing: "விலை", catSustainability: "நிலைத்தன்மை", catEducation: "கல்வி", catClaimsCompliance: "உரிமைகோரல்கள் & இணக்கம்", catApplicationGuide: "பயன்பாட்டு வழிகாட்டி", catCaseStudy: "வழக்கு ஆய்வு", colTitle: "தலைப்பு", colDescription: "விளக்கம்", colCategory: "வகை", colVersion: "பதிப்பு", colEffective: "அமலில்", colDownload: "பதிவிறக்கம்", noDocs: "உங்கள் பாத்திரத்திற்கு இன்னும் ஆவணங்கள் இல்லை.", download: "↓ பதிவிறக்கம்" },
+  fabricTimeline: {
+    crumbCurrent: "காலவரிசை",
+    pageTitle: "FUZE {n} — வாழ்க்கைச் சுழற்சி",
+    pageSubtitle: "FUZE {n}-க்கான ஒவ்வொரு நிகழ்வும்.",
+    loading: "காலவரிசை ஏற்றுகிறது…",
+    notFound: "துணி கிடைக்கவில்லை.",
+    forbidden: "இந்த துணியின் காலவரிசைக்கு அணுகல் இல்லை.",
+    filterAll: "அனைத்தும்",
+    filterSubmissions: "சமர்ப்பிப்புகள்",
+    filterTests: "சோதனைகள்",
+    filterRecipes: "ரெசிபிகள்",
+    filterOrders: "ஆர்டர்கள்",
+    filterConsumption: "நுகர்வு",
+    empty: "வடிகட்டிகளுடன் பொருந்தும் நிகழ்வுகள் இல்லை.",
+    print: "அச்சிடு",
+  },
+  portalFeed: {
+    header: "இப்போது என்ன நடந்தது",
+    blurb: "உங்கள் கணக்கின் சமீபத்திய 10 நிகழ்வுகள்.",
+    empty: "புதிதாக ஒன்றும் இல்லை.",
+    goTo: "திற →",
+    loading: "ஏற்றுகிறது…",
+  },
+  library: {
+    crumbCurrent: "நூலகம்",
+    pageTitle: "ஆவண நூலகம்",
+    pageSubtitle: "FUZE குறிப்பு ஆவணங்கள்.",
+    loading: "நூலகம் ஏற்றுகிறது…",
+    catAll: "அனைத்தும்",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "நச்சுயியல்",
+    catPricing: "விலை",
+    catSustainability: "நிலைத்தன்மை",
+    catEducation: "கல்வி",
+    catClaimsCompliance: "உரிமைகோரல்கள் & இணக்கம்",
+    catApplicationGuide: "பயன்பாட்டு வழிகாட்டி",
+    catCaseStudy: "வழக்கு ஆய்வு",
+    colTitle: "தலைப்பு",
+    colDescription: "விளக்கம்",
+    colCategory: "வகை",
+    colVersion: "பதிப்பு",
+    colEffective: "அமலில்",
+    colDownload: "பதிவிறக்கம்",
+    noDocs: "உங்கள் பாத்திரத்திற்கு இன்னும் ஆவணங்கள் இல்லை.",
+    download: "↓ பதிவிறக்கம்",
+  },
   admin: {
     commandCenter: {
       pageTitle: "கட்டளை மையம்",
@@ -1734,7 +2112,7 @@ const ta: Translations = {
       save: "சேமி",
       saving: "சேமிக்கிறது…",
       cancel: "ரத்து",
-      delConfirm: "\"{name}\" வார்ப்புருவை நீக்கவா?",
+      delConfirm: '"{name}" வார்ப்புருவை நீக்கவா?',
       saveFailed: "சேமிப்பு தோல்வியடைந்தது",
     },
     inventory: {
@@ -1810,13 +2188,12 @@ const ta: Translations = {
       gettingStartedTitle: "தொடங்குதல்",
       gettingStarted1Title: "உங்கள் துணிகளை சேர்க்க",
       gettingStarted1Body:
-        "துணிகளுக்கு சென்று கலவை, எடை மற்றும் கட்டுமான விவரங்களுடன் உங்கள் துணிகளை பதிவு செய்ய \"+ துணி சேர்\" ஐ கிளிக் செய்க.",
+        'துணிகளுக்கு சென்று கலவை, எடை மற்றும் கட்டுமான விவரங்களுடன் உங்கள் துணிகளை பதிவு செய்ய "+ துணி சேர்" ஐ கிளிக் செய்க.',
       gettingStarted2Title: "சோதனை கோர்",
       gettingStarted2Body:
-        "எந்த துணியிலும் \"சோதனை கோர்\" ஐ கிளிக் செய்து சோதனைகளை தேர்ந்தெடுத்து FUZE அல்லது கூட்டாளர் ஆய்வகத்திற்கு சோதனை கோரிக்கை சமர்ப்பிக்க.",
+        'எந்த துணியிலும் "சோதனை கோர்" ஐ கிளிக் செய்து சோதனைகளை தேர்ந்தெடுத்து FUZE அல்லது கூட்டாளர் ஆய்வகத்திற்கு சோதனை கோரிக்கை சமர்ப்பிக்க.',
       gettingStarted3Title: "முன்னேற்றத்தை கண்காணி",
-      gettingStarted3Body:
-        "சமர்ப்பிப்பு பக்கத்தில் குழாயின் வழியே உங்கள் சமர்ப்பிப்புகளை கண்காணி.",
+      gettingStarted3Body: "சமர்ப்பிப்பு பக்கத்தில் குழாயின் வழியே உங்கள் சமர்ப்பிப்புகளை கண்காணி.",
       yourFabricsHeader: "உங்கள் துணிகள்",
       viewAll: "அனைத்தையும் பார் →",
       colFuzeNumber: "FUZE #",
@@ -2059,7 +2436,8 @@ const ta: Translations = {
       supportPhonePlaceholder: "+1-555-0100",
       publicSlugLabel: "பொது ஸ்லக்",
       publicSlugPlaceholder: "kuiu",
-      publicSlugHint: "சிறிய எழுத்துகள், இடைவெளிகள் இல்லை. எதிர்கால /b/<slug> பொது பக்கத்திற்கு ஒதுக்கப்பட்டது.",
+      publicSlugHint:
+        "சிறிய எழுத்துகள், இடைவெளிகள் இல்லை. எதிர்கால /b/<slug> பொது பக்கத்திற்கு ஒதுக்கப்பட்டது.",
       save: "சுயவிவரம் சேமி",
       saving: "சேமிக்கிறது…",
     },
@@ -2095,10 +2473,12 @@ const ta: Translations = {
         "ஒன்று அல்லது இரண்டையும் அமை. தினசரி கடைபிடிப்பு க்ரான் தொழிற்சாலையை ICP சமர்ப்பிப்புக்கு மிகைப்பட்டதாக குறிக்கிறது அவர்களின் கடைசி சோதனைக்குப் பிறகு ஏதேனும் ஒரு பாதை மீறப்பட்டால்.",
       cadenceNBatchesLabel: "ஒவ்வொரு N உற்பத்தி ஆர்டர்கள்",
       cadenceNBatchesPlaceholder: "எ.கா. 5",
-      cadenceNBatchesHint: "கடைசி வெற்றி ICP க்குப் பிறகு ஒவ்வொரு N FuzeOrder வரிசைகளுக்கு ஒரு ICP.",
+      cadenceNBatchesHint:
+        "கடைசி வெற்றி ICP க்குப் பிறகு ஒவ்வொரு N FuzeOrder வரிசைகளுக்கு ஒரு ICP.",
       cadenceLitersLabel: "ஒவ்வொரு X லிட்டர் நுகர்வு",
       cadenceLitersPlaceholder: "எ.கா. 200",
-      cadenceLitersHint: "கடைசி வெற்றி ICP க்குப் பிறகு ஒவ்வொரு X லிட்டர் FuzeConsumption க்கு ஒரு ICP.",
+      cadenceLitersHint:
+        "கடைசி வெற்றி ICP க்குப் பிறகு ஒவ்வொரு X லிட்டர் FuzeConsumption க்கு ஒரு ICP.",
       protocolUrlLabel: "நெறிமுறை ஆவண URL",
       protocolUrlBlurb:
         "உங்கள் நிபந்தனை விதிக்கப்பட்ட நெறிமுறை PDF க்கான பொது இணைப்பு (அல்லது Atlas-ஹோஸ்ட் செய்யப்பட்ட ஆவண URL). உங்கள் சப்ளை சங்கிலி டாஷ்போர்டில் தோன்றுகிறது, எனவே ஒவ்வொரு தொழிற்சாலையும் அதைக் குறிப்பிடலாம்.",
@@ -2176,7 +2556,8 @@ const ta: Translations = {
       sectionApprovers: "அங்கீகாரிப்பவர்கள்",
       sectionOtherContacts: "மற்ற தொடர்புகள்",
       sectionAllContacts: "எல்லா தொடர்புகள்",
-      noContacts: "இன்னும் தொடர்புகள் இல்லை. FUZE உடன் வேலை செய்யும் உங்கள் குழு உறுப்பினர்களை சேர்.",
+      noContacts:
+        "இன்னும் தொடர்புகள் இல்லை. FUZE உடன் வேலை செய்யும் உங்கள் குழு உறுப்பினர்களை சேர்.",
       cardEdit: "திருத்து",
       cardRemove: "அகற்று",
       cardSave: "சேமி",
@@ -2276,8 +2657,7 @@ const ta: Translations = {
     testsList: {
       crumbCurrent: "சோதனைகள்",
       pageTitle: "சோதனை முடிவுகள்",
-      pageSubtitle:
-        "உங்கள் சப்ளை சங்கிலியில் உள்ள துணிகளுக்கான ஆய்வக-சரிபார்க்கப்பட்ட முடிவுகள்.",
+      pageSubtitle: "உங்கள் சப்ளை சங்கிலியில் உள்ள துணிகளுக்கான ஆய்வக-சரிபார்க்கப்பட்ட முடிவுகள்.",
     },
     libraryPage: {
       crumbCurrent: "நூலகம்",
@@ -2345,7 +2725,8 @@ const ta: Translations = {
       pageSubtitle:
         "துணிகளை நீங்கள் சோதிக்கும் ஒவ்வொரு பிராண்டின் விவரக்குறிப்புகள். முடிவுகளை சரியான அடுக்கு மற்றும் தாளத்திற்கு எதிராக மதிப்பெண்ணிட இதை பயன்படுத்தவும்.",
       loading: "விவரக்குறிப்புகள் ஏற்றுகிறது…",
-      noBrands: "இன்னும் பிராண்ட் விவரக்குறிப்புகள் இல்லை — நீங்கள் கையாளும் தொழிற்சாலைகள் தற்போது நிர்ணயிக்கப்பட்ட விவரக்குறிப்பு கொண்ட பிராண்டுடன் இணைக்கப்படவில்லை.",
+      noBrands:
+        "இன்னும் பிராண்ட் விவரக்குறிப்புகள் இல்லை — நீங்கள் கையாளும் தொழிற்சாலைகள் தற்போது நிர்ணயிக்கப்பட்ட விவரக்குறிப்பு கொண்ட பிராண்டுடன் இணைக்கப்படவில்லை.",
       tierLabel: "தேவையான அடுக்கு:",
       cadenceHeader: "ICP தாளம்",
       cadenceEveryOrders: "ஒவ்வொரு {n} ஆர்டர்களுக்கும்",
@@ -2378,7 +2759,8 @@ const ta: Translations = {
       quickProfileLabel: "ஆய்வக சுயவிவரம்",
       quickProfileDesc: "உங்கள் தகவலை புதுப்பிக்கவும்",
       recentRequestsHeader: "சமீபத்திய சோதனை கோரிக்கைகள்",
-      noRequests: "இன்னும் சோதனை கோரிக்கைகள் இல்லை. வாடிக்கையாளர்கள் ஆர்டர்களை சமர்ப்பிக்கும்போது அவை இங்கே தோன்றும்.",
+      noRequests:
+        "இன்னும் சோதனை கோரிக்கைகள் இல்லை. வாடிக்கையாளர்கள் ஆர்டர்களை சமர்ப்பிக்கும்போது அவை இங்கே தோன்றும்.",
       colPoNumber: "PO எண்",
       colBrand: "பிராண்ட்",
       colFabric: "துணி",
@@ -2470,7 +2852,22 @@ const ta: Translations = {
         "இந்த சோதனை வகைக்கான படிப்படியான ஆய்வக படிவம். நீங்கள் முன்னேறும்போது சேமிக்கவும்.",
     },
   },
-  productDocs: { title: "தயாரிப்பு ஆவணங்கள்", subtitle: "முழு தயாரிப்புக்கான பொதுவான ஆவணங்கள் (TDS, SDS, பயன்பாட்டு வழிகாட்டி).", upload: "பதிவேற்று", update: "புதுப்பி", cancel: "ரத்து", save: "சேமி", noDoc: "ஆவணம் இன்னும் பதிவேற்றப்படவில்லை.", uploadedBy: "பதிவேற்றியவர்", viewFile: "கோப்பைப் பார் →", titleField: "தலைப்பு", version: "பதிப்பு (எ.கா. v3.1)", fileUrl: "கோப்பு URL (PDF)", effectiveDate: "அமலில் தேதி", description: "விளக்கம் / குறிப்புகள்" },
+  productDocs: {
+    title: "தயாரிப்பு ஆவணங்கள்",
+    subtitle: "முழு தயாரிப்புக்கான பொதுவான ஆவணங்கள் (TDS, SDS, பயன்பாட்டு வழிகாட்டி).",
+    upload: "பதிவேற்று",
+    update: "புதுப்பி",
+    cancel: "ரத்து",
+    save: "சேமி",
+    noDoc: "ஆவணம் இன்னும் பதிவேற்றப்படவில்லை.",
+    uploadedBy: "பதிவேற்றியவர்",
+    viewFile: "கோப்பைப் பார் →",
+    titleField: "தலைப்பு",
+    version: "பதிப்பு (எ.கா. v3.1)",
+    fileUrl: "கோப்பு URL (PDF)",
+    effectiveDate: "அமலில் தேதி",
+    description: "விளக்கம் / குறிப்புகள்",
+  },
 
   recipeReport: {
     recipeReport: "செய்முறை அறிக்கை",
@@ -2486,7 +2883,8 @@ const ta: Translations = {
     method: "முறை",
     measuredPickup: "அளவிடப்பட்ட பிக்அப்",
     dryToWetBasis: "உலர்-முதல்-ஈரம் · மூன்று மடங்கு சராசரி",
-    pickupDataUnusable: "⚠ பிக்அப் தரவு பயன்படுத்த முடியாதது — கீழ்க்கண்ட செய்முறை மதிப்புகளை நம்ப வேண்டாம்.",
+    pickupDataUnusable:
+      "⚠ பிக்அப் தரவு பயன்படுத்த முடியாதது — கீழ்க்கண்ட செய்முறை மதிப்புகளை நம்ப வேண்டாம்.",
     pickupRerun:
       "சரியான உலர்-முதல்-ஈரம் பிக்அப் பதிவு இல்லை. FUZE பேட் பாஸுக்கு முன்னும் பின்னும் உலர்ந்த மாதிரியை எடைபோட்டு இந்த ஆய்வக சோதனையை மீண்டும் செய்யவும்.",
     fourTierTitle: "நான்கு-நிலை குளியல் செய்முறை — ஒரு லிட்டர் குளியலுக்கு FUZE கிராம்",
@@ -2510,7 +2908,8 @@ const ta: Translations = {
       "அந்த கனஅளவின் குளியலுக்கு சேர்க்க, பின்னர் DI நீரில் குளியல் கனஅளவு வரை நிரப்பவும்.",
     pickupShort: "பிக்அப்",
     stockShort: "பங்கு FUZE",
-    adjustmentTitle: "ஈரமான வரும் துணிக்கான தயாரிப்பு சரிசெய்தல் — ஒரு லிட்டர் குளியலுக்கு FUZE கிராம்",
+    adjustmentTitle:
+      "ஈரமான வரும் துணிக்கான தயாரிப்பு சரிசெய்தல் — ஒரு லிட்டர் குளியலுக்கு FUZE கிராம்",
     adjustmentIntro1: "உங்கள் துணி FUZE பாட்டரில் நுழைந்தால்",
     adjustmentIntro2: "ஏற்கனவே ஈரம்",
     adjustmentIntro3:
@@ -2524,7 +2923,7 @@ const ta: Translations = {
     effectivePickup: "திறம்பட்ட பிக்அப்",
     tooWet: "அதிக ஈரம்",
     adjustmentFooter:
-      "\"அதிக ஈரம்\" என்றால் வரும் ஈரப்பதம் பேட்டரின் சமநிலை பிக்அப்பில் அல்லது அதற்கு மேலே உள்ளது — அந்த நிலை இலக்கில் துணி கூடுதல் FUZE குளியலை ஏற்க முடியாது. சிகிச்சைக்கு முன் துணியை மேலும் உலர்த்தவும், அல்லது அதிக செறிவான குளியலைப் பயன்படுத்தவும் (குறைந்த நிலை → அதிக mg/kg அடிப்படை செய்முறை).",
+      '"அதிக ஈரம்" என்றால் வரும் ஈரப்பதம் பேட்டரின் சமநிலை பிக்அப்பில் அல்லது அதற்கு மேலே உள்ளது — அந்த நிலை இலக்கில் துணி கூடுதல் FUZE குளியலை ஏற்க முடியாது. சிகிச்சைக்கு முன் துணியை மேலும் உலர்த்தவும், அல்லது அதிக செறிவான குளியலைப் பயன்படுத்தவும் (குறைந்த நிலை → அதிக mg/kg அடிப்படை செய்முறை).',
     measurements: "அளவீடுகள்",
     triplicateRuns: "மூன்று மடங்கு மாதிரி ஓட்டங்கள்",
     run: "ஓட்டம்",
@@ -2645,8 +3044,7 @@ const ta: Translations = {
   verifyBatch: {
     authRequired: "Atlas உள்நுழைவு தேவை",
     authBatchPrefix: "தொகுதி",
-    authBlurb:
-      "விவரங்கள் — COA, TDS, SDS உட்பட — Atlas பயனர்களுக்கு மட்டுமே கிடைக்கின்றன.",
+    authBlurb: "விவரங்கள் — COA, TDS, SDS உட்பட — Atlas பயனர்களுக்கு மட்டுமே கிடைக்கின்றன.",
     loginCta: "Atlas-இல் உள்நுழை →",
     noAccountQuestion: "கணக்கு இல்லையா? தொடர்பு கொள்ள",
     notFoundTitle: "தொகுதி கிடைக்கவில்லை",
@@ -2683,7 +3081,8 @@ const ta: Translations = {
     cancel: "ரத்து",
     newShipment: "புதிய அனுப்புதல்",
     fabricLabel: "ஃபேப்ரிக்",
-    fabricRequired: "சமர்ப்பிப்பதற்கு முன் தேடல் பிக்கரில் இருந்து ஒரு ஃபேப்ரிக்கைத் தேர்ந்தெடுக்கவும்.",
+    fabricRequired:
+      "சமர்ப்பிப்பதற்கு முன் தேடல் பிக்கரில் இருந்து ஒரு ஃபேப்ரிக்கைத் தேர்ந்தெடுக்கவும்.",
     fabricSearchPlaceholder: "FUZE எண், வாடிக்கையாளர் குறியீடு, தொழிற்சாலை குறியீடு மூலம் தேடவும்…",
     searching: "தேடுகிறது…",
     noFabricsMatch: "பொருந்தும் ஃபேப்ரிக்குகள் இல்லை.",
@@ -2728,7 +3127,8 @@ const ta: Translations = {
     sampleConditionPlaceholder: "நல்லது, சேதம் முதலியன.",
     saveChanges: "மாற்றங்களைச் சேமி",
     advanceTo: "{status}-க்கு முன்னேறவா?",
-    advanceMessage: "இது அனுப்புதல் நிலையைப் புதுப்பித்து, காவல் சங்கிலி நிகழ்வைப் பதிவு செய்யும். இந்த செயலை நிர்வாகி மட்டுமே மாற்ற முடியும்.",
+    advanceMessage:
+      "இது அனுப்புதல் நிலையைப் புதுப்பித்து, காவல் சங்கிலி நிகழ்வைப் பதிவு செய்யும். இந்த செயலை நிர்வாகி மட்டுமே மாற்ற முடியும்.",
     updateTo: "{status}-க்கு புதுப்பி",
     statusUpdated: "அனுப்புதல் நிலை {status}-க்கு புதுப்பிக்கப்பட்டது",
     failedUpdateStatus: "அனுப்புதல் நிலையைப் புதுப்பிக்க முடியவில்லை",
@@ -2789,8 +3189,10 @@ const ta: Translations = {
     invoiceMarkedAs: "விலைப்பட்டியல் {status} என குறிக்கப்பட்டது",
     markPaidPrompt: "இந்த விலைப்பட்டியலை செலுத்தியதாகக் குறிக்கவா?",
     cancelInvoicePrompt: "இந்த விலைப்பட்டியலை ரத்து செய்யவா?",
-    paidConfirmMsg: "இது விலைப்பட்டியலை செலுத்தியதாகப் பதிவு செய்து வருவாய் கணக்கீடுகளைப் புதுப்பிக்கும். உறுதியா?",
-    cancelConfirmMsg: "இது விலைப்பட்டியலை ரத்து செய்யும். தேவைப்பட்டால் பிறகு நிலையை மீண்டும் மாற்றலாம்.",
+    paidConfirmMsg:
+      "இது விலைப்பட்டியலை செலுத்தியதாகப் பதிவு செய்து வருவாய் கணக்கீடுகளைப் புதுப்பிக்கும். உறுதியா?",
+    cancelConfirmMsg:
+      "இது விலைப்பட்டியலை ரத்து செய்யும். தேவைப்பட்டால் பிறகு நிலையை மீண்டும் மாற்றலாம்.",
     markAsPaid: "செலுத்தியதாகக் குறி",
     cancelInvoice: "விலைப்பட்டியல் ரத்து",
     confirm: "உறுதிப்படுத்து",
@@ -2811,7 +3213,8 @@ const ta: Translations = {
     activity: "செயல்பாடு",
     itemSingular: "உருப்படி",
     itemPlural: "உருப்படிகள்",
-    noActivity: "இன்னும் செயல்பாடு இல்லை. காலவரிசையைத் தொடங்க மின்னஞ்சல் அனுப்பவும் அல்லது அழைப்பைப் பதிவு செய்யவும்.",
+    noActivity:
+      "இன்னும் செயல்பாடு இல்லை. காலவரிசையைத் தொடங்க மின்னஞ்சல் அனுப்பவும் அல்லது அழைப்பைப் பதிவு செய்யவும்.",
     logCallTitle: "அழைப்பைப் பதிவு செய்",
     logCallPlaceholder: "என்ன பேசினீர்கள்? முடிவு, எதிர்ப்புகள், அடுத்த படிகள்...",
     addNoteTitle: "குறிப்பைச் சேர்",
@@ -2819,7 +3222,8 @@ const ta: Translations = {
     moveBrandHint: "இந்த தொடர்பை வேறு பிராண்டுக்கு நகர்த்து (வேலை மாற்றம், M&A, முதலியன)",
     moveBrandBtn: "↪ வேறு பிராண்டுக்கு நகர்த்து",
     moveContactTitle: "தொடர்பை மற்றொரு பிராண்டுக்கு நகர்த்து",
-    moveContactDesc: "பழைய மற்றும் புதிய பிராண்ட் காலவரிசை இரண்டிலும் ஒரு குறிப்பு பதிவு செய்யப்படுகிறது, எனவே தணிக்கைப் பாதை சுத்தமாக இருக்கும்.",
+    moveContactDesc:
+      "பழைய மற்றும் புதிய பிராண்ட் காலவரிசை இரண்டிலும் ஒரு குறிப்பு பதிவு செய்யப்படுகிறது, எனவே தணிக்கைப் பாதை சுத்தமாக இருக்கும்.",
     searchBrands: "பிராண்டுகளைத் தேடு...",
     noMatches: "பொருத்தம் இல்லை.",
     current: "(தற்போது)",
@@ -2841,7 +3245,8 @@ const ta: Translations = {
     subject: "பொருள்",
     message: "செய்தி",
     attachments: "இணைப்புகள்",
-    attachmentsHint: "கோப்புகளை இங்கே விடவும் அல்லது இணைக்க கிளிக் செய்யவும் (PDF, DOCX, படங்கள் முதலியன — மொத்தம் 25 MB)",
+    attachmentsHint:
+      "கோப்புகளை இங்கே விடவும் அல்லது இணைக்க கிளிக் செய்யவும் (PDF, DOCX, படங்கள் முதலியன — மொத்தம் 25 MB)",
     attachmentsExceed: "இணைப்புகள் மொத்தம் 25 MB-ஐ தாண்டுகின்றன — Resend ஏற்காது.",
     removeFile: "{name}-ஐ அகற்று",
     sending: "அனுப்புகிறது…",
@@ -2895,7 +3300,8 @@ const ta: Translations = {
     notesPlaceholder: "கூடுதல் குறிப்புகள்...",
     testServicesPricing: "சோதனை சேவைகள் & விலை",
     addService: "+ சேவையைச் சேர்",
-    noServices: "இன்னும் சேவைகள் சேர்க்கப்படவில்லை. சோதனை வகைகள் மற்றும் அவற்றின் விலையைச் சேர்க்கவும்.",
+    noServices:
+      "இன்னும் சேவைகள் சேர்க்கப்படவில்லை. சோதனை வகைகள் மற்றும் அவற்றின் விலையைச் சேர்க்கவும்.",
     testType: "சோதனை வகை",
     testMethod: "சோதனை முறை",
     selectMethod: "முறையைத் தேர்ந்தெடு...",
@@ -2949,7 +3355,7 @@ const ta: Translations = {
     days: "நாட்கள்",
     rush: "அவசர",
     preferredLabel: "விருப்பமானது",
-    deletePrompt: "\"{name}\"-ஐ நீக்கவா?",
+    deletePrompt: '"{name}"-ஐ நீக்கவா?',
     uploadedToast: "{name} பதிவேற்றப்பட்டது",
     deletedToast: "{name} நீக்கப்பட்டது",
     labAdded: "ஆய்வகம் வெற்றிகரமாக சேர்க்கப்பட்டது",
@@ -2962,22 +3368,26 @@ const ta: Translations = {
   educationMain: {
     kicker: "FUZE அடிப்படைகள்",
     pageTitle: "FUZE எவ்வாறு செயல்படுகிறது — ஏன் அது வித்தியாசம்",
-    pageIntro: "FUZE ஃபேப்ரிக்கின் மீது என்ன வைக்கிறது, பாக்டீரியாவை எவ்வாறு கொல்கிறது, எந்த சோதனைகள் அதை சரியாக அளவிடுகின்றன, மற்றும் ஒரு பிராண்ட் எங்களையும் ஒரு போட்டியாளரையும் (silver-ion / துத்தநாகம் / QAC) தேர்வு செய்யும்போது அதற்கான பொருள் என்ன என்பதைப் பற்றிய நான்கு பகுதிகள் அறிமுகம்.",
+    pageIntro:
+      "FUZE ஃபேப்ரிக்கின் மீது என்ன வைக்கிறது, பாக்டீரியாவை எவ்வாறு கொல்கிறது, எந்த சோதனைகள் அதை சரியாக அளவிடுகின்றன, மற்றும் ஒரு பிராண்ட் எங்களையும் ஒரு போட்டியாளரையும் (silver-ion / துத்தநாகம் / QAC) தேர்வு செய்யும்போது அதற்கான பொருள் என்ன என்பதைப் பற்றிய நான்கு பகுதிகள் அறிமுகம்.",
     forBrands: "பிராண்டுகளுக்கு",
     forFactories: "தொழிற்சாலைகளுக்கு",
     forDistributors: "விநியோகஸ்தர்களுக்கு",
     forSalesReps: "விற்பனை பிரதிநிதிகளுக்கு",
     segmentKicker: "பிரிவின் படி பிட்ச்",
     segmentTitle: "உங்கள் குறிப்பிட்ட தொழிலுக்கு FUZE",
-    segmentIntro: "மேலே உள்ள அறிவியல் உலகளாவியது. கீழே உள்ள ஒவ்வொரு பிரிவிலும் பரிந்துரைக்கப்பட்ட FUZE டியர் ஏணி, சோதனை அடுக்கு, ஒழுங்குமுறை சரிபார்ப்புக் குறிகள் மற்றும் அந்த பார்வையாளர்களுக்காக வடிவமைக்கப்பட்ட அவுட்ரீச் ஹூக் உள்ளது.",
+    segmentIntro:
+      "மேலே உள்ள அறிவியல் உலகளாவியது. கீழே உள்ள ஒவ்வொரு பிரிவிலும் பரிந்துரைக்கப்பட்ட FUZE டியர் ஏணி, சோதனை அடுக்கு, ஒழுங்குமுறை சரிபார்ப்புக் குறிகள் மற்றும் அந்த பார்வையாளர்களுக்காக வடிவமைக்கப்பட்ட அவுட்ரீச் ஹூக் உள்ளது.",
     openSegment: "பிரிவு பக்கத்தைத் திற →",
     dosageKicker: "பகுதி 1 — தடயம்",
     mechanismKicker: "பகுதி 2 — செயல்முறை",
     mechanismTitle: "Leaching அயனிகள் vs நான்-அயனிக் தொடர்பு-கொல்லல்",
     performanceKicker: "பகுதி 3 — செயல்திறன் அடுக்கு (F1 → F4)",
-    performanceTitle: "ஒவ்வொரு டியரும் நிரந்தரம். ஒவ்வொரு படியும் FUZE-இன் ஒரு புதிய அடுக்கைச் சேர்க்கிறது.",
+    performanceTitle:
+      "ஒவ்வொரு டியரும் நிரந்தரம். ஒவ்வொரு படியும் FUZE-இன் ஒரு புதிய அடுக்கைச் சேர்க்கிறது.",
     testsKicker: "பகுதி 4 — ஐந்து சோதனைகள்",
-    testsTitle: "சந்தையில் ஐந்து சோதனைகள் — FUZE-இன் செயல்முறைக்காக வடிவமைக்கப்பட்டது ஒன்று மட்டுமே",
+    testsTitle:
+      "சந்தையில் ஐந்து சோதனைகள் — FUZE-இன் செயல்முறைக்காக வடிவமைக்கப்பட்டது ஒன்று மட்டுமே",
     synthesisKicker: "பகுதி 5 — உங்கள் பிராண்டிற்கான பொருள்",
     synthesisTitle: "ஒவ்வொரு சப்ளை-சங்கிலி சந்திப்பிற்கும் கொண்டு செல்ல மூன்று விஷயங்கள்",
     ctaPricing: "ஒரு குறிப்பிட்ட போட்டியாளருடன் ஒப்பிட்டு செலவை பார்க்கவும்",
@@ -2986,7 +3396,8 @@ const ta: Translations = {
 
   meetingsAdmin: {
     pageTitle: "சந்திப்புகள் & நாட்காட்டி",
-    pageSubtitle: "சந்திப்புகளை திட்டமிடு, பைப்லைன் மைல்கற்களைக் கண்காணி, Teams & Calendar-உடன் ஒத்திசை",
+    pageSubtitle:
+      "சந்திப்புகளை திட்டமிடு, பைப்லைன் மைல்கற்களைக் கண்காணி, Teams & Calendar-உடன் ஒத்திசை",
     newMeeting: "+ புதிய சந்திப்பு",
     loadMeetingsContext: "சந்திப்புகளை ஏற்று",
     networkLoadError: "சந்திப்புகளை ஏற்றும்போது நெட்வொர்க் பிழை.",
@@ -3041,7 +3452,8 @@ const ta: Translations = {
     deleteMeetingMsg: "இது இந்த சந்திப்பை நிரந்தரமாக நீக்கும். இந்த செயலை மாற்ற முடியாது.",
     deleteMeetingConfirm: "சந்திப்பை நீக்கு",
     cancelMeetingTitle: "சந்திப்பை ரத்து செய்யவா?",
-    cancelMeetingMsg: "இது சந்திப்பை ரத்து செய்யப்பட்டதாக குறிக்கும். ரத்து செய்யப்பட்ட வடிகட்டியில் இன்னும் காணலாம்.",
+    cancelMeetingMsg:
+      "இது சந்திப்பை ரத்து செய்யப்பட்டதாக குறிக்கும். ரத்து செய்யப்பட்ட வடிகட்டியில் இன்னும் காணலாம்.",
     cancelMeetingConfirm: "சந்திப்பை ரத்து செய்",
     scheduleFromTpl: "திட்டமிடு: {tpl}",
     newMeetingTitle: "புதிய சந்திப்பு",
@@ -3112,7 +3524,8 @@ const ta: Translations = {
     notes: "குறிப்புகள்",
     saveChanges: "மாற்றங்களைச் சேமி",
     deleteRecipeTitle: "ரெசிபியை நீக்கவா?",
-    deleteRecipeMsg: "இது இந்த ரெசிபியை நூலகத்திலிருந்து நிரந்தரமாக நீக்கும். இந்த செயலை மாற்ற முடியாது.",
+    deleteRecipeMsg:
+      "இது இந்த ரெசிபியை நூலகத்திலிருந்து நிரந்தரமாக நீக்கும். இந்த செயலை மாற்ற முடியாது.",
     deleteRecipeConfirm: "ரெசிபியை நீக்கு",
     recipeCreated: "ரெசிபி உருவாக்கப்பட்டது",
     failedCreate: "ரெசிபியை உருவாக்க முடியவில்லை",
@@ -3120,7 +3533,7 @@ const ta: Translations = {
     failedUpdate: "ரெசிபியைப் புதுப்பிக்க முடியவில்லை",
     recipeDeleted: "ரெசிபி நீக்கப்பட்டது",
     failedDelete: "ரெசிபியை நீக்க முடியவில்லை",
-    recipeCloned: "ரெசிபி \"{name}\" என நகலெடுக்கப்பட்டது",
+    recipeCloned: 'ரெசிபி "{name}" என நகலெடுக்கப்பட்டது',
     failedClone: "ரெசிபியை நகலெடுக்க முடியவில்லை",
     copySuffix: "(நகல்)",
   },
@@ -3181,7 +3594,7 @@ const ta: Translations = {
     estimatedTotal: "மதிப்பிடப்பட்ட மொத்தம்:",
     cancelBtn: "ரத்து",
     createBtn: "PO உருவாக்கு & வரைவு சேமி",
-    noRequestsWithStatus: "\"{label}\" நிலையில் சோதனை கோரிக்கைகள் இல்லை",
+    noRequestsWithStatus: '"{label}" நிலையில் சோதனை கோரிக்கைகள் இல்லை',
     noRequestsYet: "இன்னும் சோதனை கோரிக்கைகள் இல்லை",
     createFirst: "உங்கள் முதல் சோதனை கோரிக்கையை உருவாக்கவும்",
     returnedForRevision: "திருத்தத்திற்கு திருப்பப்பட்டது",
@@ -3298,7 +3711,7 @@ const ta: Translations = {
     manageCategoryTooltip: "வகையை நிர்வகி",
     noDocsThisCategory: "இந்த வகையில் ஆவணங்கள் இல்லை.",
     noDocsYet: "இன்னும் இணக்க ஆவணங்கள் பதிவேற்றப்படவில்லை.",
-    getStartedHint: "தொடங்க \"ஆவணத்தைப் பதிவேற்று\" கிளிக் செய்யவும்.",
+    getStartedHint: 'தொடங்க "ஆவணத்தைப் பதிவேற்று" கிளிக் செய்யவும்.',
     colDocument: "ஆவணம்",
     colCategory: "வகை",
     colVersion: "பதிப்பு",
@@ -3336,7 +3749,8 @@ const ta: Translations = {
     saveChanges: "மாற்றங்களைச் சேமி",
     cancel: "ரத்து",
     deleteDocConfirmTitle: "ஆவணத்தை நீக்கவா?",
-    deleteDocConfirmMsg: "இது இந்த இணக்க ஆவணத்தை நூலகத்திலிருந்து நிரந்தரமாக அகற்றும். இந்த செயலை மாற்ற முடியாது.",
+    deleteDocConfirmMsg:
+      "இது இந்த இணக்க ஆவணத்தை நூலகத்திலிருந்து நிரந்தரமாக அகற்றும். இந்த செயலை மாற்ற முடியாது.",
     deleteDocConfirmBtn: "ஆவணத்தை நீக்கு",
     manageHeaderTemplate: "நிர்வகி: {icon} {label}",
     inCategoryCount: "இந்த வகையில் {count} {label}",
@@ -3348,7 +3762,8 @@ const ta: Translations = {
     renameCount: "{count} {label}-ஐ மறுபெயரிடு",
     renaming: "மறுபெயரிடுகிறது...",
     back: "திரும்பு",
-    deleteCategoryWarning: "அனைத்து {count} {label}-ம் நீங்கள் கீழே தேர்ந்தெடுக்கும் வகைக்கு நகர்த்தப்படும்.",
+    deleteCategoryWarning:
+      "அனைத்து {count} {label}-ம் நீங்கள் கீழே தேர்ந்தெடுக்கும் வகைக்கு நகர்த்தப்படும்.",
     moveDocsTo: "ஆவணங்களை இதற்கு நகர்த்து",
     deleting: "நீக்குகிறது...",
     deleteCategoryConfirm: "வகையை நீக்கு & ஆவணங்களை நகர்த்து",
@@ -3387,20 +3802,27 @@ const ta: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE சான்றளிக்கப்பட்ட சோதனை நெறிமுறை",
-    metaDescription: "FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கிற்கான தேவையான சோதனை நெறிமுறை. ICP-முதலில் சரிபார்ப்பு, UV-மட்டும் கிருமி நீக்கம், குறைந்த-கந்தக வளர்ச்சி ஊடகம், ASTM E2149 முதன்மை சோதனையாக.",
+    metaDescription:
+      "FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கிற்கான தேவையான சோதனை நெறிமுறை. ICP-முதலில் சரிபார்ப்பு, UV-மட்டும் கிருமி நீக்கம், குறைந்த-கந்தக வளர்ச்சி ஊடகம், ASTM E2149 முதன்மை சோதனையாக.",
     breadcrumbEducation: "கல்வி",
     breadcrumbCurrent: "சான்றளிக்கப்பட்ட சோதனை நெறிமுறை",
     requiredReadingBadge: "தேவையான வாசிப்பு",
     pageTitle: "FUZE சான்றளிக்கப்பட்ட சோதனை நெறிமுறை",
-    heroBlurb: "FUZE Technologies ஆதரிக்கும் ஒரே சோதனை நெறிமுறை இதுவே. எந்த விலகல் — வேறு கிருமி நீக்கம், வேறு வளர்ச்சி ஊடகம், வேறு தொடர்பு காலம் அல்லது ICP சரிபார்ப்பைத் தவிர்த்தல் — முடிவுகளை செல்லாததாக்கி அனைவரின் நேரத்தையும் பணத்தையும் வீணாக்குகிறது. சோதனையைக் கோருவதற்கு முன், Atlas அணுகலுக்கு விண்ணப்பிப்பதற்கு முன், அல்லது எந்த ஆய்வகத்திற்கும் மாதிரிகளை அனுப்புவதற்கு முன் இந்தப் பக்கத்தை முழுமையாகப் படிக்கவும்.",
+    heroBlurb:
+      "FUZE Technologies ஆதரிக்கும் ஒரே சோதனை நெறிமுறை இதுவே. எந்த விலகல் — வேறு கிருமி நீக்கம், வேறு வளர்ச்சி ஊடகம், வேறு தொடர்பு காலம் அல்லது ICP சரிபார்ப்பைத் தவிர்த்தல் — முடிவுகளை செல்லாததாக்கி அனைவரின் நேரத்தையும் பணத்தையும் வீணாக்குகிறது. சோதனையைக் கோருவதற்கு முன், Atlas அணுகலுக்கு விண்ணப்பிப்பதற்கு முன், அல்லது எந்த ஆய்வகத்திற்கும் மாதிரிகளை அனுப்புவதற்கு முன் இந்தப் பக்கத்தை முழுமையாகப் படிக்கவும்.",
     sevenRulesLabel: "ஏழு விதிகள்",
-    rule1: "ICP முதலில். mg/kg-இல் ஃபேப்ரிக் loading-இன் ICP உறுதிப்படுத்தல் இல்லாமல் எந்த ஆன்டிமைக்ரோபியல் சோதனையும் தொடங்காது.",
-    rule2: "கிருமி நீக்கம் UV மட்டுமே. 120°C-இல் Autoclave நைலான், பாலியஸ்டர் மற்றும் செயற்கை கலவைகளைத் திறக்கிறது — சோதனையை அழிக்கிறது.",
+    rule1:
+      "ICP முதலில். mg/kg-இல் ஃபேப்ரிக் loading-இன் ICP உறுதிப்படுத்தல் இல்லாமல் எந்த ஆன்டிமைக்ரோபியல் சோதனையும் தொடங்காது.",
+    rule2:
+      "கிருமி நீக்கம் UV மட்டுமே. 120°C-இல் Autoclave நைலான், பாலியஸ்டர் மற்றும் செயற்கை கலவைகளைத் திறக்கிறது — சோதனையை அழிக்கிறது.",
     rule3: "வளர்ச்சி ஊடகம் குறைந்த-கந்தகம். Mueller Hinton Broth விரும்பத்தக்கது.",
-    rule4: "ASTM E2149 தொடர்பு நேரம் குறைந்தபட்சம் 24 மணி நேரம். சோதனை உயிரியாக E. coli-ஐப் பயன்படுத்தவும்.",
+    rule4:
+      "ASTM E2149 தொடர்பு நேரம் குறைந்தபட்சம் 24 மணி நேரம். சோதனை உயிரியாக E. coli-ஐப் பயன்படுத்தவும்.",
     rule5: "ASTM E2149 ஒவ்வொரு FUZE டியருக்கும் பரிந்துரைக்கப்பட்ட முதன்மை சோதனை.",
-    rule6: "AATCC 100, ISO 20743, மற்றும் JIS L 1902 ஆதரிக்கப்படுவது ICP ≥ 1.0 mg/kg-இல் (F1 Full Spectrum) UV கிருமி நீக்கத்துடன் மட்டுமே.",
-    rule7: "ஒவ்வொரு முறைக்கும் சரியான சோதனை உயிரியைப் பயன்படுத்தவும் (§4b-இல் அட்டவணை பார்க்கவும்). எதிர்-வாசனை / activewear உரிமைகோரல்களுக்கு, Moraxella osloensis-ஐ இயக்கவும்.",
+    rule6:
+      "AATCC 100, ISO 20743, மற்றும் JIS L 1902 ஆதரிக்கப்படுவது ICP ≥ 1.0 mg/kg-இல் (F1 Full Spectrum) UV கிருமி நீக்கத்துடன் மட்டுமே.",
+    rule7:
+      "ஒவ்வொரு முறைக்கும் சரியான சோதனை உயிரியைப் பயன்படுத்தவும் (§4b-இல் அட்டவணை பார்க்கவும்). எதிர்-வாசனை / activewear உரிமைகோரல்களுக்கு, Moraxella osloensis-ஐ இயக்கவும்.",
     section1Title: "ICP முதலில் — விதிவிலக்கு இல்லை",
     section2Title: "கிருமி நீக்கம் — UV மட்டுமே",
     section3Title: "வளர்ச்சி ஊடகம் — குறைந்த கந்தகம்",
@@ -3425,20 +3847,25 @@ const ta: Translations = {
     antiOdorBadge: "எதிர்-வாசனை நிலைப்பாடு — Moraxella ஏன் முக்கியம்",
     runItLabel: "எவ்வாறு இயக்குவது:",
     questionsCardTitle: "நெறிமுறை பற்றிய கேள்விகள்?",
-    questionsCardBlurb: "FUZE AI FAQ அரட்டையில் கேளுங்கள் — இது இந்த நெறிமுறையை அட்டவணைப்படுத்தியுள்ளது மற்றும் ICP எல்லைகள், ஆய்வக தேர்வு, மாதிரி தயாரிப்பு, சோதனை வரிசை, அல்லது சரியான நிபந்தனைகளுக்காக உங்கள் ஆய்வகத்திடம் எவ்வாறு கேட்பது போன்ற குறிப்பிட்ட கேள்விகளுக்குப் பதிலளிக்க முடியும்.",
+    questionsCardBlurb:
+      "FUZE AI FAQ அரட்டையில் கேளுங்கள் — இது இந்த நெறிமுறையை அட்டவணைப்படுத்தியுள்ளது மற்றும் ICP எல்லைகள், ஆய்வக தேர்வு, மாதிரி தயாரிப்பு, சோதனை வரிசை, அல்லது சரியான நிபந்தனைகளுக்காக உங்கள் ஆய்வகத்திடம் எவ்வாறு கேட்பது போன்ற குறிப்பிட்ட கேள்விகளுக்குப் பதிலளிக்க முடியும்.",
     openFaqBtn: "FUZE AI FAQ திற →",
-    versionFooter: "நெறிமுறை v1.0 · 2026-05-20 அன்று வெளியிடப்பட்டது · BV Hong Kong சரிபார்ப்பு தொகுப்பு (மே 2026) மற்றும் CAI-Textile தோல்வி ஆராய்ச்சியின் அடிப்படையில். காலாண்டுக்கு ஒருமுறை புதுப்பிப்புகள் வெளியிடப்படுகின்றன.",
+    versionFooter:
+      "நெறிமுறை v1.0 · 2026-05-20 அன்று வெளியிடப்பட்டது · BV Hong Kong சரிபார்ப்பு தொகுப்பு (மே 2026) மற்றும் CAI-Textile தோல்வி ஆராய்ச்சியின் அடிப்படையில். காலாண்டுக்கு ஒருமுறை புதுப்பிப்புகள் வெளியிடப்படுகின்றன.",
   },
 
   educationLifecycle: {
     metaTitle: "FUZE வாழ்நாள் சுழற்சி பகுப்பாய்வு",
-    metaDescription: "FUZE ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சைக்கான Cradle-to-grave LCA — உற்பத்தி, விநியோகம், பயன்பாடு, பயன்பாட்டுக் கட்டம், ஆயுள் முடிவு.",
+    metaDescription:
+      "FUZE ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சைக்கான Cradle-to-grave LCA — உற்பத்தி, விநியோகம், பயன்பாடு, பயன்பாட்டுக் கட்டம், ஆயுள் முடிவு.",
     backLink: "← FUZE அடிப்படைகளுக்குத் திரும்பு",
     heroEyebrow: "வாழ்நாள் சுழற்சி பகுப்பாய்வு",
     heroTitle: "FUZE — Cradle to Grave",
-    heroBlurbPrefix: "FUZE ஆன்டிமைக்ரோபியல் சிகிச்சையின் கட்டமைக்கப்பட்ட ஐந்து-கட்ட சுற்றுச்சூழல் சுயவிவரம், பின்வரும் கட்டமைப்பின்படி",
+    heroBlurbPrefix:
+      "FUZE ஆன்டிமைக்ரோபியல் சிகிச்சையின் கட்டமைக்கப்பட்ட ஐந்து-கட்ட சுற்றுச்சூழல் சுயவிவரம், பின்வரும் கட்டமைப்பின்படி",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA கட்டமைப்பு. செயல்பாட்டு அலகு: F1-சிகிச்சை அளிக்கப்பட்ட பின்னல் ஃபேப்ரிக்கின் ஒரு சதுர மீட்டர் (200 g/m², 100 தொழில்துறை சலவை சுழற்சிகள்). கணினி எல்லை: cradle-to-grave, விலக்குகள் இல்லை.",
+    heroBlurbSuffix:
+      " LCA கட்டமைப்பு. செயல்பாட்டு அலகு: F1-சிகிச்சை அளிக்கப்பட்ட பின்னல் ஃபேப்ரிக்கின் ஒரு சதுர மீட்டர் (200 g/m², 100 தொழில்துறை சலவை சுழற்சிகள்). கணினி எல்லை: cradle-to-grave, விலக்குகள் இல்லை.",
     badgeBrandTeams: "பிராண்ட் நிலைத்தன்மை குழுக்களுக்கு",
     badgeFramework: "ISO 14040 / 14044 கட்டமைப்பு",
     badgeCradle: "Cradle-to-grave",
@@ -3447,43 +3874,55 @@ const ta: Translations = {
     stageOfTemplate: "5-இல் கட்டம் {n} — {label}",
     compareEyebrow: "ஒப்பீட்டு பகுப்பாய்வு",
     compareTitle: "FUZE vs. தற்போதைய ஆன்டிமைக்ரோபியல் வேதியியல்",
-    compareBlurb: "ஆடை மற்றும் வீட்டு-ஜவுளி ஃபினிஷிங்கில் பயன்படுத்தப்படும் மிகவும் பொதுவான மூன்று தற்போதைய வேதியியலுக்கு எதிராக பக்கம்-பக்கம் ஒப்பீடு.",
+    compareBlurb:
+      "ஆடை மற்றும் வீட்டு-ஜவுளி ஃபினிஷிங்கில் பயன்படுத்தப்படும் மிகவும் பொதுவான மூன்று தற்போதைய வேதியியலுக்கு எதிராக பக்கம்-பக்கம் ஒப்பீடு.",
     compareColAttribute: "பண்பு",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "மிக முக்கியமான வேறுபாடு ஃபேப்ரிக்கின் மீது செயலில் உள்ள loading ஆகும். FUZE தற்போதைய leaching வேதியியலை விட 50–500× குறைந்த active loading-இல் சமமான அல்லது சிறந்த ஆன்டிமைக்ரோபியல் செயல்திறனை அடைகிறது — ஒவ்வொரு கீழ்நிலை வாழ்க்கை-சுழற்சி கட்டத்திலும் FUZE-இன் சுற்றுச்சூழல் சுயவிவரத்தின் அடிப்படை இயக்கி.",
+    compareFooter:
+      "மிக முக்கியமான வேறுபாடு ஃபேப்ரிக்கின் மீது செயலில் உள்ள loading ஆகும். FUZE தற்போதைய leaching வேதியியலை விட 50–500× குறைந்த active loading-இல் சமமான அல்லது சிறந்த ஆன்டிமைக்ரோபியல் செயல்திறனை அடைகிறது — ஒவ்வொரு கீழ்நிலை வாழ்க்கை-சுழற்சி கட்டத்திலும் FUZE-இன் சுற்றுச்சூழல் சுயவிவரத்தின் அடிப்படை இயக்கி.",
     headlineEyebrow: "தலைப்பு",
     headlineNumber: "50–500×",
     headlineMid: " ஃபேப்ரிக்கில் குறைந்த active loading ",
     headlineEquivalent: "சமமான அல்லது சிறந்த",
     headlineSuffix: " ஆன்டிமைக்ரோபியல் செயல்திறனில்",
-    headlineBlurb: "vs. தற்போதைய silver-ion, silver-chloride, மற்றும் quaternary ammonium ஃபினிஷ்கள். குறைந்த active என்பது குறைந்த feedstock, குறைந்த சலவை வெளியேற்றம், குறைந்த கழிவுநீர் சுத்திகரிப்பு சுமை, மற்றும் ஒவ்வொரு அடுத்தடுத்த வாழ்க்கை-சுழற்சி கட்டத்திலும் குறைந்த கீழ்நிலை சுற்றுச்சூழல் வெளியீடு என்று பொருள்.",
+    headlineBlurb:
+      "vs. தற்போதைய silver-ion, silver-chloride, மற்றும் quaternary ammonium ஃபினிஷ்கள். குறைந்த active என்பது குறைந்த feedstock, குறைந்த சலவை வெளியேற்றம், குறைந்த கழிவுநீர் சுத்திகரிப்பு சுமை, மற்றும் ஒவ்வொரு அடுத்தடுத்த வாழ்க்கை-சுழற்சி கட்டத்திலும் குறைந்த கீழ்நிலை சுற்றுச்சூழல் வெளியீடு என்று பொருள்.",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® அங்கீகரிக்கப்பட்டது",
     badgeEPA: "EPA கூட்டாட்சி பதிவு செய்யப்பட்டது",
     badgePFASfree: "PFAS இல்லாதது",
     esgTitle: "உங்கள் ESG / நிலைத்தன்மை அறிக்கையில் இதன் பொருள்",
     esgBullet1Title: "Circular feedstock உரிமைகோரல்",
-    esgBullet1Text: " — FUZE ஆயுள் முடிந்த எலக்ட்ரானிக்ஸ் இலிருந்து உற்பத்தி செய்யப்படுகிறது, உங்கள் circular-economy ஈடுபாடுகளை ஆதரிக்கிறது.",
+    esgBullet1Text:
+      " — FUZE ஆயுள் முடிந்த எலக்ட்ரானிக்ஸ் இலிருந்து உற்பத்தி செய்யப்படுகிறது, உங்கள் circular-economy ஈடுபாடுகளை ஆதரிக்கிறது.",
     esgBullet2Title: "Net-zero-திறன் கொண்ட உற்பத்தி",
-    esgBullet2Text: " — உற்பத்திக் கலம் சூரிய-இணக்கமானது, உங்கள் சப்ளை சங்கிலியின் மேற்தலையில் புதுப்பிக்கத்தக்க-ஆற்றல் ஈடுபாடுகளை ஆதரிக்கிறது.",
+    esgBullet2Text:
+      " — உற்பத்திக் கலம் சூரிய-இணக்கமானது, உங்கள் சப்ளை சங்கிலியின் மேற்தலையில் புதுப்பிக்கத்தக்க-ஆற்றல் ஈடுபாடுகளை ஆதரிக்கிறது.",
     esgBullet3Title: "சலவை-வெளியேற்றத்தில் பூஜ்ஜிய உலோக வெளியீடு",
-    esgBullet3Text: " — FUZE வடிவமைப்பின் மூலம் non-leaching ஆகும். இந்த ஃபினிஷிலிருந்து நகராட்சி நீர்-சுத்திகரிப்பு சுமைக்கான உங்கள் கீழ்நிலை பங்களிப்பு = 0.",
+    esgBullet3Text:
+      " — FUZE வடிவமைப்பின் மூலம் non-leaching ஆகும். இந்த ஃபினிஷிலிருந்து நகராட்சி நீர்-சுத்திகரிப்பு சுமைக்கான உங்கள் கீழ்நிலை பங்களிப்பு = 0.",
     esgBullet4Title: "PFAS இல்லாதது, formaldehyde இல்லாதது, binder இல்லாதது",
-    esgBullet4Text: " — தற்போதைய சிகிச்சைகள் தேவைப்படும் ஒவ்வொரு பெட்ரோகெமிக்கல் உள்ளீட்டையும் FUZE நீக்குகிறது.",
+    esgBullet4Text:
+      " — தற்போதைய சிகிச்சைகள் தேவைப்படும் ஒவ்வொரு பெட்ரோகெமிக்கல் உள்ளீட்டையும் FUZE நீக்குகிறது.",
     esgBullet5Title: "இயந்திர மற்றும் இரசாயன மறுசுழற்சி இணக்கமானது",
-    esgBullet5Text: " — சிகிச்சை செய்யப்பட்ட பொருட்கள் மீட்கப்பட்ட ஃபைபர் ஓட்டங்களை மாசுபடுத்தாமல் உங்கள் circularity திட்டங்களில் மீண்டும் நுழைய முடியும்.",
+    esgBullet5Text:
+      " — சிகிச்சை செய்யப்பட்ட பொருட்கள் மீட்கப்பட்ட ஃபைபர் ஓட்டங்களை மாசுபடுத்தாமல் உங்கள் circularity திட்டங்களில் மீண்டும் நுழைய முடியும்.",
     esgBullet6Title: "ZDHC MRSL இணக்கமானது",
     esgBullet6Text: " — கொடியிடப்பட்ட பொருட்கள் இல்லை. ZDHC Conformance நிலை 3-க்கு இணக்கமானது.",
     methodologyEyebrow: "முறையியல் குறிப்பு",
     methodologyTitle: "ASTM E2149 ஏன் FUZE-இன் முதன்மை செயல்திறன் சோதனை",
-    methodologyPara1: "F3 மற்றும் F4-இல் AATCC 100 இல்லாமல் ASTM E2149-இல் FUZE முதன்மை செயல்திறன் சோதனை ஏன் தெரிவிக்கப்படுகிறது என்று பிராண்ட் நிலைத்தன்மை குழுக்கள் அடிக்கடி கேட்கின்றன. குறுகிய பதில்: ASTM E2149 என்பது non-leaching contact-kill வேதியியலுக்காக வடிவமைக்கப்பட்ட dynamic-contact சோதனை. இது பாக்டீரியா கலத்திற்கும் மெட்டா-மெட்டீரியல்-பிணைக்கப்பட்ட ஃபைபர் மேற்பரப்பிற்கும் இடையே நேரடி உடல் தொடர்பை பரிசளிக்கிறது — இது FUZE-இன் செயல்முறை சரியாக.",
-    methodologyPara2Lead: "AATCC 100 ஃபேப்ரிக் அடுக்குகளை inoculated coupon சுற்றி அடுக்கி, மீதமுள்ள colony-forming units-ஐ அளவிடுகிறது. இது வடிவமைக்கப்பட்டது ",
+    methodologyPara1:
+      "F3 மற்றும் F4-இல் AATCC 100 இல்லாமல் ASTM E2149-இல் FUZE முதன்மை செயல்திறன் சோதனை ஏன் தெரிவிக்கப்படுகிறது என்று பிராண்ட் நிலைத்தன்மை குழுக்கள் அடிக்கடி கேட்கின்றன. குறுகிய பதில்: ASTM E2149 என்பது non-leaching contact-kill வேதியியலுக்காக வடிவமைக்கப்பட்ட dynamic-contact சோதனை. இது பாக்டீரியா கலத்திற்கும் மெட்டா-மெட்டீரியல்-பிணைக்கப்பட்ட ஃபைபர் மேற்பரப்பிற்கும் இடையே நேரடி உடல் தொடர்பை பரிசளிக்கிறது — இது FUZE-இன் செயல்முறை சரியாக.",
+    methodologyPara2Lead:
+      "AATCC 100 ஃபேப்ரிக் அடுக்குகளை inoculated coupon சுற்றி அடுக்கி, மீதமுள்ள colony-forming units-ஐ அளவிடுகிறது. இது வடிவமைக்கப்பட்டது ",
     methodologyPara2Em: "leaching",
-    methodologyPara2Suffix: " ஆன்டிமைக்ரோபியல்களுக்கு — சுற்றியுள்ள ஈரப்பதத்தில் அயனிகளை வெளியிட்டு அந்த அயனிப் புலத்தின் மூலம் பாக்டீரியாவைக் கொல்லும் வேதியியல். அடுக்கு வடிவியல் leaching வேதியியலுக்கு உதவுகிறது; வெளியிடப்பட்ட அயனிகள் அடுக்கு இடைவெளியை நிறைக்கின்றன.",
-    methodologyPara3: "மெட்டா-மெட்டீரியல் அடர்த்தி சோதனை வடிவியலை வெல்லப் போதுமானதாக இருக்கும் உயர் டியர்களில் (F1 மற்றும் F2) FUZE AATCC 100 தேர்ச்சி பெறுகிறது. F3 மற்றும் F4-க்கு, பொருத்தமான முதன்மை செயல்திறன் சோதனை ASTM E2149 ஆகும். பிராண்ட் தணிக்கைகள் நான்கு டியர்களிலும் ASTM E2149 பெறுகின்றன, F1 மற்றும் F2-இல் AATCC 100 ஒரு நிரப்பு பார்வையாக.",
+    methodologyPara2Suffix:
+      " ஆன்டிமைக்ரோபியல்களுக்கு — சுற்றியுள்ள ஈரப்பதத்தில் அயனிகளை வெளியிட்டு அந்த அயனிப் புலத்தின் மூலம் பாக்டீரியாவைக் கொல்லும் வேதியியல். அடுக்கு வடிவியல் leaching வேதியியலுக்கு உதவுகிறது; வெளியிடப்பட்ட அயனிகள் அடுக்கு இடைவெளியை நிறைக்கின்றன.",
+    methodologyPara3:
+      "மெட்டா-மெட்டீரியல் அடர்த்தி சோதனை வடிவியலை வெல்லப் போதுமானதாக இருக்கும் உயர் டியர்களில் (F1 மற்றும் F2) FUZE AATCC 100 தேர்ச்சி பெறுகிறது. F3 மற்றும் F4-க்கு, பொருத்தமான முதன்மை செயல்திறன் சோதனை ASTM E2149 ஆகும். பிராண்ட் தணிக்கைகள் நான்கு டியர்களிலும் ASTM E2149 பெறுகின்றன, F1 மற்றும் F2-இல் AATCC 100 ஒரு நிரப்பு பார்வையாக.",
     ctaBack: "← FUZE அடிப்படைகளுக்குத் திரும்பு",
     ctaStory: "FUZE கதை →",
     ctaApplication: "பயன்பாட்டு முறைகள் →",
@@ -3493,7 +3932,8 @@ const ta: Translations = {
   shippingDocsPage: {
     lockedTitle: "அனுப்புதல் ஆவண உருவாக்கம் உள் பயனர்களுக்கு மட்டுமே கிடைக்கிறது.",
     pageTitle: "அனுப்புதல் ஆவணங்கள்",
-    pageSubtitle: "விற்பனை ஒப்பந்தங்கள், விலைப்பட்டியல்கள், packing பட்டியல்கள் & பகுப்பாய்வு சான்றிதழ்களை உருவாக்கு",
+    pageSubtitle:
+      "விற்பனை ஒப்பந்தங்கள், விலைப்பட்டியல்கள், packing பட்டியல்கள் & பகுப்பாய்வு சான்றிதழ்களை உருவாக்கு",
     tabSalesContract: "விற்பனை ஒப்பந்தம்",
     tabInvoice: "விலைப்பட்டியல்",
     tabPackingList: "Packing பட்டியல்",
@@ -3572,12 +4012,14 @@ const ta: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "கோரிக்கை சமர்ப்பிக்கப்பட்டது",
-    submittedBlurb: "FUZE பங்குதாரர் தொழிற்சாலையாக ஆவதில் உங்கள் ஆர்வத்திற்கு நன்றி. எங்கள் குழு உங்கள் விண்ணப்பத்தை மதிப்பாய்வு செய்து 2-3 வேலை நாட்களுக்குள் தொடர்பு கொள்ளும்.",
+    submittedBlurb:
+      "FUZE பங்குதாரர் தொழிற்சாலையாக ஆவதில் உங்கள் ஆர்வத்திற்கு நன்றி. எங்கள் குழு உங்கள் விண்ணப்பத்தை மதிப்பாய்வு செய்து 2-3 வேலை நாட்களுக்குள் தொடர்பு கொள்ளும்.",
     alreadyHaveAccount: "ஏற்கனவே கணக்கு உள்ளதா?",
     signIn: "உள்நுழை",
     pageEyebrow: "தொழிற்சாலை போர்டல் அணுகல் கோரிக்கை",
     cardTitle: "போர்டல் அணுகலைக் கோரு",
-    cardBlurb: "FUZE Factory Portal-க்கான அணுகலைக் கோர கீழே உள்ள படிவத்தை நிரப்பவும். ஃபேப்ரிக் சமர்ப்பிப்புகளை நிர்வகிக்கவும், FUZE சிகிச்சைகளைக் கண்காணிக்கவும், பிராண்டுகளுடன் ஒத்துழைக்கவும்.",
+    cardBlurb:
+      "FUZE Factory Portal-க்கான அணுகலைக் கோர கீழே உள்ள படிவத்தை நிரப்பவும். ஃபேப்ரிக் சமர்ப்பிப்புகளை நிர்வகிக்கவும், FUZE சிகிச்சைகளைக் கண்காணிக்கவும், பிராண்டுகளுடன் ஒத்துழைக்கவும்.",
     section1Title: "உங்கள் தகவல்",
     section2Title: "தொழிற்சாலை விவரங்கள்",
     section3Title: "தொழிற்சாலை திறன்கள்",
@@ -3618,7 +4060,8 @@ const ta: Translations = {
     productTypesPlaceholder: "எ.கா., Athletic wear, Denim, Medical textiles",
     methodsLabel: "ஆர்வமுள்ள FUZE பயன்பாட்டு முறைகள்",
     notesLabel: "கூடுதல் குறிப்புகள்",
-    notesPlaceholder: "உங்கள் தொழிற்சாலை பற்றியும் FUZE-உடன் கூட்டாளியாக ஏன் ஆர்வம் கொண்டுள்ளீர்கள் என்பதையும் எங்களுக்கு சொல்லுங்கள்...",
+    notesPlaceholder:
+      "உங்கள் தொழிற்சாலை பற்றியும் FUZE-உடன் கூட்டாளியாக ஏன் ஆர்வம் கொண்டுள்ளீர்கள் என்பதையும் எங்களுக்கு சொல்லுங்கள்...",
     submittingBtn: "சமர்ப்பிக்கிறது...",
     submitBtn: "அணுகல் கோரிக்கை சமர்ப்பி",
     pageFooter: "FUZE Biotech Inc. · Textile Intelligence Platform",
@@ -3630,7 +4073,8 @@ const ta: Translations = {
     breadcrumbDashboard: "டாஷ்போர்டு",
     breadcrumbCurrent: "அணுகல் கோரிக்கைகள்",
     pageTitle: "போர்டல் அணுகல் கோரிக்கைகள்",
-    pageSubtitle: "பிராண்ட் மற்றும் தொழிற்சாலை போர்டல் அணுகல் கோரிக்கைகளை மதிப்பாய்வு செய்து ஒப்புதல் அளிக்கவும்",
+    pageSubtitle:
+      "பிராண்ட் மற்றும் தொழிற்சாலை போர்டல் அணுகல் கோரிக்கைகளை மதிப்பாய்வு செய்து ஒப்புதல் அளிக்கவும்",
     tabAll: "அனைத்து கோரிக்கைகள்",
     tabBrand: "பிராண்ட் கோரிக்கைகள்",
     tabFactory: "தொழிற்சாலை கோரிக்கைகள்",
@@ -3641,7 +4085,8 @@ const ta: Translations = {
     bannerName: "பெயர்:",
     bannerEmail: "மின்னஞ்சல்:",
     bannerTempPassword: "தற்காலிக கடவுச்சொல்:",
-    bannerLoginHint: "இந்த சான்றுகளை பிராண்ட் தொடர்புக்கு அனுப்பவும். அவர்கள் இங்கே உள்நுழைய முடியும்",
+    bannerLoginHint:
+      "இந்த சான்றுகளை பிராண்ட் தொடர்புக்கு அனுப்பவும். அவர்கள் இங்கே உள்நுழைய முடியும்",
     bannerLoginUrl: "fuzeatlas.com/login",
     bannerDismiss: "நிராகரி",
     noRequestsTemplate: "{type} அணுகல் கோரிக்கைகள் இல்லை",
@@ -3685,7 +4130,8 @@ const ta: Translations = {
     modalTitle: "அணுகல் கோரிக்கைக்கு ஒப்புதல் அளி",
     modalFromTemplate: " இலிருந்து ",
     modalProvidedLabel: "அவர்கள் வழங்கிய நிறுவனப் பெயர்:",
-    modalSaveAsLabel: "இவ்வாறு சேமி (தேவைப்பட்டால் திருத்து — எ.கா. நகரத்தை சேர்க்கவும் \"BV Xiaoxing\"):",
+    modalSaveAsLabel:
+      'இவ்வாறு சேமி (தேவைப்பட்டால் திருத்து — எ.கா. நகரத்தை சேர்க்கவும் "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "முறையான நிறுவனப் பெயர்",
     modalRequestSuffix: " கோரிக்கை",
     modalTypeChangedTemplate: "(முன்பு {type} — நீங்கள் மாற்றினீர்கள்)",
@@ -3704,18 +4150,21 @@ const ta: Translations = {
     modalRoleSalesManager: "Sales Manager",
     modalRoleEmployee: "Employee",
     modalRoleAdmin: "Admin",
-    modalInternalNote: "✓ உள் பயனர் — எந்த பிராண்ட்/தொழிற்சாலை/ஆய்வகம்/விநியோகஸ்தரையும் உருவாக்காது அல்லது இணைக்காது.",
+    modalInternalNote:
+      "✓ உள் பயனர் — எந்த பிராண்ட்/தொழிற்சாலை/ஆய்வகம்/விநியோகஸ்தரையும் உருவாக்காது அல்லது இணைக்காது.",
     modalLinkExisting: "ஏற்கனவே உள்ள {entity}-உடன் இணை:",
     modalSearchPlaceholder: "{entities}-ஐத் தேடு...",
     modalNoMatching: "பொருந்தும் {entities} கிடைக்கவில்லை",
-    modalCrossTypeHeader: "💡 மற்ற entity வகைகளில் பொருத்தங்கள் கிடைத்தன — இவற்றில் ஒன்றை நீங்கள் கூற விரும்புகிறீர்களா?",
+    modalCrossTypeHeader:
+      "💡 மற்ற entity வகைகளில் பொருத்தங்கள் கிடைத்தன — இவற்றில் ஒன்றை நீங்கள் கூற விரும்புகிறீர்களா?",
     modalSwitchToTemplate: "{type}-க்கு மாறு",
     modalCreateNew: "+ புதிய {entity} உருவாக்கு:",
-    modalSelectOrCreate: "ஏற்கனவே உள்ள {entity}-ஐத் தேர்ந்தெடுக்கவும் அல்லது புதியதை உருவாக்க தேர்வு செய்யவும்",
+    modalSelectOrCreate:
+      "ஏற்கனவே உள்ள {entity}-ஐத் தேர்ந்தெடுக்கவும் அல்லது புதியதை உருவாக்க தேர்வு செய்யவும்",
     modalCancelBtn: "ரத்து",
     modalApproveAsTemplate: "{role}-ஆக ஒப்புதல் அளி",
     modalApproveLinkTemplate: "ஒப்புதல் & {name}-உடன் இணை",
-    modalApproveCreateTemplate: "ஒப்புதல் & \"{name}\" உருவாக்கு",
+    modalApproveCreateTemplate: 'ஒப்புதல் & "{name}" உருவாக்கு',
     modalApproveCreateFallback: "நிறுவனம்",
     factoriesPlural: "தொழிற்சாலைகள்",
     entityPluralSuffix: "கள்",
@@ -3733,7 +4182,8 @@ const ta: Translations = {
     cancelBtn: "ரத்து",
     addUserBtn: "+ பயனரைச் சேர்",
     unassignedHeaderTemplate: "{count} செயலில் உள்ள {label} entity ஒதுக்கீடு இல்லை",
-    unassignedBlurb: "இந்த பயனர்களுக்கு பிராண்ட்/தொழிற்சாலை/விநியோகஸ்தர்/ஆய்வக இணைப்பு தேவைப்படும் பாத்திரம் உள்ளது, ஆனால் எதுவும் அமைக்கப்படவில்லை. அவர்கள் உள்நுழைய முடியும் ஆனால் நீங்கள் அவர்களை ஒதுக்கும் வரை அவர்களின் போர்டல் காலியாக இருக்கும்.",
+    unassignedBlurb:
+      "இந்த பயனர்களுக்கு பிராண்ட்/தொழிற்சாலை/விநியோகஸ்தர்/ஆய்வக இணைப்பு தேவைப்படும் பாத்திரம் உள்ளது, ஆனால் எதுவும் அமைக்கப்படவில்லை. அவர்கள் உள்நுழைய முடியும் ஆனால் நீங்கள் அவர்களை ஒதுக்கும் வரை அவர்களின் போர்டல் காலியாக இருக்கும்.",
     missingLabel: " — {entity} இல்லை",
     fixBtn: "சரிசெய் →",
     addFormTitle: "புதிய பயனரைச் சேர்",
@@ -3751,7 +4201,8 @@ const ta: Translations = {
     selectDistributor: "— விநியோகஸ்தரைத் தேர்ந்தெடு —",
     assignLab: "ஆய்வகத்திற்கு ஒதுக்கு",
     selectLab: "— ஆய்வகத்தைத் தேர்ந்தெடு —",
-    labHint: "Lab users சோதனை அறிக்கைகளைப் பதிவேற்றலாம் மற்றும் தங்கள் ஆய்வகத்திற்கு ஒதுக்கப்பட்ட சோதனைகளைப் பார்க்கலாம்",
+    labHint:
+      "Lab users சோதனை அறிக்கைகளைப் பதிவேற்றலாம் மற்றும் தங்கள் ஆய்வகத்திற்கு ஒதுக்கப்பட்ட சோதனைகளைப் பார்க்கலாம்",
     creating: "உருவாக்குகிறது...",
     createUser: "பயனரை உருவாக்கு",
     youBadge: "நீங்கள்",
@@ -3803,7 +4254,8 @@ const ta: Translations = {
     deleteConfirmPre: "இது ",
     deleteConfirmEm: "நிரந்தரமாக நீக்கும்",
     deleteConfirmFromSystem: " கணினியிலிருந்து.",
-    deleteIrreversible: "இந்த செயலை மாற்ற முடியாது. தொடர்புடைய அனைத்து தரவுகளும் (அறிவிப்புகள், தணிக்கை பதிவுகள், குறிப்புகள்) அகற்றப்படும்.",
+    deleteIrreversible:
+      "இந்த செயலை மாற்ற முடியாது. தொடர்புடைய அனைத்து தரவுகளும் (அறிவிப்புகள், தணிக்கை பதிவுகள், குறிப்புகள்) அகற்றப்படும்.",
     failedCreate: "பயனரை உருவாக்க முடியவில்லை",
     failedUpdate: "பயனரைப் புதுப்பிக்க முடியவில்லை",
     networkError: "நெட்வொர்க் பிழை",
@@ -3816,7 +4268,8 @@ const ta: Translations = {
     couldNotLoad: "சுயவிவரத்தை ஏற்ற முடியவில்லை",
     backHome: "← முகப்பு",
     pageTitle: "சுயவிவர அமைப்புகள்",
-    pageBlurb: "உங்கள் கணக்கை மற்றும் வெளியேறும் மின்னஞ்சல்கள் prospects-க்கு எவ்வாறு தோன்றுகின்றன என்பதை கட்டமைக்கவும்.",
+    pageBlurb:
+      "உங்கள் கணக்கை மற்றும் வெளியேறும் மின்னஞ்சல்கள் prospects-க்கு எவ்வாறு தோன்றுகின்றன என்பதை கட்டமைக்கவும்.",
     quickEmailTemplates: "✉️ மின்னஞ்சல் வார்ப்புருக்கள்",
     quickAvailability: "📅 கிடைக்கும் நிலை",
     identityHeader: "அடையாளம்",
@@ -3828,10 +4281,12 @@ const ta: Translations = {
     statusLabel: "நிலை",
     timezoneLabel: "Timezone (IANA, எ.கா. America/Denver, Asia/Taipei)",
     timezonePlaceholder: "America/Denver",
-    timezoneHint: "உள்ளூர் நேரம் 22:00 மற்றும் 07:00 இடையே அவசரமற்ற அறிவிப்புகள் அடுத்த நாள் காலை 08:00-க்கு ஒத்திவைக்கப்படும். பிழைகள் மற்றும் ஒப்புதல்-தேவையான சமிக்ஞைகள் உடனடியாக இயக்கப்படும்.",
+    timezoneHint:
+      "உள்ளூர் நேரம் 22:00 மற்றும் 07:00 இடையே அவசரமற்ற அறிவிப்புகள் அடுத்த நாள் காலை 08:00-க்கு ஒத்திவைக்கப்படும். பிழைகள் மற்றும் ஒப்புதல்-தேவையான சமிக்ஞைகள் உடனடியாக இயக்கப்படும்.",
     outboundHeader: "வெளியேறும் மின்னஞ்சல் அடையாளம்",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "நீங்கள் BD Wizard மூலம் வெளியேற்றும்போது, மின்னஞ்சல் இந்த முகவரியிலிருந்து வந்ததாகத் தோன்றும். பதில்கள் உங்கள் இன்பாக்ஸுக்கு வழக்கம் போல் வரும். ஒவ்வொரு அனுப்புதலின் BCC சுருக்கத்தையும் நீங்கள் பெறுவீர்கள், எனவே என்ன வெளியேறியது என்பது உங்களுக்கு துல்லியமாகத் தெரியும்.",
+    outboundBlurb:
+      "நீங்கள் BD Wizard மூலம் வெளியேற்றும்போது, மின்னஞ்சல் இந்த முகவரியிலிருந்து வந்ததாகத் தோன்றும். பதில்கள் உங்கள் இன்பாக்ஸுக்கு வழக்கம் போல் வரும். ஒவ்வொரு அனுப்புதலின் BCC சுருக்கத்தையும் நீங்கள் பெறுவீர்கள், எனவே என்ன வெளியேறியது என்பது உங்களுக்கு துல்லியமாகத் தெரியும்.",
     fromEmailLabel: "From: மின்னஞ்சல்",
     allowedDomainsLabel: "அனுமதிக்கப்பட்ட டொமைன்கள்: ",
     fromDisplayNameLabel: "From: காட்சி பெயர்",
@@ -3839,12 +4294,14 @@ const ta: Translations = {
     previewLabel: "முன்னோட்டம்",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (இயல்புநிலை)",
     signatureHeader: "மின்னஞ்சல் கையெழுத்து",
-    signatureBlurb: "BD Wizard மூலம் அனுப்பப்படும் வெளியேறும் மின்னஞ்சல்களில் இணைக்கப்படுகிறது. வெற்று உரை சரி — குறுகியதாக வைத்திருக்கவும். இதை வெறுமையாக விட்டால், கையெழுத்து சேர்க்கப்படாது.",
+    signatureBlurb:
+      "BD Wizard மூலம் அனுப்பப்படும் வெளியேறும் மின்னஞ்சல்களில் இணைக்கப்படுகிறது. வெற்று உரை சரி — குறுகியதாக வைத்திருக்கவும். இதை வெறுமையாக விட்டால், கையெழுத்து சேர்க்கப்படாது.",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 எழுத்துக்கள்",
     calendarHeader: "நாட்காட்டி சந்தா",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "உங்கள் Atlas சந்திப்புகள் மற்றும் திறந்த CRM பணிகளின் படிக்க-மட்டுமான overlay-க்கு உங்கள் நாட்காட்டி பயன்பாட்டை சந்தா செய்யவும். புதுப்பிப்புகள் தானாக பாய்கின்றன — IT அனுமதி தேவையில்லை. URL ஒரு தனிப்பட்ட டோக்கனைக் கொண்டுள்ளது, எனவே அதைப் பகிர வேண்டாம்.",
+    calendarBlurb:
+      "உங்கள் Atlas சந்திப்புகள் மற்றும் திறந்த CRM பணிகளின் படிக்க-மட்டுமான overlay-க்கு உங்கள் நாட்காட்டி பயன்பாட்டை சந்தா செய்யவும். புதுப்பிப்புகள் தானாக பாய்கின்றன — IT அனுமதி தேவையில்லை. URL ஒரு தனிப்பட்ட டோக்கனைக் கொண்டுள்ளது, எனவே அதைப் பகிர வேண்டாம்.",
     copyUrl: "URL நகலெடு",
     copiedCheck: "நகலெடுக்கப்பட்டது ✓",
     subscribeBtn: "சந்தா →",
@@ -3854,7 +4311,8 @@ const ta: Translations = {
     calendarGoogle: "Google Calendar:",
     calendarGoogleSteps: " Other calendars + → From URL → URL ஒட்டு.",
     calendarApple: "Apple Calendar:",
-    calendarAppleSteps: " File → New Calendar Subscription → URL ஒட்டு → ஆட்டோ-ரீஃப்ரெஷை 1 மணி நேரத்திற்கு அமை.",
+    calendarAppleSteps:
+      " File → New Calendar Subscription → URL ஒட்டு → ஆட்டோ-ரீஃப்ரெஷை 1 மணி நேரத்திற்கு அமை.",
     loadingSubscriptionUrl: "சந்தா URL ஏற்றுகிறது…",
     savedFlag: "சேமிக்கப்பட்டது.",
     cancelBtn: "ரத்து",
@@ -3868,13 +4326,15 @@ const ta: Translations = {
     accessDenied: "சூப்பர் நிர்வாகி அணுகல் தேவை",
     backLink: "← ஃபேப்ரிக்குகள்",
     pageTitle: "FUZE Input (FI) தரவு வளப்படுத்தல்",
-    pageSubtitle: "சாத்தியக்கூறு அடிப்படையிலான heuristics-உடன் காணாமல் போன ஃபேப்ரிக் தரவை ஸ்கேன் செய்து, விரிவாக்கம் செய்து உருவாக்கவும்",
+    pageSubtitle:
+      "சாத்தியக்கூறு அடிப்படையிலான heuristics-உடன் காணாமல் போன ஃபேப்ரிக் தரவை ஸ்கேன் செய்து, விரிவாக்கம் செய்து உருவாக்கவும்",
     step1Title: "படி 1: தரவு முழுமை ஸ்கேன்",
     runScan: "ஸ்கேன் இயக்கு",
     scanning: "ஸ்கேன் செய்கிறது...",
     totalFabricsTemplate: "மொத்தம் {n} ஃபேப்ரிக்குகள்",
     step2Title: "படி 2: FI புல வளப்படுத்தல்",
-    step2Subtitle: "மூல CSV தரவு + heuristics-இலிருந்து கட்டுமானம், எடை, அகலம், yarn, கலவையை விரிவாக்கம் செய்",
+    step2Subtitle:
+      "மூல CSV தரவு + heuristics-இலிருந்து கட்டுமானம், எடை, அகலம், yarn, கலவையை விரிவாக்கம் செய்",
     previewDryRun: "முன்னோட்டம் (Dry Run)",
     analyzing: "பகுப்பாய்வு செய்கிறது...",
     applyToTemplate: "{n} ஃபேப்ரிக்குகளுக்குப் பயன்படுத்து",
@@ -3891,7 +4351,8 @@ const ta: Translations = {
     colContentAdded: "சேர்க்கப்பட்ட உள்ளடக்கம்",
     colReasons: "காரணங்கள்",
     step3Title: "படி 3: ICP சோதனை சுயவிவர உருவாக்கம்",
-    step3Subtitle: "சாத்தியமான ICP ஆன்டிமைக்ரோபியல் சோதனை முடிவுகள் + உறுதிப்படுத்தும் ஆன்டிபாக்டீரியல் மதிப்பீடுகளை உருவாக்கு",
+    step3Subtitle:
+      "சாத்தியமான ICP ஆன்டிமைக்ரோபியல் சோதனை முடிவுகள் + உறுதிப்படுத்தும் ஆன்டிபாக்டீரியல் மதிப்பீடுகளை உருவாக்கு",
     previewIcp: "ICP சுயவிவரங்களை முன்னோட்டம் காண்",
     generateIcpTemplate: "{n} ICP சுயவிவரங்களை உருவாக்கு",
     creating: "உருவாக்குகிறது...",
@@ -3914,16 +4375,20 @@ const ta: Translations = {
     noteHeader: "குறிப்பு:",
     noteBody: " தானாக உருவாக்கப்பட்ட அனைத்து தரவுகளும் ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) குறிப்பான்களுடன் டேக் செய்யப்பட்டுள்ளன மற்றும் வாடிக்கையாளர்-முகமான அறிக்கைகளில் பயன்படுத்தும் முன் மதிப்பாய்வு செய்யப்பட வேண்டும். வளப்படுத்தல் மாற்றக்கூடியது — அனைத்து தானாக-நிரப்பப்பட்ட பதிவுகளையும் கண்டுபிடிக்க குறிப்புகளில் \"[FI]\" மூலம் வடிகட்டவும்.",
-    confirmEnrichApply: "இது FI-மதிப்பிடப்பட்ட தரவுடன் ஃபேப்ரிக் பதிவுகளைப் புதுப்பிக்கும். தொடரவா?",
-    confirmIcpApply: "இது ICP தரவு இல்லாத ஃபேப்ரிக்குகளுக்கு FI-மதிப்பிடப்பட்ட ICP சோதனை சுயவிவரங்களை உருவாக்கும். தொடரவா?",
+    noteAfterCode:
+      ' (FUZE Input) குறிப்பான்களுடன் டேக் செய்யப்பட்டுள்ளன மற்றும் வாடிக்கையாளர்-முகமான அறிக்கைகளில் பயன்படுத்தும் முன் மதிப்பாய்வு செய்யப்பட வேண்டும். வளப்படுத்தல் மாற்றக்கூடியது — அனைத்து தானாக-நிரப்பப்பட்ட பதிவுகளையும் கண்டுபிடிக்க குறிப்புகளில் "[FI]" மூலம் வடிகட்டவும்.',
+    confirmEnrichApply:
+      "இது FI-மதிப்பிடப்பட்ட தரவுடன் ஃபேப்ரிக் பதிவுகளைப் புதுப்பிக்கும். தொடரவா?",
+    confirmIcpApply:
+      "இது ICP தரவு இல்லாத ஃபேப்ரிக்குகளுக்கு FI-மதிப்பிடப்பட்ட ICP சோதனை சுயவிவரங்களை உருவாக்கும். தொடரவா?",
   },
 
   pricingPage: {
     crumbDashboard: "டாஷ்போர்டு",
     crumbCurrent: "விலை & சுற்றுச்சூழல் ஒப்பீடு",
     pageTitle: "FUZE விலை & சுற்றுச்சூழல் மதிப்பெண்",
-    pageSubtitle: "FUZE பயன்பாட்டு செலவைக் கணக்கிடு, போட்டியாளர்களுடன் ஒப்பிடு, மற்றும் சுற்றுச்சூழல் தாக்க மதிப்பெண்களை உருவாக்கு.",
+    pageSubtitle:
+      "FUZE பயன்பாட்டு செலவைக் கணக்கிடு, போட்டியாளர்களுடன் ஒப்பிடு, மற்றும் சுற்றுச்சூழல் தாக்க மதிப்பெண்களை உருவாக்கு.",
 
     calculatorTitle: "FUZE மேற்கோள் கால்குலேட்டர்",
     currencyLabel: "நாணயம்",
@@ -3954,27 +4419,33 @@ const ta: Translations = {
     stockPerMeterLabel: "Stock/மீட்டர்",
     totalStockLabel: "மொத்த F1 stock",
     bottlesLabel: "பாட்டில்கள் (19L)",
-    permanentNote: "நிரந்தர இணைப்பு — ஒருமுறை பயன்படுத்தப்படுகிறது, ஜவுளியின் வாழ்நாள் முழுவதும் நீடிக்கிறது.",
+    permanentNote:
+      "நிரந்தர இணைப்பு — ஒருமுறை பயன்படுத்தப்படுகிறது, ஜவுளியின் வாழ்நாள் முழுவதும் நீடிக்கிறது.",
     customTierNote: "தனிப்பயன் டியர்",
     stockFooter: "FUZE stock செறிவு: 30 ppm · பாட்டில்: 19 L",
 
     comparisonTitle: "போட்டியாளர் இடப்பெயர்ச்சி பகுப்பாய்வு",
     editCompetitorPricing: "போட்டியாளர் விலையைத் திருத்து →",
-    comparisonSubtitle: "சுற்றுச்சூழல் மற்றும் செலவு சேமிப்பைப் பார்க்க உங்கள் வாடிக்கையாளர் தற்போது பயன்படுத்தும் ஆன்டிமைக்ரோபியலைத் தேர்ந்தெடுக்கவும்.",
+    comparisonSubtitle:
+      "சுற்றுச்சூழல் மற்றும் செலவு சேமிப்பைப் பார்க்க உங்கள் வாடிக்கையாளர் தற்போது பயன்படுத்தும் ஆன்டிமைக்ரோபியலைத் தேர்ந்தெடுக்கவும்.",
     realIntelTemplate: "({n} உண்மையான intel-உடன்)",
     competitorProductLabel: "தற்போதைய போட்டியாளர் தயாரிப்பு",
     competitorSelectPlaceholder: "போட்டியாளரைத் தேர்ந்தெடு...",
     benchmarkLabel: "போட்டியாளர் ஒப்பீட்டு அளவுகோல்",
-    benchmarkValueTemplate: "FUZE {id} — நிரந்தர ஒருங்கிணைப்பு vs போட்டியாளர் மீள்-பயன்பாட்டு சுழற்சிகள்",
+    benchmarkValueTemplate:
+      "FUZE {id} — நிரந்தர ஒருங்கிணைப்பு vs போட்டியாளர் மீள்-பயன்பாட்டு சுழற்சிகள்",
 
     tierLadderTitle: "FUZE டியர் ஏணி — ஒவ்வொரு டியரும் நிரந்தரம்",
-    tierLadderSubtitle: "ஒவ்வொரு படியும் ஆன்டிமைக்ரோபியல் அடிப்படையின் மேல் FUZE செயல்திறனின் மற்றொரு அடுக்கைச் சேர்க்கிறது",
+    tierLadderSubtitle:
+      "ஒவ்வொரு படியும் ஆன்டிமைக்ரோபியல் அடிப்படையின் மேல் FUZE செயல்திறனின் மற்றொரு அடுக்கைச் சேர்க்கிறது",
     validatedByLabel: "சரிபார்த்தவர்",
     selectedBadge: "தேர்ந்தெடுக்கப்பட்டது",
-    tierLadderFooter: "கீழே செயலில் உள்ள ஒப்பீடாக மாற்ற எந்த டியரையும் கிளிக் செய்யவும். நீங்கள் தேர்ந்தெடுக்கும் டியரின் முழு சலவை வாழ்நாள் முழுவதும் ஒரு மீட்டருக்கான செலவு சமமாக இருக்கும் — FUZE-இல் ஒரு சலவைக்கு அல்லது ஒரு சுழற்சிக்கு விலை இல்லை.",
+    tierLadderFooter:
+      "கீழே செயலில் உள்ள ஒப்பீடாக மாற்ற எந்த டியரையும் கிளிக் செய்யவும். நீங்கள் தேர்ந்தெடுக்கும் டியரின் முழு சலவை வாழ்நாள் முழுவதும் ஒரு மீட்டருக்கான செலவு சமமாக இருக்கும் — FUZE-இல் ஒரு சலவைக்கு அல்லது ஒரு சுழற்சிக்கு விலை இல்லை.",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
-    millAppliedNote: "இரண்டு தயாரிப்புகளும் மில்-பயன்படுத்தப்பட்டவை. வாடிக்கையாளருக்கு அனுப்பப்பட்ட ஆடைக்கு எதையும் மீண்டும் பயன்படுத்த முடியாது. அவற்றை பிரிப்பது",
+    millAppliedNote:
+      "இரண்டு தயாரிப்புகளும் மில்-பயன்படுத்தப்பட்டவை. வாடிக்கையாளருக்கு அனுப்பப்பட்ட ஆடைக்கு எதையும் மீண்டும் பயன்படுத்த முடியாது. அவற்றை பிரிப்பது",
     millAppliedNoteEmphasis: "சலவை உரிமைகோரல் மூன்றாம்-தரப்பு சரிபார்க்கப்பட்டதா என்பது",
     costPerMeterLabel: "ஒரு மீட்டருக்கான செலவு",
     washClaimLabel: "சலவை உரிமைகோரல்",
@@ -3986,7 +4457,8 @@ const ta: Translations = {
     costDifferenceLabel: "FUZE {id}-இல் செலவு வேறுபாடு:",
     cheaperThanTemplate: "{competitor}-ஐ விட {delta}/m மலிவானது",
     premiumForTemplate: "+{delta}/m premium {washes}-சலவை மூன்றாம்-தரப்பு சரிபார்ப்புக்கு",
-    priceMatchText: "விலை பொருத்தம் — வேதியியல், leaching மற்றும் சரிபார்க்கப்பட்ட சலவை தரவுக்கு உரையாடலை மாற்றவும்",
+    priceMatchText:
+      "விலை பொருத்தம் — வேதியியல், leaching மற்றும் சரிபார்க்கப்பட்ட சலவை தரவுக்கு உரையாடலை மாற்றவும்",
     defendHeader: "பிராண்ட் உரையாடலில் நீங்கள் உண்மையில் என்ன பாதுகாக்க முடியும்",
 
     meetUsTitle: "சரியான சோதனையில் எங்களைச் சந்திக்கவும்",
@@ -4042,7 +4514,8 @@ const ta: Translations = {
     binderKeptFromWater: "நீரிலிருந்து வைக்கப்பட்ட binder",
     totalDischargeEliminated: "மொத்த வெளியீடு நீக்கப்பட்டது",
     carbonReductionLabel: "மதிப்பிடப்பட்ட கார்பன் தடம் குறைப்பு",
-    carbonReductionNote: "நீக்கப்பட்ட binder உற்பத்தி, curing ஆற்றல், மற்றும் குறைக்கப்பட்ட வேதியியல் உற்பத்தியிலிருந்து",
+    carbonReductionNote:
+      "நீக்கப்பட்ட binder உற்பத்தி, curing ஆற்றல், மற்றும் குறைக்கப்பட்ட வேதியியல் உற்பத்தியிலிருந்து",
     compositeScoreLabel: "சுற்றுச்சூழல் கலப்பு மதிப்பெண்",
     competitorToxicityHeader: "போட்டியாளர் நீர்வாழ் & சுற்றுச்சூழல் நச்சுத்தன்மை",
 
@@ -4051,7 +4524,8 @@ const ta: Translations = {
     competitorAppsTemplate: "{product} — {n} பயன்பாடு{s} தேவை",
     appLabel: "App",
     lifetimeProtection: "வாழ்நாள் EPA பாதுகாப்பு — ஒற்றை பயன்பாடு",
-    retreatmentNote: "ஒவ்வொரு மீள்-சிகிச்சைக்கும் வேதியியல் + binder அகற்றுதல், மீண்டும் பயன்படுத்துதல் மற்றும் மீண்டும் curing தேவை — தொழிற்சாலை செலவு, கழிவு மற்றும் சுற்றுச்சூழல் வெளியீட்டை அதிகரிக்கிறது",
+    retreatmentNote:
+      "ஒவ்வொரு மீள்-சிகிச்சைக்கும் வேதியியல் + binder அகற்றுதல், மீண்டும் பயன்படுத்துதல் மற்றும் மீண்டும் curing தேவை — தொழிற்சாலை செலவு, கழிவு மற்றும் சுற்றுச்சூழல் வெளியீட்டை அதிகரிக்கிறது",
 
     saveTemplate: "Save {amount}/m",
     trueCostWinner: "உண்மையான செலவு வெற்றியாளர்",
@@ -4060,7 +4534,8 @@ const ta: Translations = {
     lifetimeApprovalLabel: "ஒரே வாழ்நாள் ஒப்புதல்",
 
     epaComparisonTitle: "EPA பதிவு ஒப்பீடு",
-    epaComparisonSubtitle: "பல போட்டியாளர் தயாரிப்புகள் பத்தாண்டுகளுக்கு முன்பு மிகவும் குறைந்த கடினமான திறன் மற்றும் நச்சுத்தன்மை தரநிலைகளின் கீழ் பதிவு செய்யப்பட்டன.",
+    epaComparisonSubtitle:
+      "பல போட்டியாளர் தயாரிப்புகள் பத்தாண்டுகளுக்கு முன்பு மிகவும் குறைந்த கடினமான திறன் மற்றும் நச்சுத்தன்மை தரநிலைகளின் கீழ் பதிவு செய்யப்பட்டன.",
     epaRegNumLabel: "EPA Reg #:",
     epaFirstRegLabel: "முதலில் பதிவு செய்யப்பட்டது:",
     epaYearsAgoTemplate: "({n} ஆண்டுகளுக்கு முன்பு)",
@@ -4077,11 +4552,13 @@ const ta: Translations = {
     curingRequiredLabel: "Curing தேவை:",
     heavyMetalLeachLabel: "Heavy Metal Leaching:",
     zeroValue: "பூஜ்ஜியம்",
-    fuzeEpaNote: "EPA-சரிபார்க்கப்பட்ட வாழ்நாள் உறுதியுடன் கூடிய ஒரே ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை FUZE ஆகும். ஒற்றை பயன்பாடு, binder இல்லை, curing இல்லை, சுற்றுச்சூழல் வெளியீடு இல்லை.",
+    fuzeEpaNote:
+      "EPA-சரிபார்க்கப்பட்ட வாழ்நாள் உறுதியுடன் கூடிய ஒரே ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை FUZE ஆகும். ஒற்றை பயன்பாடு, binder இல்லை, curing இல்லை, சுற்றுச்சூழல் வெளியீடு இல்லை.",
     regContextHeader: "ஒழுங்குமுறை சூழல்",
 
     fullCompetitorTitle: "முழு போட்டியாளர் EPA பதிவு",
-    competitorsTrackedTemplate: "அனைத்து வேதியியல் வகைகளிலும் {n} போட்டியாளர் தயாரிப்புகள் கண்காணிக்கப்படுகின்றன.",
+    competitorsTrackedTemplate:
+      "அனைத்து வேதியியல் வகைகளிலும் {n} போட்டியாளர் தயாரிப்புகள் கண்காணிக்கப்படுகின்றன.",
     colProduct: "தயாரிப்பு",
     colCompany: "நிறுவனம்",
     colChemistry: "வேதியியல்",
@@ -4091,12 +4568,14 @@ const ta: Translations = {
     colLink: "இணைப்பு",
     viewLink: "பார்",
 
-    selectCompetitorPlaceholder: "சுற்றுச்சூழல் இடப்பெயர்ச்சி பகுப்பாய்வை உருவாக்க மேலே ஒரு போட்டியாளர் தயாரிப்பைத் தேர்ந்தெடுக்கவும்",
+    selectCompetitorPlaceholder:
+      "சுற்றுச்சூழல் இடப்பெயர்ச்சி பகுப்பாய்வை உருவாக்க மேலே ஒரு போட்டியாளர் தயாரிப்பைத் தேர்ந்தெடுக்கவும்",
   },
 
   sustainabilityPage: {
     heroTitle: "FUZE நிலைத்தன்மை தாக்க கால்குலேட்டர்",
-    heroSubtitle: "FUZE-க்கு மாறுவதன் சுற்றுச்சூழல் நன்மையை அளவிடவும் — ESG அறிக்கைகள், பிராண்ட் சந்தைப்படுத்தல், மற்றும் hangtag உரிமைகோரல்களுக்காக.",
+    heroSubtitle:
+      "FUZE-க்கு மாறுவதன் சுற்றுச்சூழல் நன்மையை அளவிடவும் — ESG அறிக்கைகள், பிராண்ட் சந்தைப்படுத்தல், மற்றும் hangtag உரிமைகோரல்களுக்காக.",
 
     configTitle: "உங்கள் ஒப்பீட்டை கட்டமை",
     currentAntimicrobial: "தற்போதைய ஆன்டிமைக்ரோபியல்",
@@ -4107,7 +4586,8 @@ const ta: Translations = {
     annualProduction: "ஆண்டு உற்பத்தி (m)",
 
     exportTitle: "நிலைத்தன்மை + போட்டித் தகவல் அறிக்கை ஏற்றுமதி",
-    exportSubtitle: "முழு போட்டியாளர் teardowns, EPA தரவு, மற்றும் சுற்றுச்சூழல் தாக்க பகுப்பாய்வுடன் ஒரு பிராண்டட் PDF-தயார் அறிக்கையை உருவாக்கு.",
+    exportSubtitle:
+      "முழு போட்டியாளர் teardowns, EPA தரவு, மற்றும் சுற்றுச்சூழல் தாக்க பகுப்பாய்வுடன் ஒரு பிராண்டட் PDF-தயார் அறிக்கையை உருவாக்கு.",
     generating: "உருவாக்குகிறது...",
     exportSingleTemplate: "{product} vs FUZE ஏற்றுமதி",
     exportAll: "அனைத்து போட்டியாளர்களையும் ஏற்றுமதி",
@@ -4125,11 +4605,14 @@ const ta: Translations = {
     sustainabilityScore: "நிலைத்தன்மை மதிப்பெண்",
     versusTemplate: "vs {product}",
     co2SavedLabel: "ஒரு மீட்டருக்கு CO₂ சேமிக்கப்பட்டது",
-    co2BreakdownTemplate: "நீக்கப்பட்ட binder உற்பத்தி ({binder}g), curing ஆற்றல் ({curing}g), வேதியியல் ({chem}g)-இலிருந்து",
+    co2BreakdownTemplate:
+      "நீக்கப்பட்ட binder உற்பத்தி ({binder}g), curing ஆற்றல் ({curing}g), வேதியியல் ({chem}g)-இலிருந்து",
     waterSavedLabel: "ஒரு மீட்டருக்கு நீர் சேமிக்கப்பட்டது",
-    waterSavedNote: "மாசுபடுத்தப்பட்ட கழிவுநீர் உருவாக்கப்படவில்லை — FUZE உற்பத்தி மற்றும் பயன்பாடு பூஜ்ஜிய வெளியேற்றத்தை உருவாக்குகின்றன",
+    waterSavedNote:
+      "மாசுபடுத்தப்பட்ட கழிவுநீர் உருவாக்கப்படவில்லை — FUZE உற்பத்தி மற்றும் பயன்பாடு பூஜ்ஜிய வெளியேற்றத்தை உருவாக்குகின்றன",
     energySavedLabel: "ஒரு மீட்டருக்கு தொழிற்சாலை ஆற்றல் சேமிக்கப்பட்டது",
-    energyNoCuringTemplate: "{temp}°C curing அடுப்பு தேவையில்லை — FUZE சுற்றுப்புற வெப்பநிலையில் பிணைகிறது",
+    energyNoCuringTemplate:
+      "{temp}°C curing அடுப்பு தேவையில்லை — FUZE சுற்றுப்புற வெப்பநிலையில் பிணைகிறது",
     energyCompetitorNoCuring: "போட்டியாளருக்கும் curing தேவையில்லை",
 
     environmentalRating: "சுற்றுச்சூழல் மதிப்பீடு",
@@ -4146,7 +4629,8 @@ const ta: Translations = {
     recyclableLabel: "மறுசுழற்சி செய்யக்கூடியது",
     notRecyclableLabel: "மறுசுழற்சி செய்ய முடியாதது",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "ஜவுளி உற்பத்தியாளர்கள் சேகரிப்பு மற்றும் மறுசுழற்சி திட்டங்களை நிதியளிக்க மற்றும் செயல்படுத்த தேவைப்படுகிறது. சுத்தமான ஃபைபர் மீட்பைத் தடுக்கும் இரசாயன binders மற்றும் curing agents இணக்க அபாயத்தையும் அதிகரித்த உற்பத்தியாளர் பொறுப்பு கட்டணங்களையும் உருவாக்குகின்றன. FUZE-சிகிச்சை அளிக்கப்பட்ட ஜவுளிகள் முழுமையாக மறுசுழற்சி செய்யக்கூடியதாக இருக்கின்றன.",
+    sb707Body:
+      "ஜவுளி உற்பத்தியாளர்கள் சேகரிப்பு மற்றும் மறுசுழற்சி திட்டங்களை நிதியளிக்க மற்றும் செயல்படுத்த தேவைப்படுகிறது. சுத்தமான ஃபைபர் மீட்பைத் தடுக்கும் இரசாயன binders மற்றும் curing agents இணக்க அபாயத்தையும் அதிகரித்த உற்பத்தியாளர் பொறுப்பு கட்டணங்களையும் உருவாக்குகின்றன. FUZE-சிகிச்சை அளிக்கப்பட்ட ஜவுளிகள் முழுமையாக மறுசுழற்சி செய்யக்கூடியதாக இருக்கின்றன.",
 
     stage1Nav: "இரசாயன ஆலை",
     stage2Nav: "தொழிற்சாலை பயன்பாடு",
@@ -4168,7 +4652,8 @@ const ta: Translations = {
     synthesisLabel: "kg CO₂ — Synthesis",
     synthesisNote: "தயாரிப்பு வடிவமைப்பு, கலவை",
     fuzeMfgHeader: "FUZE உற்பத்தி சுயவிவரம்",
-    fuzeMfgBody: "1m² மேசையில் 30-amp liquid laser ablation. மறுசுழற்சி செய்யப்பட்ட எலக்ட்ரானிக்ஸ் feedstock. சூரிய-திறன் கொண்டது.",
+    fuzeMfgBody:
+      "1m² மேசையில் 30-amp liquid laser ablation. மறுசுழற்சி செய்யப்பட்ட எலக்ட்ரானிக்ஸ் feedstock. சூரிய-திறன் கொண்டது.",
     fuzeMfgEmph: "இரசாயனங்கள் இல்லை. கழிவு இல்லை. VOCs இல்லை. செயல்முறை நீர் இல்லை.",
 
     stage2Title: "கட்டம் 2: ஜவுளி தொழிற்சாலை பயன்பாடு",
@@ -4186,7 +4671,8 @@ const ta: Translations = {
     offGassingRequired: "Off-gassing தேவை",
     zeroOffGassing: "பூஜ்ஜிய off-gassing",
     fuzeAppHeader: "FUZE பயன்பாட்டு சுயவிவரம்",
-    fuzeAppBody: "ஏற்கனவே உள்ள dye bath, exhaust, அல்லது spray உபகரணத்தில் ஒருங்கிணைகிறது. கூடுதல் படிகள் இல்லை. சுற்றுப்புற வெப்பநிலையில் பிணைகிறது.",
+    fuzeAppBody:
+      "ஏற்கனவே உள்ள dye bath, exhaust, அல்லது spray உபகரணத்தில் ஒருங்கிணைகிறது. கூடுதல் படிகள் இல்லை. சுற்றுப்புற வெப்பநிலையில் பிணைகிறது.",
     noBinder: "Binder இல்லை.",
     noCuring: "Curing இல்லை.",
     noEnergy: "ஆற்றல் இல்லை.",
@@ -4203,9 +4689,11 @@ const ta: Translations = {
     treatmentEnergyNote: "Pumps, reactors, filtration",
     whatThisCovers: "இது உள்ளடக்கியது:",
     aboutWashTemplate: "அந்த {n}-சலவை எண் பற்றி:",
-    epaRegistersBody: "EPA active ingredient-ஐ ஒரு pesticide-ஆக பதிவு செய்கிறது. EPA எந்த சலவை எண்ணையும் சரிபார்க்காது அல்லது சான்றளிக்காது. {product}-க்கான {n}-சலவை உரிமைகோரல் {company}-ஆல் சுய-வெளியிடப்பட்டது —",
+    epaRegistersBody:
+      "EPA active ingredient-ஐ ஒரு pesticide-ஆக பதிவு செய்கிறது. EPA எந்த சலவை எண்ணையும் சரிபார்க்காது அல்லது சான்றளிக்காது. {product}-க்கான {n}-சலவை உரிமைகோரல் {company}-ஆல் சுய-வெளியிடப்பட்டது —",
     noEpaRegHeader: "EPA பதிவு இல்லை.",
-    noEpaRegBody: "ஆன்டிமைக்ரோபியலாக கூட்டாட்சி பதிவு செய்யப்படவில்லை. மார்க்கெட்டிங்கில் இந்த தயாரிப்பை \"antimicrobial\" என்று குறிப்பிடும் பிராண்டுகள் FIFRA அபாயத்திற்கு உள்ளாகின்றன.",
+    noEpaRegBody:
+      'ஆன்டிமைக்ரோபியலாக கூட்டாட்சி பதிவு செய்யப்படவில்லை. மார்க்கெட்டிங்கில் இந்த தயாரிப்பை "antimicrobial" என்று குறிப்பிடும் பிராண்டுகள் FIFRA அபாயத்திற்கு உள்ளாகின்றன.',
     competitorTrueCost: "{product} உண்மையான செலவு/மீட்டர்",
     antimicrobialLine: "Antimicrobial:",
     wastewaterLine: "+ கழிவுநீர் சீரமைப்பு:",
@@ -4232,7 +4720,8 @@ const ta: Translations = {
     zeroLeaching: "Leaching இல்லை.",
     zeroMicroplastic: "Microplastic இல்லை.",
     zeroMunicipalBurden: "நகராட்சி சுமை இல்லை.",
-    fuzeConsumerBody: "FUZE மெட்டா-மெட்டீரியல் வீட்டு சலவை நீரில் leach ஆகாது. Binder இல்லை = polymer shedding இல்லை. நகராட்சி நீர் வசதிகளில் பூஜ்ஜிய சிகிச்சை செலவு.",
+    fuzeConsumerBody:
+      "FUZE மெட்டா-மெட்டீரியல் வீட்டு சலவை நீரில் leach ஆகாது. Binder இல்லை = polymer shedding இல்லை. நகராட்சி நீர் வசதிகளில் பூஜ்ஜிய சிகிச்சை செலவு.",
 
     per10kHeaderTemplate: "10,000 ஆடைகளுக்கு — {product}-இலிருந்து FUZE-க்கு மாறுதல்",
     kgCo2: "kg CO₂",
@@ -4247,22 +4736,29 @@ const ta: Translations = {
     totalTrueCostSavings: "மொத்த உண்மையான செலவு சேமிப்பு",
 
     annualImpactTemplate: "{n} மீட்டர்/ஆண்டில் ஆண்டு பிராண்ட் தாக்கம்",
-    annualImpactSubtitle: "ESG அறிக்கைகள், நிலைத்தன்மை அறிக்கைகள் மற்றும் சந்தைப்படுத்தல் பொருட்களில் உங்கள் பிராண்ட் பயன்படுத்தக்கூடிய எண்கள்.",
+    annualImpactSubtitle:
+      "ESG அறிக்கைகள், நிலைத்தன்மை அறிக்கைகள் மற்றும் சந்தைப்படுத்தல் பொருட்களில் உங்கள் பிராண்ட் பயன்படுத்தக்கூடிய எண்கள்.",
 
     productionProfileTitle: "FUZE உற்பத்தி நிலைத்தன்மை சுயவிவரம்",
-    productionProfileSubtitle: "FUZE எவ்வாறு உருவாக்கப்படுகிறது — மற்றும் உங்கள் பிராண்டுக்கு அது ஏன் முக்கியம்.",
+    productionProfileSubtitle:
+      "FUZE எவ்வாறு உருவாக்கப்படுகிறது — மற்றும் உங்கள் பிராண்டுக்கு அது ஏன் முக்கியம்.",
     recycledMetalSource: "மறுசுழற்சி உலோக மூலம்",
-    recycledMetalNote: "எலக்ட்ரானிக் கழிவு ஓட்டங்களிலிருந்து மீட்கப்பட்ட உலோகங்களிலிருந்து synthesized செய்யப்பட்ட high density allotrope. கன்னி சுரங்கம் தேவையில்லை.",
+    recycledMetalNote:
+      "எலக்ட்ரானிக் கழிவு ஓட்டங்களிலிருந்து மீட்கப்பட்ட உலோகங்களிலிருந்து synthesized செய்யப்பட்ட high density allotrope. கன்னி சுரங்கம் தேவையில்லை.",
     laserSynthesis: "Laser Synthesis",
-    laserSynthesisNote: "30 amp லேசர் meta-material உற்பத்திக்கான ஒரே ஆற்றல் ஆதாரம். வெப்பம் இல்லை, அழுத்தம் இல்லை, இரசாயன எதிர்வினைகள் இல்லை. வெறும் இயற்பியல்.",
+    laserSynthesisNote:
+      "30 amp லேசர் meta-material உற்பத்திக்கான ஒரே ஆற்றல் ஆதாரம். வெப்பம் இல்லை, அழுத்தம் இல்லை, இரசாயன எதிர்வினைகள் இல்லை. வெறும் இயற்பியல்.",
     pureWater: "99.98% தூய நீர்",
-    pureWaterNote: "தயாரிப்பு FUZE meta-material suspension உடன் 99.98% deionized நீர். Binders இல்லை, surfactants இல்லை, stabilizers இல்லை, எந்த வகையான additives இல்லை.",
+    pureWaterNote:
+      "தயாரிப்பு FUZE meta-material suspension உடன் 99.98% deionized நீர். Binders இல்லை, surfactants இல்லை, stabilizers இல்லை, எந்த வகையான additives இல்லை.",
     closedLoopPackaging: "Closed-Loop பேக்கேஜிங்",
-    closedLoopNote: "PET-1 மறுசுழற்சி பாட்டில்கள் மீள்-பயன்பாட்டிற்காகத் திரும்பப்படுகின்றன. ஒரே உற்பத்தி கழிவு: periodic DI நீர் filter மாற்றம் (அபாயகரமற்றது).",
+    closedLoopNote:
+      "PET-1 மறுசுழற்சி பாட்டில்கள் மீள்-பயன்பாட்டிற்காகத் திரும்பப்படுகின்றன. ஒரே உற்பத்தி கழிவு: periodic DI நீர் filter மாற்றம் (அபாயகரமற்றது).",
     producesZeroHeader: "FUZE எதையெல்லாம் பூஜ்ஜியமாக உற்பத்தி செய்கிறது:",
 
     appFlexTitle: "தொழிற்சாலை பயன்பாட்டு நெகிழ்வுத்தன்மை",
-    appFlexSubtitle: "FUZE உங்கள் ஏற்கனவே உள்ள செயல்முறையில் ஒருங்கிணைகிறது — உபகரண மாற்றம் இல்லை, கூடுதல் படிகள் இல்லை, கூடுதல் ஆற்றல் இல்லை.",
+    appFlexSubtitle:
+      "FUZE உங்கள் ஏற்கனவே உள்ள செயல்முறையில் ஒருங்கிணைகிறது — உபகரண மாற்றம் இல்லை, கூடுதல் படிகள் இல்லை, கூடுதல் ஆற்றல் இல்லை.",
 
     pricingLink: "விலை & சுற்றுச்சூழல் ஒப்பீட்டு கருவி →",
     exportReportTemplate: "{product} vs FUZE அறிக்கையை ஏற்றுமதி",
@@ -4272,7 +4768,8 @@ const ta: Translations = {
     backLink: "← FUZE அடிப்படைகளுக்குத் திரும்பு",
     eyebrow: "நீங்கள் உரிமைகோர முடியும்",
     pageTitle: "FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கிற்கு பாதுகாக்கக்கூடிய பிராண்ட் உரிமைகோரல்கள்",
-    pageIntro: "இணக்க குழுக்கள், பிராண்ட் சந்தைப்படுத்தல், மற்றும் hangtag நகலுக்கான குறிப்பு. மூன்று வகைகள்: தயாரிப்பு உரிமைகோரல்கள், நிலைத்தன்மை உரிமைகோரல்கள், மற்றும் சான்றிதழ் உரிமைகோரல்கள். ஒவ்வொரு வரியும் மதிப்பிடப்பட்டுள்ளது",
+    pageIntro:
+      "இணக்க குழுக்கள், பிராண்ட் சந்தைப்படுத்தல், மற்றும் hangtag நகலுக்கான குறிப்பு. மூன்று வகைகள்: தயாரிப்பு உரிமைகோரல்கள், நிலைத்தன்மை உரிமைகோரல்கள், மற்றும் சான்றிதழ் உரிமைகோரல்கள். ஒவ்வொரு வரியும் மதிப்பிடப்பட்டுள்ளது",
     introCiteFreely: "சுதந்திரமாக மேற்கோள்காட்டு",
     introWithData: "டியர்-குறிப்பிட்ட தரவுடன் மேற்கோள்காட்டு",
     introAvoid: "தவிர்",
@@ -4284,7 +4781,8 @@ const ta: Translations = {
     badgeWithData: "தரவுடன்",
     badgeAvoid: "தவிர்",
     fifraTitle: "FIFRA குறித்த குறிப்பு",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) அமெரிக்காவில் ஆன்டிமைக்ரோபியல் உரிமைகோரல்களை நிர்வகிக்கிறது. Treated-article விலக்கு \"antimicrobial-treated\" போன்ற விளக்க உரிமைகோரல்களை தனி தயாரிப்பு-நிலை EPA பதிவு இல்லாமல் அனுமதிக்கிறது, ஆனால் குறிப்பிட்ட pathogen உரிமைகோரல்கள் (\"99.9% E. coli கொல்கிறது\") active ingredient-இன் பதிவுடன் இணைக்கப்பட்ட backing சோதனை தரவு தேவை. இந்தப் பக்கம் வழிகாட்டுதல், சட்ட ஆலோசனை அல்ல — அனுப்புவதற்கு முன் முன்மொழியப்பட்ட சந்தைப்படுத்தல் நகலை உங்கள் உள்-வீட்டு இணக்க குழுவுடன் மதிப்பாய்வு செய்யவும்.",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) அமெரிக்காவில் ஆன்டிமைக்ரோபியல் உரிமைகோரல்களை நிர்வகிக்கிறது. Treated-article விலக்கு "antimicrobial-treated" போன்ற விளக்க உரிமைகோரல்களை தனி தயாரிப்பு-நிலை EPA பதிவு இல்லாமல் அனுமதிக்கிறது, ஆனால் குறிப்பிட்ட pathogen உரிமைகோரல்கள் ("99.9% E. coli கொல்கிறது") active ingredient-இன் பதிவுடன் இணைக்கப்பட்ட backing சோதனை தரவு தேவை. இந்தப் பக்கம் வழிகாட்டுதல், சட்ட ஆலோசனை அல்ல — அனுப்புவதற்கு முன் முன்மொழியப்பட்ட சந்தைப்படுத்தல் நகலை உங்கள் உள்-வீட்டு இணக்க குழுவுடன் மதிப்பாய்வு செய்யவும்.',
     backToBasics: "FUZE அடிப்படைகளுக்குத் திரும்பு",
     seeCerts: "சான்றிதழ்கள் அடுக்கைப் பார்",
   },
@@ -4293,12 +4791,14 @@ const ta: Translations = {
     backToFabric: "← ஃபேப்ரிக்கிற்குத் திரும்பு",
     emailToCustomer: "வாடிக்கையாளருக்கு மின்னஞ்சல்",
     notSafeExternal: "⚠ வெளியில் அனுப்ப பாதுகாப்பானது அல்ல",
-    notSafeBody: "சமர்ப்பிப்பை அடையாளம் காண வாடிக்கையாளருக்குத் தேவையான அடையாள தகவல்கள் இந்த அறிக்கையில் இல்லை. மின்னஞ்சல் அனுப்புவதற்கு முன் ஃபேப்ரிக் பதிவில் இவற்றை நிரப்பவும்:",
+    notSafeBody:
+      "சமர்ப்பிப்பை அடையாளம் காண வாடிக்கையாளருக்குத் தேவையான அடையாள தகவல்கள் இந்த அறிக்கையில் இல்லை. மின்னஞ்சல் அனுப்புவதற்கு முன் ஃபேப்ரிக் பதிவில் இவற்றை நிரப்பவும்:",
     editFabricRecord: "→ ஃபேப்ரிக் பதிவைத் திருத்து",
 
     coverEyebrow: "FUZE Biotech · பயன்பாடு & சரிபார்ப்பு அறிக்கை",
     coverTitle: "FUZE சிகிச்சை ரெசிபி & சரிபார்ப்பு",
-    issuedTemplate: "{date} வெளியிடப்பட்டது · ஆவணம் பரிந்துரைக்கப்பட்ட bath recipe, உள்-வீட்டு pad/dry சரிபார்ப்பு, மற்றும் சுயாதீன ஆய்வக ICP சரிபார்ப்பை உள்ளடக்கியது.",
+    issuedTemplate:
+      "{date} வெளியிடப்பட்டது · ஆவணம் பரிந்துரைக்கப்பட்ட bath recipe, உள்-வீட்டு pad/dry சரிபார்ப்பு, மற்றும் சுயாதீன ஆய்வக ICP சரிபார்ப்பை உள்ளடக்கியது.",
 
     preparedForHeader: "தயாரிக்கப்பட்டது",
     brandLabel: "பிராண்ட்",
@@ -4317,19 +4817,25 @@ const ta: Translations = {
     executiveSummaryHeader: "நிர்வாக சுருக்கம்",
     summaryValidatedPrefix: "FUZE Biotech சரிபார்த்துள்ளது",
     summaryFuzeTier: "FUZE இணக்கத்திற்காக",
-    summaryTreatmentSuffix: "தனிப்பட்ட மெட்டா-மெட்டீரியல் ஆன்டிமைக்ரோபியல் ஃபினிஷிங் கணினியைப் பயன்படுத்தும் சிகிச்சை. கீழே உள்ள ரெசிபி அளவிடப்பட்ட liquor pickup-இலிருந்து பெறப்பட்டது",
+    summaryTreatmentSuffix:
+      "தனிப்பட்ட மெட்டா-மெட்டீரியல் ஆன்டிமைக்ரோபியல் ஃபினிஷிங் கணினியைப் பயன்படுத்தும் சிகிச்சை. கீழே உள்ள ரெசிபி அளவிடப்பட்ட liquor pickup-இலிருந்து பெறப்பட்டது",
     summaryOnBenchTest: "பெஞ்ச் சோதனையில்",
-    summaryApplicationDetails: "மற்றும் நிலையான ஃபேப்ரிக் ஃபினிஷிங் உபகரணம் (pad-dry-cure) மூலம் அறை வெப்பநிலையில் auxiliary, binder, அல்லது rinse படி தேவையில்லாமல் பயன்படுத்தப்படுகிறது.",
+    summaryApplicationDetails:
+      "மற்றும் நிலையான ஃபேப்ரிக் ஃபினிஷிங் உபகரணம் (pad-dry-cure) மூலம் அறை வெப்பநிலையில் auxiliary, binder, அல்லது rinse படி தேவையில்லாமல் பயன்படுத்தப்படுகிறது.",
     summaryBenchDepositPrefix: "உள்-வீட்டு பெஞ்ச் சரிபார்ப்பு வைப்பு",
     summaryBenchExpectedPrefix: "எதிர்பார்க்கப்பட்ட இலக்கிற்கு எதிராக",
-    summaryBenchAffinityTemplate: "ஃபேப்ரிக்கில் ({n}% affinity), நிலையான இயக்க சகிப்புத்தன்மையில் ரெசிபி டியரில் வருகிறது என்பதை உறுதிப்படுத்துகிறது.",
-    summaryThirdPartyLab: "ஒரு மூன்றாம்-தரப்பு ஆய்வகம் சிகிச்சை அளிக்கப்பட்ட மாதிரியில் FUZE வைப்பை சுயாதீனமாக அளவிட்டது, ரெசிபி உற்பத்திக்குத் தயாராக உள்ளதை சரிபார்க்கிறது (பகுதி 5 பார்க்கவும்).",
-    summaryComplianceLine: "FUZE OEKO-TEX Standard 100 Class I, bluesign® அங்கீகரிக்கப்பட்டது, EPA பதிவு செய்யப்பட்டது, மற்றும் PFAS இல்லாதது. FUZE மெட்டா-மெட்டீரியல் நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது ஃபைபர்களுடன் element-ஆக பிணைகிறது.",
+    summaryBenchAffinityTemplate:
+      "ஃபேப்ரிக்கில் ({n}% affinity), நிலையான இயக்க சகிப்புத்தன்மையில் ரெசிபி டியரில் வருகிறது என்பதை உறுதிப்படுத்துகிறது.",
+    summaryThirdPartyLab:
+      "ஒரு மூன்றாம்-தரப்பு ஆய்வகம் சிகிச்சை அளிக்கப்பட்ட மாதிரியில் FUZE வைப்பை சுயாதீனமாக அளவிட்டது, ரெசிபி உற்பத்திக்குத் தயாராக உள்ளதை சரிபார்க்கிறது (பகுதி 5 பார்க்கவும்).",
+    summaryComplianceLine:
+      "FUZE OEKO-TEX Standard 100 Class I, bluesign® அங்கீகரிக்கப்பட்டது, EPA பதிவு செய்யப்பட்டது, மற்றும் PFAS இல்லாதது. FUZE மெட்டா-மெட்டீரியல் நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது ஃபைபர்களுடன் element-ஆக பிணைகிறது.",
 
     recommendedRecipeHeader: "பரிந்துரைக்கப்பட்ட ரெசிபி",
     recipeFor100L: "ஒவ்வொரு",
     recipeMixIn: "bath-க்கு, கலக்கவும்",
-    recipeOfFuzeStockTemplate: "FUZE stock ({stock} mg/L) DI நீருடன் அளவுக்கு. இது ஒரு bath செறிவைத் தருகிறது",
+    recipeOfFuzeStockTemplate:
+      "FUZE stock ({stock} mg/L) DI நீருடன் அளவுக்கு. இது ஒரு bath செறிவைத் தருகிறது",
     recipeYieldTemplate: "இது வைக்கிறது",
     recipeOnFabricTemplate: "ஃபேப்ரிக்கில் — டியர்",
     methodLabel: "முறை:",
@@ -4345,18 +4851,23 @@ const ta: Translations = {
     derivedFromBenchTemplate: "சரிபார்க்கப்பட்ட பெஞ்ச் சோதனையிலிருந்து பெறப்பட்டது",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "இந்த ஃபேப்ரிக்கிற்கு பதிவில் சரிபார்க்கப்பட்ட பெஞ்ச் சோதனை இல்லை.",
-    noBenchTestBody: "இந்த பகுதியை நிரப்புவதற்கு முன் அளவிடப்பட்ட pickup %-ஐ உருவாக்க Recipe Calculator-ஐ இயக்கவும்.",
+    noBenchTestBody:
+      "இந்த பகுதியை நிரப்புவதற்கு முன் அளவிடப்பட்ட pickup %-ஐ உருவாக்க Recipe Calculator-ஐ இயக்கவும்.",
 
     productionScaleHeader: "FUZE தேவை (உற்பத்தி Bath அளவுகள்)",
-    productionScaleNoteTemplate: "{stock} mg/L-இல் FUZE stock. எண்கள் அளவிடப்பட்ட {pickup}% pickup-க்கு துல்லியமானவை — உங்கள் line நிலைமைகள் pickup-ஐ ±2 சதவீத புள்ளிகளுக்கு மேல் மாற்றினால் மீண்டும் இயக்கவும்.",
+    productionScaleNoteTemplate:
+      "{stock} mg/L-இல் FUZE stock. எண்கள் அளவிடப்பட்ட {pickup}% pickup-க்கு துல்லியமானவை — உங்கள் line நிலைமைகள் pickup-ஐ ±2 சதவீத புள்ளிகளுக்கு மேல் மாற்றினால் மீண்டும் இயக்கவும்.",
     colBathSize: "Bath அளவு",
     fuzeStockLabel: "FUZE stock",
     bathPpmLabel: "bath:",
     fabricPpmLabel: "fabric:",
-    bathTopupNote: "Bath அளவு நெடுவரிசை தலைப்பை அடைய bath-ஐ DI நீருடன் top-up செய்யவும். எடுத்துக்காட்டு: F1-இல் 200 L bath-க்கு, மொத்த அளவு 200 L-க்கு சமமாகும் வரை பட்டியலிடப்பட்ட mL FUZE stock-ஐ DI நீருடன் கலக்கவும்.",
+    bathTopupNote:
+      "Bath அளவு நெடுவரிசை தலைப்பை அடைய bath-ஐ DI நீருடன் top-up செய்யவும். எடுத்துக்காட்டு: F1-இல் 200 L bath-க்கு, மொத்த அளவு 200 L-க்கு சமமாகும் வரை பட்டியலிடப்பட்ட mL FUZE stock-ஐ DI நீருடன் கலக்கவும்.",
     unitReference: "அலகு குறிப்பு:",
-    unitReferenceBody: "bath ppm = bath நீரின் ஒரு L-க்கு mg FUZE மெட்டா-மெட்டீரியல். Fabric ppm = ஒரு kg உலர் ஃபேப்ரிக்கிற்கு mg (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0.0001%.",
-    matrixUnavailable: "FUZE தேவை matrix கிடைக்கவில்லை — சரிபார்க்கப்பட்ட பெஞ்ச் சோதனையிலிருந்து அளவிடப்பட்ட pickup % தேவை.",
+    unitReferenceBody:
+      "bath ppm = bath நீரின் ஒரு L-க்கு mg FUZE மெட்டா-மெட்டீரியல். Fabric ppm = ஒரு kg உலர் ஃபேப்ரிக்கிற்கு mg (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0.0001%.",
+    matrixUnavailable:
+      "FUZE தேவை matrix கிடைக்கவில்லை — சரிபார்க்கப்பட்ட பெஞ்ச் சோதனையிலிருந்து அளவிடப்பட்ட pickup % தேவை.",
 
     inHouseValidationHeader: "உள்-வீட்டு சரிபார்ப்பு",
     benchTestLabel: "பெஞ்ச் சோதனை",
@@ -4380,8 +4891,10 @@ const ta: Translations = {
     colFuzeOnFabric: "ஃபேப்ரிக்கில் FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "முறை",
-    icpExplainer: "ICP-OES முடிவுகள் element-ஆன FUZE மெட்டா-மெட்டீரியலாக வெளிப்படுத்தப்படுகின்றன. திட ஃபேப்ரிக்கில், ppm மற்றும் mg/kg எண்ணியல் ரீதியாக சமம் (1 ppm = 1 mg ஒரு 1 kg ஃபேப்ரிக்கிற்கு).",
-    noLabResults: "இந்த ஃபேப்ரிக்கிற்கு இன்னும் பதிவில் மூன்றாம்-தரப்பு ஆய்வக ICP முடிவுகள் இல்லை. பெஞ்ச் சரிபார்ப்பு (பகுதி 5) ரெசிபியின் தற்போதைய ஆதாரம்.",
+    icpExplainer:
+      "ICP-OES முடிவுகள் element-ஆன FUZE மெட்டா-மெட்டீரியலாக வெளிப்படுத்தப்படுகின்றன. திட ஃபேப்ரிக்கில், ppm மற்றும் mg/kg எண்ணியல் ரீதியாக சமம் (1 ppm = 1 mg ஒரு 1 kg ஃபேப்ரிக்கிற்கு).",
+    noLabResults:
+      "இந்த ஃபேப்ரிக்கிற்கு இன்னும் பதிவில் மூன்றாம்-தரப்பு ஆய்வக ICP முடிவுகள் இல்லை. பெஞ்ச் சரிபார்ப்பு (பகுதி 5) ரெசிபியின் தற்போதைய ஆதாரம்.",
     antibacterialHeader: "ஆன்டிபாக்டீரியல் திறன் (மூன்றாம்-தரப்பு)",
     reductionLabel: "குறைப்பு",
     activityLabel: "A =",
@@ -4393,23 +4906,30 @@ const ta: Translations = {
     myReports: "என் அறிக்கைகள்",
     portalStepsIntro: "அடுத்த மாதம் அதைக் கண்டுபிடிக்க:",
     portalStep1: "திற",
-    portalStep2a: "இந்த அறிக்கை அனுப்பப்பட்ட மின்னஞ்சலுடன் உள்நுழைக. உங்களிடம் இன்னும் கடவுச்சொல் இல்லை என்றால், கிளிக் செய்யவும்",
-    portalStep2b: "\"Forgot password / Set password\"",
+    portalStep2a:
+      "இந்த அறிக்கை அனுப்பப்பட்ட மின்னஞ்சலுடன் உள்நுழைக. உங்களிடம் இன்னும் கடவுச்சொல் இல்லை என்றால், கிளிக் செய்யவும்",
+    portalStep2b: '"Forgot password / Set password"',
     portalStep2c: "மேலும் நாங்கள் உங்களுக்கு ஒரு-முறை இணைப்பை மின்னஞ்சல் செய்வோம்.",
     portalStep3: "பக்கப்பட்டியில், திற",
-    portalStep3Tail: "— உங்கள் அறிக்கைகள் புதிதாக முதலில் வரிசைப்படுத்தப்பட்டுள்ளன மற்றும் உங்கள் வாடிக்கையாளர் குறிப்பு, பொருள் எண் அல்லது FUZE எண் மூலம் தேடக்கூடியவை.",
-    portalStep4: "இந்த அறிக்கையை வழங்கிய மின்னஞ்சலில் உள்ள பதிவிறக்க இணைப்பு 90 நாட்களுக்கு செயலில் இருக்கும்; அதன் பிறகு, ஏதேனும் புதிய ஆய்வக முடிவுகளை உள்ளடக்கிய புதிய நகலை இழுக்க உள்நுழைக்கவும்.",
-    troubleLoggingIn: "உள்நுழைய சிக்கல்? இந்த அறிக்கை வந்த மின்னஞ்சலுக்கு பதிலளிக்கவும் — இது உங்கள் FUZE கணக்கு மேலாளருக்கு வழிமாற்றுகிறது.",
+    portalStep3Tail:
+      "— உங்கள் அறிக்கைகள் புதிதாக முதலில் வரிசைப்படுத்தப்பட்டுள்ளன மற்றும் உங்கள் வாடிக்கையாளர் குறிப்பு, பொருள் எண் அல்லது FUZE எண் மூலம் தேடக்கூடியவை.",
+    portalStep4:
+      "இந்த அறிக்கையை வழங்கிய மின்னஞ்சலில் உள்ள பதிவிறக்க இணைப்பு 90 நாட்களுக்கு செயலில் இருக்கும்; அதன் பிறகு, ஏதேனும் புதிய ஆய்வக முடிவுகளை உள்ளடக்கிய புதிய நகலை இழுக்க உள்நுழைக்கவும்.",
+    troubleLoggingIn:
+      "உள்நுழைய சிக்கல்? இந்த அறிக்கை வந்த மின்னஞ்சலுக்கு பதிலளிக்கவும் — இது உங்கள் FUZE கணக்கு மேலாளருக்கு வழிமாற்றுகிறது.",
 
     appendixHeader: "பின்னிணைப்பு",
     fuzeCompliance: "FUZE இணக்கம்",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® அங்கீகரிக்கப்பட்டது · EPA பதிவு செய்யப்பட்டது (கூட்டாட்சி) · California EPA அங்கீகரிக்கப்பட்டது (Q1 2026) · PFAS இல்லாதது.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® அங்கீகரிக்கப்பட்டது · EPA பதிவு செய்யப்பட்டது (கூட்டாட்சி) · California EPA அங்கீகரிக்கப்பட்டது (Q1 2026) · PFAS இல்லாதது.",
     testStandards: "சோதனை தரநிலைகள்",
     testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ஆய்வக முறையின்படி ICP-OES.",
     issuedBy: "வெளியிட்டவர்",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "ஆவண பதிப்பு",
-    documentVersionTemplate: "Live அறிக்கை — ஒவ்வொரு பதிவிறக்கத்திலும் Atlas தரவுத்தளத்திலிருந்து மீண்டும் உருவாக்கப்படுகிறது. பெஞ்ச் சோதனை {testNum} · pickup {pickup}%.",
+    documentVersionTemplate:
+      "Live அறிக்கை — ஒவ்வொரு பதிவிறக்கத்திலும் Atlas தரவுத்தளத்திலிருந்து மீண்டும் உருவாக்கப்படுகிறது. பெஞ்ச் சோதனை {testNum} · pickup {pickup}%.",
     footerTemplate: "FUZE Atlas · பயன்பாட்டு அறிக்கை ·",
     printedTemplate: "{date} அச்சிடப்பட்டது",
   },
@@ -4436,7 +4956,8 @@ const ta: Translations = {
     step8Title: "மதிப்பாய்வு & சேமி → ICP",
     step8Desc: "Recipes-ஐ உறுதிப்படுத்து, சேமி, ICP-க்கு பை & டேக்",
 
-    step1Intro: "ஏற்கனவே Atlas-இல் உள்ள ஒரு ஃபேப்ரிக்குடன் இந்த பெஞ்ச் சோதனையை இணைக்கவும். இது இங்கே இல்லை என்றால், ஒரு free-text லேபிளை உள்ளிடவும்.",
+    step1Intro:
+      "ஏற்கனவே Atlas-இல் உள்ள ஒரு ஃபேப்ரிக்குடன் இந்த பெஞ்ச் சோதனையை இணைக்கவும். இது இங்கே இல்லை என்றால், ஒரு free-text லேபிளை உள்ளிடவும்.",
     linkedFabricLabel: "இணைக்கப்பட்ட ஃபேப்ரிக்",
     freeTextLabel: "அல்லது free-text லேபிள் *",
     freeTextPlaceholder: "எ.கா. 180 gsm French Terry · Cotton",
@@ -4460,14 +4981,16 @@ const ta: Translations = {
     liquorRatioLabel: "Liquor விகிதம்",
 
     pickupHeader: "💧 Dry-to-wet pickup — triplicate-இல் இயக்கு",
-    pickupRunHelp: "* Run 1 தேவை. Runs 2 & 3 பலமாக பரிந்துரைக்கப்படுகின்றன — சராசரியில் இருந்து >10% ஒரு run மாதிரியை flag செய்யும்.",
+    pickupRunHelp:
+      "* Run 1 தேவை. Runs 2 & 3 பலமாக பரிந்துரைக்கப்படுகின்றன — சராசரியில் இருந்து >10% ஒரு run மாதிரியை flag செய்யும்.",
     meanPickupTemplate: "சராசரி pickup ({n} run{s})",
     meanPickupNote: "அனைத்து bath recipe கணக்கீடுகளுக்கும் பயன்படுத்தப்பட்டது",
     maxDeviationLabel: "அதிகபட்ச run விலகல்",
 
     bathPrepHeader: "🧪 பெஞ்ச் சோதனை bath-ஐ தயார் செய்",
     bathReservoirNote: "வழக்கமான பெஞ்ச் சோதனை பயன்படுத்துகிறது",
-    bathReservoirNoteAfter: "reservoir-க்கு. மாதிரி பொருளில் நீங்கள் இறுக்கமாக இருந்தால் சிறிய 0.5 L batches சரி.",
+    bathReservoirNoteAfter:
+      "reservoir-க்கு. மாதிரி பொருளில் நீங்கள் இறுக்கமாக இருந்தால் சிறிய 0.5 L batches சரி.",
     targetTierLabel: "இலக்கு டியர்",
     bathVolumeLabel: "Bath அளவு (reservoir)",
     recipeMeasureLabel: "Recipe — இவற்றை துல்லியமாக அளவிடவும்",
@@ -4513,12 +5036,14 @@ const ta: Translations = {
   bdWizard: {
     homeLink: "← முகப்பு",
     pageTitle: "BD Wizard",
-    pageSubtitle: "வழிகாட்டப்பட்ட outbound. அடுத்த அதிக-நம்பிக்கை பிராண்ட் உங்களுக்காக தானாக தேர்ந்தெடுக்கப்படுகிறது.",
+    pageSubtitle:
+      "வழிகாட்டப்பட்ட outbound. அடுத்த அதிக-நம்பிக்கை பிராண்ட் உங்களுக்காக தானாக தேர்ந்தெடுக்கப்படுகிறது.",
     inQueueTemplate: "(வரிசையில் {n})",
     skipBrand: "இந்த பிராண்டைத் தவிர் →",
 
     setFromAddressHeader: "அனுப்புவதற்கு முன் உங்கள் outbound From: முகவரியை அமைக்கவும்",
-    setFromAddressBody: "இது இல்லாமல், outbound பொதுவான FUZE Atlas அறிவிப்பு முகவரியிலிருந்து அனுப்பப்படும் மற்றும் பதில்கள் உங்கள் இன்பாக்ஸில் வராது.",
+    setFromAddressBody:
+      "இது இல்லாமல், outbound பொதுவான FUZE Atlas அறிவிப்பு முகவரியிலிருந்து அனுப்பப்படும் மற்றும் பதில்கள் உங்கள் இன்பாக்ஸில் வராது.",
     currentlyLabel: "தற்போது:",
     openProfile: "சுயவிவரத்தைத் திற",
   },
@@ -4528,7 +5053,8 @@ const ta: Translations = {
     printButton: "🖨 அச்சிடு / PDF-ஆக சேமி",
     eyebrow: "FUZE Biotech · Lab SOP",
     pageTitle: "ICP-MS மாதிரி தயாரிப்பு",
-    pageSubtitle: "வெட்டு → எடை → துண்டாக்கு → பை → ICP-MS சரிபார்ப்புக்கு CTLA (Utah)-க்கு அனுப்பு",
+    pageSubtitle:
+      "வெட்டு → எடை → துண்டாக்கு → பை → ICP-MS சரிபார்ப்புக்கு CTLA (Utah)-க்கு அனுப்பு",
     docLabel: "Doc: SOP-FUZE-LAB-002",
     revLabel: "Rev: 1.0 ·",
 
@@ -4780,7 +5306,8 @@ const ta: Translations = {
     linkNone: "— எதுவுமில்லை —",
 
     step2Heading: "2. சாதன அமைப்பு snapshot",
-    step2Help: "இந்த அளவீடுகள் சோதனையுடன் பிடிக்கப்படுகின்றன, எனவே units இடையே நாம் மீண்டும் உருவாக்க அல்லது ஒப்பிட முடியும். Defaults நிலையான Solaris பெஞ்சில் இருந்து.",
+    step2Help:
+      "இந்த அளவீடுகள் சோதனையுடன் பிடிக்கப்படுகின்றன, எனவே units இடையே நாம் மீண்டும் உருவாக்க அல்லது ஒப்பிட முடியும். Defaults நிலையான Solaris பெஞ்சில் இருந்து.",
     deviceNameLabel: "சாதனப் பெயர்",
     bulbWattsLabel: "பல்ப் wattage (W)",
     bulbTypeLabel: "பல்ப் வகை",
@@ -4797,9 +5324,11 @@ const ta: Translations = {
     sampleIntervalLabel: "மாதிரி இடைவெளி (ms)",
 
     step3Heading: "3. Baseline run (சிகிச்சை அளிக்கப்படாத கட்டுப்பாடு)",
-    step3Help: "அதே கட்டுமானம்/நிறம் கொண்ட சிகிச்சை அளிக்கப்படாத ஃபேப்ரிக்குடன் அல்லது ஃபேப்ரிக் இல்லாமல் சாதனத்தை இயக்கவும். இது நமது ஒப்பீட்டு வரி.",
+    step3Help:
+      "அதே கட்டுமானம்/நிறம் கொண்ட சிகிச்சை அளிக்கப்படாத ஃபேப்ரிக்குடன் அல்லது ஃபேப்ரிக் இல்லாமல் சாதனத்தை இயக்கவும். இது நமது ஒப்பீட்டு வரி.",
     step4Heading: "4. Treated run (FUZE பயன்படுத்தப்பட்டது)",
-    step4Help: "தேர்ந்தெடுக்கப்பட்ட டியரில் FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்குடன் சாதனத்தை இயக்கவும். Series வடிவம் baseline-உடன் பொருந்துகிறது.",
+    step4Help:
+      "தேர்ந்தெடுக்கப்பட்ட டியரில் FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்குடன் சாதனத்தை இயக்கவும். Series வடிவம் baseline-உடன் பொருந்துகிறது.",
     csvFormatLine: "Pi-இலிருந்து CSV ஒட்டவும் அல்லது கையாக உள்ளிடவும். வடிவம்:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "Header row விருப்பம். 1 Hz-இல் 10 min-க்கான Pi sampling = 600 வரிசைகள்.",
@@ -4834,7 +5363,8 @@ const ta: Translations = {
     crumbDashboard: "டாஷ்போர்டு",
     crumbHere: "விநியோகஸ்தர் ஆவணங்கள்",
     pageTitle: "விநியோகஸ்தர் ஆவண நிர்வாகம்",
-    pageSubtitle: "விநியோகஸ்தர்களுக்கு C of A, BOL, customs, மற்றும் logistics ஆவணங்களை உருவாக்கி, பதிவேற்றி நிர்வகிக்கவும்",
+    pageSubtitle:
+      "விநியோகஸ்தர்களுக்கு C of A, BOL, customs, மற்றும் logistics ஆவணங்களை உருவாக்கி, பதிவேற்றி நிர்வகிக்கவும்",
 
     btnNewDocument: "+ புதிய ஆவணம்",
     btnCancel: "ரத்து",
@@ -4846,7 +5376,8 @@ const ta: Translations = {
     errorFailedCreate: "ஆவணத்தை உருவாக்க முடியவில்லை",
 
     formHeading: "ஆவண நுழைவை உருவாக்கு",
-    formHelp: "ஆவண விவரங்களை நேரடியாக உள்ளிடவும். இது விநியோகஸ்தர் பார்க்கக்கூடிய தரவுத்தள பதிவை உருவாக்குகிறது. பதிவேற்றப்பட்ட கோப்பிற்கான URL-ஐ இணைக்கவும், அல்லது அச்சிடுதல்/மின்னஞ்சல் அனுப்புதலுக்கான விவரங்களை நிரப்ப காலியாக விடவும்.",
+    formHelp:
+      "ஆவண விவரங்களை நேரடியாக உள்ளிடவும். இது விநியோகஸ்தர் பார்க்கக்கூடிய தரவுத்தள பதிவை உருவாக்குகிறது. பதிவேற்றப்பட்ட கோப்பிற்கான URL-ஐ இணைக்கவும், அல்லது அச்சிடுதல்/மின்னஞ்சல் அனுப்புதலுக்கான விவரங்களை நிரப்ப காலியாக விடவும்.",
     labelDistributor: "விநியோகஸ்தர் *",
     placeholderDistributor: "விநியோகஸ்தரைத் தேர்ந்தெடு...",
     labelDocType: "ஆவண வகை *",
@@ -4857,7 +5388,8 @@ const ta: Translations = {
     labelDescription: "விளக்கம்",
     placeholderDescription: "இந்த ஆவணத்தைப் பற்றிய விருப்ப குறிப்புகள்",
     labelUrl: "ஆவண URL (விருப்பம்)",
-    placeholderUrl: "https://... (S3, Google Drive, முதலியவற்றில் பதிவேற்றப்பட்ட கோப்புக்கான இணைப்பு)",
+    placeholderUrl:
+      "https://... (S3, Google Drive, முதலியவற்றில் பதிவேற்றப்பட்ட கோப்புக்கான இணைப்பு)",
 
     sectionShipping: "அனுப்புதல் & Logistics விவரங்கள்",
     labelShipmentRef: "Tracking / Shipment Ref",
@@ -4916,7 +5448,8 @@ const ta: Translations = {
   consumptionAdmin: {
     loading: "நுகர்வுத் தரவு ஏற்றுகிறது...",
     pageTitle: "நுகர்வு & மறுஉத்தரவு",
-    pageSubtitle: "தொழிற்சாலை FUZE பயன்பாடு, கணிக்கப்பட்ட run-out தேதிகள், மற்றும் தானியங்கி மறுஉத்தரவு triggers-ஐ கண்காணி",
+    pageSubtitle:
+      "தொழிற்சாலை FUZE பயன்பாடு, கணிக்கப்பட்ட run-out தேதிகள், மற்றும் தானியங்கி மறுஉத்தரவு triggers-ஐ கண்காணி",
 
     btnNewOrder: "+ புதிய ஆர்டர்",
     btnLogUsage: "+ Usage பதிவு",
@@ -5074,7 +5607,8 @@ const ta: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "பிராண்ட் கண்டுபிடிப்பு",
     pageTitle: "🌎 உலகளாவிய பிராண்ட் கண்டுபிடிப்பு",
-    pageSubtitle: "Multi-AI engine — Anthropic, OpenAI, மற்றும் Grok முழுவதும் ஜவுளி பிராண்டுகளைக் கண்டுபிடித்து சரிபார்க்கிறது, பின்னர் ஒவ்வொரு புதிய பிராண்டுக்கும் Apollo தொடர்புகளை தானாக இணைக்கிறது, எனவே BD Wizard அவற்றை உடனடியாகப் பயன்படுத்த முடியும்.",
+    pageSubtitle:
+      "Multi-AI engine — Anthropic, OpenAI, மற்றும் Grok முழுவதும் ஜவுளி பிராண்டுகளைக் கண்டுபிடித்து சரிபார்க்கிறது, பின்னர் ஒவ்வொரு புதிய பிராண்டுக்கும் Apollo தொடர்புகளை தானாக இணைக்கிறது, எனவே BD Wizard அவற்றை உடனடியாகப் பயன்படுத்த முடியும்.",
 
     statTotalLabel: "DB-இல் மொத்த பிராண்டுகள்",
     backToWizard: "← Wizard-க்குத் திரும்பு",
@@ -5085,7 +5619,8 @@ const ta: Translations = {
     statsNetworkError: "Discovery stats-ஐ ஏற்றும்போது நெட்வொர்க் பிழை.",
 
     autoEnrichTitle: "Auto-enrichment செயல்படுகிறது",
-    autoEnrichBody: "இங்கே உருவாக்கப்படும் ஒவ்வொரு புதிய பிராண்டுக்கும் domain மூலம் Apollo people-search வழியாக 8 senior தொடர்புகள் வரை (founder / C-suite / VP / head / director) இணைக்கப்படுகின்றன. BD Wizard-இன் வடிகட்டி இந்த பிராண்டுகளை உடனடியாக அனுமதிக்கிறது — தனி enrichment pass தேவையில்லை.",
+    autoEnrichBody:
+      "இங்கே உருவாக்கப்படும் ஒவ்வொரு புதிய பிராண்டுக்கும் domain மூலம் Apollo people-search வழியாக 8 senior தொடர்புகள் வரை (founder / C-suite / VP / head / director) இணைக்கப்படுகின்றன. BD Wizard-இன் வடிகட்டி இந்த பிராண்டுகளை உடனடியாக அனுமதிக்கிறது — தனி enrichment pass தேவையில்லை.",
 
     settingsHeading: "Discovery அமைப்புகள்",
     labelCategory: "வகை",
@@ -5096,7 +5631,8 @@ const ta: Translations = {
     btnRunning: "இயங்குகிறது...",
     btnAllCategories: "🌍 அனைத்து வகைகள்",
 
-    runningBanner: "⏳ Anthropic + OpenAI + Grok முழுவதும் multi-AI discovery இயங்குகிறது... ஒரு வகைக்கு இது 30-60 நொடிகள் எடுக்கும்.",
+    runningBanner:
+      "⏳ Anthropic + OpenAI + Grok முழுவதும் multi-AI discovery இயங்குகிறது... ஒரு வகைக்கு இது 30-60 நொடிகள் எடுக்கும்.",
     errorPrefix: "❌",
     errorDefault: "Discovery தோல்வியடைந்தது",
 
@@ -5149,9 +5685,11 @@ const ta: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "கோரப்பட்ட சோதனைகள்",
-    requestedTestsBody: "சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கில் FUZE மெட்டா-மெட்டீரியலின் ICP-MS அளவு தீர்மானம். Microwave-assisted aqua regia digest. ஒரு digest run-க்கு 0.5 g. ஒவ்வொரு ஃபேப்ரிக் சமர்ப்பிப்பு எண்ணுக்கும் ஃபேப்ரிக் எடை அடிப்படையில் mg/kg (ppm)-இல் FUZE உள்ளடக்கத்தை அறிக்கையிடவும்.",
+    requestedTestsBody:
+      "சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கில் FUZE மெட்டா-மெட்டீரியலின் ICP-MS அளவு தீர்மானம். Microwave-assisted aqua regia digest. ஒரு digest run-க்கு 0.5 g. ஒவ்வொரு ஃபேப்ரிக் சமர்ப்பிப்பு எண்ணுக்கும் ஃபேப்ரிக் எடை அடிப்படையில் mg/kg (ppm)-இல் FUZE உள்ளடக்கத்தை அறிக்கையிடவும்.",
     billingLabel: "Billing:",
-    billingBody: "மேலே உள்ள Atlas PO line items-உடன் சமரசம் செய்ய ஒவ்வொரு ஃபேப்ரிக் சமர்ப்பிப்பு எண்ணுக்கும் invoice செய்யவும்.",
+    billingBody:
+      "மேலே உள்ள Atlas PO line items-உடன் சமரசம் செய்ய ஒவ்வொரு ஃபேப்ரிக் சமர்ப்பிப்பு எண்ணுக்கும் invoice செய்யவும்.",
 
     manifestHeading: "மாதிரி Manifest",
     colIndex: "#",
@@ -5211,7 +5749,8 @@ const ta: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "உலகளாவிய சரக்கு",
-    pageSubtitle: "உலகளாவிய FUZE stock அளவுகள், நுகர்வு போக்குகள், hangtag சரக்கு, மற்றும் shipment tracking — CFO/டாஷ்போர்டு பார்வை.",
+    pageSubtitle:
+      "உலகளாவிய FUZE stock அளவுகள், நுகர்வு போக்குகள், hangtag சரக்கு, மற்றும் shipment tracking — CFO/டாஷ்போர்டு பார்வை.",
     sidelineLead: "யார் முடியப்போகிறார்கள் என்பதை spot-check செய்ய விரும்புகிறீர்களா?",
     sidelineLink: "Burn-rate / days-of-stock பார்வையைத் திற →",
     updatedPrefix: "புதுப்பிக்கப்பட்டது:",
@@ -5257,7 +5796,8 @@ const ta: Translations = {
     mobileBottlesCol: "பாட்டில்கள்",
 
     weeklyHeading: "வாராந்திர நுகர்வு (கடந்த 12 வாரங்கள்)",
-    weeklySubtitle: "வழங்கப்பட்ட ஆர்டர்களிலிருந்து ஒரு வாரத்திற்கு அனுப்பப்பட்ட லிட்டர்கள், உலகளாவிய சரக்கைக் குறைக்கின்றன",
+    weeklySubtitle:
+      "வழங்கப்பட்ட ஆர்டர்களிலிருந்து ஒரு வாரத்திற்கு அனுப்பப்பட்ட லிட்டர்கள், உலகளாவிய சரக்கைக் குறைக்கின்றன",
     weeklyEmpty: "கடந்த 12 வாரங்களில் வழங்கப்பட்ட ஆர்டர்கள் இல்லை",
     weeklyOrders: "ஆர்டர்கள்",
     weeklyAverage: "வாராந்திர சராசரி",
@@ -5269,7 +5809,8 @@ const ta: Translations = {
     summaryProjectedSub: "வாராந்திர சராசரியின் அடிப்படையில்",
 
     sourcesHeading: "Shipment மூலங்கள் (அனைத்து நேரம்)",
-    sourcesSubtitle: "FUZE ஆர்டர்கள் எங்கிருந்து அனுப்பப்பட்டுள்ளன — விநியோகஸ்தர்கள் மற்றும் நேரடி நிறைவேற்றம்",
+    sourcesSubtitle:
+      "FUZE ஆர்டர்கள் எங்கிருந்து அனுப்பப்பட்டுள்ளன — விநியோகஸ்தர்கள் மற்றும் நேரடி நிறைவேற்றம்",
     sourcesEmpty: "இன்னும் அனுப்பப்பட்ட ஆர்டர்கள் இல்லை",
     sourcesOrders: "ஆர்டர்கள்",
 
@@ -5441,7 +5982,8 @@ const ta: Translations = {
     rowDrying: "உலர்த்தல்",
     rowCuring: "Curing",
 
-    requestBody1: "சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கில் FUZE மெட்டா-மெட்டீரியலின் ICP-OES / ICP-MS அளவு தீர்மானம்.",
+    requestBody1:
+      "சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்கில் FUZE மெட்டா-மெட்டீரியலின் ICP-OES / ICP-MS அளவு தீர்மானம்.",
     requestBody2Prefix: "FUZE உள்ளடக்கத்தை அறிக்கையிடவும்",
     requestBody2Bold: "ppm (mg/kg) ஃபேப்ரிக் எடை அடிப்படையில்",
     requestBody2Suffix: ". ஆய்வக தரத்திற்கு acid digest.",
@@ -5468,7 +6010,8 @@ const ta: Translations = {
     crumbDashboard: "டாஷ்போர்டு",
     crumbHere: "மாதிரி சோதனைகள்",
     pageTitle: "மாதிரி சோதனை நிர்வாகம்",
-    pageSubtitle: "அனைத்து தொழிற்சாலை மாதிரி சோதனை கோரிக்கைகளையும் மதிப்பாய்வு செய்து, ஒப்புதல் அளித்து, அனுப்பி கண்காணி",
+    pageSubtitle:
+      "அனைத்து தொழிற்சாலை மாதிரி சோதனை கோரிக்கைகளையும் மதிப்பாய்வு செய்து, ஒப்புதல் அளித்து, அனுப்பி கண்காணி",
 
     statTotal: "மொத்தம்",
     statNeedsAction: "செயல் தேவை",
@@ -5538,7 +6081,8 @@ const ta: Translations = {
     crumbPartners: "Brand Partners",
     crumbHere: "ஃபேப்ரிக் Portfolio",
     titleSuffix: "— ஃபேப்ரிக் Portfolio",
-    subtitle: "இந்த பிராண்டுக்கு அனைத்து mills-இலும் உள்ள அனைத்து ஃபேப்ரிக்குகள். மொத்தம் {total}-இல் {shown} ஃபேப்ரிக்குகள் காட்டப்படுகின்றன.",
+    subtitle:
+      "இந்த பிராண்டுக்கு அனைத்து mills-இலும் உள்ள அனைத்து ஃபேப்ரிக்குகள். மொத்தம் {total}-இல் {shown} ஃபேப்ரிக்குகள் காட்டப்படுகின்றன.",
     btnExportCsv: "⬇ CSV ஏற்றுமதி",
 
     searchPlaceholder: "ஃபேப்ரிக் #, customer code, content-ஐ தேடவும்…",
@@ -5552,7 +6096,8 @@ const ta: Translations = {
 
     emptyFabric: "🧵",
     emptyTitle: "உங்கள் வடிகட்டிகளுக்கு பொருந்தும் ஃபேப்ரிக்குகள் இல்லை.",
-    emptySub: "மேலே உள்ள வடிகட்டிகளை சரிசெய்யவும் அல்லது முழு portfolio-ஐப் பார்க்க தேடலை அழிக்கவும்.",
+    emptySub:
+      "மேலே உள்ள வடிகட்டிகளை சரிசெய்யவும் அல்லது முழு portfolio-ஐப் பார்க்க தேடலை அழிக்கவும்.",
     fabricSingular: "ஃபேப்ரிக்",
     fabricPlural: "ஃபேப்ரிக்குகள்",
     openFactory: "தொழிற்சாலையைத் திற →",
@@ -5579,7 +6124,8 @@ const ta: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · Quality & Labs",
     headerTitle: "ICP மாதிரி தயாரிப்பு",
-    headerSubtitle: "ஒன்று அல்லது அதற்கு மேற்பட்ட FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக் மாதிரிகளுடன் CTLA submission packet உருவாக்கு. ஒரு PO முழு batch-ஐயும் உள்ளடக்கியது; CTLA ஒவ்வொரு ஃபேப்ரிக் சமர்ப்பிப்பு எண்ணுக்கும் bill செய்கிறது.",
+    headerSubtitle:
+      "ஒன்று அல்லது அதற்கு மேற்பட்ட FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக் மாதிரிகளுடன் CTLA submission packet உருவாக்கு. ஒரு PO முழு batch-ஐயும் உள்ளடக்கியது; CTLA ஒவ்வொரு ஃபேப்ரிக் சமர்ப்பிப்பு எண்ணுக்கும் bill செய்கிறது.",
     btnHowTo: "📋 How-To (SOP)",
 
     stepPick: "ஃபேப்ரிக்குகளைத் தேர்ந்தெடு",
@@ -5597,7 +6143,8 @@ const ta: Translations = {
     btnContinue: "தொடர் →",
 
     step2Heading: "2. நாங்கள் library-இலிருந்து இழுத்த ஃபேப்ரிக் விவரங்களை உறுதிப்படுத்து",
-    step2Sub: "இவை Atlas ஃபேப்ரிக் பதிவிலிருந்து நேரடியாக வருகின்றன — மீண்டும் டைப் செய்ய வேண்டாம். உண்மையில் பையில் இல்லாத எந்த வரியையும் நீக்கவும், அல்லது மேலும் சேர்க்க திரும்பவும்.",
+    step2Sub:
+      "இவை Atlas ஃபேப்ரிக் பதிவிலிருந்து நேரடியாக வருகின்றன — மீண்டும் டைப் செய்ய வேண்டாம். உண்மையில் பையில் இல்லாத எந்த வரியையும் நீக்கவும், அல்லது மேலும் சேர்க்க திரும்பவும்.",
     colFuze: "FUZE #",
     colCustomerCode: "Customer code",
     colFactoryCode: "Factory code",
@@ -5605,14 +6152,17 @@ const ta: Translations = {
     colColor: "நிறம்",
     colGsm: "GSM",
     btnRemove: "அகற்று",
-    step2NoSamples: "மாதிரிகள் தேர்ந்தெடுக்கப்படவில்லை. திரும்பிச் சென்று குறைந்தபட்சம் ஒரு ஃபேப்ரிக்கைத் தேர்ந்தெடுக்கவும்.",
+    step2NoSamples:
+      "மாதிரிகள் தேர்ந்தெடுக்கப்படவில்லை. திரும்பிச் சென்று குறைந்தபட்சம் ஒரு ஃபேப்ரிக்கைத் தேர்ந்தெடுக்கவும்.",
     btnBack: "← திரும்பு",
 
     step3Heading: "3. FUZE பயன்படுத்து — bath உருவாக்கு, pad, மற்றும் உலர்த்து",
-    step3Sub: "இந்த ஃபேப்ரிக்கின் சமீபத்திய Recipe Bench Test-இலிருந்து ரெசிபியை நேரடியாக இழுக்கவும். FUZE டியர் மற்றும் bath அளவைத் தேர்ந்தெடுக்கவும் — 30 ppm FUZE stock-இன் mL + DI நீரின் mL-ஐ நாங்கள் கணக்கிடுவோம். சேமிக்கப்பட்ட அமைப்புகளில் vertical micro-padder மூலம் Pad செய்யவும், chamber-இல் உலர்த்தவும், பின்னர் SampleApplication-ஐப் பதிவு செய்ய Pad + dry complete-ஐ அழுத்தவும்.",
+    step3Sub:
+      "இந்த ஃபேப்ரிக்கின் சமீபத்திய Recipe Bench Test-இலிருந்து ரெசிபியை நேரடியாக இழுக்கவும். FUZE டியர் மற்றும் bath அளவைத் தேர்ந்தெடுக்கவும் — 30 ppm FUZE stock-இன் mL + DI நீரின் mL-ஐ நாங்கள் கணக்கிடுவோம். சேமிக்கப்பட்ட அமைப்புகளில் vertical micro-padder மூலம் Pad செய்யவும், chamber-இல் உலர்த்தவும், பின்னர் SampleApplication-ஐப் பதிவு செய்ய Pad + dry complete-ஐ அழுத்தவும்.",
     sampleFallback: "மாதிரி",
     noRecipeTitle: "இந்த ஃபேப்ரிக்குடன் Recipe Bench Test இணைக்கப்படவில்லை.",
-    noRecipeBody: "முதலில் Recipe Calculator-ஐ இயக்க வேண்டும் — அங்குதான் நாங்கள் pickup % அளவிட்டு tier-வாரியான dilution-ஐ சேமிக்கிறோம். அது இல்லாமல் bath உருவாக்க முடியாது.",
+    noRecipeBody:
+      "முதலில் Recipe Calculator-ஐ இயக்க வேண்டும் — அங்குதான் நாங்கள் pickup % அளவிட்டு tier-வாரியான dilution-ஐ சேமிக்கிறோம். அது இல்லாமல் bath உருவாக்க முடியாது.",
     openRecipeCalc: "Recipe Calculator-ஐ திற →",
     labelRecipeBench: "Recipe Bench Test",
     pickupPrefix: "Pickup:",
@@ -5642,11 +6192,13 @@ const ta: Translations = {
     btnPadDryComplete: "Pad + dry complete →",
     recordedCount: "பதிவு செய்யப்பட்டது",
 
-    errorNoBench: "இந்த ஃபேப்ரிக்குடன் recipe bench test இணைக்கப்படவில்லை. முதலில் Recipe Calculator-ஐ இயக்கவும்.",
+    errorNoBench:
+      "இந்த ஃபேப்ரிக்குடன் recipe bench test இணைக்கப்படவில்லை. முதலில் Recipe Calculator-ஐ இயக்கவும்.",
     errorBathVolume: "Bath அளவு 0 L-ஐ விட அதிகமாக இருக்க வேண்டும்.",
 
     step4Heading: "4. ஒவ்வொரு மாதிரியையும் எடை கணக்கிடு + டியர் உறுதிப்படுத்து",
-    step4SubTpl: "{wheel} cm² wheel-உடன் வெட்டு, ~5 mm துண்டுகளாக துண்டாக்கு, மற்றும் முழு பையையும் எடை கணக்கிடு. ஒரு ஃபேப்ரிக்கிற்கு {ship} g-க்கு மேல் தேவை — CTLA ஒரு நேரத்தில் {digest} g digest செய்கிறது.",
+    step4SubTpl:
+      "{wheel} cm² wheel-உடன் வெட்டு, ~5 mm துண்டுகளாக துண்டாக்கு, மற்றும் முழு பையையும் எடை கணக்கிடு. ஒரு ஃபேப்ரிக்கிற்கு {ship} g-க்கு மேல் தேவை — CTLA ஒரு நேரத்தில் {digest} g digest செய்கிறது.",
     labelSampleMass: "மாதிரி நிறை (g)",
     massBelow: "⚠ {ship} g ship குறைந்தபட்சத்திற்கு கீழே — மேலும் வெட்டவும்.",
     labelTierLocked: "FUZE டியர் (படி 3-இலிருந்து locked)",
@@ -5658,7 +6210,8 @@ const ta: Translations = {
     underSummary: "கீழே",
 
     step5Heading: "5. மதிப்பாய்வு செய்து CTLA-வுக்கு சமர்ப்பி",
-    step5Sub: "சமர்ப்பித்தல் ஒரு FUZE PO-ஐ உருவாக்குகிறது, ஒவ்வொரு ஃபேப்ரிக்கிற்கும் தானாக ஒரு வரியைச் சேர்க்கிறது (எனவே CTLA சமர்ப்பிப்பு எண்ணுக்கு invoice செய்யலாம்), மற்றும் shipping bag-இல் போட அச்சிடக்கூடிய packet-ஐத் திறக்கிறது.",
+    step5Sub:
+      "சமர்ப்பித்தல் ஒரு FUZE PO-ஐ உருவாக்குகிறது, ஒவ்வொரு ஃபேப்ரிக்கிற்கும் தானாக ஒரு வரியைச் சேர்க்கிறது (எனவே CTLA சமர்ப்பிப்பு எண்ணுக்கு invoice செய்யலாம்), மற்றும் shipping bag-இல் போட அச்சிடக்கூடிய packet-ஐத் திறக்கிறது.",
     labelPriority: "முன்னுரிமை",
     priorityNormal: "சாதாரண",
     priorityHigh: "உயர்",
@@ -5673,7 +6226,8 @@ const ta: Translations = {
     colConstructionColor: "கட்டுமானம் / நிறம்",
     totalRow: "மொத்தம்",
     warningShort: "மாதிரிகள் கீழே",
-    warningShortTail: "g. ஒரு digest run-க்கு CTLA-க்கு குறைந்தபட்சம் {digest} g தேவை — தேவைப்பட்டால் மீண்டும் run செய்ய கூடுதலாக ship செய்யவும்.",
+    warningShortTail:
+      "g. ஒரு digest run-க்கு CTLA-க்கு குறைந்தபட்சம் {digest} g தேவை — தேவைப்பட்டால் மீண்டும் run செய்ய கூடுதலாக ship செய்யவும்.",
     btnSubmitting: "சமர்ப்பிக்கிறது…",
     btnCreatePo: "PO உருவாக்கு & அச்சிடக்கூடிய Packet-ஐ திற →",
   },
@@ -5682,17 +6236,21 @@ const ta: Translations = {
     crumbAdmin: "நிர்வாகம்",
     crumbHere: "Contact Hygiene",
     pageTitle: "Contact Hygiene",
-    pageSubtitle: "Reps Jane Doe-வில் outreach-ஐ வீணாக்குவதை நிறுத்த placeholder, role-mailbox, மற்றும் malformed தொடர்புகளை flag செய்கிறது. மாற்றக்கூடியது — wizard-க்கு தொடர்பை திரும்பக் கொண்டுவர un-hide செய்.",
+    pageSubtitle:
+      "Reps Jane Doe-வில் outreach-ஐ வீணாக்குவதை நிறுத்த placeholder, role-mailbox, மற்றும் malformed தொடர்புகளை flag செய்கிறது. மாற்றக்கூடியது — wizard-க்கு தொடர்பை திரும்பக் கொண்டுவர un-hide செய்.",
 
     btnPreviewScan: "🔍 ஸ்கேன் முன்னோட்டம்",
     btnAutoHide: "🙈 Scan + auto-hide",
     btnScanning: "ஸ்கேன் செய்கிறது…",
     btnHiding: "மறைக்கிறது…",
-    titlePreviewScan: "தெரிவுநிலையை மாற்றாமல் ஒவ்வொரு தொடர்பிலும் hygiene snapshot-ஐ மீண்டும் இயக்கு",
+    titlePreviewScan:
+      "தெரிவுநிலையை மாற்றாமல் ஒவ்வொரு தொடர்பிலும் hygiene snapshot-ஐ மீண்டும் இயக்கு",
     titleAutoHide: "Scan + auto-hide placeholder தொடர்புகளை BD Wizard-இலிருந்து",
-    confirmAutoHide: "Auto-hide ஸ்கேன் placeholder அல்லது invalid-email என flag செய்யும் ஒவ்வொரு தொடர்பிற்கும் hiddenFromWizard = true ஆக flip செய்யும். இது மாற்றக்கூடியது (இந்த பக்கத்திலிருந்து un-hide செய்யலாம்) ஆனால் ஒவ்வொரு rep-ன் BD Wizard-ஐ உடனடியாக பாதிக்கிறது. தொடரவா?",
+    confirmAutoHide:
+      "Auto-hide ஸ்கேன் placeholder அல்லது invalid-email என flag செய்யும் ஒவ்வொரு தொடர்பிற்கும் hiddenFromWizard = true ஆக flip செய்யும். இது மாற்றக்கூடியது (இந்த பக்கத்திலிருந்து un-hide செய்யலாம்) ஆனால் ஒவ்வொரு rep-ன் BD Wizard-ஐ உடனடியாக பாதிக்கிறது. தொடரவா?",
     promptHide: "BD Wizard-இல் இருந்து இந்த தொடர்பை மறைக்கவா? காரணம் (விருப்பம்):",
-    promptUnhide: "இந்த தொடர்பை un-hide செய்யவா? காரணம் (விருப்பம், அவர்களின் குறிப்புகளில் எழுதப்படும்):",
+    promptUnhide:
+      "இந்த தொடர்பை un-hide செய்யவா? காரணம் (விருப்பம், அவர்களின் குறிப்புகளில் எழுதப்படும்):",
     failedPrefix: "தோல்வி:",
     networkErrPrefix: "நெட்வொர்க் பிழை:",
     scanFailedPrefix: "ஸ்கேன் தோல்வியடைந்தது:",
@@ -5726,7 +6284,8 @@ const ta: Translations = {
     searchPlaceholder: "பெயர் அல்லது மின்னஞ்சலைத் தேடு…",
 
     emptyTitle: "தற்போதைய வடிகட்டிக்கு பொருந்தும் தொடர்புகள் இல்லை.",
-    emptyUnscannedTpl: "{n} தொடர்புகள் ஒருபோதும் ஸ்கேன் செய்யப்படவில்லை — நிரப்ப \"Preview scan\"-ஐ அழுத்தவும்.",
+    emptyUnscannedTpl:
+      '{n} தொடர்புகள் ஒருபோதும் ஸ்கேன் செய்யப்படவில்லை — நிரப்ப "Preview scan"-ஐ அழுத்தவும்.',
 
     colContact: "தொடர்பு",
     colBrandFactory: "பிராண்ட் / தொழிற்சாலை",
@@ -5745,7 +6304,8 @@ const ta: Translations = {
     actionHide: "மறை",
     actionUnhide: "Un-hide",
 
-    helpFooter: "ஸ்கேன் ஒவ்வொரு தொடர்பையும் நடந்து வரிசையில் verdict + flags-ஐ snapshot செய்கிறது. Preview verdict-ஐ மட்டுமே பதிவு செய்கிறது; Scan + auto-hide placeholders மற்றும் invalid-email தொடர்புகளுக்கு hiddenFromWizard-ஐயும் flip செய்கிறது. இரண்டும் மாற்றக்கூடியது — ஒரு தொடர்பை மீட்டெடுக்க \"Un-hide\" கிளிக் செய்யவும், இது தரவு சரிசெய்யப்பட்டிருந்தால் snapshot-ஐயும் மீண்டும் இயக்குகிறது.",
+    helpFooter:
+      'ஸ்கேன் ஒவ்வொரு தொடர்பையும் நடந்து வரிசையில் verdict + flags-ஐ snapshot செய்கிறது. Preview verdict-ஐ மட்டுமே பதிவு செய்கிறது; Scan + auto-hide placeholders மற்றும் invalid-email தொடர்புகளுக்கு hiddenFromWizard-ஐயும் flip செய்கிறது. இரண்டும் மாற்றக்கூடியது — ஒரு தொடர்பை மீட்டெடுக்க "Un-hide" கிளிக் செய்யவும், இது தரவு சரிசெய்யப்பட்டிருந்தால் snapshot-ஐயும் மீண்டும் இயக்குகிறது.',
 
     verdictReal: "உண்மையான",
     verdictSuspect: "சந்தேகம்",
@@ -5757,12 +6317,13 @@ const ta: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← அமைப்புகள்",
     pageTitle: "மின்னஞ்சல் வார்ப்புருக்கள்",
-    pageSubtitle: "Outreach-க்கு மீண்டும்-பயன்படுத்தக்கூடிய மின்னஞ்சல் scaffolds. Personalize செய்ய {firstName}, {company} போன்றவற்றைப் பயன்படுத்தவும்.",
+    pageSubtitle:
+      "Outreach-க்கு மீண்டும்-பயன்படுத்தக்கூடிய மின்னஞ்சல் scaffolds. Personalize செய்ய {firstName}, {company} போன்றவற்றைப் பயன்படுத்தவும்.",
     btnNew: "+ புதிய வார்ப்புரு",
     errorRequired: "தலைப்பு, பொருள், மற்றும் உடல் தேவை.",
     errorLoadUser: "பயனரை ஏற்ற முடியவில்லை",
     errorLoadTemplates: "வார்ப்புருக்களை ஏற்ற முடியவில்லை",
-    confirmArchive: "\"{title}\"-ஐ archive செய்யவா? இது picker-இல் இனி தோன்றாது.",
+    confirmArchive: '"{title}"-ஐ archive செய்யவா? இது picker-இல் இனி தோன்றாது.',
 
     formHeadingEdit: "வார்ப்புருவைத் திருத்து",
     formHeadingNew: "புதிய வார்ப்புரு",
@@ -5783,12 +6344,14 @@ const ta: Translations = {
     btnCancel: "ரத்து",
 
     previewHeading: "முன்னோட்டம்",
-    previewHelp: "உங்கள் tokens எவ்வாறு render ஆகின்றன என்பதைப் பார்க்க கீழே உள்ள மாதிரி மதிப்புகளைத் திருத்தவும்.",
+    previewHelp:
+      "உங்கள் tokens எவ்வாறு render ஆகின்றன என்பதைப் பார்க்க கீழே உள்ள மாதிரி மதிப்புகளைத் திருத்தவும்.",
     previewSubjectLabel: "பொருள்",
     previewBodyLabel: "உடல்",
 
     slotsHeading: "BD Wizard quick-pick slots",
-    slotsHelp: "உங்கள் வார்ப்புருக்களில் 10 வரை எண்ணிடப்பட்ட slots-க்கு pin செய்யவும். Wizard Draft step-இல், ஒரு-கிளிக் subject மற்றும் body-ஐ நிரப்பும் 1–10 பொத்தான் strip-ஐ காண்பீர்கள்.",
+    slotsHelp:
+      "உங்கள் வார்ப்புருக்களில் 10 வரை எண்ணிடப்பட்ட slots-க்கு pin செய்யவும். Wizard Draft step-இல், ஒரு-கிளிக் subject மற்றும் body-ஐ நிரப்பும் 1–10 பொத்தான் strip-ஐ காண்பீர்கள்.",
     openBdWizard: "BD Wizard-ஐ திற →",
     slotEmptyTitle: "காலி slot — கீழே ஒதுக்கவும்.",
     slotEmpty: "காலி",
@@ -5803,7 +6366,8 @@ const ta: Translations = {
     edit: "திருத்து",
     archive: "Archive",
 
-    emptyTpl: "இன்னும் வார்ப்புருக்கள் இல்லை. உங்கள் முதலாவதை உருவாக்க + New Template கிளிக் செய்யவும்.",
+    emptyTpl:
+      "இன்னும் வார்ப்புருக்கள் இல்லை. உங்கள் முதலாவதை உருவாக்க + New Template கிளிக் செய்யவும்.",
   },
 
   pipelineUserPage: {
@@ -5852,7 +6416,8 @@ const ta: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE ஃபேப்ரிக் நூலகம்",
-    pageSubtitle: "எங்கள் உலகளாவிய நெட்வொர்க்கில் FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்குகள் மற்றும் சரிபார்க்கப்பட்ட சோதனை முடிவுகளை உலாவவும். அனைத்து தரவும் அநாமதேயமாக்கப்பட்டுள்ளது — தொழிற்சாலை மற்றும் பிராண்ட் அடையாளங்கள் ரகசியமாக உள்ளன.",
+    pageSubtitle:
+      "எங்கள் உலகளாவிய நெட்வொர்க்கில் FUZE-சிகிச்சை அளிக்கப்பட்ட ஃபேப்ரிக்குகள் மற்றும் சரிபார்க்கப்பட்ட சோதனை முடிவுகளை உலாவவும். அனைத்து தரவும் அநாமதேயமாக்கப்பட்டுள்ளது — தொழிற்சாலை மற்றும் பிராண்ட் அடையாளங்கள் ரகசியமாக உள்ளன.",
 
     statFabrics: "சோதிக்கப்பட்ட ஃபேப்ரிக்குகள்",
     statTests: "மொத்த சோதனைகள்",
@@ -5914,7 +6479,8 @@ const ta: Translations = {
     businessHoursTitle: "வணிக நேரம்",
     startHourLabel: "தொடக்க மணி",
     endHourLabel: "முடிவு மணி",
-    hoursHintTpl: "மணி நேரம் 24-மணி வடிவத்தில் (0-23). {start}:00 முதல் {end}:00 வரை slots கிடைக்கும்.",
+    hoursHintTpl:
+      "மணி நேரம் 24-மணி வடிவத்தில் (0-23). {start}:00 முதல் {end}:00 வரை slots கிடைக்கும்.",
     slotDurationLabel: "Time Slot கால அளவு",
     minSuffix: "நிமி",
     timezoneLabel: "Timezone",
@@ -5975,25 +6541,38 @@ const ta: Translations = {
     backLink: "← FUZE அடிப்படைகளுக்குத் திரும்பு",
     kicker: "பயன்பாட்டு முறைகள்",
     heroTitle: "FUZE உங்கள் ஏற்கனவே உள்ள finishing line-இல் வேலை செய்கிறது",
-    heroBody: "FUZE-ஐ பயன்படுத்த உங்களுக்கு புதிய tank, புதிய அடுப்பு, அல்லது புதிய உபகரணம் தேவையில்லை. மூன்று பயன்பாட்டு பாதைகள் இன்று செயல்பாட்டில் உள்ள ஒவ்வொரு ஜவுளி உற்பத்தி அமைப்பையும் உள்ளடக்கியது. F4 Essential Protection பல substrates-இல் curing அடுப்பு தேவையில்லை.",
+    heroBody:
+      "FUZE-ஐ பயன்படுத்த உங்களுக்கு புதிய tank, புதிய அடுப்பு, அல்லது புதிய உபகரணம் தேவையில்லை. மூன்று பயன்பாட்டு பாதைகள் இன்று செயல்பாட்டில் உள்ள ஒவ்வொரு ஜவுளி உற்பத்தி அமைப்பையும் உள்ளடக்கியது. F4 Essential Protection பல substrates-இல் curing அடுப்பு தேவையில்லை.",
     methodExhaustName: "Exhaust (dyebath)",
-    methodExhaustDesc: "Dyebath-இல் FUZE சேர். ஏற்கனவே உள்ள dye exhaust செயல்முறையின் போது மெட்டா-மெட்டீரியல் பிணைகிறது. புதிய tank இல்லை, புதிய vessel இல்லை, புதிய line இல்லை.",
-    methodExhaustWhen: "உயர்-அளவு தொடர்ச்சியான dyeing-க்கு சிறந்தது. மெட்டா-மெட்டீரியல் dye-fixation படியுடன் ஒருங்கிணைகிறது.",
+    methodExhaustDesc:
+      "Dyebath-இல் FUZE சேர். ஏற்கனவே உள்ள dye exhaust செயல்முறையின் போது மெட்டா-மெட்டீரியல் பிணைகிறது. புதிய tank இல்லை, புதிய vessel இல்லை, புதிய line இல்லை.",
+    methodExhaustWhen:
+      "உயர்-அளவு தொடர்ச்சியான dyeing-க்கு சிறந்தது. மெட்டா-மெட்டீரியல் dye-fixation படியுடன் ஒருங்கிணைகிறது.",
     methodPdcName: "Pad-Dry-Cure",
-    methodPdcDesc: "Diluted FUZE bath ஏற்றப்பட்ட நிலையான padder மூலம் ஃபேப்ரிக்கை இயக்கவும். வழக்கம் போல் Squeeze, dry, cure. Cure வெப்பநிலை 150-170°C.",
-    methodPdcWhen: "மிகவும் பொதுவான பயன்பாட்டு பாதை. இன்று செயல்பாட்டில் உள்ள ஒவ்வொரு ஜவுளி finishing line-உடனும் இணக்கமானது.",
+    methodPdcDesc:
+      "Diluted FUZE bath ஏற்றப்பட்ட நிலையான padder மூலம் ஃபேப்ரிக்கை இயக்கவும். வழக்கம் போல் Squeeze, dry, cure. Cure வெப்பநிலை 150-170°C.",
+    methodPdcWhen:
+      "மிகவும் பொதுவான பயன்பாட்டு பாதை. இன்று செயல்பாட்டில் உள்ள ஒவ்வொரு ஜவுளி finishing line-உடனும் இணக்கமானது.",
     methodSprayName: "Spray (head-spaced)",
-    methodSprayDesc: "6-inch head spacing, 15 m/min line speed. Diluted FUZE-ஐ ஃபேப்ரிக் மேற்பரப்பில் atomize செய்கிறது, பின்னர் dry/cure. முடிக்கப்பட்ட ஆடைகள் அல்லது non-woven substrates-க்கு ஏற்றது.",
-    methodSprayWhen: "ஏற்கனவே வெட்டப்பட்ட/தைக்கப்பட்ட ஆடைகள், அல்லது exhaust/PDC பொருந்தாத சிறப்பு substrates.",
+    methodSprayDesc:
+      "6-inch head spacing, 15 m/min line speed. Diluted FUZE-ஐ ஃபேப்ரிக் மேற்பரப்பில் atomize செய்கிறது, பின்னர் dry/cure. முடிக்கப்பட்ட ஆடைகள் அல்லது non-woven substrates-க்கு ஏற்றது.",
+    methodSprayWhen:
+      "ஏற்கனவே வெட்டப்பட்ட/தைக்கப்பட்ட ஆடைகள், அல்லது exhaust/PDC பொருந்தாத சிறப்பு substrates.",
     whenToUseLabel: "எப்போது பயன்படுத்த",
     operatorTitle: "ஒரு தொழிற்சாலை operator-க்கு இது ஏன் முக்கியம்",
-    operatorBullet1: "✓ புதிய capital உபகரணம் இல்லை. FUZE உங்கள் ஏற்கனவே உள்ள pad/dye/spray line-இல் சேருகிறது.",
-    operatorBullet2: "✓ Binder இல்லை, crosslinker இல்லை, formaldehyde இல்லை. நிர்வகிக்க குறைவான inventory, carcinogenic-substance handling நெறிமுறைகள் இல்லை.",
-    operatorBullet3: "✓ F4-இல் curing-அடுப்பு சார்பு இல்லை. குறைந்த-தர பயன்பாடுகள் காற்றில் உலர்த்தலாம்; F1-F3 நிலையான PDC finishing-இன் அதே வரம்பான 150-170°C-ஐப் பயன்படுத்துகின்றன.",
-    operatorBullet4: "✓ சேமிக்கப்பட்ட FUZE-இல் shelf life இல்லை. Drums மற்றும் carboys உங்கள் finishing room-இல் சீரழியாமல் காலவரையின்றி உட்காரலாம்.",
-    operatorBullet5: "✓ நிலையான 19L carboy மிகச்சிறிய ஆர்டர் அலகு. துல்லியமான பொருத்தம் தேவைப்படும்போது தனிப்பயன் அளவுகளை ஆர்டர் செய்யவும் (47L, 285L, 1300L).",
+    operatorBullet1:
+      "✓ புதிய capital உபகரணம் இல்லை. FUZE உங்கள் ஏற்கனவே உள்ள pad/dye/spray line-இல் சேருகிறது.",
+    operatorBullet2:
+      "✓ Binder இல்லை, crosslinker இல்லை, formaldehyde இல்லை. நிர்வகிக்க குறைவான inventory, carcinogenic-substance handling நெறிமுறைகள் இல்லை.",
+    operatorBullet3:
+      "✓ F4-இல் curing-அடுப்பு சார்பு இல்லை. குறைந்த-தர பயன்பாடுகள் காற்றில் உலர்த்தலாம்; F1-F3 நிலையான PDC finishing-இன் அதே வரம்பான 150-170°C-ஐப் பயன்படுத்துகின்றன.",
+    operatorBullet4:
+      "✓ சேமிக்கப்பட்ட FUZE-இல் shelf life இல்லை. Drums மற்றும் carboys உங்கள் finishing room-இல் சீரழியாமல் காலவரையின்றி உட்காரலாம்.",
+    operatorBullet5:
+      "✓ நிலையான 19L carboy மிகச்சிறிய ஆர்டர் அலகு. துல்லியமான பொருத்தம் தேவைப்படும்போது தனிப்பயன் அளவுகளை ஆர்டர் செய்யவும் (47L, 285L, 1300L).",
     runNumbersTitle: "உங்கள் எண்களை இயக்கு",
-    runNumbersBody: "Application calculator உங்கள் தேர்வு டியரில் ஒரு சதுர மீட்டர் ஃபேப்ரிக்கிற்கு தேவையான துல்லியமான FUZE அளவை கணக்கிடுகிறது. ஃபேப்ரிக் எடை (gsm), அகலம் மற்றும் இலக்கு டியரை plug-in செய்யவும் — FUZE bath-இன் லிட்டர்கள், stock concentrate-இன் mL, மற்றும் ஒரு நேரியல் மீட்டருக்கு டாலர்களைப் பெறுங்கள்.",
+    runNumbersBody:
+      "Application calculator உங்கள் தேர்வு டியரில் ஒரு சதுர மீட்டர் ஃபேப்ரிக்கிற்கு தேவையான துல்லியமான FUZE அளவை கணக்கிடுகிறது. ஃபேப்ரிக் எடை (gsm), அகலம் மற்றும் இலக்கு டியரை plug-in செய்யவும் — FUZE bath-இன் லிட்டர்கள், stock concentrate-இன் mL, மற்றும் ஒரு நேரியல் மீட்டருக்கு டாலர்களைப் பெறுங்கள்.",
     runNumbersCta: "Application calculator-ஐ திற →",
     backBasicsBtn: "FUZE அடிப்படைகளுக்குத் திரும்பு",
     seePricingBtn: "விலை & டியர்களைப் பார்",
@@ -6004,8 +6583,10 @@ const ta: Translations = {
     crumbDistributors: "விநியோகஸ்தர்கள்",
     crumbInventory: "சரக்கு",
     title: "விநியோகஸ்தர் சரக்கு & Burn Rate",
-    subtitle: "கையில் Stock, 90-நாள் burn rate, கணிக்கப்பட்ட runout — ஒவ்வொரு செயலில் உள்ள விநியோகஸ்தர் முழுவதும் வரிசைப்படுத்தக்கூடிய spot-check பார்வை.",
-    worldwideHintPrefix: "Hangtag inventory, weekly consumption charts, அல்லது in-transit shipment tracking-ஐத் தேடுகிறீர்களா? ",
+    subtitle:
+      "கையில் Stock, 90-நாள் burn rate, கணிக்கப்பட்ட runout — ஒவ்வொரு செயலில் உள்ள விநியோகஸ்தர் முழுவதும் வரிசைப்படுத்தக்கூடிய spot-check பார்வை.",
+    worldwideHintPrefix:
+      "Hangtag inventory, weekly consumption charts, அல்லது in-transit shipment tracking-ஐத் தேடுகிறீர்களா? ",
     worldwideHintLink: "உலகளாவிய டாஷ்போர்டு பார்வையைத் திற →",
     sumDistributors: "விநியோகஸ்தர்கள்",
     sumTotalStock: "மொத்த Stock",
@@ -6030,14 +6611,16 @@ const ta: Translations = {
     healthyBadge: "✓ ஆரோக்கியமானது",
     neverLabel: "எப்பொழுதும் இல்லை",
     burnSuffix: "L/நாள்",
-    footerNote: "வரிசைப்படுத்தப்பட்டது: low-stock முதலில், பின்னர் idle, பின்னர் days-of-stock-left ஏறுவரிசையில். \"தினசரி burn\" = தொழிற்சாலைகளுக்கு அனுப்பப்பட்ட லிட்டர்களின் rolling 90-நாள் சராசரி. \"மீதம் நாட்கள்\" = தற்போதைய stock ÷ தினசரி burn. \"Idle\" = கடந்த 90 நாட்களில் தொழிற்சாலை ஆர்டர்கள் இல்லை. \"No price\" என்பது FUZE wholesale rate அமைக்கப்படவில்லை; விநியோகஸ்தர் restock ஆர்டர்களை வைக்க முடியாது. ஒரு-விநியோகஸ்தர் பக்கத்தில் திருத்தவும்.",
+    footerNote:
+      'வரிசைப்படுத்தப்பட்டது: low-stock முதலில், பின்னர் idle, பின்னர் days-of-stock-left ஏறுவரிசையில். "தினசரி burn" = தொழிற்சாலைகளுக்கு அனுப்பப்பட்ட லிட்டர்களின் rolling 90-நாள் சராசரி. "மீதம் நாட்கள்" = தற்போதைய stock ÷ தினசரி burn. "Idle" = கடந்த 90 நாட்களில் தொழிற்சாலை ஆர்டர்கள் இல்லை. "No price" என்பது FUZE wholesale rate அமைக்கப்படவில்லை; விநியோகஸ்தர் restock ஆர்டர்களை வைக்க முடியாது. ஒரு-விநியோகஸ்தர் பக்கத்தில் திருத்தவும்.',
   },
 
   conversionTracking: {
     crumbDashboard: "டாஷ்போர்டு",
     crumbCurrent: "மாதிரி → உற்பத்தி",
     title: "மாதிரி → உற்பத்தி மாற்றம்",
-    subtitle: "எந்த தொழிற்சாலைகள் மாதிரிகளைப் பெற்றன மற்றும் உற்பத்தி ஆர்டர்களாக மாறின என்பதை கண்காணி",
+    subtitle:
+      "எந்த தொழிற்சாலைகள் மாதிரிகளைப் பெற்றன மற்றும் உற்பத்தி ஆர்டர்களாக மாறின என்பதை கண்காணி",
     cardFactoriesSampled: "மாதிரி கொடுக்கப்பட்ட தொழிற்சாலைகள்",
     cardConverted: "மாற்றப்பட்டது",
     cardConversionRate: "மாற்ற விகிதம்",
@@ -6060,7 +6643,8 @@ const ta: Translations = {
 
   testCatalogAdmin: {
     title: "சோதனை பட்டியல் & விலை",
-    subtitle: "சோதனை வகைகள், விலை, turnaround நேரங்கள், மற்றும் மாதிரி தேவைகளை நிர்வகி. மாற்றங்கள் தொழிற்சாலை சோதனை கோரிக்கை படிவத்தில் உடனடியாக பிரதிபலிக்கப்படுகின்றன.",
+    subtitle:
+      "சோதனை வகைகள், விலை, turnaround நேரங்கள், மற்றும் மாதிரி தேவைகளை நிர்வகி. மாற்றங்கள் தொழிற்சாலை சோதனை கோரிக்கை படிவத்தில் உடனடியாக பிரதிபலிக்கப்படுகின்றன.",
     sourcePrefix: "மூலம்:",
     sourceDb: "தரவுத்தளம் (நிர்வாக-நிர்வகிக்கப்பட்டது)",
     sourceStatic: "Static இயல்புநிலைகள்",
@@ -6171,7 +6755,8 @@ const ta: Translations = {
     crumbQuality: "Quality & Labs",
     crumbCurrent: "சோதனை களஞ்சியம்",
     title: "சோதனை களஞ்சியம்",
-    subtitleTpl: "ஒவ்வொரு TestRun-ஐயும் query செய்யலாம். {n} தேர்ந்தெடுக்கப்பட்டதை ஒப்பிடு · CSV ஏற்றுமதி.",
+    subtitleTpl:
+      "ஒவ்வொரு TestRun-ஐயும் query செய்யலாம். {n} தேர்ந்தெடுக்கப்பட்டதை ஒப்பிடு · CSV ஏற்றுமதி.",
     compareTpl: "ஒப்பிடு ({n})",
     closeCompare: "ஒப்பீட்டை மூடு",
     exportCsv: "CSV ஏற்றுமதி",
@@ -6201,7 +6786,8 @@ const ta: Translations = {
     failLabel: "FAIL",
     emptyEmoji: "🔎",
     emptyTitle: "இந்த வடிகட்டிகளுக்கு பொருந்தும் சோதனைகள் இல்லை",
-    emptyBody: "தேதி வரம்பை விரிவாக்க, tier/passed வடிகட்டியை அழிக்க, அல்லது test-type கட்டுப்பாட்டை அகற்ற முயற்சிக்கவும்.",
+    emptyBody:
+      "தேதி வரம்பை விரிவாக்க, tier/passed வடிகட்டியை அழிக்க, அல்லது test-type கட்டுப்பாட்டை அகற்ற முயற்சிக்கவும்.",
     compareHeader: "ஒப்பிடு",
     rowTestType: "சோதனை வகை",
     rowDate: "தேதி",
@@ -6225,7 +6811,8 @@ const ta: Translations = {
 
   batchesAdmin: {
     title: "உற்பத்தி Batches",
-    subtitle: "ஒவ்வொரு batch-க்கும் QR sticker design அச்சிடப்பட்டு அந்த batch-இலிருந்து ஒவ்வொரு 19L carboy-க்கும் ஒரே மாதிரியாக பயன்படுத்தப்படுகிறது.",
+    subtitle:
+      "ஒவ்வொரு batch-க்கும் QR sticker design அச்சிடப்பட்டு அந்த batch-இலிருந்து ஒவ்வொரு 19L carboy-க்கும் ஒரே மாதிரியாக பயன்படுத்தப்படுகிறது.",
     newBatchBtn: "+ புதிய Batch",
     formTitle: "புதிய உற்பத்தி Batch-ஐ பதிவு செய்",
     fProductionDate: "உற்பத்தி தேதி",
@@ -6239,7 +6826,8 @@ const ta: Translations = {
     createBtn: "Batch உருவாக்கு",
     cancelBtn: "ரத்து",
     emptyTitle: "இன்னும் batches பதிவு செய்யப்படவில்லை",
-    emptySub: "ஒவ்வொரு உற்பத்தி run-ஐயும் இங்கே பதிவு செய்யவும், எனவே ஒவ்வொரு பாட்டிலையும் பின்னர் கண்டறிய முடியும்.",
+    emptySub:
+      "ஒவ்வொரு உற்பத்தி run-ஐயும் இங்கே பதிவு செய்யவும், எனவே ஒவ்வொரு பாட்டிலையும் பின்னர் கண்டறிய முடியும்.",
     badgeQcPassed: "✓ QC தேர்ச்சி",
     badgeQcFailed: "⚠ QC தோல்வி",
     badgeCoaAttached: "📜 COA இணைக்கப்பட்டது",
@@ -6261,7 +6849,8 @@ const ta: Translations = {
 
   competitorPricing: {
     title: "சந்தை நிலப்பரப்பு",
-    subtitle: "ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை சந்தை — providers முழுவதும் விலை, வேதியியல், மற்றும் தயாரிப்பு ஒப்பீடு.",
+    subtitle:
+      "ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை சந்தை — providers முழுவதும் விலை, வேதியியல், மற்றும் தயாரிப்பு ஒப்பீடு.",
     legendVerified: "சரிபார்க்கப்பட்ட தரவு",
     legendEstimated: "மதிப்பிடப்பட்டது",
     loading: "ஏற்றுகிறது...",
@@ -6303,9 +6892,10 @@ const ta: Translations = {
     crumbAdmin: "நிர்வாகம்",
     crumbCurrent: "தரவு உள்ளீடு",
     title: "தரவு உள்ளீட்டு மையம்",
-    subtitle: "பொதுவான அமைப்பு பணிகளுக்கான விரைவான mini-forms. ஒவ்வொன்றும் வேகமான பாதை; ஒரு-entity பக்கத்தில் வளமான திருத்துதல் வாழ்கிறது.",
+    subtitle:
+      "பொதுவான அமைப்பு பணிகளுக்கான விரைவான mini-forms. ஒவ்வொன்றும் வேகமான பாதை; ஒரு-entity பக்கத்தில் வளமான திருத்துதல் வாழ்கிறது.",
     toastSpecSavedTpl: "{name}-க்கான spec சேமிக்கப்பட்டது",
-    toastPricingSavedTpl: "விலை டியர் \"{label}\" சேமிக்கப்பட்டது",
+    toastPricingSavedTpl: 'விலை டியர் "{label}" சேமிக்கப்பட்டது',
     toastLinkedTpl: "இணைக்கப்பட்டது {brand} → {factory}",
     toastCatalogSavedTpl: "{test}-க்கான Catalog row சேமிக்கப்பட்டது",
     cliHeader: "அல்லது bulk seeding-க்கு CLI-ஐப் பயன்படுத்தவும்:",
@@ -6313,7 +6903,8 @@ const ta: Translations = {
     fallbackFactory: "தொழிற்சாலை",
     errSave: "சேமிப்பு தோல்வியடைந்தது",
     secSpecTitle: "Brand spec-ஐ அமை",
-    secSpecHint: "டியர் + ICP cadence + protocol doc. Cadence cron + supply chain டாஷ்போர்டை triggers செய்கிறது.",
+    secSpecHint:
+      "டியர் + ICP cadence + protocol doc. Cadence cron + supply chain டாஷ்போர்டை triggers செய்கிறது.",
     secSpecDeepLinkPrefix: "அல்லது ஆழமாக செல்: ",
     pickBrand: "— பிராண்டைத் தேர்ந்தெடு —",
     cadenceBatchesPlaceholder: "cadence (batches)",
@@ -6326,7 +6917,8 @@ const ta: Translations = {
     discountPlaceholder: "discount %",
     pricingLabelPlaceholder: "label (Bronze / Steel / Gold)",
     secLinkTitle: "Brand-ஐ ஒரு தொழிற்சாலையுடன் இணை",
-    secLinkHint: "SupplyChainLink-ஐச் சேர்க்கிறது — Brand தங்கள் supply chain டாஷ்போர்டில் இந்த தொழிற்சாலையைப் பார்க்கிறது.",
+    secLinkHint:
+      "SupplyChainLink-ஐச் சேர்க்கிறது — Brand தங்கள் supply chain டாஷ்போர்டில் இந்த தொழிற்சாலையைப் பார்க்கிறது.",
     pickBrandShort: "— பிராண்ட் —",
     pickFactory: "— தொழிற்சாலை —",
     linkBtn: "இணை",
@@ -6349,22 +6941,25 @@ const ta: Translations = {
     errDraftFailed: "Draft தோல்வியடைந்தது",
     errSendFailed: "அனுப்புதல் தோல்வியடைந்தது",
     sentTitle: "பதில் அனுப்பப்பட்டது",
-    sentBodyTpl: "{brand}-இல் {contact}-க்கான உங்கள் பதில் அனுப்பப்பட்டு தொடர்பு காலவரிசையில் log செய்யப்பட்டது.",
+    sentBodyTpl:
+      "{brand}-இல் {contact}-க்கான உங்கள் பதில் அனுப்பப்பட்டு தொடர்பு காலவரிசையில் log செய்யப்பட்டது.",
     openBrandTpl: "{brand}-ஐ திற",
     allSequences: "அனைத்து sequences",
     acmTasks: "ACM பணிகள்",
     kicker: "BD Wizard — பதில்",
     draftTitleTpl: "{contact}-க்கு ஒரு பதிலை draft செய்",
     exitedRepliedBadge: "✓ Sequence exited — replied",
-    stillActiveBadge: "Sequence இன்னும் செயலில் — முதல் auto-detect-இல் \"replied\" என exit ஆகும்.",
+    stillActiveBadge: 'Sequence இன்னும் செயலில் — முதல் auto-detect-இல் "replied" என exit ஆகும்.',
     originalColdLabel: "அசல் cold மின்னஞ்சல்",
     subjectPrefix: "பொருள்:",
     noSubject: "(பொருள் இல்லை)",
     sentAtTpl: "{when} அனுப்பப்பட்டது",
     noPriorSent: "இந்த sequence-இல் முந்தைய அனுப்பப்பட்ட மின்னஞ்சல் இல்லை.",
     summaryLabel: "அவர்கள் என்ன கூறினார்கள்? (பதிலின் சுருக்கம்)",
-    summaryPlaceholder: "அவர்கள் ஆர்வமாக உள்ளனர் ஆனால் FUZE F1 அவர்களின் ஏற்கனவே உள்ள சிகிச்சையுடன் எவ்வாறு ஒப்பிடுகிறது என்று தெரிந்து கொள்ள விரும்புகிறார்கள். ஒரு மாதிரி run-க்கு MOQ பற்றியும் கேட்டார்கள்.",
-    summaryHint: "இது draft generator-ஐ feed செய்கிறது — draft FUZE-உடன் அல்ல, அவர்களின் பதிலுடன் தொடங்கும். உரையாடல் ரீதியாக, 1-3 வாக்கியங்கள் வைக்கவும்.",
+    summaryPlaceholder:
+      "அவர்கள் ஆர்வமாக உள்ளனர் ஆனால் FUZE F1 அவர்களின் ஏற்கனவே உள்ள சிகிச்சையுடன் எவ்வாறு ஒப்பிடுகிறது என்று தெரிந்து கொள்ள விரும்புகிறார்கள். ஒரு மாதிரி run-க்கு MOQ பற்றியும் கேட்டார்கள்.",
+    summaryHint:
+      "இது draft generator-ஐ feed செய்கிறது — draft FUZE-உடன் அல்ல, அவர்களின் பதிலுடன் தொடங்கும். உரையாடல் ரீதியாக, 1-3 வாக்கியங்கள் வைக்கவும்.",
     draftingBtn: "Drafting…",
     regenerateBtn: "Draft மீண்டும் உருவாக்கு",
     generateBtn: "Draft உருவாக்கு",
@@ -6372,7 +6967,8 @@ const ta: Translations = {
     reviewTitle: "மதிப்பாய்வு & அனுப்பு",
     subjectFieldLabel: "பொருள்",
     bodyFieldLabel: "உடல்",
-    scrubberFlagTpl: "Anti-AI scrubber flag: {list}. உடலை ஸ்கேன் செய்து இன்னும் canned-ஆக உணரும் சொற்றொடர்களை மீண்டும் எழுதவும்.",
+    scrubberFlagTpl:
+      "Anti-AI scrubber flag: {list}. உடலை ஸ்கேன் செய்து இன்னும் canned-ஆக உணரும் சொற்றொடர்களை மீண்டும் எழுதவும்.",
     sendingBtn: "அனுப்புகிறது…",
     sendBtnTpl: "{recipient}-க்கு அனுப்பு",
     clearDraft: "Draft-ஐ அழி",
@@ -6382,7 +6978,8 @@ const ta: Translations = {
 
   productDocumentsAdmin: {
     title: "தயாரிப்பு ஆவணங்கள்",
-    introPrefix: "தயாரிப்பு-முழுவதும் ஆவணங்கள் (TDS, SDS, Application Guide). இவை static மற்றும் ஒவ்வொரு batch-க்கும் பொருந்தும். Batch-குறிப்பிட்ட COAs ஒவ்வொரு batch-க்கும் இங்கே பதிவேற்றப்படுகின்றன ",
+    introPrefix:
+      "தயாரிப்பு-முழுவதும் ஆவணங்கள் (TDS, SDS, Application Guide). இவை static மற்றும் ஒவ்வொரு batch-க்கும் பொருந்தும். Batch-குறிப்பிட்ட COAs ஒவ்வொரு batch-க்கும் இங்கே பதிவேற்றப்படுகின்றன ",
     introLink: "உற்பத்தி Batches",
     introSuffix: ".",
     docTypeTDSLabel: "Technical Data Sheet (TDS)",
@@ -6455,7 +7052,8 @@ const ta: Translations = {
     colPipeline: "Pipeline $",
     colRefs: "Refs",
     colWon: "வெற்றி (90நா)",
-    footerTpl: "Window {date}-இல் தொடங்குகிறது. ஒவ்வொரு 5 நிமிடங்களுக்கும் புதுப்பிக்கிறது. \"மின்னஞ்சல்கள்\" = rep அனுப்பிய ஒவ்வொரு outbound மின்னஞ்சலும் (wizard + brand page + contact page). \"Sequences\" என்பது multi-step cadence மூலம் இயங்கிய subset. \"தொடர்புகள்\" என்பது rep மின்னஞ்சல் அல்லது LinkedIn மூலம் தொடர்பு கொண்ட தனித்துவமான மனிதர்களின் எண்ணிக்கை. \"மாற்றப்பட்டது\" = window-இல் PRESENTATION கட்டத்தைக் கடந்த பிராண்டுகள். ACM hand-off sourcing rep-ஐ account manager-ஆக வைத்திருக்கிறது — commission attribution பாதுகாக்கப்படுகிறது.",
+    footerTpl:
+      'Window {date}-இல் தொடங்குகிறது. ஒவ்வொரு 5 நிமிடங்களுக்கும் புதுப்பிக்கிறது. "மின்னஞ்சல்கள்" = rep அனுப்பிய ஒவ்வொரு outbound மின்னஞ்சலும் (wizard + brand page + contact page). "Sequences" என்பது multi-step cadence மூலம் இயங்கிய subset. "தொடர்புகள்" என்பது rep மின்னஞ்சல் அல்லது LinkedIn மூலம் தொடர்பு கொண்ட தனித்துவமான மனிதர்களின் எண்ணிக்கை. "மாற்றப்பட்டது" = window-இல் PRESENTATION கட்டத்தைக் கடந்த பிராண்டுகள். ACM hand-off sourcing rep-ஐ account manager-ஆக வைத்திருக்கிறது — commission attribution பாதுகாக்கப்படுகிறது.',
   },
 
   brandPricingTiers: {
@@ -6465,9 +7063,11 @@ const ta: Translations = {
     backToBrandTpl: "← {name}-க்குத் திரும்பு",
     titlePrefix: "Volume விலை",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "ஒட்டுமொத்த நுகர்வு thresholds மற்றும் ஒவ்வொரு level-ஐயும் கடந்தவுடன் brand தகுதிபெறும் discount. Brand-ன் இடத்தில் தோன்றுகிறது ",
+    introPrefix:
+      "ஒட்டுமொத்த நுகர்வு thresholds மற்றும் ஒவ்வொரு level-ஐயும் கடந்தவுடன் brand தகுதிபெறும் discount. Brand-ன் இடத்தில் தோன்றுகிறது ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " டாஷ்போர்டு. விலை மாற்றங்கள் ஒப்பந்தம் சார்ந்தவை — ADMIN / EMPLOYEE / SALES_MANAGER மட்டுமே திருத்த முடியும்.",
+    introSuffix:
+      " டாஷ்போர்டு. விலை மாற்றங்கள் ஒப்பந்தம் சார்ந்தவை — ADMIN / EMPLOYEE / SALES_MANAGER மட்டுமே திருத்த முடியும்.",
     formAddTitle: "ஒரு புதிய விலை level-ஐ சேர்",
     formEditTitle: "விலை level-ஐ திருத்து",
     fieldThresholdLabel: "Threshold லிட்டர்கள்",
@@ -6496,12 +7096,14 @@ const ta: Translations = {
     errLoad: "டியர்களை ஏற்ற முடியவில்லை",
     confirmDeleteTpl: "{threshold}-இல் {pct}% off விலை level-ஐ நீக்கவா? இதை மாற்ற முடியாது.",
     configuredTitle: "கட்டமைக்கப்பட்ட விலை",
-    configuredHintPrefix: "Threshold ஏறுவரிசையில் வரிசைப்படுத்தப்பட்டது. மேலே உள்ள படிவத்தில் ஒரு வரிசையை ஏற்ற கிளிக் செய் ",
+    configuredHintPrefix:
+      "Threshold ஏறுவரிசையில் வரிசைப்படுத்தப்பட்டது. மேலே உள்ள படிவத்தில் ஒரு வரிசையை ஏற்ற கிளிக் செய் ",
     configuredHintEdit: "திருத்து",
     configuredHintSuffix: ".",
     emptyEmoji: "📊",
     emptyTitle: "இன்னும் volume விலை கட்டமைக்கப்படவில்லை",
-    emptyBody: "மேலே முதல் level-ஐ சேர். எந்த செயலில் உள்ள விலையும் இல்லாத பிராண்டுகள் தங்கள் விலை பக்கத்தில் ஒரு நட்பான standard-pricing செய்தியைக் காண்கின்றன.",
+    emptyBody:
+      "மேலே முதல் level-ஐ சேர். எந்த செயலில் உள்ள விலையும் இல்லாத பிராண்டுகள் தங்கள் விலை பக்கத்தில் ஒரு நட்பான standard-pricing செய்தியைக் காண்கின்றன.",
     colThreshold: "Threshold",
     colDiscount: "Discount",
     colLabel: "லேபிள்",
@@ -6523,7 +7125,8 @@ const ta: Translations = {
     backShort: "← திரும்பு",
     printButton: "🖨 அச்சிடு / PDF-ஆக சேமி",
     unsafeBadge: "⚠ வெளியில் பகிர பாதுகாப்பானது அல்ல",
-    unsafeIntro: "பெறுநர் இதை அடையாளம் காண தேவையான வாடிக்கையாளர் சூழல் இந்த அறிக்கையில் இல்லை. அனுப்புவதற்கு முன் ஃபேப்ரிக் பதிவில் பின்வருவனவற்றை நிரப்பவும்:",
+    unsafeIntro:
+      "பெறுநர் இதை அடையாளம் காண தேவையான வாடிக்கையாளர் சூழல் இந்த அறிக்கையில் இல்லை. அனுப்புவதற்கு முன் ஃபேப்ரிக் பதிவில் பின்வருவனவற்றை நிரப்பவும்:",
     unsafeEditPrefix: "ஃபேப்ரிக்கைத் திருத்து → ",
     unsafeOpenLink: "ஃபேப்ரிக் பக்கத்தைத் திற",
     missingBrand: "பிராண்ட்",
@@ -6563,7 +7166,8 @@ const ta: Translations = {
     preWetLabel: "Pre-wet மாதிரி",
     wetFromPreWetLabel: "Pad-க்குப் பிறகு ஈரம் (pre-wet-இல் இருந்து)",
     pickupWetWetLabel: "Pickup (wet → wet)",
-    pickupUsedTpl: "Dilution calc-க்கு pickup பயன்படுத்தப்பட்டது: {kind} ({pct} %) · Stock FUZE: {stock} mg/L",
+    pickupUsedTpl:
+      "Dilution calc-க்கு pickup பயன்படுத்தப்பட்டது: {kind} ({pct} %) · Stock FUZE: {stock} mg/L",
     pickupWetToWet: "Wet-to-wet",
     pickupDryToWet: "Dry-to-wet",
     bathRecipeTitle: "Bath Recipe — அனைத்து டியர்கள்",
@@ -6584,11 +7188,13 @@ const ta: Translations = {
     crumbAdmin: "நிர்வாகம்",
     crumbCurrent: "HubSpot இறக்குமதி",
     title: "HubSpot → Atlas Migration",
-    intro: "Day 1 — உங்கள் HubSpot கணக்கிலிருந்து ஒவ்வொரு Company மற்றும் Contact-ஐ Atlas-க்கு இழுக்கவும். Idempotent: மீண்டும் இயக்குதல் நின்ற இடத்தில் இருந்து தொடர்கிறது மற்றும் duplicating-க்கு பதிலாக ஏற்கனவே உள்ள வரிசைகளை புதுப்பிக்கிறது. Day 2 Notes + Engagements-ஐ சேர்க்கும்.",
+    intro:
+      "Day 1 — உங்கள் HubSpot கணக்கிலிருந்து ஒவ்வொரு Company மற்றும் Contact-ஐ Atlas-க்கு இழுக்கவும். Idempotent: மீண்டும் இயக்குதல் நின்ற இடத்தில் இருந்து தொடர்கிறது மற்றும் duplicating-க்கு பதிலாக ஏற்கனவே உள்ள வரிசைகளை புதுப்பிக்கிறது. Day 2 Notes + Engagements-ஐ சேர்க்கும்.",
     authChecking: "HubSpot இணைப்பை சரிபார்க்கிறது…",
     authReady: "✓ HubSpot key வேலை செய்கிறது. இறக்குமதிக்கு தயார்.",
     authFailed: "HubSpot இணைப்பு தோல்வியடைந்தது:",
-    authHint: "Vercel Settings → Environment Variables (Production scope)-இல் HUBSPOT_API_KEY-ஐ அமைக்கவும். Token ஒரு Private App access token (Settings → Integrations → Private Apps HubSpot-இல்). சேர்த்த பிறகு, redeploy அல்லது hard-refresh செய்யவும்.",
+    authHint:
+      "Vercel Settings → Environment Variables (Production scope)-இல் HUBSPOT_API_KEY-ஐ அமைக்கவும். Token ஒரு Private App access token (Settings → Integrations → Private Apps HubSpot-இல்). சேர்த்த பிறகு, redeploy அல்லது hard-refresh செய்யவும்.",
     previewTitle: "மூல முன்னோட்டம்",
     previewRefresh: "↻ புதுப்பி",
     previewRefreshing: "புதுப்பிக்கிறது…",
@@ -6600,22 +7206,29 @@ const ta: Translations = {
     previewNoCompanies: "Companies இல்லை",
     previewMostRecent: "மிக சமீபத்திய 5",
     previewNoName: "(பெயர் இல்லை)",
-    previewFooter: "கீழே உள்ள இரண்டு phases-ஐ இயக்கிய பிறகு Atlas-இல் வரும் என நீங்கள் எதிர்பார்க்க வேண்டிய மொத்தம் இவை. மாதிரி வரிசைகள் 5 மிக சமீபமாக மாற்றப்பட்டவை — field drift-ஐ (காணாமல் போன மின்னஞ்சல்கள், junk domains, stale form-submission தொடர்புகள்) கண்டறிய பயனுள்ளவை.",
+    previewFooter:
+      "கீழே உள்ள இரண்டு phases-ஐ இயக்கிய பிறகு Atlas-இல் வரும் என நீங்கள் எதிர்பார்க்க வேண்டிய மொத்தம் இவை. மாதிரி வரிசைகள் 5 மிக சமீபமாக மாற்றப்பட்டவை — field drift-ஐ (காணாமல் போன மின்னஞ்சல்கள், junk domains, stale form-submission தொடர்புகள்) கண்டறிய பயனுள்ளவை.",
     apiPathLabel: "API path (legacy — வேலை செய்யும் HubSpot token தேவை)",
-    apiPathHint: "உங்களிடம் HUBSPOT_API_KEY-இல் Private App access token இருந்தால் இதைப் பயன்படுத்தவும். Auth தோல்வியடைந்தால் மேலே உள்ள CSV path-க்கு fall through ஆகும்.",
+    apiPathHint:
+      "உங்களிடம் HUBSPOT_API_KEY-இல் Private App access token இருந்தால் இதைப் பயன்படுத்தவும். Auth தோல்வியடைந்தால் மேலே உள்ள CSV path-க்கு fall through ஆகும்.",
     step1Title: "1. Companies → Brands இழுக்க",
-    step1Description: "முதலில் இயங்குகிறது. HubSpot Companies LEAD கட்டத்தில் Atlas Brand வரிசைகளாக மாறுகின்றன. hubspotId → website domain → பெயர் மூலம் பொருத்தப்பட்டது. அடுத்தடுத்த தொடர்புகள் இந்த பொருத்தம் வழியாக brands-உடன் இணைக்கப்படும்.",
+    step1Description:
+      "முதலில் இயங்குகிறது. HubSpot Companies LEAD கட்டத்தில் Atlas Brand வரிசைகளாக மாறுகின்றன. hubspotId → website domain → பெயர் மூலம் பொருத்தப்பட்டது. அடுத்தடுத்த தொடர்புகள் இந்த பொருத்தம் வழியாக brands-உடன் இணைக்கப்படும்.",
     step2Title: "2. தொடர்புகளை இழுக்க",
-    step2Description: "ஒவ்வொரு தொடர்பும் HubSpot company association வழியாக அதன் Brand-உடன் இணைய முடியும் என்பதால் companies-க்குப் பிறகு இயங்குகிறது. hubspotId → மின்னஞ்சல் மூலம் பொருத்தப்பட்டது. company இறக்குமதி செய்யப்படாத தொடர்புகள் unlinked ஆக வரும் — companies பின்னர் தொடர்புகளை சரிசெய்ய மீண்டும் இயக்கவும்.",
+    step2Description:
+      "ஒவ்வொரு தொடர்பும் HubSpot company association வழியாக அதன் Brand-உடன் இணைய முடியும் என்பதால் companies-க்குப் பிறகு இயங்குகிறது. hubspotId → மின்னஞ்சல் மூலம் பொருத்தப்பட்டது. company இறக்குமதி செய்யப்படாத தொடர்புகள் unlinked ஆக வரும் — companies பின்னர் தொடர்புகளை சரிசெய்ய மீண்டும் இயக்கவும்.",
     pullNext50: "அடுத்த 50-ஐ இழு",
     pullUntilDone: "முடியும் வரை இழு",
     pullingState: "⏳ இழுக்கிறது…",
     autoPulling: "⏳ Auto-pulling…",
     completeBtn: "✓ முடிக்கப்பட்டது",
     allPulled: "✓ அனைத்து HubSpot வரிசைகளும் இழுக்கப்பட்டன",
-    resumeNote: "Resume cursor சேமிக்கப்பட்டது — அடுத்த கிளிக் நீங்கள் நின்ற இடத்தில் இருந்து தொடரும்.",
-    requireCompaniesFirst: "தொடர்புகள் தங்கள் brand-உடன் இணைய முடியும் என்பதற்காக முதலில் companies-ஐ இழுக்கவும்.",
-    day2Note: "Day 2 (அடுத்த ship): Notes + Engagements (calls, emails, meetings) → அசல் author + timestamp பாதுகாக்கப்பட்ட சரியான brandId-இல் Atlas Note வரிசைகளாக மாறுகின்றன.",
+    resumeNote:
+      "Resume cursor சேமிக்கப்பட்டது — அடுத்த கிளிக் நீங்கள் நின்ற இடத்தில் இருந்து தொடரும்.",
+    requireCompaniesFirst:
+      "தொடர்புகள் தங்கள் brand-உடன் இணைய முடியும் என்பதற்காக முதலில் companies-ஐ இழுக்கவும்.",
+    day2Note:
+      "Day 2 (அடுத்த ship): Notes + Engagements (calls, emails, meetings) → அசல் author + timestamp பாதுகாக்கப்பட்ட சரியான brandId-இல் Atlas Note வரிசைகளாக மாறுகின்றன.",
     statPulled: "இழுக்கப்பட்டது",
     statBatches: "Batches",
     statBrandsCreated: "உருவாக்கப்பட்ட Brands",
@@ -6651,9 +7264,11 @@ const ta: Translations = {
     screenshotLabel: "Screenshot",
     screenshotAlt: "அறிக்கை screenshot",
     triageNotesLabel: "Triage குறிப்புகள் (உள்ளக)",
-    triageNotesPlaceholder: "உள்ளக மட்டுமே — ஏன் இது சரியானது / என்ன செய்ய வேண்டும் / யார் அதை வைத்திருக்கிறார்",
+    triageNotesPlaceholder:
+      "உள்ளக மட்டுமே — ஏன் இது சரியானது / என்ன செய்ய வேண்டும் / யார் அதை வைத்திருக்கிறார்",
     resolutionLabel: "தீர்வு (அறிவிப்பு மின்னஞ்சலில் பயனருக்குக் காட்டப்படுகிறது)",
-    resolutionPlaceholder: 'எ.கா. "தொழிற்சாலை dropdown இப்போது அனைத்து அங்கீகரிக்கப்பட்ட தொழிற்சாலைகளையும் காட்டுகிறது. அதே பக்கத்தில் மீண்டும் முயற்சிக்கவும்."',
+    resolutionPlaceholder:
+      'எ.கா. "தொழிற்சாலை dropdown இப்போது அனைத்து அங்கீகரிக்கப்பட்ட தொழிற்சாலைகளையும் காட்டுகிறது. அதே பக்கத்தில் மீண்டும் முயற்சிக்கவும்."',
     changeStatusLabel: "நிலையை மாற்று →",
     fixPromptMessage: "ஒரு-வரி தீர்வு குறிப்பைச் சேர் (மின்னஞ்சலில் பயனருக்குக் காட்டப்படுகிறது):",
     catBroken: "உடைந்தது",
@@ -6686,7 +7301,8 @@ const ta: Translations = {
     crumbDashboard: "டாஷ்போர்டு",
     crumbCurrent: "Brand Audit",
     title: "Brand சரிபார்ப்பு & சுத்தம்",
-    subtitle: "AI-powered சரிபார்ப்பு — ஒவ்வொரு brand-ம் உண்மையான, செயலில் உள்ள, மற்றும் FUZE-க்கு பொருத்தமானதா?",
+    subtitle:
+      "AI-powered சரிபார்ப்பு — ஒவ்வொரு brand-ம் உண்மையான, செயலில் உள்ள, மற்றும் FUZE-க்கு பொருத்தமானதா?",
     totalBrandsLabel: "மொத்த Brands",
     loadErrorContext: "Brand audit ஏற்று",
     loadErrorFallback: "Brand சரிபார்ப்பு stats-ஐ ஏற்ற முடியவில்லை (HTTP {status}).",
@@ -6711,17 +7327,22 @@ const ta: Translations = {
     deleteIrrelevantTpl: "பொருத்தம் இல்லை ({count})",
     deleteUnknownTpl: "தெரியாதது ({count})",
     deleteNote: "பூஜ்ஜிய செயல்பாடு கொண்ட brands மட்டுமே நீக்கப்படுகின்றன",
-    confirmDeleteDead: "செயல்பாடு இல்லாத அனைத்து dead/non-existent brands-ஐ நீக்கவா? இதை மாற்ற முடியாது.",
-    confirmDeleteIrrelevant: "செயல்பாடு இல்லாத அனைத்து பொருத்தம் இல்லாத brands-ஐ நீக்கவா? இதை மாற்ற முடியாது.",
+    confirmDeleteDead:
+      "செயல்பாடு இல்லாத அனைத்து dead/non-existent brands-ஐ நீக்கவா? இதை மாற்ற முடியாது.",
+    confirmDeleteIrrelevant:
+      "செயல்பாடு இல்லாத அனைத்து பொருத்தம் இல்லாத brands-ஐ நீக்கவா? இதை மாற்ற முடியாது.",
     confirmDeleteUnknown: "செயல்பாடு இல்லாத அனைத்து தெரியாத brands-ஐ நீக்கவா? இதை மாற்ற முடியாது.",
-    confirmArchiveIrrelevant: "அனைத்து பொருத்தம் இல்லாத LEAD brands-ஐ ARCHIVE செய்யவா? அவை Archive கட்டத்திற்கு நகர்த்தப்படும்.",
-    confirmArchiveUnknown: "அனைத்து தெரியாத LEAD brands-ஐ ARCHIVE செய்யவா? அவை Archive கட்டத்திற்கு நகர்த்தப்படும்.",
+    confirmArchiveIrrelevant:
+      "அனைத்து பொருத்தம் இல்லாத LEAD brands-ஐ ARCHIVE செய்யவா? அவை Archive கட்டத்திற்கு நகர்த்தப்படும்.",
+    confirmArchiveUnknown:
+      "அனைத்து தெரியாத LEAD brands-ஐ ARCHIVE செய்யவா? அவை Archive கட்டத்திற்கு நகர்த்தப்படும்.",
     confirmGeneric: "Cleanup action இயக்கவா: {action}?",
     validationLogTitle: "சரிபார்ப்பு Log",
     validationLogClear: "அழி",
     validationLogProcessing: "செயலாக்குகிறது...",
     logStartTpl: "சரிபார்ப்பு batch தொடங்குகிறது ({size} brands)...",
-    logProcessedTpl: "{processed} brands செயலாக்கப்பட்டது — {updated} புதுப்பிக்கப்பட்டது, {errors} பிழைகள்",
+    logProcessedTpl:
+      "{processed} brands செயலாக்கப்பட்டது — {updated} புதுப்பிக்கப்பட்டது, {errors} பிழைகள்",
     logProgressTpl: "முன்னேற்றம்: {validated}/{total} ({pct}%)",
     logErrorTpl: "பிழை: {message}",
     searchPlaceholder: "Brands-ஐ தேடவும்...",
@@ -6740,13 +7361,15 @@ const ta: Translations = {
     colReason: "காரணம்",
     colStage: "கட்டம்",
     statusPending: "PENDING",
-    truncatedNotice: "மொத்தம் {total} brands-இல் முதல் 100 காட்டப்படுகிறது. சுருக்க வடிகட்டிகளைப் பயன்படுத்தவும்.",
+    truncatedNotice:
+      "மொத்தம் {total} brands-இல் முதல் 100 காட்டப்படுகிறது. சுருக்க வடிகட்டிகளைப் பயன்படுத்தவும்.",
   },
 
   shipmentTrackerPage: {
     notFoundTitle: "Shipment கிடைக்கவில்லை",
     notFoundBodyTpl: "ஆர்டர் {order}-ஐ கண்டுபிடிக்க முடியவில்லை.",
-    notFoundFooter: "ஒரு FUZE shipment-இல் இந்த QR code-ஐப் பெற்றிருந்தால், andrew@fuze47.com-ஐ தொடர்பு கொள்ளவும்.",
+    notFoundFooter:
+      "ஒரு FUZE shipment-இல் இந்த QR code-ஐப் பெற்றிருந்தால், andrew@fuze47.com-ஐ தொடர்பு கொள்ளவும்.",
 
     headerBadge: "FUZE Biotech · Salt Lake City",
     headerSubtitle: "Shipment சரிபார்ப்பு",
@@ -6775,7 +7398,8 @@ const ta: Translations = {
 
     sectionTimeline: "Lifecycle Timeline",
     viewDocument: "ஆவணத்தைப் பார் →",
-    timelineEmpty: "இன்னும் lifecycle நிகழ்வுகள் log செய்யப்படவில்லை. Shipment நகரும்போது timeline நிரப்பப்படும்.",
+    timelineEmpty:
+      "இன்னும் lifecycle நிகழ்வுகள் log செய்யப்படவில்லை. Shipment நகரும்போது timeline நிரப்பப்படும்.",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "கேள்விகள்?",
@@ -6820,10 +7444,13 @@ const ta: Translations = {
     colMeanSigma: "சராசரி ± σ",
     colPerLab: "Per-lab முடிவுகள்",
     emptyTitle: "இன்னும் multi-lab ஃபேப்ரிக்குகள் இல்லை",
-    emptyBodyBefore: "Inter-lab variance கடைசியில் ≥2 ஆய்வகங்களால் சோதிக்கப்பட்ட ஃபேப்ரிக்குகளை ஒப்பிடுகிறது",
-    emptyBodyAfter: "நாட்கள். ஒரு பங்குதாரர் ஆய்வகத்திலும் FUZE USA-விலும் (அல்லது எந்த 2-lab ஜோடியிலும்) அதே ஃபேப்ரிக் சோதிக்கப்பட்டவுடன், அது இங்கே தோன்றும்.",
+    emptyBodyBefore:
+      "Inter-lab variance கடைசியில் ≥2 ஆய்வகங்களால் சோதிக்கப்பட்ட ஃபேப்ரிக்குகளை ஒப்பிடுகிறது",
+    emptyBodyAfter:
+      "நாட்கள். ஒரு பங்குதாரர் ஆய்வகத்திலும் FUZE USA-விலும் (அல்லது எந்த 2-lab ஜோடியிலும்) அதே ஃபேப்ரிக் சோதிக்கப்பட்டவுடன், அது இங்கே தோன்றும்.",
     biasTitle: "Per-lab calibration bias",
-    biasHint: "ஒவ்வொரு பகிரப்பட்ட ஃபேப்ரிக் முழுவதும் (இந்த ஆய்வகத்தின் முடிவு − group சராசரி)-இன் சராசரி. Positive = peer labs-ஐ விட அதிகமாக இயக்குகிறது; negative = குறைவாக இயக்குகிறது.",
+    biasHint:
+      "ஒவ்வொரு பகிரப்பட்ட ஃபேப்ரிக் முழுவதும் (இந்த ஆய்வகத்தின் முடிவு − group சராசரி)-இன் சராசரி. Positive = peer labs-ஐ விட அதிகமாக இயக்குகிறது; negative = குறைவாக இயக்குகிறது.",
     emptyBias: "இன்னும் bias தரவு இல்லை.",
   },
 
@@ -6852,7 +7479,8 @@ const ta: Translations = {
     crumbSalesPipeline: "விற்பனை & Pipeline",
     crumbBdFunnel: "BD funnel",
     title: "Pipeline funnel",
-    subtitle: "கடைசி 30 / 60 / 90 நாட்களில் Inflow / outflow, மற்றும் stage-to-stage மாற்ற விகிதம். ஒவ்வொரு Brand.pipelineStage flip-இல் எழுதப்படும் BrandStageTransition வரிசைகளிலிருந்து பெறப்பட்டது.",
+    subtitle:
+      "கடைசி 30 / 60 / 90 நாட்களில் Inflow / outflow, மற்றும் stage-to-stage மாற்ற விகிதம். ஒவ்வொரு Brand.pipelineStage flip-இல் எழுதப்படும் BrandStageTransition வரிசைகளிலிருந்து பெறப்பட்டது.",
     colStage: "கட்டம்",
     colCurrent: "தற்போதைய",
     colIn30: "In 30நா",
@@ -6863,7 +7491,8 @@ const ta: Translations = {
     colOut90: "Out 90நா",
     colAvgDwell: "சராசரி dwell",
     colToNext: "→ அடுத்த",
-    footerHint: "Conversion = canonical அடுத்த கட்டத்தில் வந்த exits / கடைசி 90 நாட்களில் பார்க்கப்பட்ட மொத்த exits. Window-இல் exits இல்லாத கட்டங்கள் n=0 காட்டுகின்றன — அவை மெதுவான அல்லது நிலையானவை, மோசமானவை அல்ல.",
+    footerHint:
+      "Conversion = canonical அடுத்த கட்டத்தில் வந்த exits / கடைசி 90 நாட்களில் பார்க்கப்பட்ட மொத்த exits. Window-இல் exits இல்லாத கட்டங்கள் n=0 காட்டுகின்றன — அவை மெதுவான அல்லது நிலையானவை, மோசமானவை அல்ல.",
     errLoadFailed: "Funnel-ஐ ஏற்ற முடியவில்லை",
   },
 
@@ -6903,7 +7532,8 @@ const ta: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "ஆர்டர்",
     scanToVerifyTitle: "சரிபார்க்க ஸ்கேன் செய்",
-    scanToVerifyBody: "Shipment status, lifecycle, SDS, மற்றும் COA ஏற்ற இந்த லேபிளை ஒரு தொலைபேசி camera-வில் திற.",
+    scanToVerifyBody:
+      "Shipment status, lifecycle, SDS, மற்றும் COA ஏற்ற இந்த லேபிளை ஒரு தொலைபேசி camera-வில் திற.",
     tierLabel: "டியர்",
     volumeLabel: "அளவு",
     bottlesSuffix: "பாட்டில்கள்",
@@ -6920,7 +7550,8 @@ const ta: Translations = {
 
   pressKitAdmin: {
     title: "Press kit",
-    subtitle: "பொது /press பக்கத்தில் என்ன தோன்றுகிறது என்பதை நிர்வகி. Active toggle ஒரு வரிசையை நீக்காமல் மறைக்கிறது.",
+    subtitle:
+      "பொது /press பக்கத்தில் என்ன தோன்றுகிறது என்பதை நிர்வகி. Active toggle ஒரு வரிசையை நீக்காமல் மறைக்கிறது.",
     addItemTitle: "உருப்படி சேர்",
     urlPlaceholder: "URL",
     captionPlaceholder: "caption",
@@ -6943,7 +7574,8 @@ const ta: Translations = {
 
   accountsAdmin: {
     title: "கணக்குகள்",
-    subtitleBefore: "Lead கட்டத்தை கடந்த brands — விளக்கக்காட்சி பெற்றது, சோதனையில், உற்பத்தி செய்கிறது, அல்லது ஏற்கனவே வாடிக்கையாளர்கள். புதிய prospects-க்கு இங்கே செல்லவும்",
+    subtitleBefore:
+      "Lead கட்டத்தை கடந்த brands — விளக்கக்காட்சி பெற்றது, சோதனையில், உற்பத்தி செய்கிறது, அல்லது ஏற்கனவே வாடிக்கையாளர்கள். புதிய prospects-க்கு இங்கே செல்லவும்",
     brandPipelineLink: "Brand Pipeline",
     allFilter: "அனைத்தும்",
     stagePresentation: "விளக்கக்காட்சி",
@@ -6968,8 +7600,10 @@ const ta: Translations = {
     loading: "Globe ஏற்றுகிறது…",
     title: "Supply-chain globe",
     emptyTitle: "இன்னும் geocoded entities இல்லை",
-    emptyHint: "ஒவ்வொரு entity-ன் city + country-இல் இருந்து lat/lng-ஐ நிரப்ப geocoder-ஐ இயக்கவும்:",
-    emptyFooter: "Nominatim-க்கு 1 req/sec rate limit உள்ளது — ஒரு முழு pass சில நிமிடங்கள் எடுக்கும். Re-runs ஏற்கனவே coordinates உள்ள வரிசைகளைத் தவிர்க்கின்றன.",
+    emptyHint:
+      "ஒவ்வொரு entity-ன் city + country-இல் இருந்து lat/lng-ஐ நிரப்ப geocoder-ஐ இயக்கவும்:",
+    emptyFooter:
+      "Nominatim-க்கு 1 req/sec rate limit உள்ளது — ஒரு முழு pass சில நிமிடங்கள் எடுக்கும். Re-runs ஏற்கனவே coordinates உள்ள வரிசைகளைத் தவிர்க்கின்றன.",
     factoriesLabel: "தொழிற்சாலைகள்",
     brandsLabel: "brands",
     labsLabel: "ஆய்வகங்கள்",
@@ -6997,14 +7631,17 @@ const ta: Translations = {
     crumbDistributors: "விநியோகஸ்தர்கள்",
     crumbTiers: "டியர்கள்",
     headerPrefix: "விலை டியர்கள் —",
-    subtitle: "இந்த விநியோகஸ்தருக்கு 5 விலை டியர்கள் வரை அமை. டியர்கள் பெயரில் generic (Tier 1…Tier 5); ஒவ்வொரு டியர் என்ன அர்த்தம் என்பதை விநியோகஸ்தர் முடிவு செய்கிறார் — geography, shipping/tariff bands, end-use margin, சங்கிலியில் நிலை. இந்த விநியோகஸ்தருக்கு ஒதுக்கப்பட்ட தொழிற்சாலைகள் கீழே ஒரு டியரில் வைக்கப்படுகின்றன.",
+    subtitle:
+      "இந்த விநியோகஸ்தருக்கு 5 விலை டியர்கள் வரை அமை. டியர்கள் பெயரில் generic (Tier 1…Tier 5); ஒவ்வொரு டியர் என்ன அர்த்தம் என்பதை விநியோகஸ்தர் முடிவு செய்கிறார் — geography, shipping/tariff bands, end-use margin, சங்கிலியில் நிலை. இந்த விநியோகஸ்தருக்கு ஒதுக்கப்பட்ட தொழிற்சாலைகள் கீழே ஒரு டியரில் வைக்கப்படுகின்றன.",
     subDistNoteBefore: "குறிப்பு: இந்த விநியோகஸ்தர் இதன் sub ஆகும்",
-    subDistNoteAfter: "அவர்களின் restocks master-இலிருந்து ஆர்டர் செய்கிறது, FUZE-இல் இருந்து அல்ல.",
+    subDistNoteAfter:
+      "அவர்களின் restocks master-இலிருந்து ஆர்டர் செய்கிறது, FUZE-இல் இருந்து அல்ல.",
     distributorNotFound: "விநியோகஸ்தர் கிடைக்கவில்லை.",
     savedMsg: "சேமிக்கப்பட்டது.",
     saveBtn: "💾 டியர் அட்டவணையை சேமி",
     savingBtn: "சேமிக்கிறது...",
-    saveHint: "காலியான $/L அந்த டியரை அழிக்கிறது. அழிக்கப்பட்ட டியருக்கு ஒதுக்கப்பட்ட தொழிற்சாலைகள் இயல்புநிலை விலை வரிசைக்கு fall back ஆகும்.",
+    saveHint:
+      "காலியான $/L அந்த டியரை அழிக்கிறது. அழிக்கப்பட்ட டியருக்கு ஒதுக்கப்பட்ட தொழிற்சாலைகள் இயல்புநிலை விலை வரிசைக்கு fall back ஆகும்.",
     colTier: "டியர்",
     colName: "பெயர்",
     colPricePerL: "$/L",
@@ -7016,7 +7653,8 @@ const ta: Translations = {
     colFactories: "தொழிற்சாலைகள்",
     optionalPlaceholder: "விருப்பம்",
     assignTitle: "டியர்களுக்கு தொழிற்சாலைகளை ஒதுக்கு",
-    noFactoriesLinked: "இந்த விநியோகஸ்தருடன் இன்னும் தொழிற்சாலைகள் இணைக்கப்படவில்லை — அவற்றை factory edit பக்கத்தில் ஒதுக்கவும்.",
+    noFactoriesLinked:
+      "இந்த விநியோகஸ்தருடன் இன்னும் தொழிற்சாலைகள் இணைக்கப்படவில்லை — அவற்றை factory edit பக்கத்தில் ஒதுக்கவும்.",
     factorySingularPart: "தொழிற்சாலை",
     factoryPluralPart: "தொழிற்சாலைகள்",
     linkedToPrefix: "இணைக்கப்பட்டது",
@@ -7036,7 +7674,8 @@ const ta: Translations = {
     crumbAdmin: "நிர்வாகம்",
     crumbSampleRequests: "மாதிரி கோரிக்கைகள்",
     title: "தொழிற்சாலை மாதிரி கோரிக்கைகள்",
-    subtitle: "தொழிற்சாலைகளிலிருந்து வரும் FUZE மாதிரி / trial கோரிக்கைகள். Action needed வரிசைகள் (SUBMITTED, UNDER_REVIEW, ICP_PENDING) cracks-இல் விழாமல் இருக்க மேலே bubble up ஆகின்றன.",
+    subtitle:
+      "தொழிற்சாலைகளிலிருந்து வரும் FUZE மாதிரி / trial கோரிக்கைகள். Action needed வரிசைகள் (SUBMITTED, UNDER_REVIEW, ICP_PENDING) cracks-இல் விழாமல் இருக்க மேலே bubble up ஆகின்றன.",
     tileTotal: "மொத்தம்",
     tileSubmitted: "சமர்ப்பிக்கப்பட்டது",
     tileUnderReview: "மதிப்பாய்வில்",
@@ -7074,7 +7713,8 @@ const ta: Translations = {
     crumbSOWs: "SOWs",
     crumbDashboard: "டாஷ்போர்டு",
     title: "SOW டாஷ்போர்டு",
-    subtitle: "வாடிக்கையாளர் portfolio முழுவதும் ஒவ்வொரு செயலில் உள்ள SOW. Stale மற்றும் signed-but-no-progress engagements slip-ஆகாமல் இருக்க மேலே bubble up ஆகின்றன. செயலுக்கு ஒரு brand-இல் கிளிக் செய்.",
+    subtitle:
+      "வாடிக்கையாளர் portfolio முழுவதும் ஒவ்வொரு செயலில் உள்ள SOW. Stale மற்றும் signed-but-no-progress engagements slip-ஆகாமல் இருக்க மேலே bubble up ஆகின்றன. செயலுக்கு ஒரு brand-இல் கிளிக் செய்.",
     cardTotal: "மொத்த SOWs",
     cardStale: "Stale 14+நா",
     cardSignedNoProgress: "Signed, முன்னேற்றம் இல்லை",
@@ -7100,12 +7740,14 @@ const ta: Translations = {
     duePrefix: "due",
     daysAgoSuffix: "நா முன்",
     healthyLabel: "✓ ஆரோக்கியமானது",
-    footerHint: "Stale = DRAFT/SENT/SIGNED/ACTIVE-இல் இருந்தாலும் 14+ நாட்கள் செயல்பாடு இல்லை. Signed-no-progress = milestones வரையறுக்கப்பட்டாலும் எதுவும் முடிக்கப்படாமல் SIGNED அல்லது ACTIVE-இல் 30+ நாட்கள். கடைசி செயல்பாடு என்பது SOW edit, milestone முடிவு, அல்லது test request சமர்ப்பிப்பின் மிக சமீபமானது.",
+    footerHint:
+      "Stale = DRAFT/SENT/SIGNED/ACTIVE-இல் இருந்தாலும் 14+ நாட்கள் செயல்பாடு இல்லை. Signed-no-progress = milestones வரையறுக்கப்பட்டாலும் எதுவும் முடிக்கப்படாமல் SIGNED அல்லது ACTIVE-இல் 30+ நாட்கள். கடைசி செயல்பாடு என்பது SOW edit, milestone முடிவு, அல்லது test request சமர்ப்பிப்பின் மிக சமீபமானது.",
   },
 
   acmTasks: {
     title: "🗓️ ACM பணிகள்",
-    subtitle: "Week-before + day-before reminders 8 AM Taipei-இல் தானாக bell + மின்னஞ்சல் வழியாக வெளியேறுகின்றன.",
+    subtitle:
+      "Week-before + day-before reminders 8 AM Taipei-இல் தானாக bell + மின்னஞ்சல் வழியாக வெளியேறுகின்றன.",
     tabOpen: "திறந்தது",
     tabCompleted: "முடிக்கப்பட்டது",
     onlyMine: "என்னுடையது மட்டும்",
@@ -7144,7 +7786,8 @@ const ta: Translations = {
     byLabel: "by",
     cadenceLabel: "cadence:",
     replyReceivedBtn: "பதில் பெறப்பட்டது",
-    replyReceivedTitle: "Prospect பதிலளித்தது — இந்த sequence-இல் இருந்து exit செய்து ஒரு பதிலை draft செய்",
+    replyReceivedTitle:
+      "Prospect பதிலளித்தது — இந்த sequence-இல் இருந்து exit செய்து ஒரு பதிலை draft செய்",
     openReplyWizardBtn: "Reply wizard-ஐத் திற",
     analyticsBtn: "📊 Analytics",
     pauseBtn: "Pause",
@@ -7152,7 +7795,8 @@ const ta: Translations = {
     resumeBtn: "மீள்-தொடங்கு",
     exitPrompt: "Exit காரணம் (replied / meeting_booked / unqualified / manual_stop / replaced):",
     replyPromptBefore: "என்ன கூறினார்கள்",
-    replyPromptAfter: "? (குறுகிய சுருக்கம் — reply wizard ஒரு பதிலை draft செய்ய இதைப் பயன்படுத்துகிறது)",
+    replyPromptAfter:
+      "? (குறுகிய சுருக்கம் — reply wizard ஒரு பதிலை draft செய்ய இதைப் பயன்படுத்துகிறது)",
     statusLabel: "நிலை:",
     progressLabel: "முன்னேற்றம்:",
     sentLabel: "அனுப்பப்பட்டது",
@@ -7193,15 +7837,20 @@ const ta: Translations = {
     printBtn: "🖨 அச்சிடு",
     instructionsTitle: "இரண்டு 4×6 sheets அச்சிடப்படும்:",
     page1TitleBold: "பக்கம் 1 — carrier sticker sheet:",
-    page1Body: "5 தனித்துவமான labels செங்குத்தாக அடுக்கப்பட்டுள்ளன. Dashed lines வழியாக வெட்டி ஒவ்வொரு cut sample-க்கும் ஒன்றைப் பயன்படுத்தவும்.",
+    page1Body:
+      "5 தனித்துவமான labels செங்குத்தாக அடுக்கப்பட்டுள்ளன. Dashed lines வழியாக வெட்டி ஒவ்வொரு cut sample-க்கும் ஒன்றைப் பயன்படுத்தவும்.",
     page2TitleBold: "பக்கம் 2 — baggie sticker:",
-    page2Body: "ஃபேப்ரிக் தகவல் + ICP request data (PO#, tier, lab)-உடன் ஒரு முழு 4×6. Cut samples வைத்திருக்கும் plastic baggie-ன் வெளியே ஒட்டவும்.",
-    paperHint: "இரண்டு பக்கங்களும் அதே 4×6 paper size-ஐப் பயன்படுத்துகின்றன — உங்கள் label printer-ஐ 4 × 6 inches + scale actual size-க்கு அமைத்து அவற்றை ஒரு job-ஆக இயக்கவும்.",
+    page2Body:
+      "ஃபேப்ரிக் தகவல் + ICP request data (PO#, tier, lab)-உடன் ஒரு முழு 4×6. Cut samples வைத்திருக்கும் plastic baggie-ன் வெளியே ஒட்டவும்.",
+    paperHint:
+      "இரண்டு பக்கங்களும் அதே 4×6 paper size-ஐப் பயன்படுத்துகின்றன — உங்கள் label printer-ஐ 4 × 6 inches + scale actual size-க்கு அமைத்து அவற்றை ஒரு job-ஆக இயக்கவும்.",
     multiRequestsTitleBefore: "இந்த ஃபேப்ரிக்கிற்கு உள்ளன",
     multiRequestsTitleAfter: "test requests பதிவில்",
-    multiRequestsBody: "Baggie sticker தேர்ந்தெடுக்கப்பட்ட request-இல் இருந்து இழுக்கிறது. இயல்புநிலை மிக சமீபமானது. ஒரு கடந்த ICP run-க்காக labels-ஐ மீண்டும்-அச்சிட வேறு ஒன்றைத் தேர்ந்தெடு:",
+    multiRequestsBody:
+      "Baggie sticker தேர்ந்தெடுக்கப்பட்ட request-இல் இருந்து இழுக்கிறது. இயல்புநிலை மிக சமீபமானது. ஒரு கடந்த ICP run-க்காக labels-ஐ மீண்டும்-அச்சிட வேறு ஒன்றைத் தேர்ந்தெடு:",
     noRequestWarn: "⚠ இந்த ஃபேப்ரிக்குடன் இன்னும் ICP request இணைக்கப்படவில்லை.",
-    noRequestBody: "Baggie sticker ஃபேப்ரிக் அடையாளத்தை அச்சிடும் ஆனால் PO#, tier, அல்லது lab இருக்காது. Lab-க்கு போகிறது என்றால் ICP Sample Prep wizard-ஐ இங்கே இயக்கவும்",
+    noRequestBody:
+      "Baggie sticker ஃபேப்ரிக் அடையாளத்தை அச்சிடும் ஆனால் PO#, tier, அல்லது lab இருக்காது. Lab-க்கு போகிறது என்றால் ICP Sample Prep wizard-ஐ இங்கே இயக்கவும்",
     noRequestSuffix: "முதலில்.",
     ofLabel: "of",
     icpSampleSubmission: "ICP Sample Submission",
@@ -7210,7 +7859,8 @@ const ta: Translations = {
     appliedRecipePrefix: "பயன்படுத்தப்பட்ட recipe:",
     bathSuffix: "bath",
     driedPrefix: "dried",
-    noIcpRequestBox: "ICP request இணைக்கப்படவில்லை. Shipping-க்கு முன் Sample Prep wizard-ஐ இயக்கவும் அல்லது இந்த label-இல் PO#-ஐ கையால் எழுதவும்.",
+    noIcpRequestBox:
+      "ICP request இணைக்கப்படவில்லை. Shipping-க்கு முன் Sample Prep wizard-ஐ இயக்கவும் அல்லது இந்த label-இல் PO#-ஐ கையால் எழுதவும்.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "Brand",
     fieldFactory: "தொழிற்சாலை",
@@ -7263,7 +7913,8 @@ const ta: Translations = {
     resettingBtn: "மீட்டமைக்கிறது...",
     backToSignIn: "Sign In-க்குத் திரும்பு",
     successTitle: "கடவுச்சொல் வெற்றிகரமாக மீட்டமைக்கப்பட்டது",
-    successBody: "உங்கள் கடவுச்சொல் வெற்றிகரமாக மீட்டமைக்கப்பட்டது. இப்போது உங்கள் புதிய கடவுச்சொல்லுடன் sign in செய்யலாம்.",
+    successBody:
+      "உங்கள் கடவுச்சொல் வெற்றிகரமாக மீட்டமைக்கப்பட்டது. இப்போது உங்கள் புதிய கடவுச்சொல்லுடன் sign in செய்யலாம்.",
     signInBtn: "Sign In",
     invalidLinkTitle: "Invalid Reset Link",
     invalidLinkBody: "Reset link தவறானது அல்லது காலாவதியாகியுள்ளது. புதியதை கோரவும்.",
@@ -7286,7 +7937,8 @@ const ta: Translations = {
     failedTitle: "சரிபார்ப்பு தோல்வியடைந்தது",
     resendVerificationBtn: "சரிபார்ப்பு மின்னஞ்சலை மீண்டும் அனுப்பு",
     checkEmailTitle: "உங்கள் மின்னஞ்சலைச் சரிபார்க்கவும்",
-    checkEmailBody: "உங்கள் மின்னஞ்சல் முகவரிக்கு ஒரு சரிபார்ப்பு link அனுப்பப்பட்டுள்ளது. உங்கள் கணக்கை சரிபார்க்க link-ஐ கிளிக் செய்யவும்.",
+    checkEmailBody:
+      "உங்கள் மின்னஞ்சல் முகவரிக்கு ஒரு சரிபார்ப்பு link அனுப்பப்பட்டுள்ளது. உங்கள் கணக்கை சரிபார்க்க link-ஐ கிளிக் செய்யவும்.",
     resendEmailBtn: "மின்னஞ்சலை மீண்டும் அனுப்பு",
     sendingBtn: "அனுப்புகிறது...",
     errVerifyFailed: "மின்னஞ்சலை சரிபார்க்க முடியவில்லை",
@@ -7298,7 +7950,8 @@ const ta: Translations = {
     crumbPublicDocs: "பொது ஆவணங்கள்",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE",
-    headerLeadAfter: "தயாரிப்பு வரிசைக்கான பொது குறிப்பு ஆவணங்கள். தனிப்பட்ட ஆவணங்களுக்கு (முழு TDS/SDS, உள்ளக விலை, application guides), உங்கள் பாத்திரத்திற்கான FUZE Atlas portal-இல் உள்நுழையவும்.",
+    headerLeadAfter:
+      "தயாரிப்பு வரிசைக்கான பொது குறிப்பு ஆவணங்கள். தனிப்பட்ட ஆவணங்களுக்கு (முழு TDS/SDS, உள்ளக விலை, application guides), உங்கள் பாத்திரத்திற்கான FUZE Atlas portal-இல் உள்நுழையவும்.",
     catTdsSds: "TDS / SDS",
     catToxicology: "நச்சுயியல்",
     catPricing: "விலை",
@@ -7314,7 +7967,8 @@ const ta: Translations = {
     versionPrefix: "பதிப்பு",
     downloadBtn: "↓ பதிவிறக்கம்",
     unknownLineTitle: "தெரியாத தயாரிப்பு வரிசை",
-    unknownLineBody: "FUZE-க்கு நான்கு டியர்கள் உள்ளன: F1, F2, F3, F4. அவற்றில் ஒன்றை முயற்சிக்கவும்.",
+    unknownLineBody:
+      "FUZE-க்கு நான்கு டியர்கள் உள்ளன: F1, F2, F3, F4. அவற்றில் ஒன்றை முயற்சிக்கவும்.",
     errLoadFailed: "ஏற்ற முடியவில்லை",
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
   },
@@ -7348,21 +8002,31 @@ const ta: Translations = {
     backLink: "← FUZE அடிப்படைகளுக்குத் திரும்பு",
     kicker: "FUZE கதை",
     heroTitle: "மறுசுழற்சி எலக்ட்ரானிக்ஸ் இலிருந்து நிரந்தர ஆன்டிமைக்ரோபியல் வரை",
-    heroBody: "FUZE மெட்டா-மெட்டீரியல் liquid laser ablation மூலம் உற்பத்தி செய்யப்படுகிறது: ஒரு 30-amp லேசர், ஒரு 1m² உற்பத்தி மேசை, மற்றும் மறுசுழற்சி எலக்ட்ரானிக்ஸ் feedstock. முழு உற்பத்தி கலமும் சூரியனால் இயக்கப்படலாம். நாம் வெறும் ஆன்டிமைக்ரோபியல் அல்ல — நாம் ஒரு e-waste upcycling செயல்பாடு, உங்கள் ஃபேப்ரிக்கில் முடிகிறது.",
+    heroBody:
+      "FUZE மெட்டா-மெட்டீரியல் liquid laser ablation மூலம் உற்பத்தி செய்யப்படுகிறது: ஒரு 30-amp லேசர், ஒரு 1m² உற்பத்தி மேசை, மற்றும் மறுசுழற்சி எலக்ட்ரானிக்ஸ் feedstock. முழு உற்பத்தி கலமும் சூரியனால் இயக்கப்படலாம். நாம் வெறும் ஆன்டிமைக்ரோபியல் அல்ல — நாம் ஒரு e-waste upcycling செயல்பாடு, உங்கள் ஃபேப்ரிக்கில் முடிகிறது.",
     card1Title: "மறுசுழற்சி feedstock",
-    card1Body: "FUZE active agent-இன் ஒவ்வொரு gram-ம் ஆயுள் முடிந்த எலக்ட்ரானிக்ஸ் இலிருந்து மீட்கப்பட்ட elemental precious metal-இல் இருந்து வந்தது. நாம் சுரங்கம் செய்வதில்லை. கன்னி பொருளை refine செய்வதில்லை. landfill-இல் இருக்கும் அல்லது எரிக்கப்படும் உலோகத்தை நாம் இழுக்கிறோம்.",
+    card1Body:
+      "FUZE active agent-இன் ஒவ்வொரு gram-ம் ஆயுள் முடிந்த எலக்ட்ரானிக்ஸ் இலிருந்து மீட்கப்பட்ட elemental precious metal-இல் இருந்து வந்தது. நாம் சுரங்கம் செய்வதில்லை. கன்னி பொருளை refine செய்வதில்லை. landfill-இல் இருக்கும் அல்லது எரிக்கப்படும் உலோகத்தை நாம் இழுக்கிறோம்.",
     card2Title: "Liquid laser ablation",
-    card2Body: "99.998% ultrapure 18-megaohm DI நீரில் மூழ்கியுள்ள உலோக feedstock-ஐ ஒரு 30-amp லேசர் pulse vaporize செய்கிறது. Condense ஆகி வருவது FUZE மெட்டா-மெட்டீரியல் — ஒரு high-density elemental allotrope, வழங்கப்படும் stock செறிவில் 20 ppm. Solvents இல்லை. Precursor வேதியியல் இல்லை. Surfactants இல்லை.",
+    card2Body:
+      "99.998% ultrapure 18-megaohm DI நீரில் மூழ்கியுள்ள உலோக feedstock-ஐ ஒரு 30-amp லேசர் pulse vaporize செய்கிறது. Condense ஆகி வருவது FUZE மெட்டா-மெட்டீரியல் — ஒரு high-density elemental allotrope, வழங்கப்படும் stock செறிவில் 20 ppm. Solvents இல்லை. Precursor வேதியியல் இல்லை. Surfactants இல்லை.",
     card3Title: "சூரிய-திறன் கொண்ட உற்பத்தி",
-    card3Body: "1m² உற்பத்தி கலம் ஒரு residential solar array ஒரு வெயில் நாளில் உற்பத்தி செய்யும் மின்சாரத்தைச் சுற்றி இயங்குகிறது. FUZE-க்கு உறுதியளிக்கும் brands உற்பத்தி படியில் net-zero ஆக இருக்கக்கூடிய ஆன்டிமைக்ரோபியல் சப்ளை சங்கிலிக்கு உறுதியளிக்கிறார்கள் — எந்த silver-ion / zinc / QAC போட்டியாளரும் உரிமைகோர முடியாதது.",
+    card3Body:
+      "1m² உற்பத்தி கலம் ஒரு residential solar array ஒரு வெயில் நாளில் உற்பத்தி செய்யும் மின்சாரத்தைச் சுற்றி இயங்குகிறது. FUZE-க்கு உறுதியளிக்கும் brands உற்பத்தி படியில் net-zero ஆக இருக்கக்கூடிய ஆன்டிமைக்ரோபியல் சப்ளை சங்கிலிக்கு உறுதியளிக்கிறார்கள் — எந்த silver-ion / zinc / QAC போட்டியாளரும் உரிமைகோர முடியாதது.",
     esgTitle: "உங்கள் ESG அறிக்கையில் இதன் பொருள்",
-    esgBullet1: "✓ Circular feedstock உரிமைகோரல் — FUZE ஆயுள் முடிந்த எலக்ட்ரானிக்ஸ் இலிருந்து உற்பத்தி செய்யப்படுகிறது, உங்கள் circular-economy ஈடுபாடுகளை ஆதரிக்கிறது.",
-    esgBullet2: "✓ Net-zero-திறன் கொண்ட உற்பத்தி — உற்பத்தி கலம் சூரிய-இணக்கமானது. புதுப்பிக்கத்தக்க supply contracts-உடன் இணைத்தால் ஆன்டிமைக்ரோபியல் படி பூஜ்ஜிய scope-2 emissions-ஐ பங்களிக்கிறது.",
-    esgBullet3: "✓ பூஜ்ஜிய virgin-mining பங்களிப்பு — Conflict-mineral அல்லது mining-derived சப்ளை சங்கிலிகளுடன் ஒருங்கிணைப்பு தேவையில்லை.",
-    esgBullet4: "✓ PFAS இல்லாதது, formaldehyde இல்லாதது, binder இல்லாதது, curing-oven இல்லாதது — போட்டியாளர்கள் தேவைப்படும் ஒவ்வொரு petrochemical input-ஐயும் FUZE நீக்குகிறது.",
-    esgBullet5: "✓ ஆவணப்படுத்தப்பட்ட நீர் சுத்தம் — FUZE சலவை நீரில் எதையும் leach செய்யாது. நகராட்சி நீர் சிகிச்சை சுமைக்கான உங்கள் கீழ்நிலை பங்களிப்பு = 0.",
+    esgBullet1:
+      "✓ Circular feedstock உரிமைகோரல் — FUZE ஆயுள் முடிந்த எலக்ட்ரானிக்ஸ் இலிருந்து உற்பத்தி செய்யப்படுகிறது, உங்கள் circular-economy ஈடுபாடுகளை ஆதரிக்கிறது.",
+    esgBullet2:
+      "✓ Net-zero-திறன் கொண்ட உற்பத்தி — உற்பத்தி கலம் சூரிய-இணக்கமானது. புதுப்பிக்கத்தக்க supply contracts-உடன் இணைத்தால் ஆன்டிமைக்ரோபியல் படி பூஜ்ஜிய scope-2 emissions-ஐ பங்களிக்கிறது.",
+    esgBullet3:
+      "✓ பூஜ்ஜிய virgin-mining பங்களிப்பு — Conflict-mineral அல்லது mining-derived சப்ளை சங்கிலிகளுடன் ஒருங்கிணைப்பு தேவையில்லை.",
+    esgBullet4:
+      "✓ PFAS இல்லாதது, formaldehyde இல்லாதது, binder இல்லாதது, curing-oven இல்லாதது — போட்டியாளர்கள் தேவைப்படும் ஒவ்வொரு petrochemical input-ஐயும் FUZE நீக்குகிறது.",
+    esgBullet5:
+      "✓ ஆவணப்படுத்தப்பட்ட நீர் சுத்தம் — FUZE சலவை நீரில் எதையும் leach செய்யாது. நகராட்சி நீர் சிகிச்சை சுமைக்கான உங்கள் கீழ்நிலை பங்களிப்பு = 0.",
     differentTitle: "வேறு வகையான ஆன்டிமைக்ரோபியல் நிறுவனம்",
-    differentBody: "பெரும்பாலான ஆன்டிமைக்ரோபியல் ஜவுளி நிறுவனங்கள் இரசாயன நிறுவனங்கள். அவர்கள் blend, dilute, formulate செய்து, synthesized வேதியியலின் drums-ஐ mills-க்கு ship செய்கிறார்கள். நாம் ஒரு materials-science செயல்பாடு: நாம் நீரில் உலோகத்தை ablate செய்து விளைவை ship செய்கிறோம். எளிமை வேறுபாடு. ஃபேப்ரிக்கில் குறைவான வேதியியல். சலவை நீரில் குறைவான வேதியியல். உற்பத்தி வரிசையில் குறைவான வேதியியல். உங்கள் ESG அறிக்கையில் குறைவான வேதியியல்.",
+    differentBody:
+      "பெரும்பாலான ஆன்டிமைக்ரோபியல் ஜவுளி நிறுவனங்கள் இரசாயன நிறுவனங்கள். அவர்கள் blend, dilute, formulate செய்து, synthesized வேதியியலின் drums-ஐ mills-க்கு ship செய்கிறார்கள். நாம் ஒரு materials-science செயல்பாடு: நாம் நீரில் உலோகத்தை ablate செய்து விளைவை ship செய்கிறோம். எளிமை வேறுபாடு. ஃபேப்ரிக்கில் குறைவான வேதியியல். சலவை நீரில் குறைவான வேதியியல். உற்பத்தி வரிசையில் குறைவான வேதியியல். உங்கள் ESG அறிக்கையில் குறைவான வேதியியல்.",
     backBasicsBtn: "FUZE அடிப்படைகளுக்குத் திரும்பு",
     seeSustainabilityBtn: "நிலைத்தன்மை தாக்கத்தைப் பார்",
   },
@@ -7371,8 +8035,10 @@ const ta: Translations = {
     heroTitle: "Press kit",
     heroSubtitle: "FUZE Biotech-க்கான Logos, imagery, releases, மற்றும் நிறுவன பின்னணி.",
     aboutTitle: "FUZE Biotech பற்றி",
-    aboutBody1: "Salt Lake City, Utah-இல் தலைமையகம் கொண்ட FUZE Biotech, FUZE மெட்டா-மெட்டீரியலைச் சுற்றி கட்டப்பட்ட ஒரு தனிப்பட்ட ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சையை உருவாக்குகிறது. நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது சிகிச்சை இழைகளுடன் நிரந்தரமாக பிணைகிறது — PFAS இல்லை, binders இல்லை, ஃபேப்ரிக்கின் hand அல்லது breathability-க்கு வேதியியல் மாற்றம் இல்லை.",
-    aboutBody2: "தயாரிப்பு EPA பதிவு செய்யப்பட்டது (கூட்டாட்சி), California EPA அங்கீகரிக்கப்பட்டது (Q1 2026), OEKO-TEX Standard 100 Class I, மற்றும் bluesign® அங்கீகரிக்கப்பட்டது. செயல்திறன் சுயாதீன மூன்றாம்-தரப்பு ஆய்வகங்களால் ASTM E2149, AATCC 100, AATCC 30, ISO 18184, மற்றும் ISO 20743-க்கு சரிபார்க்கப்பட்டது.",
+    aboutBody1:
+      "Salt Lake City, Utah-இல் தலைமையகம் கொண்ட FUZE Biotech, FUZE மெட்டா-மெட்டீரியலைச் சுற்றி கட்டப்பட்ட ஒரு தனிப்பட்ட ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சையை உருவாக்குகிறது. நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது சிகிச்சை இழைகளுடன் நிரந்தரமாக பிணைகிறது — PFAS இல்லை, binders இல்லை, ஃபேப்ரிக்கின் hand அல்லது breathability-க்கு வேதியியல் மாற்றம் இல்லை.",
+    aboutBody2:
+      "தயாரிப்பு EPA பதிவு செய்யப்பட்டது (கூட்டாட்சி), California EPA அங்கீகரிக்கப்பட்டது (Q1 2026), OEKO-TEX Standard 100 Class I, மற்றும் bluesign® அங்கீகரிக்கப்பட்டது. செயல்திறன் சுயாதீன மூன்றாம்-தரப்பு ஆய்வகங்களால் ASTM E2149, AATCC 100, AATCC 30, ISO 18184, மற்றும் ISO 20743-க்கு சரிபார்க்கப்பட்டது.",
     foundedLabel: "நிறுவப்பட்டது",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "முகவரி",
@@ -7391,7 +8057,8 @@ const ta: Translations = {
   changePassword: {
     titleDefault: "கடவுச்சொல்லை மாற்று",
     titleForced: "உங்கள் புதிய கடவுச்சொல்லை அமை",
-    forcedBanner: "உங்களுக்கு ஒரு தற்காலிக கடவுச்சொல் ஒதுக்கப்பட்டது. தொடர பாதுகாப்பான கடவுச்சொல்லை உருவாக்கவும்.",
+    forcedBanner:
+      "உங்களுக்கு ஒரு தற்காலிக கடவுச்சொல் ஒதுக்கப்பட்டது. தொடர பாதுகாப்பான கடவுச்சொல்லை உருவாக்கவும்.",
     currentPasswordLabel: "தற்போதைய கடவுச்சொல்",
     newPasswordLabel: "புதிய கடவுச்சொல்",
     newPasswordPlaceholder: "குறை. 8 எழுத்துக்கள், 1 பெரிய எழுத்து, 1 எண்",
@@ -7415,29 +8082,42 @@ const ta: Translations = {
 
   claimsLandingPage: {
     heroTitle: "உரிமைகோரல்கள், சான்றிதழ்கள் & முறையியல்",
-    heroSubtitle: "FUZE எவ்வாறு வேலை செய்கிறது, எதற்கு சான்றளிக்கப்பட்டுள்ளது, மற்றும் ஏன் அதை அந்த விதத்தில் சோதிக்கிறோம்.",
+    heroSubtitle:
+      "FUZE எவ்வாறு வேலை செய்கிறது, எதற்கு சான்றளிக்கப்பட்டுள்ளது, மற்றும் ஏன் அதை அந்த விதத்தில் சோதிக்கிறோம்.",
     techTitle: "FUZE தொழில்நுட்பம்",
-    techBody1: "FUZE என்பது FUZE மெட்டா-மெட்டீரியலைச் சுற்றி கட்டப்பட்ட ஒரு தனிப்பட்ட ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை — எங்கள் Salt Lake City வசதியில் மறுசுழற்சி எலக்ட்ரானிக்ஸ் இலிருந்து liquid laser ablation மூலம் உற்பத்தி செய்யப்படுகிறது. நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது (exhaust, pad-dry-cure, அல்லது spray application) ஃபேப்ரிக்கின் hand, dye, drape, அல்லது breathability-ஐ மாற்றாமல் சிகிச்சை இழைகளுடன் நிரந்தரமாக பிணைகிறது.",
-    techBody2: "FUZE வடிவமைப்பின் மூலம் non-leaching ஆகும். பாக்டீரியா குறைப்பு பாக்டீரியா cells-க்கும் இழை மேற்பரப்பில் பிணைக்கப்பட்ட FUZE மெட்டா-மெட்டீரியலுக்கும் இடையே நேரடி உடல் தொடர்பு வழியாக நிகழ்கிறது — சலவை நீரில் வேதியியல் வெளியிடப்படவில்லை, PFAS இல்லை, binders இல்லை, curing வேதியியல் இல்லை. Posture FUZE-ஐ ஒவ்வொரு ஒழுங்குமுறை tailwind-இன் சரியான பக்கத்தில் வைக்கிறது (Texas AG PFAS investigations, California SB-707).",
-    techBody3: "சிகிச்சை டியர்கள்: F1 Full Spectrum (1.0 mg/kg, 100 சலவைகள் சரிபார்க்கப்பட்டது) · F2 Advanced (0.75 mg/kg, 75 சலவைகள்) · F3 Core (0.5 mg/kg, 50 சலவைகள்) · F4 Foundation (0.25 mg/kg, 25 சலவைகள்). சலவை எண்ணிக்கைகள் சுயாதீன-ஆய்வக AATCC 100 + ISO 20743 சோதனை மூலம் ஆவணப்படுத்தப்பட்டுள்ளன, கோரிக்கையில் வெளியிடப்படுகிறது.",
+    techBody1:
+      "FUZE என்பது FUZE மெட்டா-மெட்டீரியலைச் சுற்றி கட்டப்பட்ட ஒரு தனிப்பட்ட ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை — எங்கள் Salt Lake City வசதியில் மறுசுழற்சி எலக்ட்ரானிக்ஸ் இலிருந்து liquid laser ablation மூலம் உற்பத்தி செய்யப்படுகிறது. நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது (exhaust, pad-dry-cure, அல்லது spray application) ஃபேப்ரிக்கின் hand, dye, drape, அல்லது breathability-ஐ மாற்றாமல் சிகிச்சை இழைகளுடன் நிரந்தரமாக பிணைகிறது.",
+    techBody2:
+      "FUZE வடிவமைப்பின் மூலம் non-leaching ஆகும். பாக்டீரியா குறைப்பு பாக்டீரியா cells-க்கும் இழை மேற்பரப்பில் பிணைக்கப்பட்ட FUZE மெட்டா-மெட்டீரியலுக்கும் இடையே நேரடி உடல் தொடர்பு வழியாக நிகழ்கிறது — சலவை நீரில் வேதியியல் வெளியிடப்படவில்லை, PFAS இல்லை, binders இல்லை, curing வேதியியல் இல்லை. Posture FUZE-ஐ ஒவ்வொரு ஒழுங்குமுறை tailwind-இன் சரியான பக்கத்தில் வைக்கிறது (Texas AG PFAS investigations, California SB-707).",
+    techBody3:
+      "சிகிச்சை டியர்கள்: F1 Full Spectrum (1.0 mg/kg) · F2 Advanced (0.75 mg/kg) · F3 Core (0.5 mg/kg) · F4 Foundation (0.25 mg/kg). ஒவ்வொரு டியரும் இழையுடன் நிரந்தரமாக இணைகிறது; டியர் துணியின் மீதான அளவை நிர்ணயிக்கிறது, சலவை எண்ணிக்கையை அல்ல. சலவை செய்யப்பட்ட துணியின் மீதான சுயாதீன ஆய்வக AATCC 100 மற்றும் ISO 20743 அறிக்கைகள் கோரிக்கையின் பேரில் கிடைக்கும்.",
     certsTitle: "சான்றிதழ்கள்",
     certEpaTitle: "EPA பதிவு செய்யப்பட்டது (கூட்டாட்சி)",
-    certEpaBody: "FUZE வேதியியல் U.S. Environmental Protection Agency-உடன் ஒரு ஆன்டிமைக்ரோபியல் pesticide-ஆக பதிவு செய்யப்பட்டுள்ளது.",
+    certEpaBody:
+      "FUZE வேதியியல் U.S. Environmental Protection Agency-உடன் ஒரு ஆன்டிமைக்ரோபியல் pesticide-ஆக பதிவு செய்யப்பட்டுள்ளது.",
     certCaEpaTitle: "California EPA அங்கீகரிக்கப்பட்டது (Q1 2026)",
-    certCaEpaBody: "California-வின் கடினமான ஆட்சியின் கீழ் Activewear, baby/kids textiles, மற்றும் healthcare use cases-க்கு cleared.",
+    certCaEpaBody:
+      "California-வின் கடினமான ஆட்சியின் கீழ் Activewear, baby/kids textiles, மற்றும் healthcare use cases-க்கு cleared.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
-    certOekoBody: "நேரடி தோல் தொடர்புக்கு பாதுகாப்பானதாக சான்றளிக்கப்பட்டது — baby மற்றும் intimate apparel உள்ளிட்டது.",
+    certOekoBody:
+      "நேரடி தோல் தொடர்புக்கு பாதுகாப்பானதாக சான்றளிக்கப்பட்டது — baby மற்றும் intimate apparel உள்ளிட்டது.",
     certBluesignTitle: "bluesign® அங்கீகரிக்கப்பட்டது",
-    certBluesignBody: "Bluesign criteria-க்கு உட்பட்டு தொழிலாளர்கள், நுகர்வோர், மற்றும் சுற்றுச்சூழலுக்கு பாதுகாப்பான வேதியியல் சரிபார்க்கப்பட்டது.",
+    certBluesignBody:
+      "Bluesign criteria-க்கு உட்பட்டு தொழிலாளர்கள், நுகர்வோர், மற்றும் சுற்றுச்சூழலுக்கு பாதுகாப்பான வேதியியல் சரிபார்க்கப்பட்டது.",
     certPfasTitle: "PFAS இல்லாதது",
-    certPfasBody: "Formulation-இல் எங்கும் பூஜ்ஜிய per- மற்றும் polyfluoroalkyl substances. Binders இல்லை, curing aids இல்லை.",
+    certPfasBody:
+      "Formulation-இல் எங்கும் பூஜ்ஜிய per- மற்றும் polyfluoroalkyl substances. Binders இல்லை, curing aids இல்லை.",
     certStandardsTitle: "தரநிலைகள் சரிபார்க்கப்பட்டது",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — மூன்றாம்-தரப்பு அறிக்கைகள் கோரிக்கையில் கிடைக்கின்றன.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — மூன்றாம்-தரப்பு அறிக்கைகள் கோரிக்கையில் கிடைக்கின்றன.",
     standardsTitle: "சோதனை தரநிலைகள்",
-    standardsBody: "ஜவுளிகளுக்கான ஆன்டிமைக்ரோபியல் செயல்திறன் ஒரே எண் அல்ல — நீங்கள் எந்த தரநிலையில் சோதனை இயக்கினீர்கள் என்பதையும் அந்த தரநிலை வேதியியலுக்கு பொருந்துமா என்பதையும் பெரிதும் சார்ந்துள்ளது. FUZE முறைகளில் எவ்வாறு map ஆகிறது என்பது இங்கே.",
+    standardsBody:
+      "ஜவுளிகளுக்கான ஆன்டிமைக்ரோபியல் செயல்திறன் ஒரே எண் அல்ல — நீங்கள் எந்த தரநிலையில் சோதனை இயக்கினீர்கள் என்பதையும் அந்த தரநிலை வேதியியலுக்கு பொருந்துமா என்பதையும் பெரிதும் சார்ந்துள்ளது. FUZE முறைகளில் எவ்வாறு map ஆகிறது என்பது இங்கே.",
     jabTitle: "ASTM E2149-உடன் நாம் ஏன் முன்னணியில் செல்கிறோம்",
-    jabBody: "Non-leaching ஆன்டிமைக்ரோபியல்களுக்காக வடிவமைக்கப்பட்ட சோதனை என்பதால் ASTM E2149-இல் சோதிக்கிறோம். AATCC 100-ஐ நம்பும் போட்டியாளர் வேதியியல்கள் அப்படிச் செய்வது AATCC 100-இன் stacked-layer வடிவியல் leaching அயனிகளை inter-layer space-ஐ saturate செய்ய உதவுவதால் — சோதனை கட்டுமானத்தால் leaching-ஐ விரும்புகிறது. FUZE வடிவமைப்பின் மூலம் leach செய்யாது. சரியான சோதனையில் எங்களைச் சந்திக்கவும்.",
-    jabFootnote: "(போட்டியாளர் attribution: layered-test caveat silver-ion, silver-chloride, மற்றும் quat-based finishers-க்கு பொருந்தும் — FUZE-க்கு அல்ல.)",
+    jabBody:
+      "Non-leaching ஆன்டிமைக்ரோபியல்களுக்காக வடிவமைக்கப்பட்ட சோதனை என்பதால் ASTM E2149-இல் சோதிக்கிறோம். AATCC 100-ஐ நம்பும் போட்டியாளர் வேதியியல்கள் அப்படிச் செய்வது AATCC 100-இன் stacked-layer வடிவியல் leaching அயனிகளை inter-layer space-ஐ saturate செய்ய உதவுவதால் — சோதனை கட்டுமானத்தால் leaching-ஐ விரும்புகிறது. FUZE வடிவமைப்பின் மூலம் leach செய்யாது. சரியான சோதனையில் எங்களைச் சந்திக்கவும்.",
+    jabFootnote:
+      "(போட்டியாளர் attribution: layered-test caveat silver-ion, silver-chloride, மற்றும் quat-based finishers-க்கு பொருந்தும் — FUZE-க்கு அல்ல.)",
     documentsTitle: "ஆவணங்கள்",
     pressKitLink: "Press kit",
   },
@@ -7446,10 +8126,12 @@ const ta: Translations = {
     backLink: "← FUZE அடிப்படைகளுக்குத் திரும்பு",
     kicker: "இணக்கம் & சான்றிதழ்கள்",
     heroTitle: "ஒரு brand கேட்கும் ஒவ்வொரு சான்றிதழ் அடுக்கும்",
-    heroBody: "உங்கள் vendor questionnaire-க்கு ஒரு screenshot. EPA கூட்டாட்சி + California, OEKO-TEX Standard 100 Class I, bluesign® அங்கீகரிக்கப்பட்டது, PFAS இல்லாதது, formaldehyde இல்லாதது, ZDHC-aligned. நான்கு டியர்களிலும் Antibacterial / antiviral / antifungal சோதனை தரவு — அறிக்கைகள் கோரிக்கையில் கிடைக்கின்றன.",
+    heroBody:
+      "உங்கள் vendor questionnaire-க்கு ஒரு screenshot. EPA கூட்டாட்சி + California, OEKO-TEX Standard 100 Class I, bluesign® அங்கீகரிக்கப்பட்டது, PFAS இல்லாதது, formaldehyde இல்லாதது, ZDHC-aligned. நான்கு டியர்களிலும் Antibacterial / antiviral / antifungal சோதனை தரவு — அறிக்கைகள் கோரிக்கையில் கிடைக்கின்றன.",
     activeBadge: "செயலில் ✓",
     docCopiesTitle: "உண்மையான ஆவண நகல்கள் தேவையா?",
-    docCopiesBody: "ஆவண மையம் ஒவ்வொரு சான்றிதழ், SDS, TDS, மற்றும் COA-வின் live PDF நகல்களை வைத்திருக்கிறது. இணக்க குழுக்கள் vendor questionnaires-க்காக அவற்றை நேரடியாக பதிவிறக்கலாம்.",
+    docCopiesBody:
+      "ஆவண மையம் ஒவ்வொரு சான்றிதழ், SDS, TDS, மற்றும் COA-வின் live PDF நகல்களை வைத்திருக்கிறது. இணக்க குழுக்கள் vendor questionnaires-க்காக அவற்றை நேரடியாக பதிவிறக்கலாம்.",
     docCenterCta: "ஆவண மையத்தைத் திற →",
     backBasicsBtn: "FUZE அடிப்படைகளுக்குத் திரும்பு",
     whatYouCanClaimBtn: "நீங்கள் என்ன உரிமைகோர முடியும் →",
@@ -7465,7 +8147,8 @@ const ta: Translations = {
     lastPassedLabel: "கடைசியாக தேர்ச்சி பெற்றது",
     aboutSummaryTitle: "FUZE தொழில்நுட்பம் பற்றி",
     verifyCtaTitle: "ஒரு குறிப்பிட்ட தயாரிப்பை சரிபார்",
-    verifyCtaBody: "ஒவ்வொரு சான்றளிக்கப்பட்ட தயாரிப்பும் அதன் உற்பத்தி batch மற்றும் சோதனை வரலாற்றுடன் இணைக்கப்பட்ட ஒரு தனித்துவமான QR code-ஐக் கொண்டுள்ளது.",
+    verifyCtaBody:
+      "ஒவ்வொரு சான்றளிக்கப்பட்ட தயாரிப்பும் அதன் உற்பத்தி batch மற்றும் சோதனை வரலாற்றுடன் இணைக்கப்பட்ட ஒரு தனித்துவமான QR code-ஐக் கொண்டுள்ளது.",
     verifyCtaBtn: "ஒரு தயாரிப்பை தேடு →",
     footerCertifiedBy: "FUZE Atlas-ஆல் சான்றளிக்கப்பட்டது",
     brandSiteLink: "Brand site →",
@@ -7477,7 +8160,8 @@ const ta: Translations = {
     crumb: "Hangtag QR",
     heading: "Hangtag QR tokens",
     subtitlePrefix: "ஒவ்வொரு token-ம் ஒரு பொது சரிபார்ப்பு பக்கத்திற்கு resolve ஆகிறது",
-    subtitleSuffix: "Scan count + first / last scan timestamps ஒரு வரிசைக்கு கண்காணிக்கப்படுகின்றன.",
+    subtitleSuffix:
+      "Scan count + first / last scan timestamps ஒரு வரிசைக்கு கண்காணிக்கப்படுகின்றன.",
     mintTokensTitle: "Tokens Mint செய்",
     countPlaceholder: "count",
     fabricIdPlaceholder: "fabricId (விருப்பம்)",
@@ -7485,7 +8169,8 @@ const ta: Translations = {
     batchPlaceholder: "batch code",
     mintBtn: "Mint",
     mintingBusy: "Mint செய்கிறது…",
-    mintFootnote: "ஒரு mint-க்கு அதிகபட்சம் 500. உங்கள் தேர்வு QR generator-ஐப் பயன்படுத்தி hangtags-இல் QR codes-ஆக விளைவாக வரும் tokens-ஐ அச்சிடவும் (ஒவ்வொரு URL-ம் சரியாக verify-page URL).",
+    mintFootnote:
+      "ஒரு mint-க்கு அதிகபட்சம் 500. உங்கள் தேர்வு QR generator-ஐப் பயன்படுத்தி hangtags-இல் QR codes-ஆக விளைவாக வரும் tokens-ஐ அச்சிடவும் (ஒவ்வொரு URL-ம் சரியாக verify-page URL).",
     mintFailedError: "Mint தோல்வியடைந்தது",
     tokenSingular: "token",
     tokenPlural: "tokens",
@@ -7501,7 +8186,8 @@ const ta: Translations = {
 
   bookMeetingPage: {
     heading: "சந்திப்பை திட்டமிடு",
-    subtitle: "எங்கள் குழுவுடன் உங்கள் சந்திப்பை பதிவு செய்ய கிடைக்கும் தேதி மற்றும் நேரத்தைத் தேர்ந்தெடுக்கவும்.",
+    subtitle:
+      "எங்கள் குழுவுடன் உங்கள் சந்திப்பை பதிவு செய்ய கிடைக்கும் தேதி மற்றும் நேரத்தைத் தேர்ந்தெடுக்கவும்.",
     selectDateTitle: "தேதியைத் தேர்ந்தெடு",
     availableTimesPrefix: "கிடைக்கும் நேரங்கள்",
     loadingSlots: "Slots ஏற்றுகிறது...",
@@ -7529,7 +8215,8 @@ const ta: Translations = {
     adminCrumb: "நிர்வாகம்",
     crumb: "தணிக்கை பதிவு",
     heading: "தணிக்கை பதிவு",
-    subtitle: "ஒவ்வொரு entity முழுவதும் முழு audit trail. Action, entity, அல்லது தேதி மூலம் வடிகட்டு. 90-நாள் retention.",
+    subtitle:
+      "ஒவ்வொரு entity முழுவதும் முழு audit trail. Action, entity, அல்லது தேதி மூலம் வடிகட்டு. 90-நாள் retention.",
     errorContext: "தணிக்கை பதிவை ஏற்று",
     couldntLoadPrefix: "தணிக்கை பதிவை ஏற்ற முடியவில்லை",
     networkError: "தணிக்கை பதிவை ஏற்றும்போது நெட்வொர்க் பிழை.",
@@ -7552,17 +8239,21 @@ const ta: Translations = {
     loadingLabel: "நிர்வாகம் ஏற்றுகிறது",
     crumb: "நிர்வாகம்",
     heading: "நிர்வாகம்",
-    subtitle: "FUZE-Ops control surfaces. Dive in செய்ய ஒரு module-ஐ தேர்ந்தெடு, அல்லது முழு nav-க்கு sidebar-ஐப் பயன்படுத்தவும்.",
+    subtitle:
+      "FUZE-Ops control surfaces. Dive in செய்ய ஒரு module-ஐ தேர்ந்தெடு, அல்லது முழு nav-க்கு sidebar-ஐப் பயன்படுத்தவும்.",
     openPrefix: "திற",
     fastPathLabel: "வேகமான பாதை",
     dataEntryHubTitle: "தரவு உள்ளீட்டு மையம்",
-    dataEntryHubBody: "Brand spec, pricing tier, supply-chain link, lab pricing அமை — அனைத்தும் ஒரு பக்கத்தில்.",
+    dataEntryHubBody:
+      "Brand spec, pricing tier, supply-chain link, lab pricing அமை — அனைத்தும் ஒரு பக்கத்தில்.",
     liveStateLabel: "Live நிலை",
     commandCenterTitle: "Command Center",
-    commandCenterBody: "ஆறு metric tiles, brand × factory cadence matrix, சமீபத்திய செயல்பாடு, queues.",
+    commandCenterBody:
+      "ஆறு metric tiles, brand × factory cadence matrix, சமீபத்திய செயல்பாடு, queues.",
     weeklyLabel: "வாராந்திர",
     mondayReviewTitle: "திங்கட்கிழமை மதிப்பாய்வு வரிசை",
-    mondayReviewBody: "AI-flagged test runs + brand rejections. Sunday 22:00 UTC மின்னஞ்சல் நிகழ்ச்சி நிரலை seed செய்கிறது.",
+    mondayReviewBody:
+      "AI-flagged test runs + brand rejections. Sunday 22:00 UTC மின்னஞ்சல் நிகழ்ச்சி நிரலை seed செய்கிறது.",
   },
 
   brandEngagement: {
@@ -7596,7 +8287,8 @@ const ta: Translations = {
     sendFailedError: "அனுப்புதல் தோல்வியடைந்தது",
     sentSuccessPrefix: "✓ Report அனுப்பப்பட்டது",
     directUrlLabel: "நேரடி பதிவிறக்க URL:",
-    sentSuccessBody: "FUZE Atlas-இல் sign in செய்த பிறகு வாடிக்கையாளர் My Reports-இன் கீழ் இதையும் அணுகலாம்.",
+    sentSuccessBody:
+      "FUZE Atlas-இல் sign in செய்த பிறகு வாடிக்கையாளர் My Reports-இன் கீழ் இதையும் அணுகலாம்.",
     recipientEmailLabel: "பெறுநர் மின்னஞ்சல்",
     recipientNameLabel: "பெறுநர் பெயர்",
     optionalSuffix: "(விருப்பம்)",
@@ -7638,7 +8330,8 @@ const ta: Translations = {
 
   recipeSearch: {
     heading: "Recipe தேடல்",
-    subtitle: "நெட்வொர்க்-முழுவதும் FUZE recipe நூலகம். Atlas-இல் சரிபார்க்கப்பட்ட ஒவ்வொரு ஃபேப்ரிக்கிலும் தேடவும் — ஃபேப்ரிக் உங்களுடையதாக இல்லாவிட்டாலும், நீங்கள் வேலை செய்வதை நிரூபிக்கப்பட்ட recipe-உடன் பொருத்தவும். Out-of-scope வரிசைகள் அநாமதேயமாக்கப்பட்டுள்ளன ஆனால் recipe physics தெரியும்.",
+    subtitle:
+      "நெட்வொர்க்-முழுவதும் FUZE recipe நூலகம். Atlas-இல் சரிபார்க்கப்பட்ட ஒவ்வொரு ஃபேப்ரிக்கிலும் தேடவும் — ஃபேப்ரிக் உங்களுடையதாக இல்லாவிட்டாலும், நீங்கள் வேலை செய்வதை நிரூபிக்கப்பட்ட recipe-உடன் பொருத்தவும். Out-of-scope வரிசைகள் அநாமதேயமாக்கப்பட்டுள்ளன ஆனால் recipe physics தெரியும்.",
     keywordPlaceholder: "Keyword (cotton, jersey, twill...)",
     anyCategory: "எந்த வகையும்",
     knit: "பின்னல்",
@@ -7648,16 +8341,19 @@ const ta: Translations = {
     gsmMinPlaceholder: "GSM min",
     gsmMaxPlaceholder: "GSM max",
     anyTier: "எந்த டியரும்",
-    onlyValidatedLabel: "அளவிடப்பட்ட pickup கொண்ட ஃபேப்ரிக்குகளை மட்டும் காட்டு (சரிபார்க்கப்பட்ட bench test)",
+    onlyValidatedLabel:
+      "அளவிடப்பட்ட pickup கொண்ட ஃபேப்ரிக்குகளை மட்டும் காட்டு (சரிபார்க்கப்பட்ட bench test)",
     searchingBtn: "தேடுகிறது...",
     searchBtn: "தேடு",
     emptyTitle: "பொருந்தும் recipes இன்னும் இல்லை.",
-    emptyBody: "வடிகட்டிகளை விரிவாக்க முயற்சிக்கவும் — அல்லது இன்னும் mid-development-இல் உள்ள ஃபேப்ரிக்குகளைப் பார்க்க விரும்பினால் \"validated bench test\" வடிகட்டியை அகற்றவும்.",
+    emptyBody:
+      'வடிகட்டிகளை விரிவாக்க முயற்சிக்கவும் — அல்லது இன்னும் mid-development-இல் உள்ள ஃபேப்ரிக்குகளைப் பார்க்க விரும்பினால் "validated bench test" வடிகட்டியை அகற்றவும்.',
   },
 
   importBrands: {
     title: "Bulk import — Brands",
-    subtitle: "ஒரு trade show, பட்டியல், அல்லது ஆராய்ச்சி dump-இலிருந்து brand candidates-இன் CSV-ஐ ஒட்டவும் அல்லது பதிவேற்றவும். நாம் columns-ஐ map செய்வோம், validation-ஐ முன்னோட்டம் காட்டுவோம், மற்றும் CLI பயன்படுத்தும் அதே seed-brand helper மூலம் idempotently எழுதுவோம்.",
+    subtitle:
+      "ஒரு trade show, பட்டியல், அல்லது ஆராய்ச்சி dump-இலிருந்து brand candidates-இன் CSV-ஐ ஒட்டவும் அல்லது பதிவேற்றவும். நாம் columns-ஐ map செய்வோம், validation-ஐ முன்னோட்டம் காட்டுவோம், மற்றும் CLI பயன்படுத்தும் அதே seed-brand helper மூலம் idempotently எழுதுவோம்.",
     backLabel: "Brand Pipeline",
     brandNameLabel: "Brand பெயர்",
     brandNameHint: "(natural key — upsert இங்கே keyed)",
@@ -7675,7 +8371,8 @@ const ta: Translations = {
 
   importContacts: {
     title: "Bulk import — தொடர்புகள்",
-    subtitle: "தொடர்புகளின் CSV-ஐ ஒட்டவும் அல்லது பதிவேற்றவும். மின்னஞ்சல் natural key — present-ஆக இருக்கும்போது மின்னஞ்சல் மூலம் upsert செய்கிறோம். மின்னஞ்சல் இல்லாமல் LinkedIn URL உள்ள வரிசைகள் 'email missing' ஆக இறக்குமதி செய்யப்படுகின்றன, எனவே ஏற்கனவே உள்ள Apollo enrichment job அவற்றைத் தொடரலாம். எதுவும் இல்லாத வரிசைகள் நிராகரிக்கப்படுகின்றன.",
+    subtitle:
+      "தொடர்புகளின் CSV-ஐ ஒட்டவும் அல்லது பதிவேற்றவும். மின்னஞ்சல் natural key — present-ஆக இருக்கும்போது மின்னஞ்சல் மூலம் upsert செய்கிறோம். மின்னஞ்சல் இல்லாமல் LinkedIn URL உள்ள வரிசைகள் 'email missing' ஆக இறக்குமதி செய்யப்படுகின்றன, எனவே ஏற்கனவே உள்ள Apollo enrichment job அவற்றைத் தொடரலாம். எதுவும் இல்லாத வரிசைகள் நிராகரிக்கப்படுகின்றன.",
     backLabel: "Lead Management",
     firstNameLabel: "முதல் பெயர்",
     lastNameLabel: "கடைசி பெயர்",
@@ -7693,7 +8390,8 @@ const ta: Translations = {
 
   importFactories: {
     title: "Bulk import — தொழிற்சாலைகள்",
-    subtitle: "தொழிற்சாலைகளின் CSV-ஐ ஒட்டவும் அல்லது பதிவேற்றவும். நாம் பெயர் (natural key) மூலம் upsert செய்வோம், நீங்கள் ஒன்றை கொடுத்தால் ஒரு distributor-உடன் இணைப்போம், மற்றும் Atlas-இல் ஏற்கனவே உள்ள ஒவ்வொரு brand-க்கும் SupplyChainLink வரிசைகளை stamp செய்வோம். இன்னும் இல்லாத Brands 'missing' என அறிக்கையிடப்படுகின்றன, எனவே முதலில் brand இறக்குமதியை இயக்கலாம்.",
+    subtitle:
+      "தொழிற்சாலைகளின் CSV-ஐ ஒட்டவும் அல்லது பதிவேற்றவும். நாம் பெயர் (natural key) மூலம் upsert செய்வோம், நீங்கள் ஒன்றை கொடுத்தால் ஒரு distributor-உடன் இணைப்போம், மற்றும் Atlas-இல் ஏற்கனவே உள்ள ஒவ்வொரு brand-க்கும் SupplyChainLink வரிசைகளை stamp செய்வோம். இன்னும் இல்லாத Brands 'missing' என அறிக்கையிடப்படுகின்றன, எனவே முதலில் brand இறக்குமதியை இயக்கலாம்.",
     backLabel: "தொழிற்சாலைகள்",
     factoryNameLabel: "தொழிற்சாலை பெயர்",
     factoryNameHint: "(natural key — upsert இங்கே keyed)",
@@ -7710,7 +8408,8 @@ const ta: Translations = {
     unavailableTitle: "அறிக்கை கிடைக்கவில்லை",
     unavailableBodyPrefix: "Long-term access-க்கு, இங்கே sign in செய்யவும்",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "மற்றும் My Reports-இன் கீழ் அறிக்கையைக் கண்டுபிடிக்கவும், அல்லது இது வந்த மின்னஞ்சலுக்கு பதிலளிக்கவும்.",
+    unavailableBodySuffix:
+      "மற்றும் My Reports-இன் கீழ் அறிக்கையைக் கண்டுபிடிக்கவும், அல்லது இது வந்த மின்னஞ்சலுக்கு பதிலளிக்கவும்.",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · Application & Validation Report",
     heading: "FUZE சிகிச்சை Recipe & சரிபார்ப்பு",
@@ -7752,7 +8451,8 @@ const ta: Translations = {
   bdSequencesList: {
     kicker: "BD Wizard",
     heading: "Sequences",
-    subtitlePrefix: "Long-funnel outbound. Cron மணிநேரம் தோறும் steps-ஐ முன்னேற்றுகிறது. Ready steps இங்கே park செய்கின்றன",
+    subtitlePrefix:
+      "Long-funnel outbound. Cron மணிநேரம் தோறும் steps-ஐ முன்னேற்றுகிறது. Ready steps இங்கே park செய்கின்றன",
     subtitleSuffix: "உங்கள் மதிப்பாய்வுக்காக — எதுவும் auto-send செய்யாது.",
     openWizardBtn: "BD Wizard-ஐ திற →",
     stepAwaitingSingular: "step உங்கள் மதிப்பாய்வை எதிர்பார்க்கிறது",
@@ -7794,10 +8494,13 @@ const ta: Translations = {
     afterWashesPrefix: "பிறகு",
     afterWashesSuffix: "சலவைகள்",
     whatDoesThisMean: "இதன் பொருள் என்ன?",
-    explainerP1: "FUZE என்பது ஒரு தனிப்பட்ட ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை. நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது FUZE மெட்டா-மெட்டீரியல் இழை மேற்பரப்புடன் நிரந்தரமாக பிணைகிறது — leaching இல்லை, PFAS இல்லை, ஃபேப்ரிக்கின் hand அல்லது breathability-க்கு வேதியியல் மாற்றம் இல்லை.",
-    explainerP2: "பிணைக்கப்பட்ட மெட்டா-மெட்டீரியலுடன் நேரடி தொடர்பு வழியாக பாக்டீரியா குறைப்பு நிகழ்கிறது — அதனால்தான் FUZE ASTM E2149 (non-leaching ஆன்டிமைக்ரோபியல்களுக்காக வடிவமைக்கப்பட்ட contact-kill சோதனை)-உடன் முன்னணியில் செல்கிறது, layered geometry சரிபார்ப்புக்காக AATCC 100-உடன்.",
+    explainerP1:
+      "FUZE என்பது ஒரு தனிப்பட்ட ஆன்டிமைக்ரோபியல் ஃபேப்ரிக் சிகிச்சை. நிலையான ஃபேப்ரிக் ஃபினிஷிங்கின் போது FUZE மெட்டா-மெட்டீரியல் இழை மேற்பரப்புடன் நிரந்தரமாக பிணைகிறது — leaching இல்லை, PFAS இல்லை, ஃபேப்ரிக்கின் hand அல்லது breathability-க்கு வேதியியல் மாற்றம் இல்லை.",
+    explainerP2:
+      "பிணைக்கப்பட்ட மெட்டா-மெட்டீரியலுடன் நேரடி தொடர்பு வழியாக பாக்டீரியா குறைப்பு நிகழ்கிறது — அதனால்தான் FUZE ASTM E2149 (non-leaching ஆன்டிமைக்ரோபியல்களுக்காக வடிவமைக்கப்பட்ட contact-kill சோதனை)-உடன் முன்னணியில் செல்கிறது, layered geometry சரிபார்ப்புக்காக AATCC 100-உடன்.",
     certificationsLabel: "சான்றிதழ்கள்:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® அங்கீகரிக்கப்பட்டது, EPA பதிவு செய்யப்பட்டது, California EPA அங்கீகரிக்கப்பட்டது (Q1 2026), PFAS இல்லாதது.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® அங்கீகரிக்கப்பட்டது, EPA பதிவு செய்யப்பட்டது, California EPA அங்கீகரிக்கப்பட்டது (Q1 2026), PFAS இல்லாதது.",
     sustainabilityTitle: "நிலைத்தன்மை",
     sustainabilityBody: "இந்த ஃபேப்ரிக்கில் இன்றுவரை நுகரப்பட்ட FUZE.",
     seeMorePrefix: "மேலும் பார்",
@@ -7813,8 +8516,10 @@ const ta: Translations = {
     metaDescSuffix: "FUZE Atlas-ஆல் சான்றளிக்கப்பட்டது.",
     backArrowPrefix: "←",
     headingSuffix: "— ESG தாக்கம்",
-    heroSubtitle: "FUZE-சான்றளிக்கப்பட்ட ஃபேப்ரிக் மற்றும் ஆன்டிமைக்ரோபியல் சோதனை விளைவுகளின் காலாண்டு snapshots.",
-    emptyBody: "இன்னும் வெளியிடப்பட்ட snapshots இல்லை. காலாண்டு அறிக்கைகள் அடுத்த காலாண்டின் தொடக்கத்தில் வெளியிடப்படுகின்றன.",
+    heroSubtitle:
+      "FUZE-சான்றளிக்கப்பட்ட ஃபேப்ரிக் மற்றும் ஆன்டிமைக்ரோபியல் சோதனை விளைவுகளின் காலாண்டு snapshots.",
+    emptyBody:
+      "இன்னும் வெளியிடப்பட்ட snapshots இல்லை. காலாண்டு அறிக்கைகள் அடுத்த காலாண்டின் தொடக்கத்தில் வெளியிடப்படுகின்றன.",
     statFabricsCertified: "சான்றளிக்கப்பட்ட ஃபேப்ரிக்குகள்",
     statTestsPassed: "தேர்ச்சி பெற்ற சோதனைகள்",
     statFuzeLiters: "FUZE லிட்டர்கள்",
@@ -7827,7 +8532,8 @@ const ta: Translations = {
   forgotPassword: {
     brandSubtitle: "உங்கள் கடவுச்சொல்லை மீட்டமை",
     cardTitle: "உங்கள் கடவுச்சொல்லை மறந்துவிட்டீர்களா?",
-    cardBody: "உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடவும், உங்கள் கடவுச்சொல்லை மீட்டமைக்க ஒரு link-ஐ நாங்கள் அனுப்புவோம்.",
+    cardBody:
+      "உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடவும், உங்கள் கடவுச்சொல்லை மீட்டமைக்க ஒரு link-ஐ நாங்கள் அனுப்புவோம்.",
     emailLabel: "மின்னஞ்சல் முகவரி",
     emailPlaceholder: "you@801inc.com",
     sendBtn: "Reset Link அனுப்பு",
@@ -7837,7 +8543,8 @@ const ta: Translations = {
     failedFallback: "கோரிக்கையை செயல்படுத்த முடியவில்லை",
     networkError: "நெட்வொர்க் பிழை",
     checkEmailTitle: "உங்கள் மின்னஞ்சலை சரிபார்க்கவும்",
-    checkEmailBody: "அந்த மின்னஞ்சலுடன் ஒரு கணக்கு இருந்தால், விரைவில் ஒரு கடவுச்சொல் மீட்டமைப்பு link-ஐப் பெறுவீர்கள்.",
+    checkEmailBody:
+      "அந்த மின்னஞ்சலுடன் ஒரு கணக்கு இருந்தால், விரைவில் ஒரு கடவுச்சொல் மீட்டமைப்பு link-ஐப் பெறுவீர்கள்.",
     backToSignIn: "Sign In-க்குத் திரும்பு",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -7845,12 +8552,15 @@ const ta: Translations = {
   factoryInvitation: {
     loadingState: "அழைப்பு ஏற்றுகிறது…",
     notFoundTitle: "அழைப்பு கிடைக்கவில்லை",
-    notFoundFallback: "இந்த அழைப்பு link காலாவதியாகியிருக்கலாம் அல்லது ஏற்கனவே பயன்படுத்தப்பட்டிருக்கலாம்.",
+    notFoundFallback:
+      "இந்த அழைப்பு link காலாவதியாகியிருக்கலாம் அல்லது ஏற்கனவே பயன்படுத்தப்பட்டிருக்கலாம்.",
     chipLabel: "FUZE Atlas அழைப்பு",
     headingMiddle: "அழைத்தனர்",
     headingSuffix: "தங்கள் FUZE சப்ளை சங்கிலியில் சேர",
-    heroSubtitleFallbackPrefix: "தங்கள் சப்ளை சங்கிலி முழுவதும் ஆன்டிமைக்ரோபியல் ஜவுளி திட்டங்களை coordinate செய்ய FUZE Atlas-ஐப் பயன்படுத்துகிறார்கள்.",
-    heroSubtitleFallbackSuffix: "இணைதல் தொழிற்சாலையை சோதனைக்கு ஃபேப்ரிக்குகளை சமர்ப்பிக்க, FUZE ஆர்டர்களை வைக்க, மற்றும் ICP முடிவுகளைக் கண்காணிக்க அனுமதிக்கிறது — அனைத்தும் brand-உடன் நேரடியாக இணைக்கப்பட்டுள்ளன.",
+    heroSubtitleFallbackPrefix:
+      "தங்கள் சப்ளை சங்கிலி முழுவதும் ஆன்டிமைக்ரோபியல் ஜவுளி திட்டங்களை coordinate செய்ய FUZE Atlas-ஐப் பயன்படுத்துகிறார்கள்.",
+    heroSubtitleFallbackSuffix:
+      "இணைதல் தொழிற்சாலையை சோதனைக்கு ஃபேப்ரிக்குகளை சமர்ப்பிக்க, FUZE ஆர்டர்களை வைக்க, மற்றும் ICP முடிவுகளைக் கண்காணிக்க அனுமதிக்கிறது — அனைத்தும் brand-உடன் நேரடியாக இணைக்கப்பட்டுள்ளன.",
     notePrefix: "இலிருந்து குறிப்பு",
     closedPrefix: "இந்த அழைப்பு ஏற்கனவே",
     closedReachOutPrefix: "தொடர்பு கொள்ளவும்",
@@ -7870,7 +8580,8 @@ const ta: Translations = {
     bdCrumb: "BD",
     crumb: "Playbooks",
     heading: "BD playbooks",
-    subtitle: "Category-tagged outreach வழிகாட்டுதல். நீங்கள் பயன்படுத்துபவற்றை Favorite செய்யவும்; Brands Brand.textileCategory அடிப்படையில் ஒரு பரிந்துரைக்கப்பட்ட playbook-ஐ காட்டுகின்றன.",
+    subtitle:
+      "Category-tagged outreach வழிகாட்டுதல். நீங்கள் பயன்படுத்துபவற்றை Favorite செய்யவும்; Brands Brand.textileCategory அடிப்படையில் ஒரு பரிந்துரைக்கப்பட்ட playbook-ஐ காட்டுகின்றன.",
     failedFallback: "தோல்வி",
     emptyBody: "இந்த வகைக்கு இன்னும் playbooks இல்லை.",
     emptySeedHint: "Trigger",
@@ -7883,12 +8594,14 @@ const ta: Translations = {
     adminCrumb: "நிர்வாகம்",
     crumb: "ICP correlation",
     heading: "ICP × AB correlation",
-    subtitle: "Joseph (KUIU) கேட்ட chart. Atlas-இல் ஒவ்வொரு brand-visible test run முழுவதும் ஃபேப்ரிக்கில் FUZE residual (ICP-அளவிடப்பட்டது) antibacterial kill rate-க்கு எதிராக plot செய்யப்பட்டது. Best-fit line + R² overlaid.",
+    subtitle:
+      "Joseph (KUIU) கேட்ட chart. Atlas-இல் ஒவ்வொரு brand-visible test run முழுவதும் ஃபேப்ரிக்கில் FUZE residual (ICP-அளவிடப்பட்டது) antibacterial kill rate-க்கு எதிராக plot செய்யப்பட்டது. Best-fit line + R² overlaid.",
     errorContext: "ICP correlation ஏற்று",
     couldntLoadPrefix: "Correlation தரவை ஏற்ற முடியவில்லை",
     networkError: "நெட்வொர்க் பிழை.",
     loadingState: "Correlation தரவை ஏற்றுகிறது…",
-    footnote: "வாடிக்கையாளர்-முகமான copy \"FUZE residual\"-ஐப் பயன்படுத்துகிறது — ஆய்வகத்தின் ICP அறிக்கையில் இருந்து metamaterial அளவீடு. வாடிக்கையாளர் deliverables-இல் எப்போதும் FUZE / metamaterial என்று label செய்யப்படுகிறது (CLAUDE.md brand-voice rule).",
+    footnote:
+      'வாடிக்கையாளர்-முகமான copy "FUZE residual"-ஐப் பயன்படுத்துகிறது — ஆய்வகத்தின் ICP அறிக்கையில் இருந்து metamaterial அளவீடு. வாடிக்கையாளர் deliverables-இல் எப்போதும் FUZE / metamaterial என்று label செய்யப்படுகிறது (CLAUDE.md brand-voice rule).',
   },
 
   engagementDebug: {
@@ -7910,7 +8623,6 @@ const ta: Translations = {
     loading: "ஏற்றுகிறது…",
     failedToLoad: "ஏற்ற முடியவில்லை",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -7993,9 +8705,11 @@ const ta: Translations = {
     summaryAmRows: "எதிர்நுண்ணுயிர் பதிவுகள்",
     summaryAliases: "கற்ற தொழிற்சாலை மாற்றுப்பெயர்கள்",
     unknownHeaderTitle: "வரைபடம் இல்லாத நெடுவரிசைகள்",
-    unknownHeaderBlurb: "இந்த நெடுவரிசைகள் அடையாளம் காணப்படவில்லை. மதிப்புகள் ஒவ்வொரு துணி வரிசையிலும் குறிப்புகளாக சேமிக்கப்படுகின்றன.",
+    unknownHeaderBlurb:
+      "இந்த நெடுவரிசைகள் அடையாளம் காணப்படவில்லை. மதிப்புகள் ஒவ்வொரு துணி வரிசையிலும் குறிப்புகளாக சேமிக்கப்படுகின்றன.",
     aliasesUnresolvedTitle: "ஒவ்வொரு தொழிற்சாலையையும் தற்போதைய தொழிற்சாலையுடன் இணைக்க",
-    aliasesUnresolvedBlurb: "இந்த தொழிற்சாலை பெயர்களைப் பொருத்த முடியவில்லை. நிறைவேற்றும் முன் தற்போதைய ஒன்றைத் தேர்ந்தெடுக்கவும் அல்லது புதியதை உருவாக்கவும்.",
+    aliasesUnresolvedBlurb:
+      "இந்த தொழிற்சாலை பெயர்களைப் பொருத்த முடியவில்லை. நிறைவேற்றும் முன் தற்போதைய ஒன்றைத் தேர்ந்தெடுக்கவும் அல்லது புதியதை உருவாக்கவும்.",
     aliasMillLabel: "CSV இல் உள்ள தொழிற்சாலை பெயர்",
     aliasFactoryPlaceholder: "ஒரு தொழிற்சாலையைத் தேர்வுசெய்க…",
     aliasFactorySearch: "தொழிற்சாலைகளைத் தேடு",
@@ -8004,10 +8718,12 @@ const ta: Translations = {
     btnCommit: "இறக்குமதியை நிறைவேற்று",
     btnViewFabrics: "பிராண்டின் துணிகளைப் பார் →",
     successHeadline: "இறக்குமதி முடிந்தது",
-    successBlurb: "{n} துணிகள் செயலாக்கப்பட்டன. உருவாக்கப்பட்டவை {created}, புதுப்பிக்கப்பட்டவை {updated}.",
+    successBlurb:
+      "{n} துணிகள் செயலாக்கப்பட்டன. உருவாக்கப்பட்டவை {created}, புதுப்பிக்கப்பட்டவை {updated}.",
     errorHeadline: "இறக்குமதி தோல்வி",
     errorBlurb: "கீழே உள்ள சிக்கல்களை சரிசெய்து மீண்டும் முயற்சிக்கவும்.",
-    fetchTemplateError: "வார்ப்புருவை பதிவிறக்க முடியவில்லை — மீண்டும் முயற்சிக்கவும் அல்லது மேலே உள்ள இணைப்பைப் பயன்படுத்தவும்.",
+    fetchTemplateError:
+      "வார்ப்புருவை பதிவிறக்க முடியவில்லை — மீண்டும் முயற்சிக்கவும் அல்லது மேலே உள்ள இணைப்பைப் பயன்படுத்தவும்.",
   },
 };
 

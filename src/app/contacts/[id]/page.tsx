@@ -211,16 +211,33 @@ export default function ContactDetailPage() {
     );
   }
 
-  const parent =
-    contact.brand
-      ? { kind: "brand", id: contact.brand.id, name: contact.brand.name, href: `/brands/${contact.brand.id}` }
-      : contact.factory
-      ? { kind: "factory", id: contact.factory.id, name: contact.factory.name, href: `/factories/${contact.factory.id}` }
+  const parent = contact.brand
+    ? {
+        kind: "brand",
+        id: contact.brand.id,
+        name: contact.brand.name,
+        href: `/brands/${contact.brand.id}`,
+      }
+    : contact.factory
+      ? {
+          kind: "factory",
+          id: contact.factory.id,
+          name: contact.factory.name,
+          href: `/factories/${contact.factory.id}`,
+        }
       : contact.distributor
-      ? { kind: "distributor", id: contact.distributor.id, name: contact.distributor.name, href: `/admin/distributors/${contact.distributor.id}` }
-      : null;
+        ? {
+            kind: "distributor",
+            id: contact.distributor.id,
+            name: contact.distributor.name,
+            href: `/admin/distributors/${contact.distributor.id}`,
+          }
+        : null;
 
-  const displayName = contact.name || `${contact.firstName || ""} ${contact.lastName || ""}`.trim() || T.unnamedContact;
+  const displayName =
+    contact.name ||
+    `${contact.firstName || ""} ${contact.lastName || ""}`.trim() ||
+    T.unnamedContact;
   const displayTitle = contact.title || contact.jobTitle || "";
 
   return (
@@ -268,14 +285,16 @@ export default function ContactDetailPage() {
               <div>
                 <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
                   {(contact as any).isPrimary && (
-                    <span title="Primary contact for this company" className="text-amber-500">⭐</span>
+                    <span title="Primary contact for this company" className="text-amber-500">
+                      ⭐
+                    </span>
                   )}
                   {displayName}
                 </h1>
                 {/* FEATURE 5 (Barth 2026-06-05) — Make / unmake primary toggle */}
                 <button
                   onClick={async () => {
-                    const target = !((contact as any).isPrimary);
+                    const target = !(contact as any).isPrimary;
                     await fetch(`/api/contacts/${contact.id}`, {
                       method: "PATCH",
                       headers: { "Content-Type": "application/json" },
@@ -292,7 +311,10 @@ export default function ContactDetailPage() {
                   <div className="text-sm text-slate-500 mt-0.5 flex items-center gap-2">
                     <span>
                       {T.at}{" "}
-                      <Link href={parent.href} className="text-blue-600 hover:underline font-medium">
+                      <Link
+                        href={parent.href}
+                        className="text-blue-600 hover:underline font-medium"
+                      >
                         {parent.name}
                       </Link>
                     </span>
@@ -354,8 +376,8 @@ export default function ContactDetailPage() {
                         contact.emailStatus === "verified"
                           ? "bg-emerald-100 text-emerald-700"
                           : contact.emailStatus === "extrapolated"
-                          ? "bg-amber-100 text-amber-700"
-                          : "bg-slate-100 text-slate-500"
+                            ? "bg-amber-100 text-amber-700"
+                            : "bg-slate-100 text-slate-500"
                       }`}
                     >
                       {contact.emailStatus}
@@ -366,7 +388,10 @@ export default function ContactDetailPage() {
               {contact.personalEmail && contact.personalEmail !== contact.email && (
                 <div className="flex items-center gap-2 text-slate-700">
                   <span className="text-slate-400">✉</span>
-                  <a href={`mailto:${contact.personalEmail}`} className="hover:text-blue-600 truncate">
+                  <a
+                    href={`mailto:${contact.personalEmail}`}
+                    className="hover:text-blue-600 truncate"
+                  >
                     {contact.personalEmail}
                   </a>
                   <span className="text-[10px] px-1.5 py-0.5 rounded font-medium bg-slate-100 text-slate-500">
@@ -403,10 +428,16 @@ export default function ContactDetailPage() {
               )}
               {contact.enrichmentSource && (
                 <div className="flex items-center gap-2 text-slate-500 text-xs">
-                  <span>{T.enrichedVia} {contact.enrichmentSource}</span>
+                  <span>
+                    {T.enrichedVia} {contact.enrichmentSource}
+                  </span>
                   {contact.enrichedAt && (
                     <span>
-                      · {new Date(contact.enrichedAt).toLocaleDateString(undefined, { month: "short", day: "numeric" })}
+                      ·{" "}
+                      {new Date(contact.enrichedAt).toLocaleDateString(undefined, {
+                        month: "short",
+                        day: "numeric",
+                      })}
                     </span>
                   )}
                 </div>
@@ -465,9 +496,7 @@ export default function ContactDetailPage() {
         </div>
 
         {timeline.length === 0 ? (
-          <div className="text-center py-10 text-slate-400 text-sm">
-            {T.noActivity}
-          </div>
+          <div className="text-center py-10 text-slate-400 text-sm">{T.noActivity}</div>
         ) : (
           <ol className="space-y-3 relative border-l-2 border-slate-100 ml-2">
             {timeline.map((item) => (
@@ -477,14 +506,14 @@ export default function ContactDetailPage() {
                     item.kind === "EMAIL"
                       ? "bg-blue-500"
                       : item.kind === "OUTREACH" || item.kind === "MESSAGE"
-                      ? "bg-amber-500"
-                      : item.data?.noteType === "CALL"
-                      ? "bg-emerald-500"
-                      : item.data?.noteType === "MEETING"
-                      ? "bg-violet-500"
-                      : item.data?.noteType === "AI_INSIGHT"
-                      ? "bg-indigo-500"
-                      : "bg-slate-400"
+                        ? "bg-amber-500"
+                        : item.data?.noteType === "CALL"
+                          ? "bg-emerald-500"
+                          : item.data?.noteType === "MEETING"
+                            ? "bg-violet-500"
+                            : item.data?.noteType === "AI_INSIGHT"
+                              ? "bg-indigo-500"
+                              : "bg-slate-400"
                   }`}
                 />
                 <TimelineCard item={item} />
@@ -577,9 +606,7 @@ function ReassignBrandButton({
         if (j.brands) setBrands(j.brands);
         else if (j.grouped) {
           const all: any[] = [];
-          Object.values(j.grouped).forEach((arr: any) =>
-            arr.forEach((b: any) => all.push(b)),
-          );
+          Object.values(j.grouped).forEach((arr: any) => arr.forEach((b: any) => all.push(b)));
           setBrands(all);
         }
       })
@@ -609,9 +636,7 @@ function ReassignBrandButton({
   }
 
   const filtered = filter
-    ? brands.filter((b) =>
-        (b.name || "").toLowerCase().includes(filter.toLowerCase()),
-      )
+    ? brands.filter((b) => (b.name || "").toLowerCase().includes(filter.toLowerCase()))
     : brands;
 
   return (
@@ -634,12 +659,8 @@ function ReassignBrandButton({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="p-4 border-b border-slate-200">
-              <h2 className="text-lg font-bold text-slate-900">
-                {T.moveContactTitle}
-              </h2>
-              <p className="text-xs text-slate-500 mt-1">
-                {T.moveContactDesc}
-              </p>
+              <h2 className="text-lg font-bold text-slate-900">{T.moveContactTitle}</h2>
+              <p className="text-xs text-slate-500 mt-1">{T.moveContactDesc}</p>
             </div>
             <div className="p-4 border-b border-slate-100">
               <input
@@ -651,14 +672,10 @@ function ReassignBrandButton({
                 className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm"
               />
             </div>
-            {err && (
-              <div className="p-3 bg-red-50 text-sm text-red-700">{err}</div>
-            )}
+            {err && <div className="p-3 bg-red-50 text-sm text-red-700">{err}</div>}
             <div className="flex-1 overflow-y-auto p-2">
               {filtered.length === 0 ? (
-                <p className="p-3 text-sm text-slate-500">
-                  {T.noMatches}
-                </p>
+                <p className="p-3 text-sm text-slate-500">{T.noMatches}</p>
               ) : (
                 filtered.slice(0, 100).map((b: any) => (
                   <button
@@ -669,13 +686,9 @@ function ReassignBrandButton({
                       b.id === currentBrandId ? "bg-slate-50" : ""
                     }`}
                   >
-                    <span className="font-semibold text-slate-900">
-                      {b.name}
-                    </span>
+                    <span className="font-semibold text-slate-900">{b.name}</span>
                     {b.id === currentBrandId && (
-                      <span className="ml-2 text-xs text-slate-400">
-                        {T.current}
-                      </span>
+                      <span className="ml-2 text-xs text-slate-400">{T.current}</span>
                     )}
                   </button>
                 ))
@@ -718,9 +731,7 @@ function TimelineCard({ item }: { item: TimelineItem }) {
           <div className="text-sm font-semibold text-slate-800 truncate">{n.emailSubject}</div>
         )}
         <div className="text-sm text-slate-700 whitespace-pre-wrap mt-1">{n.content}</div>
-        {n.user?.name && (
-          <div className="text-xs text-slate-400 mt-2">— {n.user.name}</div>
-        )}
+        {n.user?.name && <div className="text-xs text-slate-400 mt-2">— {n.user.name}</div>}
       </div>
     );
   }
@@ -738,7 +749,11 @@ function TimelineCard({ item }: { item: TimelineItem }) {
         {m.subject && (
           <div className="text-sm font-semibold text-slate-800 truncate">{m.subject}</div>
         )}
-        {m.body && <div className="text-sm text-slate-700 whitespace-pre-wrap mt-1 line-clamp-5">{m.body}</div>}
+        {m.body && (
+          <div className="text-sm text-slate-700 whitespace-pre-wrap mt-1 line-clamp-5">
+            {m.body}
+          </div>
+        )}
       </div>
     );
   }
@@ -748,10 +763,14 @@ function TimelineCard({ item }: { item: TimelineItem }) {
     return (
       <div className="bg-amber-50/50 border border-amber-100 rounded-lg p-3">
         <div className="flex items-center justify-between gap-2 text-xs text-slate-500 mb-1">
-          <span className="font-semibold text-amber-700">{T.outreachCheck} · {o.type}</span>
+          <span className="font-semibold text-amber-700">
+            {T.outreachCheck} · {o.type}
+          </span>
           <span>{at}</span>
         </div>
-        {o.notes && <div className="text-sm text-slate-700 whitespace-pre-wrap mt-1">{o.notes}</div>}
+        {o.notes && (
+          <div className="text-sm text-slate-700 whitespace-pre-wrap mt-1">{o.notes}</div>
+        )}
         {o.user?.name && <div className="text-xs text-slate-400 mt-2">— {o.user.name}</div>}
       </div>
     );
@@ -763,10 +782,10 @@ function TimelineCard({ item }: { item: TimelineItem }) {
     n.noteType === "CALL"
       ? T.callLogged
       : n.noteType === "MEETING"
-      ? T.meetingNote
-      : n.noteType === "AI_INSIGHT"
-      ? T.aiInsight
-      : T.note;
+        ? T.meetingNote
+        : n.noteType === "AI_INSIGHT"
+          ? T.aiInsight
+          : T.note;
   return (
     <div className="bg-slate-50 border border-slate-100 rounded-lg p-3">
       <div className="flex items-center justify-between gap-2 text-xs text-slate-500 mb-1">
@@ -794,11 +813,12 @@ function EmailModal({
 }) {
   const { t } = useI18n();
   const T = t.contactDetail;
-  const parentName = contact.brand?.name || contact.factory?.name || contact.distributor?.name || "your company";
+  const parentName =
+    contact.brand?.name || contact.factory?.name || contact.distributor?.name || "your company";
   const firstName = contact.firstName || (contact.name || "").split(" ")[0] || "there";
 
   const defaultSubject = `${parentName} × FUZE — quick intro`;
-  const defaultBody = `Hi ${firstName},\n\nI wanted to reach out from FUZE Biotech. FUZE is a proprietary metamaterial antimicrobial treatment that bonds to textile fibers during standard mill finishing — compatible with exhaust, pad-dry-cure, and spray, with no special machinery required. Our F1 tier is rated for 100 wash cycles and validated against bacteria, fungi, and odor-causing microorganisms per AATCC 100 and ISO 20743.\n\nFUZE is OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered, and completely PFAS-free.\n\nWould you have 20 minutes next week to see whether it fits anywhere in your current fabric program?\n\nThanks,\n`;
+  const defaultBody = `Hi ${firstName},\n\nI wanted to reach out from FUZE Biotech. FUZE is a proprietary metamaterial antimicrobial treatment that bonds to textile fibers during standard mill finishing — compatible with exhaust, pad-dry-cure, and spray, with no special machinery required. It attaches permanently to the fiber and is validated against bacteria, fungi, and odor-causing microorganisms per AATCC 100 and ISO 20743.\n\nFUZE is OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered, and completely PFAS-free.\n\nWould you have 20 minutes next week to see whether it fits anywhere in your current fabric program?\n\nThanks,\n`;
 
   const toAddress = contact.email || contact.personalEmail || "";
 
@@ -866,10 +886,14 @@ function EmailModal({
   };
 
   return (
-    <Modal onClose={onClose} title={T.emailTitle.replace("{name}", contact.name || contact.firstName || T.contactFallback)}>
+    <Modal
+      onClose={onClose}
+      title={T.emailTitle.replace("{name}", contact.name || contact.firstName || T.contactFallback)}
+    >
       <div className="space-y-3">
         <div className="text-sm text-slate-500">
-          {T.toLabel} <span className="font-mono text-slate-700">{toAddress || T.noEmailOnFile}</span>
+          {T.toLabel}{" "}
+          <span className="font-mono text-slate-700">{toAddress || T.noEmailOnFile}</span>
         </div>
         <div>
           <label className="text-xs font-semibold text-slate-500 uppercase">{T.subject}</label>
@@ -911,9 +935,7 @@ function EmailModal({
               if (e.dataTransfer.files?.length) addFiles(e.dataTransfer.files);
             }}
           >
-            <span className="text-xs text-slate-500">
-              {T.attachmentsHint}
-            </span>
+            <span className="text-xs text-slate-500">{T.attachmentsHint}</span>
           </div>
           <input
             id="contact-email-files"
@@ -985,7 +1007,8 @@ function MeetingModal({
 }) {
   const { t } = useI18n();
   const T = t.contactDetail;
-  const parentName = contact.brand?.name || contact.factory?.name || contact.distributor?.name || "";
+  const parentName =
+    contact.brand?.name || contact.factory?.name || contact.distributor?.name || "";
   const now = new Date();
   const nextSlot = new Date(now.getTime() + 24 * 60 * 60 * 1000);
   nextSlot.setMinutes(0, 0, 0);
@@ -1015,9 +1038,7 @@ function MeetingModal({
           startTime: new Date(startTime).toISOString(),
           endTime: new Date(endTimeStr).toISOString(),
           brandId: contact.brandId || undefined,
-          attendees: contact.email
-            ? [{ email: contact.email, name: contact.name || "" }]
-            : [],
+          attendees: contact.email ? [{ email: contact.email, name: contact.name || "" }] : [],
         }),
       });
       const j = await res.json();
@@ -1179,7 +1200,9 @@ function NoteModal({
             onClick={handleSave}
             disabled={saving || !content.trim()}
             className={`px-4 py-2 text-white rounded-lg text-sm font-semibold disabled:bg-slate-300 ${
-              kind === "CALL" ? "bg-emerald-600 hover:bg-emerald-700" : "bg-slate-700 hover:bg-slate-800"
+              kind === "CALL"
+                ? "bg-emerald-600 hover:bg-emerald-700"
+                : "bg-slate-700 hover:bg-slate-800"
             }`}
           >
             {saving ? T.savingShort : T.saveBtn}
@@ -1203,7 +1226,10 @@ function Modal({
   title: string;
 }) {
   return (
-    <div className="fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4" onClick={onClose}>
+    <div
+      className="fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4"
+      onClick={onClose}
+    >
       <div
         className="bg-white rounded-xl shadow-2xl w-full max-w-xl max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}

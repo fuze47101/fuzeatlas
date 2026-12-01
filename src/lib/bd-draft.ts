@@ -354,7 +354,7 @@ ${a.repName}`,
         subject: `Re: FUZE F1 for ${a.brand.name}`,
         body: `${first},
 
-Following up on my note last week.${hookLine ? ` ${hookLine}` : ""} ${problemLine}FUZE F1 is the antimicrobial finish that survives 50+ washes, and it maps cleanly to ${a.brand.textileCategory || "your product"} line.${angleTail} Do you have 15 minutes this week, or is there a better person on your team to speak to?${rawTail}
+Following up on my note last week.${hookLine ? ` ${hookLine}` : ""} ${problemLine}FUZE F1 is the antimicrobial finish that attaches permanently to the fiber, and it maps cleanly to ${a.brand.textileCategory || "your product"} line.${angleTail} Do you have 15 minutes this week, or is there a better person on your team to speak to?${rawTail}
 
 ${a.repName}`,
       };
@@ -375,7 +375,7 @@ ${a.repName}`,
     hookLine || `Curious about ${a.brand.name}'s ${a.brand.textileCategory || "textile"} line.`;
   return {
     subject: "",
-    body: `${first}, ${liHook} ${problemLine}FUZE F1 is an antimicrobial finish applied at the mill that lasts 50+ washes.${angleTail} Worth a quick look?`,
+    body: `${first}, ${liHook} ${problemLine}FUZE F1 is an antimicrobial finish applied at the mill that attaches permanently to the fiber.${angleTail} Worth a quick look?`,
   };
 }
 

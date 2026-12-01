@@ -4879,7 +4879,7 @@ const en = {
     validatedByLabel: "Validated by",
     selectedBadge: "Selected",
     tierLadderFooter:
-      "Click any tier to make it the active comparison below. Per-meter cost stays flat across the entire wash life of whichever tier you pick — there is no per-wash or per-cycle pricing on FUZE.",
+      "Click any tier to make it the active comparison below. Per-meter cost is paid once for whichever tier you pick — there is no per-wash or per-cycle pricing on FUZE.",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
     millAppliedNote:
@@ -4894,7 +4894,7 @@ const en = {
 
     costDifferenceLabel: "Cost difference at FUZE {id}:",
     cheaperThanTemplate: "{delta}/m cheaper than {competitor}",
-    premiumForTemplate: "+{delta}/m premium for {washes}-wash third-party validation",
+    premiumForTemplate: "+{delta}/m premium for permanent attachment with third-party validation",
     priceMatchText:
       "price match — pivot the conversation to chemistry, leaching, and validated wash data",
     defendHeader: "What you can actually defend in a brand conversation",
@@ -8456,7 +8456,7 @@ const en = {
     techBody2:
       "FUZE is non-leaching by design. Bacterial reduction happens through direct physical contact between bacterial cells and the bonded FUZE metamaterial on the fiber surface — there's no chemistry released into wash water, no PFAS, no binders, no curing chemistry. The posture sits FUZE on the right side of every regulatory tailwind (Texas AG PFAS investigations, California SB-707).",
     techBody3:
-      "Treatment tiers: F1 Full Spectrum (1.0 mg/kg, 100 washes validated) · F2 Advanced (0.75 mg/kg, 75 washes) · F3 Core (0.5 mg/kg, 50 washes) · F4 Foundation (0.25 mg/kg, 25 washes). Wash counts are documented through independent-lab AATCC 100 + ISO 20743 testing, published on request.",
+      "Treatment tiers: F1 Full Spectrum (1.0 mg/kg) · F2 Advanced (0.75 mg/kg) · F3 Core (0.5 mg/kg) · F4 Foundation (0.25 mg/kg). Every level attaches permanently to the fiber; the level sets the loading on the fabric, not a number of washes. Independent-lab AATCC 100 and ISO 20743 reports on washed fabric are available on request.",
     certsTitle: "Certifications",
     certEpaTitle: "EPA registered (federal)",
     certEpaBody:

@@ -101,7 +101,7 @@ export async function POST(req: Request) {
 ABSOLUTE BRAND-VOICE RULES (any violation fails the response):
 - Use "FUZE" and "metamaterial" vocabulary
 - NEVER write "silver", "silver-ion", "nano", "nanoparticle", or any silver/nano variant
-- Tiers F1 (1.0 mg/kg, 100 washes), F2 (0.75, 75), F3 (0.5, 50), F4 (0.25, 25)
+- Levels F1 (1.0 mg/kg), F2 (0.75), F3 (0.5), F4 (0.25). These are loading levels, not wash counts
 
 Available standards:
 - ASTM E2149 — primary for non-leaching contact-kill chemistries; 24h incubation, Mueller Hinton low-sulfur broth, UV-only sterilization. FUZE's preferred test for F3/F4 tiers.
@@ -208,9 +208,6 @@ Return JSON only:
       ...parsed,
     });
   } catch (err: any) {
-    return NextResponse.json(
-      { ok: false, error: err?.message || String(err) },
-      { status: 500 },
-    );
+    return NextResponse.json({ ok: false, error: err?.message || String(err) }, { status: 500 });
   }
 }

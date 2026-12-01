@@ -10,14 +10,14 @@
 
 // ─── Types ─────────────────────────────────────
 export interface ExhaustInputs {
-  gsm: number;              // Fabric weight g/m²
-  widthInches: number;      // Fabric width in inches
-  lengthMeters: number;     // Batch length in meters
-  targetDoseMgKg: number;   // Target residual: 1.0, 0.75, 0.5, or 0.25 mg/kg
-  liquorRatio: number;      // e.g. 8 means 1:8 (8L per kg fabric)
-  exhaustionPct: number;    // Expected exhaustion % (e.g. 85 = 85%)
-  pickupPct: number;        // Wet pickup % (for pad methods)
-  method: "exhaust" | "pad-dry-cure";  // Application method
+  gsm: number; // Fabric weight g/m²
+  widthInches: number; // Fabric width in inches
+  lengthMeters: number; // Batch length in meters
+  targetDoseMgKg: number; // Target residual: 1.0, 0.75, 0.5, or 0.25 mg/kg
+  liquorRatio: number; // e.g. 8 means 1:8 (8L per kg fabric)
+  exhaustionPct: number; // Expected exhaustion % (e.g. 85 = 85%)
+  pickupPct: number; // Wet pickup % (for pad methods)
+  method: "exhaust" | "pad-dry-cure"; // Application method
 }
 
 export interface ExhaustOutputs {
@@ -40,8 +40,8 @@ export interface SprayInputs {
   gsm: number;
   widthInches: number;
   targetDoseMgKg: number;
-  pumpRateMLMin: number;       // Per spray head, mL/min
-  fabricSpeedMMin: number;     // Fabric speed m/min (default 15)
+  pumpRateMLMin: number; // Per spray head, mL/min
+  fabricSpeedMMin: number; // Fabric speed m/min (default 15)
   concentrationFactor: number; // 1.0 = full strength, 0.5 = diluted 50%, etc.
 }
 
@@ -56,29 +56,38 @@ export interface SprayOutputs {
   mgDeliveredPerMeter: number;
   mgNeededPerMeter: number;
   concentrationNeededMgL: number;
-  dilutionRatio: string;       // e.g. "1:5" (1 part stock to 5 parts water)
+  dilutionRatio: string; // e.g. "1:5" (1 part stock to 5 parts water)
   stockVolumePerMeterML: number;
   // Per batch
   metersPerBottle: number;
 }
 
 // ─── Constants ─────────────────────────────────
-export const STOCK_MG_PER_L = 30;     // 30 mg Ag per liter
-export const BOTTLE_LITERS = 19;       // Standard bottle size
+export const STOCK_MG_PER_L = 30; // 30 mg Ag per liter
+export const BOTTLE_LITERS = 19; // Standard bottle size
 export const INCHES_TO_METERS = 0.0254;
 export const DEFAULT_SPRAY_SPEED = 15; // m/min
-export const DEFAULT_PUMP_RATE = 50;   // mL/min per head
+export const DEFAULT_PUMP_RATE = 50; // mL/min per head
 
 export const FUZE_TIERS = [
-  { id: "F1", dose: 1.0, label: "Full Spectrum", washes: 100 },
-  { id: "F2", dose: 0.75, label: "Advanced", washes: 75 },
-  { id: "F3", dose: 0.5, label: "Core", washes: 50 },
-  { id: "F4", dose: 0.25, label: "Foundation", washes: 25 },
+  { id: "F1", dose: 1.0, label: "Full Spectrum" },
+  { id: "F2", dose: 0.75, label: "Advanced" },
+  { id: "F3", dose: 0.5, label: "Core" },
+  { id: "F4", dose: 0.25, label: "Foundation" },
 ] as const;
 
 // ─── Exhaust Calculator ────────────────────────
 export function calcExhaust(inputs: ExhaustInputs): ExhaustOutputs {
-  const { gsm, widthInches, lengthMeters, targetDoseMgKg, liquorRatio, exhaustionPct, pickupPct, method } = inputs;
+  const {
+    gsm,
+    widthInches,
+    lengthMeters,
+    targetDoseMgKg,
+    liquorRatio,
+    exhaustionPct,
+    pickupPct,
+    method,
+  } = inputs;
 
   // Fabric weight
   const widthMeters = widthInches * INCHES_TO_METERS;
@@ -164,7 +173,8 @@ export function calcExhaust(inputs: ExhaustInputs): ExhaustOutputs {
 
 // ─── Spray Calculator ──────────────────────────
 export function calcSpray(inputs: SprayInputs): SprayOutputs {
-  const { gsm, widthInches, targetDoseMgKg, pumpRateMLMin, fabricSpeedMMin, concentrationFactor } = inputs;
+  const { gsm, widthInches, targetDoseMgKg, pumpRateMLMin, fabricSpeedMMin, concentrationFactor } =
+    inputs;
 
   const widthMeters = widthInches * INCHES_TO_METERS;
 
@@ -194,9 +204,10 @@ export function calcSpray(inputs: SprayInputs): SprayOutputs {
 
   // How does this relate to stock (30 mg/L)?
   const dilutionFromStock = STOCK_MG_PER_L / concentrationNeededMgL;
-  const dilutionRatio = dilutionFromStock >= 1
-    ? `1:${round(dilutionFromStock - 1, 1)} (stock:water)`
-    : `Use full strength (${round(concentrationNeededMgL, 2)} mg/L needed, stock is ${STOCK_MG_PER_L} mg/L)`;
+  const dilutionRatio =
+    dilutionFromStock >= 1
+      ? `1:${round(dilutionFromStock - 1, 1)} (stock:water)`
+      : `Use full strength (${round(concentrationNeededMgL, 2)} mg/L needed, stock is ${STOCK_MG_PER_L} mg/L)`;
 
   // Stock volume needed per meter
   const stockVolumePerMeterML = (mgNeededPerMeter / STOCK_MG_PER_L) * 1000;

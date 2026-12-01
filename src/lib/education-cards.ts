@@ -60,7 +60,7 @@ export const ROLE_EDUCATION: Record<RoleKey, EducationCard[]> = {
       title: "Performance Stack — F1, F2, F3, F4",
       url: "/education#performance-stack",
       summary:
-        "F1 = 100 washes / F2 = 75 / F3 = 50 / F4 = 25. Pick the tier that matches your category and durability target.",
+        "F1, F2, F3 and F4 are loading levels, not wash counts. Every level is permanent; each step up adds another layer of fabric performance.",
       audience: ["BRAND"],
     },
   ],

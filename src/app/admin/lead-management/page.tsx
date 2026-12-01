@@ -10,7 +10,7 @@ const SMS_TEMPLATES = {
   intro: {
     label: "Intro",
     build: (c: any) =>
-      `Hi ${c.firstName || "there"}, this is Andrew from FUZE Biotech. We make an antimicrobial textile treatment — zero binders, zero curing, proven to 100 washes. ${c.brand?.name ? `Reaching out because ${c.brand.name} could benefit.` : ""} Would love 5 min to share how it works. Can I send you a quick overview? -Andrew (877) 386-3608`,
+      `Hi ${c.firstName || "there"}, this is Andrew from FUZE Biotech. We make an antimicrobial textile treatment — zero binders, zero curing, permanently attached to the fiber. ${c.brand?.name ? `Reaching out because ${c.brand.name} could benefit.` : ""} Would love 5 min to share how it works. Can I send you a quick overview? -Andrew (877) 386-3608`,
   },
   sustainability: {
     label: "Sustainability",
@@ -39,11 +39,12 @@ const EMAIL_TEMPLATES = {
     label: "Warm Intro",
     subject: (c: any) => `FUZE Antimicrobial for ${c.brand?.name || "Your Brand"}`,
     build: (c: any) =>
-      `Hi ${c.firstName || "there"},\n\nI'm Andrew Peterson, founder of FUZE Biotech. We've developed an antimicrobial textile treatment that's fundamentally different from what's on the market today.\n\nFUZE uses a metamaterial suspended in ultrapure water — no binders, no curing step, no wastewater chemicals. It integrates into existing dyebath, pad-dry-cure, or spray processes and delivers antimicrobial performance proven to 100+ wash cycles.\n\nI'd love to explore whether this could be a fit for ${c.brand?.name || "your product line"}.\n\nWould you be open to a quick call this week?\n\nBest,\nAndrew Peterson\nCEO, FUZE Biotech\n(877) 386-3608\nandrew@fuze47.com`,
+      `Hi ${c.firstName || "there"},\n\nI'm Andrew Peterson, founder of FUZE Biotech. We've developed an antimicrobial textile treatment that's fundamentally different from what's on the market today.\n\nFUZE uses a metamaterial suspended in ultrapure water — no binders, no curing step, no wastewater chemicals. It integrates into existing dyebath, pad-dry-cure, or spray processes and attaches permanently to the fiber, with independent lab results on washed fabric.\n\nI'd love to explore whether this could be a fit for ${c.brand?.name || "your product line"}.\n\nWould you be open to a quick call this week?\n\nBest,\nAndrew Peterson\nCEO, FUZE Biotech\n(877) 386-3608\nandrew@fuze47.com`,
   },
   sustainability: {
     label: "Sustainability Angle",
-    subject: (c: any) => `Cleaner antimicrobial chemistry for ${c.brand?.name || "your supply chain"}`,
+    subject: (c: any) =>
+      `Cleaner antimicrobial chemistry for ${c.brand?.name || "your supply chain"}`,
     build: (c: any) =>
       `Hi ${c.firstName || "there"},\n\nQuick question — is ${c.brand?.name || "your team"} tracking chemical inputs and wastewater impact in your textile supply chain?\n\nWe built FUZE specifically to eliminate the worst parts of traditional antimicrobial treatments:\n\n- Zero chemical binders (eliminates formaldehyde-based crosslinkers)\n- Zero curing energy (no 160°C oven step)\n- Zero wastewater treatment chemicals (no caustic soda, no magnesium)\n- Zero VOCs on application\n\nOur metamaterial technology is produced via liquid laser ablation from recycled electronics — solar-capable, minimal waste.\n\nI can send over our environmental impact data if that's useful for your sustainability reporting.\n\nBest,\nAndrew Peterson\nCEO, FUZE Biotech\n(877) 386-3608`,
   },
@@ -118,8 +119,7 @@ export default function LeadManagementPage() {
       const j = await res.json().catch(() => null);
       if (!res.ok || !j || j.ok === false) {
         setLoadError(
-          (j && (j.error || j.message)) ||
-            `${T.loadErrorFallback} (HTTP ${res.status}).`,
+          (j && (j.error || j.message)) || `${T.loadErrorFallback} (HTTP ${res.status}).`,
         );
         return;
       }
@@ -238,7 +238,10 @@ export default function LeadManagementPage() {
   };
 
   // Quick action: mark LinkedIn reached or email sent
-  const handleOutreachCheck = async (contactId: string, action: "linkedin_reached" | "email_sent") => {
+  const handleOutreachCheck = async (
+    contactId: string,
+    action: "linkedin_reached" | "email_sent",
+  ) => {
     try {
       await fetch(`/api/admin/outreach/contact/${contactId}`, {
         method: "PATCH",
@@ -254,9 +257,7 @@ export default function LeadManagementPage() {
       <div className="flex items-center justify-between mb-6">
         <div>
           <h1 className="text-2xl font-bold">{T.pageTitle}</h1>
-          <p className="text-gray-500 text-sm mt-1">
-            {T.pageSubtitle}
-          </p>
+          <p className="text-gray-500 text-sm mt-1">{T.pageSubtitle}</p>
         </div>
       </div>
 
@@ -273,8 +274,18 @@ export default function LeadManagementPage() {
             <StatCard label={T.statWithEmail} value={stats.withEmail} color="text-green-600" />
             <StatCard label={T.statWithPhone} value={stats.withPhone} color="text-blue-600" />
             <StatCard label={T.statEnriched} value={stats.enriched} color="text-purple-600" />
-            <StatCard label={T.statNotContacted} value={stats.byOutreachStatus?.not_contacted || 0} color="text-gray-500" />
-            <StatCard label={T.statContacted} value={(stats.byOutreachStatus?.contacted || 0) + (stats.byOutreachStatus?.responded || 0)} color="text-cyan-600" />
+            <StatCard
+              label={T.statNotContacted}
+              value={stats.byOutreachStatus?.not_contacted || 0}
+              color="text-gray-500"
+            />
+            <StatCard
+              label={T.statContacted}
+              value={
+                (stats.byOutreachStatus?.contacted || 0) + (stats.byOutreachStatus?.responded || 0)
+              }
+              color="text-cyan-600"
+            />
           </div>
         )
       )}
@@ -285,12 +296,18 @@ export default function LeadManagementPage() {
           type="text"
           placeholder={T.searchPlaceholder}
           value={search}
-          onChange={(e) => { setSearch(e.target.value); setPage(1); }}
+          onChange={(e) => {
+            setSearch(e.target.value);
+            setPage(1);
+          }}
           className="border rounded-lg px-3 py-2 text-sm w-64"
         />
         <select
           value={filterPipeline}
-          onChange={(e) => { setFilterPipeline(e.target.value); setPage(1); }}
+          onChange={(e) => {
+            setFilterPipeline(e.target.value);
+            setPage(1);
+          }}
           className="border rounded-lg px-3 py-2 text-sm"
         >
           <option value="">{T.filterAllPipelineStages}</option>
@@ -303,7 +320,10 @@ export default function LeadManagementPage() {
         </select>
         <select
           value={filterVertical}
-          onChange={(e) => { setFilterVertical(e.target.value); setPage(1); }}
+          onChange={(e) => {
+            setFilterVertical(e.target.value);
+            setPage(1);
+          }}
           className="border rounded-lg px-3 py-2 text-sm"
         >
           <option value="">{T.filterAllVerticals}</option>
@@ -314,7 +334,10 @@ export default function LeadManagementPage() {
         </select>
         <select
           value={filterOutreach}
-          onChange={(e) => { setFilterOutreach(e.target.value); setPage(1); }}
+          onChange={(e) => {
+            setFilterOutreach(e.target.value);
+            setPage(1);
+          }}
           className="border rounded-lg px-3 py-2 text-sm"
         >
           <option value="">{T.filterAllOutreachStatus}</option>
@@ -326,7 +349,10 @@ export default function LeadManagementPage() {
         </select>
         <select
           value={filterEmail}
-          onChange={(e) => { setFilterEmail(e.target.value); setPage(1); }}
+          onChange={(e) => {
+            setFilterEmail(e.target.value);
+            setPage(1);
+          }}
           className="border rounded-lg px-3 py-2 text-sm"
         >
           <option value="">{T.filterAllEmailStatus}</option>
@@ -362,8 +388,14 @@ export default function LeadManagementPage() {
                     brand.contacts.map((contact: any, idx: number) => (
                       <tr key={contact.id} className="hover:bg-gray-50">
                         {idx === 0 && (
-                          <td className="px-4 py-3 font-medium align-top" rowSpan={brand.contacts.length}>
-                            <Link href={`/brands/${brand.id}`} className="text-blue-600 hover:underline">
+                          <td
+                            className="px-4 py-3 font-medium align-top"
+                            rowSpan={brand.contacts.length}
+                          >
+                            <Link
+                              href={`/brands/${brand.id}`}
+                              className="text-blue-600 hover:underline"
+                            >
                               {brand.name}
                             </Link>
                             <div className="text-xs text-gray-400 mt-1">
@@ -381,12 +413,20 @@ export default function LeadManagementPage() {
                           </div>
                           <div className="flex items-center gap-2 mt-1">
                             {contact.linkedinUrl && (
-                              <a href={contact.linkedinUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 px-2 py-0.5 bg-[#0077B5] text-white rounded text-[10px] font-bold hover:bg-[#006097] transition">
+                              <a
+                                href={contact.linkedinUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-flex items-center gap-1 px-2 py-0.5 bg-[#0077B5] text-white rounded text-[10px] font-bold hover:bg-[#006097] transition"
+                              >
                                 {T.inProfile}
                               </a>
                             )}
                             {contact.enrichedAt && (
-                              <span className="text-xs text-purple-500" title={`Enriched ${new Date(contact.enrichedAt).toLocaleDateString()}`}>
+                              <span
+                                className="text-xs text-purple-500"
+                                title={`Enriched ${new Date(contact.enrichedAt).toLocaleDateString()}`}
+                              >
                                 {T.enrichedLabel}
                               </span>
                             )}
@@ -400,7 +440,9 @@ export default function LeadManagementPage() {
                             <div>
                               <span className="text-xs">{contact.email}</span>
                               {contact.emailStatus && (
-                                <span className={`ml-1 inline-block px-1.5 py-0.5 rounded text-[10px] font-medium ${EMAIL_COLORS[contact.emailStatus] || EMAIL_COLORS.unknown}`}>
+                                <span
+                                  className={`ml-1 inline-block px-1.5 py-0.5 rounded text-[10px] font-medium ${EMAIL_COLORS[contact.emailStatus] || EMAIL_COLORS.unknown}`}
+                                >
                                   {contact.emailStatus}
                                 </span>
                               )}
@@ -409,7 +451,9 @@ export default function LeadManagementPage() {
                             <span className="text-gray-400 text-xs">—</span>
                           )}
                           {contact.personalEmail && (
-                            <div className="text-[10px] text-gray-400 mt-0.5">{contact.personalEmail}</div>
+                            <div className="text-[10px] text-gray-400 mt-0.5">
+                              {contact.personalEmail}
+                            </div>
                           )}
                         </td>
                         <td className="px-4 py-3 text-xs">
@@ -420,16 +464,26 @@ export default function LeadManagementPage() {
                           {contact.linkedinUrl ? (
                             <button
                               onClick={() => {
-                                if (contact.outreachCount > 0 && contact.outreachStatus !== "not_contacted") return; // Already marked
+                                if (
+                                  contact.outreachCount > 0 &&
+                                  contact.outreachStatus !== "not_contacted"
+                                )
+                                  return; // Already marked
                                 handleOutreachCheck(contact.id, "linkedin_reached");
                               }}
                               className={`w-6 h-6 rounded border-2 inline-flex items-center justify-center transition ${
-                                contact.outreachMessages?.some((m: any) => m.channel === "linkedin") ||
+                                contact.outreachMessages?.some(
+                                  (m: any) => m.channel === "linkedin",
+                                ) ||
                                 (contact.outreachCount > 0 && contact.lastContactedAt)
                                   ? "bg-[#0077B5] border-[#0077B5] text-white"
                                   : "border-gray-300 hover:border-[#0077B5] text-transparent hover:text-[#0077B5]"
                               }`}
-                              title={contact.lastContactedAt ? `Reached ${new Date(contact.lastContactedAt).toLocaleDateString()}` : T.markLinkedinReached}
+                              title={
+                                contact.lastContactedAt
+                                  ? `Reached ${new Date(contact.lastContactedAt).toLocaleDateString()}`
+                                  : T.markLinkedinReached
+                              }
                             >
                               ✓
                             </button>
@@ -442,19 +496,24 @@ export default function LeadManagementPage() {
                           {contact.email ? (
                             <button
                               onClick={() => {
-                                if (contact.outreachMessages?.some((m: any) => m.channel === "email")) return;
+                                if (
+                                  contact.outreachMessages?.some((m: any) => m.channel === "email")
+                                )
+                                  return;
                                 handleOutreachCheck(contact.id, "email_sent");
                               }}
                               className={`w-6 h-6 rounded border-2 inline-flex items-center justify-center transition ${
                                 contact.outreachMessages?.some((m: any) => m.channel === "email")
                                   ? "bg-blue-600 border-blue-600 text-white"
                                   : contact.outreachCount >= 2
-                                  ? "bg-blue-600 border-blue-600 text-white"
-                                  : "border-gray-300 hover:border-blue-500 text-transparent hover:text-blue-500"
+                                    ? "bg-blue-600 border-blue-600 text-white"
+                                    : "border-gray-300 hover:border-blue-500 text-transparent hover:text-blue-500"
                               }`}
-                              title={contact.outreachMessages?.find((m: any) => m.channel === "email")
-                                ? `Emailed ${new Date(contact.outreachMessages.find((m: any) => m.channel === "email").sentAt).toLocaleDateString()}`
-                                : T.markEmailed}
+                              title={
+                                contact.outreachMessages?.find((m: any) => m.channel === "email")
+                                  ? `Emailed ${new Date(contact.outreachMessages.find((m: any) => m.channel === "email").sentAt).toLocaleDateString()}`
+                                  : T.markEmailed
+                              }
                             >
                               ✓
                             </button>
@@ -477,7 +536,8 @@ export default function LeadManagementPage() {
                           {contact.outreachCount > 0 && (
                             <div className="text-[10px] text-gray-400 mt-0.5">
                               {contact.outreachCount} {T.msgsSuffix}
-                              {contact.lastContactedAt && ` | ${new Date(contact.lastContactedAt).toLocaleDateString()}`}
+                              {contact.lastContactedAt &&
+                                ` | ${new Date(contact.lastContactedAt).toLocaleDateString()}`}
                             </div>
                           )}
                         </td>
@@ -518,16 +578,21 @@ export default function LeadManagementPage() {
                   ) : (
                     <tr key={brand.id} className="hover:bg-gray-50">
                       <td className="px-4 py-3 font-medium">
-                        <Link href={`/brands/${brand.id}`} className="text-blue-600 hover:underline">
+                        <Link
+                          href={`/brands/${brand.id}`}
+                          className="text-blue-600 hover:underline"
+                        >
                           {brand.name}
                         </Link>
-                        <div className="text-xs text-gray-400 mt-1">{brand.pipelineStage?.replace(/_/g, " ")}</div>
+                        <div className="text-xs text-gray-400 mt-1">
+                          {brand.pipelineStage?.replace(/_/g, " ")}
+                        </div>
                       </td>
                       <td colSpan={8} className="px-4 py-3 text-gray-400 text-xs italic">
                         {T.noContactsNeedsEnrichment}
                       </td>
                     </tr>
-                  )
+                  ),
                 )}
               </tbody>
             </table>
@@ -570,9 +635,13 @@ export default function LeadManagementPage() {
             <div className="p-6">
               <div className="flex items-center justify-between mb-4">
                 <h2 className="text-lg font-bold">
-                  {sendChannel === "sms" ? T.modalSendSmsTo : T.modalSendEmailTo} {selectedContact.firstName} {selectedContact.lastName}
+                  {sendChannel === "sms" ? T.modalSendSmsTo : T.modalSendEmailTo}{" "}
+                  {selectedContact.firstName} {selectedContact.lastName}
                 </h2>
-                <button onClick={() => setShowSendModal(false)} className="text-gray-400 hover:text-gray-600 text-xl">
+                <button
+                  onClick={() => setShowSendModal(false)}
+                  className="text-gray-400 hover:text-gray-600 text-xl"
+                >
                   &times;
                 </button>
               </div>
@@ -580,35 +649,42 @@ export default function LeadManagementPage() {
               <div className="space-y-4">
                 {/* Template selector */}
                 <div>
-                  <label className="block text-xs font-medium text-gray-500 mb-1">{T.fieldTemplate}</label>
+                  <label className="block text-xs font-medium text-gray-500 mb-1">
+                    {T.fieldTemplate}
+                  </label>
                   <div className="flex flex-wrap gap-2">
-                    {Object.entries(sendChannel === "sms" ? SMS_TEMPLATES : EMAIL_TEMPLATES).map(([key, tmpl]) => (
-                      <button
-                        key={key}
-                        onClick={() => handleTemplateChange(key)}
-                        className={`px-3 py-1 rounded-full text-xs font-medium ${
-                          sendTemplate === key
-                            ? "bg-blue-600 text-white"
-                            : "bg-gray-100 text-gray-600 hover:bg-gray-200"
-                        }`}
-                      >
-                        {tmpl.label}
-                      </button>
-                    ))}
+                    {Object.entries(sendChannel === "sms" ? SMS_TEMPLATES : EMAIL_TEMPLATES).map(
+                      ([key, tmpl]) => (
+                        <button
+                          key={key}
+                          onClick={() => handleTemplateChange(key)}
+                          className={`px-3 py-1 rounded-full text-xs font-medium ${
+                            sendTemplate === key
+                              ? "bg-blue-600 text-white"
+                              : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                          }`}
+                        >
+                          {tmpl.label}
+                        </button>
+                      ),
+                    )}
                   </div>
                 </div>
 
                 {/* Destination */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 mb-1">
-                    {T.fieldToPrefix} {sendChannel === "sms" ? selectedContact.phone : selectedContact.email}
+                    {T.fieldToPrefix}{" "}
+                    {sendChannel === "sms" ? selectedContact.phone : selectedContact.email}
                   </label>
                 </div>
 
                 {/* Subject (email only) */}
                 {sendChannel === "email" && (
                   <div>
-                    <label className="block text-xs font-medium text-gray-500 mb-1">{T.fieldSubject}</label>
+                    <label className="block text-xs font-medium text-gray-500 mb-1">
+                      {T.fieldSubject}
+                    </label>
                     <input
                       type="text"
                       value={sendSubject}
@@ -621,7 +697,8 @@ export default function LeadManagementPage() {
                 {/* Message body */}
                 <div>
                   <label className="block text-xs font-medium text-gray-500 mb-1">
-                    {T.fieldMessage} {sendChannel === "sms" && `(${sendBody.length} ${T.charsSuffix})`}
+                    {T.fieldMessage}{" "}
+                    {sendChannel === "sms" && `(${sendBody.length} ${T.charsSuffix})`}
                   </label>
                   <textarea
                     value={sendBody}
@@ -633,8 +710,12 @@ export default function LeadManagementPage() {
 
                 {/* Result */}
                 {sendResult && (
-                  <div className={`p-3 rounded-lg text-sm ${sendResult.ok ? "bg-green-50 text-green-700" : "bg-red-50 text-red-700"}`}>
-                    {sendResult.ok ? T.sendSuccess : `${T.sendErrorPrefix} ${sendResult.error || sendResult.failReason}`}
+                  <div
+                    className={`p-3 rounded-lg text-sm ${sendResult.ok ? "bg-green-50 text-green-700" : "bg-red-50 text-red-700"}`}
+                  >
+                    {sendResult.ok
+                      ? T.sendSuccess
+                      : `${T.sendErrorPrefix} ${sendResult.error || sendResult.failReason}`}
                   </div>
                 )}
 
@@ -645,7 +726,7 @@ export default function LeadManagementPage() {
                     disabled={sending || !sendBody}
                     className="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 disabled:opacity-50"
                   >
-                    {sending ? T.sendingButton : (sendChannel === "sms" ? T.sendSms : T.sendEmail)}
+                    {sending ? T.sendingButton : sendChannel === "sms" ? T.sendSms : T.sendEmail}
                   </button>
                   <button
                     onClick={() => setShowSendModal(false)}
@@ -664,7 +745,15 @@ export default function LeadManagementPage() {
 }
 
 // ─── Stat Card Component ──────────────────────────────
-function StatCard({ label, value, color }: { label: string; value: number | string; color?: string }) {
+function StatCard({
+  label,
+  value,
+  color,
+}: {
+  label: string;
+  value: number | string;
+  color?: string;
+}) {
   return (
     <div className="bg-white rounded-xl border p-4 shadow-sm">
       <div className={`text-2xl font-bold ${color || "text-gray-900"}`}>{value}</div>

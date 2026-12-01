@@ -88,7 +88,8 @@ const ms: Translations = {
     groupLabPortal: "Portal Makmal",
     allModules: "Semua Modul (Laman Utama)",
     module: "Modul",
-    pickModuleHint: "Pilih modul dari kad di sebelah kanan. Bar sisi akan menumpukan hanya pada alat modul tersebut. Tekan \"Laman Utama\" pada bila-bila masa untuk tukar modul.",
+    pickModuleHint:
+      'Pilih modul dari kad di sebelah kanan. Bar sisi akan menumpukan hanya pada alat modul tersebut. Tekan "Laman Utama" pada bila-bila masa untuk tukar modul.',
     viewAs: "Lihat Sebagai...",
     exitViewAs: "Keluar Lihat Sebagai",
     viewAsSwitching: "Menukar...",
@@ -207,7 +208,8 @@ const ms: Translations = {
     noBrands: "Tiada jenama",
     deleteBrand: "Padam Jenama",
     deleteConfirm: "Padam {name}?",
-    deleteHasRecords: "Jenama ini mempunyai {details}. Pemadaman mungkin gagal jika terdapat rekod berkaitan.",
+    deleteHasRecords:
+      "Jenama ini mempunyai {details}. Pemadaman mungkin gagal jika terdapat rekod berkaitan.",
     deleteSafe: "Jenama ini tiada rekod berkaitan dan boleh dipadam dengan selamat.",
     adminCode: "Kod Admin",
     adminCodePlaceholder: "Masukkan kod admin untuk pengesahan",
@@ -565,7 +567,8 @@ const ms: Translations = {
   // ─── Research ───
   research: {
     title: "AI Perisikan Jenama",
-    subtitle: "Penyelidikan berkuasa AI tentang {name} — mencari pembuat keputusan, maklumat syarikat dan peluang jualan",
+    subtitle:
+      "Penyelidikan berkuasa AI tentang {name} — mencari pembuat keputusan, maklumat syarikat dan peluang jualan",
     lastResearched: "Penyelidikan terakhir: {date} pada {time}",
     runResearch: "Jalankan Penyelidikan",
     rerunResearch: "Jalankan Semula Penyelidikan",
@@ -573,7 +576,8 @@ const ms: Translations = {
     saveContacts: "Simpan Kenalan ke Jenama",
     dualAiResearching: "Dual-AI sedang menyelidik {name}...",
     readyToResearch: "Sedia untuk menyelidik {name}",
-    readyDescription: "Klik 'Jalankan Penyelidikan' untuk AI menganalisis jenama ini dan mencari kenalan utama, peluang dan sudut jualan.",
+    readyDescription:
+      "Klik 'Jalankan Penyelidikan' untuk AI menganalisis jenama ini dan mencari kenalan utama, peluang dan sudut jualan.",
     companyOverview: "Gambaran Keseluruhan Syarikat",
     keyDecisionMakers: "Pembuat Keputusan Utama",
     opportunityAnalysis: "Analisis Peluang",
@@ -616,7 +620,8 @@ const ms: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "Import CSV",
-    subtitle: "Muat naik eksport CSV. Kami akan mencipta/mengemas kini Fabrik, mencipta Penyerahan apabila FUZE # wujud, dan menyimpan setiap baris dalam SourceRecord untuk kebolehkesanan.",
+    subtitle:
+      "Muat naik eksport CSV. Kami akan mencipta/mengemas kini Fabrik, mencipta Penyerahan apabila FUZE # wujud, dan menyimpan setiap baris dalam SourceRecord untuk kebolehkesanan.",
     sourceLabel: "Label jadual sumber",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "Fail CSV",
@@ -672,15 +677,19 @@ const ms: Translations = {
     pleaseWait: "Sila tunggu...",
     createAdminBtn: "Cipta Akaun Pentadbir",
     signInBtn: "Log Masuk",
-    setupHelp: "Ini mencipta akaun pentadbir pertama. Anda boleh menambah pengguna lain kemudian dari Tetapan.",
+    setupHelp:
+      "Ini mencipta akaun pentadbir pertama. Anda boleh menambah pengguna lain kemudian dari Tetapan.",
     brandAccessTitle: "Akses Rakan Jenama",
-    brandAccessDesc: "Adakah anda jenama yang mencari penyelesaian tekstil antimikrob? Minta akses untuk melihat fabrik, keputusan ujian dan mengurus program FUZE anda.",
+    brandAccessDesc:
+      "Adakah anda jenama yang mencari penyelesaian tekstil antimikrob? Minta akses untuk melihat fabrik, keputusan ujian dan mengurus program FUZE anda.",
     requestBrandAccess: "Minta Akses Jenama",
     factoryAccessTitle: "Akses Kilang / Kilang Tekstil",
-    factoryAccessDesc: "Adakah anda kilang tekstil atau rakan kilang? Daftar untuk menghantar fabrik, meminta ujian FUZE, menjejaki keputusan dan mengurus pengeluaran.",
+    factoryAccessDesc:
+      "Adakah anda kilang tekstil atau rakan kilang? Daftar untuk menghantar fabrik, meminta ujian FUZE, menjejaki keputusan dan mengurus pengeluaran.",
     requestFactoryAccess: "Minta Akses Kilang",
     labAccessTitle: "Akses Makmal",
-    labAccessDesc: "Adakah anda makmal ujian? Daftar untuk menguruskan katalog ujian anda, harga, dan menerima permintaan ujian daripada pelanggan FUZE.",
+    labAccessDesc:
+      "Adakah anda makmal ujian? Daftar untuk menguruskan katalog ujian anda, harga, dan menerima permintaan ujian daripada pelanggan FUZE.",
     requestLabAccess: "Minta Akses Makmal",
     faqTitle: "FUZE Soalan Lazim & Pangkalan Pengetahuan",
     faqDesc: "Ada soalan tentang teknologi antimikrob FUZE? Cari dalam pangkalan pengetahuan kami.",
@@ -756,7 +765,8 @@ const ms: Translations = {
     goodMorning: "Selamat pagi",
     goodAfternoon: "Selamat tengah hari",
     goodEvening: "Selamat petang",
-    subtitle: "Pilih modul untuk bermula. Navigasi sebelah kiri akan beralih secara automatik kepada modul yang dipilih.",
+    subtitle:
+      "Pilih modul untuk bermula. Navigasi sebelah kiri akan beralih secara automatik kepada modul yang dipilih.",
     quickJump: "Lompat pantas",
     bizDev: "Pembangunan Perniagaan",
     bizDevBlurb: "Lead, pelanggan, outreach, hasil",
@@ -776,48 +786,125 @@ const ms: Translations = {
 
   // ─── Modul ─────────────────────────────────
   modules: {
-    bdWizard: "BD Wizard", bdSequences: "Urutan BD", bdScoreboard: "Papan skor BD", bdFunnel: "Funnel BD", bdCalendar: "Kalendar BD", bdPlaybooks: "Playbook BD",
-    brandPipeline: "Pipeline jenama", brandDiscovery: "Pencarian jenama", contactHygiene: "Kebersihan kontak", conversionTracking: "Penjejakan penukaran",
-    pricingVolume: "Harga & Volum", invoices: "Invois", myTasks: "Tugasan saya", meetings: "Mesyuarat",
-    kpiDashboard: "Papan pemuka KPI", submissions: "Penyerahan", tests: "Ujian", ordersDashboard: "Papan pemuka pesanan",
-    productionBatches: "Kelompok pengeluaran", worldwideInventory: "Inventori sedunia", consumptionReorder: "Penggunaan & Pesanan semula", distributorRestocks: "Penambahan stok pengedar",
-    sampleTracking: "Penjejakan sampel", shippingDocs: "Dokumen penghantaran", commandCenter: "Pusat arahan", supplyChainGlobe: "Globe rantaian bekalan",
-    fabrics: "Kain", fabricIntake: "Pengambilan kain", fuzeFabricLibrary: "Perpustakaan kain FUZE",
-    recipeLibrary: "Perpustakaan resipi", recipeCalculator: "Kalkulator resipi", recipeBenchSop: "SOP bangku resipi",
-    icpSamplePrep: "Penyediaan sampel ICP", icpPrepSop: "SOP penyediaan ICP",
-    testRequests: "Permintaan ujian", ongoingTests: "Ujian berjalan", sampleTrials: "Percubaan sampel",
-    testRepository: "Repositori ujian", interLabVariance: "Variasi antara makmal", labReviewQueue: "Baris semakan makmal",
-    testCatalogPricing: "Katalog & Harga ujian", solarisIrTest: "Ujian IR Solaris (FZ-500)",
-    brandPartners: "Rakan jenama", factories: "Kilang", distributors: "Pengedar", distributorDocuments: "Dokumen pengedar", labs: "Makmal",
-    documentLibrary: "Perpustakaan dokumen", productDocuments: "Dokumen produk (TDS/SDS/COA)", sows: "SOW",
-    pricingCalculator: "Kalkulator harga", applicationCalculator: "Kalkulator aplikasi",
-    fuzeBasics: "Asas FUZE", howFuzeWorks: "Bagaimana FUZE berfungsi", lifeCycleAnalysis: "Analisis kitar hayat",
-    testingValidation: "Ujian & Pengesahan", performanceStack: "Prestasi (F1–F4)", fuzeStory: "Kisah FUZE",
-    applicationMethods: "Kaedah aplikasi", sustainabilityReport: "Laporan kelestarian",
-    pressKit: "Kit akhbar (admin)", publicClaims: "Tuntutan awam", complianceCertifications: "Pematuhan & Pensijilan",
-    marketLandscape: "Lanskap pasaran", weeklySummary: "Ringkasan mingguan", weeklyExecReview: "Semakan eksekutif mingguan",
+    bdWizard: "BD Wizard",
+    bdSequences: "Urutan BD",
+    bdScoreboard: "Papan skor BD",
+    bdFunnel: "Funnel BD",
+    bdCalendar: "Kalendar BD",
+    bdPlaybooks: "Playbook BD",
+    brandPipeline: "Pipeline jenama",
+    brandDiscovery: "Pencarian jenama",
+    contactHygiene: "Kebersihan kontak",
+    conversionTracking: "Penjejakan penukaran",
+    pricingVolume: "Harga & Volum",
+    invoices: "Invois",
+    myTasks: "Tugasan saya",
+    meetings: "Mesyuarat",
+    kpiDashboard: "Papan pemuka KPI",
+    submissions: "Penyerahan",
+    tests: "Ujian",
+    ordersDashboard: "Papan pemuka pesanan",
+    productionBatches: "Kelompok pengeluaran",
+    worldwideInventory: "Inventori sedunia",
+    consumptionReorder: "Penggunaan & Pesanan semula",
+    distributorRestocks: "Penambahan stok pengedar",
+    sampleTracking: "Penjejakan sampel",
+    shippingDocs: "Dokumen penghantaran",
+    commandCenter: "Pusat arahan",
+    supplyChainGlobe: "Globe rantaian bekalan",
+    fabrics: "Kain",
+    fabricIntake: "Pengambilan kain",
+    fuzeFabricLibrary: "Perpustakaan kain FUZE",
+    recipeLibrary: "Perpustakaan resipi",
+    recipeCalculator: "Kalkulator resipi",
+    recipeBenchSop: "SOP bangku resipi",
+    icpSamplePrep: "Penyediaan sampel ICP",
+    icpPrepSop: "SOP penyediaan ICP",
+    testRequests: "Permintaan ujian",
+    ongoingTests: "Ujian berjalan",
+    sampleTrials: "Percubaan sampel",
+    testRepository: "Repositori ujian",
+    interLabVariance: "Variasi antara makmal",
+    labReviewQueue: "Baris semakan makmal",
+    testCatalogPricing: "Katalog & Harga ujian",
+    solarisIrTest: "Ujian IR Solaris (FZ-500)",
+    brandPartners: "Rakan jenama",
+    factories: "Kilang",
+    distributors: "Pengedar",
+    distributorDocuments: "Dokumen pengedar",
+    labs: "Makmal",
+    documentLibrary: "Perpustakaan dokumen",
+    productDocuments: "Dokumen produk (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "Kalkulator harga",
+    applicationCalculator: "Kalkulator aplikasi",
+    fuzeBasics: "Asas FUZE",
+    howFuzeWorks: "Bagaimana FUZE berfungsi",
+    lifeCycleAnalysis: "Analisis kitar hayat",
+    testingValidation: "Ujian & Pengesahan",
+    performanceStack: "Prestasi (F1–F4)",
+    fuzeStory: "Kisah FUZE",
+    applicationMethods: "Kaedah aplikasi",
+    sustainabilityReport: "Laporan kelestarian",
+    pressKit: "Kit akhbar (admin)",
+    publicClaims: "Tuntutan awam",
+    complianceCertifications: "Pematuhan & Pensijilan",
+    marketLandscape: "Lanskap pasaran",
+    weeklySummary: "Ringkasan mingguan",
+    weeklyExecReview: "Semakan eksekutif mingguan",
     fuzeAiFaq: "FAQ AI FUZE",
-    myProfile: "Profil saya", notifications: "Pemberitahuan", userManagement: "Pengurusan pengguna", accessRequests: "Permintaan akses",
-    availabilitySettings: "Tetapan ketersediaan", exchangeRates: "Kadar pertukaran", emailTemplates: "Templat e-mel", auditLog: "Log audit",
-    orders: "Pesanan", pipeline: "Pipeline", documents: "Dokumen", education: "Pendidikan",
-    testResults: "Keputusan ujian", contacts: "Kontak", documentCenter: "Pusat dokumen", bookMeeting: "Tempah mesyuarat",
-    factorySearch: "Cari kilang", pricingEnvironment: "Harga & Persekitaran", sustainability: "Kelestarian", esgImpactReport: "Laporan impak ESG",
-    submitFabric: "Hantar kain", fabricsAndSubmissions: "Kain & Penyerahan", uploadTestReport: "Muat naik laporan ujian",
-    requestTest: "Minta ujian", myRequests: "Permintaan saya", orderFuze: "Pesan FUZE", pricing: "Harga",
-    restockFromFuze: "Tambah stok dari FUZE", factoryOrders: "Pesanan kilang", subDistributorOrders: "Pesanan sub-pengedar",
-    inventoryPricing: "Inventori & Harga", fabricPortfolio: "Portfolio kain", applyForTest: "Mohon ujian",
-    testReports: "Laporan ujian", brandPipelineLeads: "Pipeline jenama (Lead)", recipeSearch: "Cari resipi",
-    testCatalog: "Katalog ujian", uploadReports: "Muat naik laporan", uploadHistory: "Sejarah muat naik",
-    formsAndDocuments: "Borang & Dokumen", labProfile: "Profil makmal",
+    myProfile: "Profil saya",
+    notifications: "Pemberitahuan",
+    userManagement: "Pengurusan pengguna",
+    accessRequests: "Permintaan akses",
+    availabilitySettings: "Tetapan ketersediaan",
+    exchangeRates: "Kadar pertukaran",
+    emailTemplates: "Templat e-mel",
+    auditLog: "Log audit",
+    orders: "Pesanan",
+    pipeline: "Pipeline",
+    documents: "Dokumen",
+    education: "Pendidikan",
+    testResults: "Keputusan ujian",
+    contacts: "Kontak",
+    documentCenter: "Pusat dokumen",
+    bookMeeting: "Tempah mesyuarat",
+    factorySearch: "Cari kilang",
+    pricingEnvironment: "Harga & Persekitaran",
+    sustainability: "Kelestarian",
+    esgImpactReport: "Laporan impak ESG",
+    submitFabric: "Hantar kain",
+    fabricsAndSubmissions: "Kain & Penyerahan",
+    uploadTestReport: "Muat naik laporan ujian",
+    requestTest: "Minta ujian",
+    myRequests: "Permintaan saya",
+    orderFuze: "Pesan FUZE",
+    pricing: "Harga",
+    restockFromFuze: "Tambah stok dari FUZE",
+    factoryOrders: "Pesanan kilang",
+    subDistributorOrders: "Pesanan sub-pengedar",
+    inventoryPricing: "Inventori & Harga",
+    fabricPortfolio: "Portfolio kain",
+    applyForTest: "Mohon ujian",
+    testReports: "Laporan ujian",
+    brandPipelineLeads: "Pipeline jenama (Lead)",
+    recipeSearch: "Cari resipi",
+    testCatalog: "Katalog ujian",
+    uploadReports: "Muat naik laporan",
+    uploadHistory: "Sejarah muat naik",
+    formsAndDocuments: "Borang & Dokumen",
+    labProfile: "Profil makmal",
   },
 
   // ─── Akaun ─────────────────────────────────
   accounts: {
     title: "Akaun",
-    subtitle: "Jenama yang melepasi peringkat Lead — sudah diberi pembentangan, sedang ujian, mengeluarkan atau sudah menjadi pelanggan.",
+    subtitle:
+      "Jenama yang melepasi peringkat Lead — sudah diberi pembentangan, sedang ujian, mengeluarkan atau sudah menjadi pelanggan.",
     searchPlaceholder: "Cari akaun mengikut nama atau kontak…",
     empty: "Belum ada akaun dalam paparan ini",
-    emptyBlurb: "Akaun muncul apabila jenama beralih dari LEAD ke PRESENTATION atau peringkat seterusnya.",
+    emptyBlurb:
+      "Akaun muncul apabila jenama beralih dari LEAD ke PRESENTATION atau peringkat seterusnya.",
     backToPipeline: "Ke Pipeline Jenama",
     backToLead: "← Kembali ke Lead",
     stagePresentation: "Pembentangan",
@@ -832,7 +919,8 @@ const ms: Translations = {
   // ─── Papan pemuka pesanan ──────────────────
   ordersDashboard: {
     title: "Papan pemuka pesanan",
-    subtitle: "Pandangan global pipeline pesanan FUZE — pesanan kilang, penambahan stok pengedar, penggunaan dan stok.",
+    subtitle:
+      "Pandangan global pipeline pesanan FUZE — pesanan kilang, penambahan stok pengedar, penggunaan dan stok.",
     activeOrders: "Pesanan aktif",
     pendingApproval: "menunggu kelulusan",
     shippedWeek: "Dihantar minggu ini",
@@ -854,9 +942,14 @@ const ms: Translations = {
     attention: "Pesanan perlukan perhatian",
     restockInFlight: "Pesanan tambahan dalam perjalanan",
     recentEvents: "Peristiwa kitar hayat terkini",
-    statusDraft: "DRAF", statusQuoted: "DISEBUT HARGA", statusPendingApproval: "MENUNGGU KELULUSAN",
-    statusApproved: "DILULUSKAN", statusProcessing: "DIPROSES", statusShipped: "DIHANTAR",
-    statusDelivered: "DITERIMA", statusCancelled: "DIBATALKAN",
+    statusDraft: "DRAF",
+    statusQuoted: "DISEBUT HARGA",
+    statusPendingApproval: "MENUNGGU KELULUSAN",
+    statusApproved: "DILULUSKAN",
+    statusProcessing: "DIPROSES",
+    statusShipped: "DIHANTAR",
+    statusDelivered: "DITERIMA",
+    statusCancelled: "DIBATALKAN",
     noFactoryOrders: "Tiada pesanan kilang dalam 90 hari terakhir.",
     noBrandAllocations: "Tiada peruntukan jenama dalam 90 hari terakhir.",
     noActionable: "Tiada pesanan terbuka. 🎉",
@@ -864,9 +957,16 @@ const ms: Translations = {
     noRestockInFlight: "Tiada pesanan tambahan terbuka.",
     noRecentEvents: "Tiada peristiwa terkini.",
     ordersWord: "pesanan",
-    colOrder: "Pesanan", colFactory: "Kilang", colBrand: "Jenama", colVolume: "Volum",
-    colValue: "Nilai", colDistributor: "Pengedar", colStatus: "Status",
-    tagsSuffix: "tag", directUSA: "Terus dari AS", reorderAtPrefix: "pesanan semula pada",
+    colOrder: "Pesanan",
+    colFactory: "Kilang",
+    colBrand: "Jenama",
+    colVolume: "Volum",
+    colValue: "Nilai",
+    colDistributor: "Pengedar",
+    colStatus: "Status",
+    tagsSuffix: "tag",
+    directUSA: "Terus dari AS",
+    reorderAtPrefix: "pesanan semula pada",
     loadContext: "Muat papan pemuka pesanan",
     loadFailed: "Tidak dapat memuat papan pemuka pesanan",
     networkError: "Ralat rangkaian semasa memuat papan pemuka pesanan.",
@@ -882,14 +982,29 @@ const ms: Translations = {
     distributorStockGlobal: "Stok pengedar (global)",
     openOrderSingular: "pesanan terbuka",
     openOrderPlural: "pesanan terbuka",
-    fuzePricing: "Harga FUZE", stockOnHand: "Stok sedia ada", openOrdersHeader: "Pesanan terbuka",
-    edit: "Edit", cancel: "Batal", save: "Simpan", pricePerL: "Harga/L",
-    pricingNotesPlaceholder: "Nota harga (pilihan)", savePricing: "Simpan harga",
-    noPricingSet: "⚠ Harga belum ditetapkan", perLiter: "/liter",
-    litersPh: "Liter", bottlesPh: "Botol", reorderAtPh: "Pesanan semula pada",
-    saveInventory: "Simpan inventori", bottlesSuffix: "botol", reorderAtPrefix: "Pesanan semula pada",
-    lowFlag: "· RENDAH", trackingLabel: "Penjejakan:", cancelBtn: "Batal",
-    trackingNumPh: "No. penjejakan", carrierPh: "Pembawa (DHL, FedEx…)", markShipped: "Tanda sebagai dihantar",
+    fuzePricing: "Harga FUZE",
+    stockOnHand: "Stok sedia ada",
+    openOrdersHeader: "Pesanan terbuka",
+    edit: "Edit",
+    cancel: "Batal",
+    save: "Simpan",
+    pricePerL: "Harga/L",
+    pricingNotesPlaceholder: "Nota harga (pilihan)",
+    savePricing: "Simpan harga",
+    noPricingSet: "⚠ Harga belum ditetapkan",
+    perLiter: "/liter",
+    litersPh: "Liter",
+    bottlesPh: "Botol",
+    reorderAtPh: "Pesanan semula pada",
+    saveInventory: "Simpan inventori",
+    bottlesSuffix: "botol",
+    reorderAtPrefix: "Pesanan semula pada",
+    lowFlag: "· RENDAH",
+    trackingLabel: "Penjejakan:",
+    cancelBtn: "Batal",
+    trackingNumPh: "No. penjejakan",
+    carrierPh: "Pembawa (DHL, FedEx…)",
+    markShipped: "Tanda sebagai dihantar",
   },
 
   // ─── Portal pengedar (compact) ─────────────
@@ -982,8 +1097,7 @@ const ms: Translations = {
     restock: {
       crumbCurrent: "Tambah Stok",
       pageTitle: "Tambah Stok dari FUZE",
-      pageSubtitle:
-        "Pesan tong, gaylord atau kontena dari FUZE Direct di Salt Lake City.",
+      pageSubtitle: "Pesan tong, gaylord atau kontena dari FUZE Direct di Salt Lake City.",
     },
     restockNew: {
       crumbCurrent: "Baru",
@@ -1022,8 +1136,7 @@ const ms: Translations = {
     documentsPage: {
       crumbCurrent: "Dokumen",
       pageTitle: "Dokumen",
-      pageSubtitle:
-        "Pek pematuhan, C of A, BOL, dokumen kastam dan import/eksport.",
+      pageSubtitle: "Pek pematuhan, C of A, BOL, dokumen kastam dan import/eksport.",
     },
     testRequestPage: {
       crumbCurrent: "Mohon Ujian",
@@ -1076,17 +1189,26 @@ const ms: Translations = {
     title: "Tambah stok dari FUZE",
     subtitle: "Pesan produk FUZE terus dari ibu pejabat Salt Lake City",
     yourPrice: "Harga FUZE anda",
-    perLiter: "setiap liter", fobSlc: "FOB Salt Lake City",
+    perLiter: "setiap liter",
+    fobSlc: "FOB Salt Lake City",
     pricingNotSet: "Harga belum ditetapkan",
     pricingNotSetBlurb: "Hubungi andrew@fuze47.com untuk menetapkan harga anda",
     newOrder: "Pesanan tambahan baru",
-    selectUnit: "Pilih jenis unit", quantity: "Kuantiti",
-    shipTo: "Hantar ke alamat berdaftar", notes: "Nota (pilihan)",
+    selectUnit: "Pilih jenis unit",
+    quantity: "Kuantiti",
+    shipTo: "Hantar ke alamat berdaftar",
+    notes: "Nota (pilihan)",
     submit: "Hantar pesanan untuk kelulusan",
     pricingRequired: "Harga belum ditetapkan — Hubungi ibu pejabat FUZE",
-    summary: "Ringkasan pesanan", total: "Jumlah", history: "Sejarah pesanan",
-    noOrders: "Belum ada pesanan tambahan", confirmReceipt: "Sahkan penerimaan",
-    unitCarboy: "Tong", unitGaylord: "Gaylord", unit20: "Kontena 20'", unit40: "Kontena 40'",
+    summary: "Ringkasan pesanan",
+    total: "Jumlah",
+    history: "Sejarah pesanan",
+    noOrders: "Belum ada pesanan tambahan",
+    confirmReceipt: "Sahkan penerimaan",
+    unitCarboy: "Tong",
+    unitGaylord: "Gaylord",
+    unit20: "Kontena 20'",
+    unit40: "Kontena 40'",
     internationalMin: "Pengedar antarabangsa: minimum 1 Gaylord (32 tong / 608 L)",
     noShelfLife: "FUZE tiada tarikh luput — stok kekal selama-lamanya",
     everyShipment: "Setiap penghantaran termasuk SDS dan COA melalui QR",
@@ -1096,14 +1218,24 @@ const ms: Translations = {
   // ─── Kelompok pengeluaran ──────────────────
   batches: {
     title: "Kelompok pengeluaran",
-    subtitle: "Setiap kelompok diberi reka bentuk pelekat QR yang dicetak dan dilekatkan secara serupa pada setiap tong 19 L kelompok itu.",
-    newBatch: "+ Kelompok baru", logNew: "Rekod kelompok pengeluaran baru",
-    productionDate: "Tarikh pengeluaran", volumeProduced: "Volum dihasilkan (L)",
-    bottles: "Botol (19 L)", concentration: "Kepekatan (mg/L)",
+    subtitle:
+      "Setiap kelompok diberi reka bentuk pelekat QR yang dicetak dan dilekatkan secara serupa pada setiap tong 19 L kelompok itu.",
+    newBatch: "+ Kelompok baru",
+    logNew: "Rekod kelompok pengeluaran baru",
+    productionDate: "Tarikh pengeluaran",
+    volumeProduced: "Volum dihasilkan (L)",
+    bottles: "Botol (19 L)",
+    concentration: "Kepekatan (mg/L)",
     coaUrl: "URL COA (pilihan semasa penciptaan)",
-    qcPassed: "QC lulus", qcFailed: "QC gagal", coaAttached: "COA dilampir", coaPending: "COA menunggu",
-    ordersFilled: "Pesanan dipenuhi", totalScans: "Jumlah imbasan",
-    stickerQr: "Pelekat QR", downloadPng: "Muat turun PNG", editUpload: "Edit / Muat naik COA",
+    qcPassed: "QC lulus",
+    qcFailed: "QC gagal",
+    coaAttached: "COA dilampir",
+    coaPending: "COA menunggu",
+    ordersFilled: "Pesanan dipenuhi",
+    totalScans: "Jumlah imbasan",
+    stickerQr: "Pelekat QR",
+    downloadPng: "Muat turun PNG",
+    editUpload: "Edit / Muat naik COA",
     empty: "Belum ada kelompok direkodkan",
     emptyHint: "Rekod setiap pengeluaran di sini supaya setiap botol boleh dijejak.",
   },
@@ -1117,8 +1249,10 @@ const ms: Translations = {
     notFoundTitle: "Kelompok tidak dijumpai",
     returnToAtlas: "Kembali ke Atlas →",
     batchVerification: "Pengesahan kelompok",
-    produced: "Dikeluarkan", batchDetails: "Butiran kelompok",
-    bottlesFilled: "Botol diisi", documents: "Dokumen",
+    produced: "Dikeluarkan",
+    batchDetails: "Butiran kelompok",
+    bottlesFilled: "Botol diisi",
+    documents: "Dokumen",
     coa: "Sijil analisis (COA)",
     coaBlurb: "Pengesahan spesifikasi kelompok ini",
     coaPendingNote: "Sijil analisis untuk kelompok ini belum dimuat naik.",
@@ -1207,13 +1341,14 @@ const ms: Translations = {
       uploadFailed: "Muat naik gagal. Sila cuba lagi.",
       savedBanner: "✓ Fail dimuat naik dan disimpan",
       savedBlurb:
-        "Fail anda dalam sistem. Keyakinan penghurai menunjukkan berapa banyak data yang boleh kami ekstrak secara automatik — walaupun pada 0%, PDF disimpan dan pentadbir akan menyemaknya. Ia akan dipaparkan dalam jadual dengan label ⏳ \"Menunggu semakan\".",
+        'Fail anda dalam sistem. Keyakinan penghurai menunjukkan berapa banyak data yang boleh kami ekstrak secara automatik — walaupun pada 0%, PDF disimpan dan pentadbir akan menyemaknya. Ia akan dipaparkan dalam jadual dengan label ⏳ "Menunggu semakan".',
       parsedReport: "Laporan yang dihuraikan",
       aiVisionBadge: "🧠 Penglihatan AI",
       aiVisionBlurb:
         "PDF mempunyai sedikit atau tiada lapisan teks (imbasan imej). Penglihatan Claude AI membaca dokumen secara terus dan mengekstrak medan berikut. Sila semak dengan teliti — pengekstrakan boleh terlepas atau salah tafsir nombor dalam imbasan berkualiti rendah.",
       confidence: "{count}% keyakinan",
-      lowConfidence: "Penghuraian keyakinan rendah. Format mungkin belum disokong lagi. Pentadbir akan menyemak fail yang dimuat naik.",
+      lowConfidence:
+        "Penghuraian keyakinan rendah. Format mungkin belum disokong lagi. Pentadbir akan menyemak fail yang dimuat naik.",
       fieldTestType: "Jenis ujian",
       fieldReportNumber: "Nombor laporan",
       fieldLab: "Makmal",
@@ -1230,19 +1365,22 @@ const ms: Translations = {
       colLab: "Makmal · Tarikh",
       colAction: "Tindakan",
       statusPending: "⏳ Menunggu semakan",
-      statusPendingTitle: "Berjaya disimpan tetapi penghurai tidak boleh mengekstrak data. Pentadbir akan menyemak dan memaut.",
+      statusPendingTitle:
+        "Berjaya disimpan tetapi penghurai tidak boleh mengekstrak data. Pentadbir akan menyemak dan memaut.",
       statusConfirmed: "✓ Disahkan",
       unlinked: "tidak dipaut",
       washes: "{count} basuhan",
       factoryLabel: "kilang: {code}",
       download: "↓ Muat turun",
       awaitingReview: "Menunggu semakan pentadbir",
-      footerNote: "Laporan akan muncul sebagai \"tidak dipaut\" sehingga penghurai memautkannya secara automatik. Jika ia tertunggak melebihi 24h, tulis kepada {email} dan kami akan memautkannya secara manual.",
+      footerNote:
+        'Laporan akan muncul sebagai "tidak dipaut" sehingga penghurai memautkannya secara automatik. Jika ia tertunggak melebihi 24h, tulis kepada {email} dan kami akan memautkannya secara manual.',
     },
     network: {
       crumbCurrent: "Rangkaian jenama",
       pageTitle: "Rangkaian jenama",
-      pageSubtitle: "Jenama yang anda bekalkan melalui Atlas, ditambah jemputan tertunggak. Terima jemputan untuk menyertai rantaian bekalan jenama.",
+      pageSubtitle:
+        "Jenama yang anda bekalkan melalui Atlas, ditambah jemputan tertunggak. Terima jemputan untuk menyertai rantaian bekalan jenama.",
       loading: "Memuat rangkaian...",
       statBrands: "Jenama",
       statPending: "Tertunggak",
@@ -1264,7 +1402,8 @@ const ms: Translations = {
     specs: {
       crumbCurrent: "Spesifikasi jenama",
       pageTitle: "Spesifikasi jenama",
-      pageSubtitle: "Setiap jenama yang mengeluarkan kain dari kilang anda dengan peringkat FUZE dan keperluan kadens ICP. Gunakan ini sebagai helaian rujukan untuk apa yang setiap jenama harapkan.",
+      pageSubtitle:
+        "Setiap jenama yang mengeluarkan kain dari kilang anda dengan peringkat FUZE dan keperluan kadens ICP. Gunakan ini sebagai helaian rujukan untuk apa yang setiap jenama harapkan.",
       loading: "Memuat spesifikasi...",
       noBrands: "Belum ada spesifikasi — tiada jenama dipautkan ke kilang ini pada masa ini.",
       tierLabel: "Peringkat diperlukan:",
@@ -1279,7 +1418,8 @@ const ms: Translations = {
     inventoryView: {
       crumbCurrent: "Inventori FUZE",
       pageTitle: "Inventori FUZE",
-      pageSubtitle: "FUZE sedia ada anda di kilang ini ditambah kadar penggunaan 30 hari dan baki hari yang diunjurkan. Sedia ada = pesanan diterima − penggunaan direkodkan.",
+      pageSubtitle:
+        "FUZE sedia ada anda di kilang ini ditambah kadar penggunaan 30 hari dan baki hari yang diunjurkan. Sedia ada = pesanan diterima − penggunaan direkodkan.",
       loading: "Memuat inventori...",
       onHandLabel: "Sedia ada (L)",
       orderedLabel: "Jumlah diterima (L)",
@@ -1297,10 +1437,12 @@ const ms: Translations = {
     },
     recipeRequests: {
       pageTitle: "Permintaan resipi",
-      pageSubtitle: "Jenama menghantar permintaan untuk resipi FUZE pada kain anda. Akui untuk memulakan kerja; FUZE Ops akan melampirkan resipi yang disahkan apabila pembangunan selesai.",
+      pageSubtitle:
+        "Jenama menghantar permintaan untuk resipi FUZE pada kain anda. Akui untuk memulakan kerja; FUZE Ops akan melampirkan resipi yang disahkan apabila pembangunan selesai.",
       loading: "Memuat permintaan...",
       empty: "Belum ada permintaan resipi.",
-      emptyBlurb: "Apabila jenama meminta resipi untuk salah satu kain anda, ia akan muncul di sini.",
+      emptyBlurb:
+        "Apabila jenama meminta resipi untuk salah satu kain anda, ia akan muncul di sini.",
       statusOpen: "Terbuka",
       statusInDevelopment: "Dalam pembangunan",
       statusRecipeProvided: "Resipi disediakan",
@@ -1313,7 +1455,8 @@ const ms: Translations = {
       notesLabel: "Nota",
       ackButton: "Akui",
       acking: "Mengakui...",
-      ackHint: "Menanda permintaan sebagai dalam pembangunan supaya jenama tahu anda sedang menanganinya.",
+      ackHint:
+        "Menanda permintaan sebagai dalam pembangunan supaya jenama tahu anda sedang menanganinya.",
       ackFailed: "Gagal mengakui",
     },
     orderDetail: {
@@ -1442,18 +1585,20 @@ const ms: Translations = {
       acceptQuote: "Terima sebut harga & hantar",
       acceptingQuote: "Menerima...",
       reviewLater: "Semak kemudian",
-      acceptInfoBlurb: "Menerima menghantar pesanan ini kepada pengurus akaun FUZE anda untuk kelulusan dan pemenuhan.",
+      acceptInfoBlurb:
+        "Menerima menghantar pesanan ini kepada pengurus akaun FUZE anda untuk kelulusan dan pemenuhan.",
       orderTypePrompt: "Apa yang anda ingin pesan?",
       calcToggle: "Kira dari spesifikasi kain",
       calcRecommended: "(disyorkan)",
-      calcIntro: "Masukkan spesifikasi kain anda dan kami akan kira isipadu FUZE yang tepat diperlukan — termasuk penampan sisa anda.",
+      calcIntro:
+        "Masukkan spesifikasi kain anda dan kami akan kira isipadu FUZE yang tepat diperlukan — termasuk penampan sisa anda.",
       calcMethodLabel: "Kaedah rawatan",
       methodExhaustLabel: "Penghabisan (mandian celup)",
       methodExhaustDesc: "Kaedah penghabisan mandian",
       methodPadDryCureLabel: "Pad-Kering-Awet",
       methodPadDryCureDesc: "Foulard + kering + awet",
       methodSprayLabel: "Semburan",
-      methodSprayDesc: "Jarak kepala 6\", 15 m/min",
+      methodSprayDesc: 'Jarak kepala 6", 15 m/min',
       calcMassLabel: "Jumlah jisim kain (kg)",
       calcMassPlaceholder: "Jika anda sudah tahu jumlah jisim, masukkan di sini",
       calcOrCompute: "ATAU kira dari dimensi",
@@ -1509,26 +1654,32 @@ const ms: Translations = {
       brandsAttributionLabel: "Jenama yang pesanan ini ditujukan",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ Tambah jenama lain",
-      brandsAttributionBlurb: "Setiap pesanan mesti dipautkan kepada sekurang-kurangnya satu jenama. Ini menjejaki penggunaan untuk pengurusan akaun, komisen, dan rebat jenama.",
+      brandsAttributionBlurb:
+        "Setiap pesanan mesti dipautkan kepada sekurang-kurangnya satu jenama. Ini menjejaki penggunaan untuk pengurusan akaun, komisen, dan rebat jenama.",
       brandsAttributionSplit: " Bahagikan peratusan isipadu antara jenama.",
       brandSelectPlaceholder: "Pilih jenama...",
       brandNotListed: "Jenama tidak disenaraikan? Mohon untuk menambahnya",
       requestNewBrand: "Mohon jenama baru",
-      requestNewBrandBlurb: "Hantar permintaan dan FUZE akan menghubungi jenama dan menambahkannya ke sistem. Anda boleh meneruskan pesanan anda setelah jenama diluluskan.",
+      requestNewBrandBlurb:
+        "Hantar permintaan dan FUZE akan menghubungi jenama dan menambahkannya ke sistem. Anda boleh meneruskan pesanan anda setelah jenama diluluskan.",
       requestBrandNamePlaceholder: "Nama jenama *",
       requestBrandWebsitePlaceholder: "Laman web (pilihan)",
       requestBrandContactPlaceholder: "Hubungan anda di sana (pilihan)",
       requestBrandSubmit: "Hantar permintaan jenama",
       requestBrandSubmitting: "Menghantar...",
-      requestBrandSuccess: "Permintaan jenama \"{name}\" dihantar! FUZE akan menyemak dan menghubungi.",
+      requestBrandSuccess:
+        'Permintaan jenama "{name}" dihantar! FUZE akan menyemak dan menghubungi.',
       requestBrandFailed: "Gagal menghantar permintaan jenama",
-      atLeastOneBrand: "Sila pilih sekurang-kurangnya satu jenama yang pesanan ini ditujukan. Jika jenama tidak disenaraikan, gunakan 'Mohon jenama baru' untuk menambahnya.",
-      allocationsTotalError: "Peruntukan isipadu jenama hendaklah berjumlah 100%. Buat masa ini: {pct}%",
+      atLeastOneBrand:
+        "Sila pilih sekurang-kurangnya satu jenama yang pesanan ini ditujukan. Jika jenama tidak disenaraikan, gunakan 'Mohon jenama baru' untuk menambahnya.",
+      allocationsTotalError:
+        "Peruntukan isipadu jenama hendaklah berjumlah 100%. Buat masa ini: {pct}%",
       fabricLabelOptional: "Kain (pilihan)",
       fabricSelectPlaceholder: "Pilih kain...",
       fabricHint: "Kain mana yang sedang dirawat?",
       purposeLabel: "Tujuan / Nota",
-      purposePlaceholderSample: "cth. Pembangunan akaun baru — uji FUZE pada jersi polyester untuk Rhone",
+      purposePlaceholderSample:
+        "cth. Pembangunan akaun baru — uji FUZE pada jersi polyester untuk Rhone",
       purposePlaceholderHangtag: "cth. Hangtag bersijil FUZE untuk larian pengeluaran Q3",
       purposePlaceholderDefault: "cth. Larian pengeluaran untuk Jenama X — penghantaran Q3",
       shippingAddressHeader: "Alamat penghantaran",
@@ -1538,7 +1689,8 @@ const ms: Translations = {
       additionalNotesLabel: "Nota tambahan",
       additionalNotesPlaceholder: "Sebarang arahan khas untuk pesanan ini...",
       sampleSubsidyTitle: "Sokongan sampel FUZE",
-      sampleSubsidyBlurb: "FUZE mensubsidi 50% kos pesanan sampel untuk membantu anda membangunkan akaun baru dan menguji kain baru. Sebut harga anda akan mencerminkan subsidi secara automatik.",
+      sampleSubsidyBlurb:
+        "FUZE mensubsidi 50% kos pesanan sampel untuk membantu anda membangunkan akaun baru dan menguji kain baru. Sebut harga anda akan mencerminkan subsidi secara automatik.",
       getQuote: "Dapatkan sebut harga",
       generatingQuote: "Menjana sebut harga...",
       cancel: "Batal",
@@ -1574,7 +1726,8 @@ const ms: Translations = {
       cancelOrder: "Batal pesanan",
       close: "Tutup",
       validationHeader: "Pengesahan aplikasi",
-      validationDetail: "Dijangka {expected} L untuk {mass} kg pada peringkat {tier}. Sebenar: {actual} L.",
+      validationDetail:
+        "Dijangka {expected} L untuk {mass} kg pada peringkat {tier}. Sebenar: {actual} L.",
       validationOk: "Isipadu sepadan dengan matematik aplikasi",
       validationInfo: "Isipadu dalam 10% daripada yang dijangka — okay",
       validationWarn: "Isipadu 10–25% menyimpang — semak",
@@ -1707,7 +1860,8 @@ const ms: Translations = {
       section1Title: "1. Kain & rawatan",
       section2Title: "2. Sebut harga",
       section3Title: "3. Peruntukan jenama",
-      section3Subtitle: "Peruntukkan pesanan ini kepada satu atau lebih jenama. Mesti berjumlah 100%.",
+      section3Subtitle:
+        "Peruntukkan pesanan ini kepada satu atau lebih jenama. Mesti berjumlah 100%.",
       section4Title: "4. Pesanan belian & penghantaran",
       fabricLabel: "Kain",
       fabricSelectPlaceholder: "— pilih kain —",
@@ -1863,13 +2017,20 @@ const ms: Translations = {
 
   // ─── Garis masa kain ───────────────────────
   fabricTimeline: {
-    crumbCurrent: "Garis masa", pageTitle: "FUZE {n} — Kitar hayat",
+    crumbCurrent: "Garis masa",
+    pageTitle: "FUZE {n} — Kitar hayat",
     pageSubtitle: "Setiap peristiwa untuk FUZE {n}, terkini di atas.",
-    loading: "Memuat garis masa…", notFound: "Kain tidak dijumpai.",
+    loading: "Memuat garis masa…",
+    notFound: "Kain tidak dijumpai.",
     forbidden: "Anda tidak mempunyai akses ke garis masa kain ini.",
-    filterAll: "Semua", filterSubmissions: "Penyerahan", filterTests: "Ujian",
-    filterRecipes: "Resipi", filterOrders: "Pesanan", filterConsumption: "Penggunaan",
-    empty: "Tiada peristiwa sepadan dengan penapis.", print: "Cetak",
+    filterAll: "Semua",
+    filterSubmissions: "Penyerahan",
+    filterTests: "Ujian",
+    filterRecipes: "Resipi",
+    filterOrders: "Pesanan",
+    filterConsumption: "Penggunaan",
+    empty: "Tiada peristiwa sepadan dengan penapis.",
+    print: "Cetak",
   },
 
   // ─── Suapan portal ─────────────────────────
@@ -1877,20 +2038,34 @@ const ms: Translations = {
     header: "Apa yang baru sahaja berlaku",
     blurb: "10 peristiwa terkini pada akaun anda.",
     empty: "Tiada apa-apa yang baru — anda terkini.",
-    goTo: "Buka →", loading: "Memuat…",
+    goTo: "Buka →",
+    loading: "Memuat…",
   },
 
   // ─── Perpustakaan ──────────────────────────
   library: {
-    crumbCurrent: "Perpustakaan", pageTitle: "Perpustakaan dokumen",
-    pageSubtitle: "Dokumen rujukan FUZE — TDS, SDS, panduan aplikasi, data kelestarian dan lain-lain. Ditapis mengikut peranan anda.",
+    crumbCurrent: "Perpustakaan",
+    pageTitle: "Perpustakaan dokumen",
+    pageSubtitle:
+      "Dokumen rujukan FUZE — TDS, SDS, panduan aplikasi, data kelestarian dan lain-lain. Ditapis mengikut peranan anda.",
     loading: "Memuat perpustakaan…",
-    catAll: "Semua", catTdsSds: "TDS / SDS", catToxicology: "Toksikologi", catPricing: "Harga",
-    catSustainability: "Kelestarian", catEducation: "Pendidikan", catClaimsCompliance: "Tuntutan & Pematuhan",
-    catApplicationGuide: "Panduan aplikasi", catCaseStudy: "Kajian kes",
-    colTitle: "Tajuk", colDescription: "Penerangan", colCategory: "Kategori", colVersion: "Versi",
-    colEffective: "Berkuat kuasa", colDownload: "Muat turun",
-    noDocs: "Belum ada dokumen untuk peranan anda.", download: "↓ Muat turun",
+    catAll: "Semua",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "Toksikologi",
+    catPricing: "Harga",
+    catSustainability: "Kelestarian",
+    catEducation: "Pendidikan",
+    catClaimsCompliance: "Tuntutan & Pematuhan",
+    catApplicationGuide: "Panduan aplikasi",
+    catCaseStudy: "Kajian kes",
+    colTitle: "Tajuk",
+    colDescription: "Penerangan",
+    colCategory: "Kategori",
+    colVersion: "Versi",
+    colEffective: "Berkuat kuasa",
+    colDownload: "Muat turun",
+    noDocs: "Belum ada dokumen untuk peranan anda.",
+    download: "↓ Muat turun",
   },
 
   // ─── Pentadbir (compact) ───────────────────
@@ -1907,7 +2082,8 @@ const ms: Translations = {
       mPendingApprovals: "Kelulusan tertunda",
       mOverdueCadences: "Irama ICP tertunggak",
       matrixHeader: "Kesihatan Jenama × Kilang",
-      matrixHint: "Setiap sel menunjukkan penyerahan terakhir + ujian ICP terakhir + bendera irama.",
+      matrixHint:
+        "Setiap sel menunjukkan penyerahan terakhir + ujian ICP terakhir + bendera irama.",
       matrixOverdue: "Tertunggak",
       matrixOk: "OK",
       activityHeader: "Aktiviti terkini",
@@ -1959,7 +2135,7 @@ const ms: Translations = {
       save: "Simpan",
       saving: "Menyimpan…",
       cancel: "Batal",
-      delConfirm: "Padam templat \"{name}\"?",
+      delConfirm: 'Padam templat "{name}"?',
       saveFailed: "Simpanan gagal",
     },
     inventory: {
@@ -2037,13 +2213,12 @@ const ms: Translations = {
       gettingStartedTitle: "Bermula",
       gettingStarted1Title: "Tambah kain anda",
       gettingStarted1Body:
-        "Pergi ke Kain dan klik \"+ Tambah Kain\" untuk mendaftar kain anda dengan komposisi, berat, dan butiran binaan.",
+        'Pergi ke Kain dan klik "+ Tambah Kain" untuk mendaftar kain anda dengan komposisi, berat, dan butiran binaan.',
       gettingStarted2Title: "Minta ujian",
       gettingStarted2Body:
-        "Klik \"Minta Ujian\" pada mana-mana kain untuk memilih ujian dan menyerahkan permintaan ujian kepada FUZE atau makmal rakan kongsi.",
+        'Klik "Minta Ujian" pada mana-mana kain untuk memilih ujian dan menyerahkan permintaan ujian kepada FUZE atau makmal rakan kongsi.',
       gettingStarted3Title: "Jejaki kemajuan",
-      gettingStarted3Body:
-        "Pantau penyerahan anda melalui pipeline di halaman Penyerahan.",
+      gettingStarted3Body: "Pantau penyerahan anda melalui pipeline di halaman Penyerahan.",
       yourFabricsHeader: "Kain Anda",
       viewAll: "Lihat Semua →",
       colFuzeNumber: "FUZE #",
@@ -2286,7 +2461,8 @@ const ms: Translations = {
       supportPhonePlaceholder: "+1-555-0100",
       publicSlugLabel: "Slug awam",
       publicSlugPlaceholder: "kuiu",
-      publicSlugHint: "Huruf kecil, tiada ruang. Dirizab untuk halaman awam /b/<slug> masa hadapan.",
+      publicSlugHint:
+        "Huruf kecil, tiada ruang. Dirizab untuk halaman awam /b/<slug> masa hadapan.",
       save: "Simpan profil",
       saving: "Menyimpan…",
     },
@@ -2503,8 +2679,7 @@ const ms: Translations = {
     testsList: {
       crumbCurrent: "Ujian",
       pageTitle: "Hasil Ujian",
-      pageSubtitle:
-        "Hasil disahkan makmal untuk kain dalam rantaian bekalan anda.",
+      pageSubtitle: "Hasil disahkan makmal untuk kain dalam rantaian bekalan anda.",
     },
     libraryPage: {
       crumbCurrent: "Perpustakaan",
@@ -2519,8 +2694,7 @@ const ms: Translations = {
     documentsPage: {
       crumbCurrent: "Dokumen",
       pageTitle: "Dokumen",
-      pageSubtitle:
-        "Pakej pematuhan, gambar ESG, dokumen protokol yang anda kongsi dengan kilang.",
+      pageSubtitle: "Pakej pematuhan, gambar ESG, dokumen protokol yang anda kongsi dengan kilang.",
     },
     testRequestNew: {
       crumbCurrent: "Permintaan Ujian Baru",
@@ -2574,7 +2748,8 @@ const ms: Translations = {
       pageSubtitle:
         "Spesifikasi dari setiap jenama yang fabriknya anda uji. Gunakan ini untuk menilai keputusan terhadap tahap dan irama yang betul.",
       loading: "Memuatkan spesifikasi…",
-      noBrands: "Belum ada spesifikasi jenama — tiada kilang yang anda kendalikan kini terpaut ke jenama dengan spesifikasi yang ditetapkan.",
+      noBrands:
+        "Belum ada spesifikasi jenama — tiada kilang yang anda kendalikan kini terpaut ke jenama dengan spesifikasi yang ditetapkan.",
       tierLabel: "Tahap diperlukan:",
       cadenceHeader: "Irama ICP",
       cadenceEveryOrders: "Setiap {n} pesanan",
@@ -2607,7 +2782,8 @@ const ms: Translations = {
       quickProfileLabel: "Profil Makmal",
       quickProfileDesc: "Kemaskini maklumat anda",
       recentRequestsHeader: "Permintaan Ujian Terkini",
-      noRequests: "Belum ada permintaan ujian. Ia akan muncul di sini apabila pelanggan menghantar pesanan.",
+      noRequests:
+        "Belum ada permintaan ujian. Ia akan muncul di sini apabila pelanggan menghantar pesanan.",
       colPoNumber: "Nombor PO",
       colBrand: "Jenama",
       colFabric: "Fabrik",
@@ -2672,8 +2848,7 @@ const ms: Translations = {
     profilePage: {
       crumbCurrent: "Profil",
       pageTitle: "Profil Makmal",
-      pageSubtitle:
-        "Kemaskini maklumat hubungan, keupayaan dan masa pemulangan makmal anda.",
+      pageSubtitle: "Kemaskini maklumat hubungan, keupayaan dan masa pemulangan makmal anda.",
     },
     teamPage: {
       crumbCurrent: "Pasukan",
@@ -2703,12 +2878,20 @@ const ms: Translations = {
   // ─── Dokumen produk ────────────────────────
   productDocs: {
     title: "Dokumen produk",
-    subtitle: "Dokumen sepunya bagi keseluruhan produk (TDS, SDS, panduan aplikasi). Statik dan terpakai pada setiap kelompok. COA khusus kelompok dimuat naik dalam Kelompok Pengeluaran.",
-    upload: "Muat naik", update: "Kemas kini", cancel: "Batal", save: "Simpan",
+    subtitle:
+      "Dokumen sepunya bagi keseluruhan produk (TDS, SDS, panduan aplikasi). Statik dan terpakai pada setiap kelompok. COA khusus kelompok dimuat naik dalam Kelompok Pengeluaran.",
+    upload: "Muat naik",
+    update: "Kemas kini",
+    cancel: "Batal",
+    save: "Simpan",
     noDoc: "Dokumen belum dimuat naik.",
-    uploadedBy: "Dimuat naik oleh", viewFile: "Lihat fail →",
-    titleField: "Tajuk", version: "Versi (cth. v3.1)", fileUrl: "URL fail (PDF)",
-    effectiveDate: "Tarikh berkuat kuasa", description: "Penerangan / nota",
+    uploadedBy: "Dimuat naik oleh",
+    viewFile: "Lihat fail →",
+    titleField: "Tajuk",
+    version: "Versi (cth. v3.1)",
+    fileUrl: "URL fail (PDF)",
+    effectiveDate: "Tarikh berkuat kuasa",
+    description: "Penerangan / nota",
   },
 
   recipeReport: {
@@ -2725,7 +2908,8 @@ const ms: Translations = {
     method: "Kaedah",
     measuredPickup: "Pickup terukur",
     dryToWetBasis: "kering-ke-basah · purata tiga sampel",
-    pickupDataUnusable: "⚠ Data pickup tidak boleh digunakan — jangan bergantung pada nilai resipi di bawah.",
+    pickupDataUnusable:
+      "⚠ Data pickup tidak boleh digunakan — jangan bergantung pada nilai resipi di bawah.",
     pickupRerun:
       "Tiada rekod pickup kering-ke-basah yang sah. Jalankan semula ujian bangku ini dengan sampel kering ditimbang sebelum dan selepas FUZE pad pass.",
     fourTierTitle: "Resipi Mandi Empat Tahap — g FUZE setiap L mandi",
@@ -2763,7 +2947,7 @@ const ms: Translations = {
     effectivePickup: "Pickup berkesan",
     tooWet: "terlalu basah",
     adjustmentFooter:
-      "\"terlalu basah\" bermaksud kelembapan masuk berada pada atau melebihi pickup keseimbangan padder — fabrik tidak boleh menerima mandi FUZE tambahan pada sasaran tahap itu. Keringkan fabrik lebih lanjut sebelum rawatan, atau gunakan mandi yang lebih pekat (tahap lebih rendah → resipi asas mg/kg lebih tinggi).",
+      '"terlalu basah" bermaksud kelembapan masuk berada pada atau melebihi pickup keseimbangan padder — fabrik tidak boleh menerima mandi FUZE tambahan pada sasaran tahap itu. Keringkan fabrik lebih lanjut sebelum rawatan, atau gunakan mandi yang lebih pekat (tahap lebih rendah → resipi asas mg/kg lebih tinggi).',
     measurements: "Pengukuran",
     triplicateRuns: "Tiga larian sampel",
     run: "Larian",
@@ -2884,8 +3068,7 @@ const ms: Translations = {
   verifyBatch: {
     authRequired: "Log Masuk Atlas Diperlukan",
     authBatchPrefix: "Kelompok",
-    authBlurb:
-      "butiran — termasuk COA, TDS, SDS — hanya tersedia kepada pengguna Atlas.",
+    authBlurb: "butiran — termasuk COA, TDS, SDS — hanya tersedia kepada pengguna Atlas.",
     loginCta: "Log masuk ke Atlas →",
     noAccountQuestion: "Tiada akaun? Hubungi",
     notFoundTitle: "Kelompok Tidak Dijumpai",
@@ -2967,7 +3150,8 @@ const ms: Translations = {
     sampleConditionPlaceholder: "Baik, Rosak, dsb.",
     saveChanges: "Simpan Perubahan",
     advanceTo: "Majukan ke {status}?",
-    advanceMessage: "Ini akan mengemas kini status penghantaran dan mencatat peristiwa rantaian jagaan. Tindakan ini boleh diundur oleh pentadbir.",
+    advanceMessage:
+      "Ini akan mengemas kini status penghantaran dan mencatat peristiwa rantaian jagaan. Tindakan ini boleh diundur oleh pentadbir.",
     updateTo: "Kemas kini ke {status}",
     statusUpdated: "Status penghantaran dikemas kini ke {status}",
     failedUpdateStatus: "Gagal mengemas kini status penghantaran",
@@ -3028,8 +3212,10 @@ const ms: Translations = {
     invoiceMarkedAs: "Invois ditandakan sebagai {status}",
     markPaidPrompt: "Tandakan invois ini sebagai dibayar?",
     cancelInvoicePrompt: "Batalkan invois ini?",
-    paidConfirmMsg: "Ini akan merekodkan invois sebagai dibayar dan mengemas kini pengiraan hasil. Anda pasti?",
-    cancelConfirmMsg: "Ini akan membatalkan invois. Anda boleh menukar status semula kemudian jika perlu.",
+    paidConfirmMsg:
+      "Ini akan merekodkan invois sebagai dibayar dan mengemas kini pengiraan hasil. Anda pasti?",
+    cancelConfirmMsg:
+      "Ini akan membatalkan invois. Anda boleh menukar status semula kemudian jika perlu.",
     markAsPaid: "Tandakan Dibayar",
     cancelInvoice: "Batalkan Invois",
     confirm: "Sahkan",
@@ -3058,7 +3244,8 @@ const ms: Translations = {
     moveBrandHint: "Pindahkan kenalan ini ke jenama lain (pertukaran kerjaya, M&A, dll.)",
     moveBrandBtn: "↪ Pindah ke jenama lain",
     moveContactTitle: "Pindahkan kenalan ke jenama lain",
-    moveContactDesc: "Nota dicatatkan pada garis masa jenama lama dan baharu supaya jejak audit kekal bersih.",
+    moveContactDesc:
+      "Nota dicatatkan pada garis masa jenama lama dan baharu supaya jejak audit kekal bersih.",
     searchBrands: "Cari jenama...",
     noMatches: "Tiada padanan.",
     current: "(semasa)",
@@ -3080,7 +3267,8 @@ const ms: Translations = {
     subject: "Subjek",
     message: "Mesej",
     attachments: "Lampiran",
-    attachmentsHint: "Lepaskan fail di sini atau klik untuk melampirkan (PDF, DOCX, imej, dll. — jumlah 25 MB)",
+    attachmentsHint:
+      "Lepaskan fail di sini atau klik untuk melampirkan (PDF, DOCX, imej, dll. — jumlah 25 MB)",
     attachmentsExceed: "Lampiran melebihi 25 MB — Resend tidak akan menerimanya.",
     removeFile: "Buang {name}",
     sending: "Menghantar…",
@@ -3188,7 +3376,7 @@ const ms: Translations = {
     days: "Hari",
     rush: "Segera",
     preferredLabel: "Pilihan",
-    deletePrompt: "Padam \"{name}\"?",
+    deletePrompt: 'Padam "{name}"?',
     uploadedToast: "Dimuat naik {name}",
     deletedToast: "Dipadam {name}",
     labAdded: "Makmal berjaya ditambah",
@@ -3201,14 +3389,16 @@ const ms: Translations = {
   educationMain: {
     kicker: "Asas FUZE",
     pageTitle: "Bagaimana FUZE sebenarnya berfungsi — dan mengapa ia berbeza",
-    pageIntro: "Pengenalan empat bahagian mengenai apa yang FUZE letakkan pada fabrik, bagaimana ia membunuh bakteria, ujian mana yang mengukurnya dengan tepat, dan apa maknanya apabila jenama memilih antara kami dengan pesaing kimia ion logam / zink / QAC.",
+    pageIntro:
+      "Pengenalan empat bahagian mengenai apa yang FUZE letakkan pada fabrik, bagaimana ia membunuh bakteria, ujian mana yang mengukurnya dengan tepat, dan apa maknanya apabila jenama memilih antara kami dengan pesaing kimia ion logam / zink / QAC.",
     forBrands: "Untuk jenama",
     forFactories: "Untuk kilang",
     forDistributors: "Untuk pengedar",
     forSalesReps: "Untuk wakil jualan",
     segmentKicker: "Tawaran mengikut segmen",
     segmentTitle: "FUZE untuk industri khusus anda",
-    segmentIntro: "Sains di atas adalah universal. Setiap segmen di bawah mempunyai tangga tier FUZE yang disyorkan, susunan ujian, tanda regulatori, dan cangkuk jangkauan yang disesuaikan dengan audiens itu.",
+    segmentIntro:
+      "Sains di atas adalah universal. Setiap segmen di bawah mempunyai tangga tier FUZE yang disyorkan, susunan ujian, tanda regulatori, dan cangkuk jangkauan yang disesuaikan dengan audiens itu.",
     openSegment: "Buka halaman segmen →",
     dosageKicker: "Bahagian 1 — Jejak",
     mechanismKicker: "Bahagian 2 — Mekanisme",
@@ -3225,7 +3415,8 @@ const ms: Translations = {
 
   meetingsAdmin: {
     pageTitle: "Mesyuarat & Kalendar",
-    pageSubtitle: "Jadualkan mesyuarat, jejak pencapaian saluran paip, segerak dengan Teams & Kalendar",
+    pageSubtitle:
+      "Jadualkan mesyuarat, jejak pencapaian saluran paip, segerak dengan Teams & Kalendar",
     newMeeting: "+ Mesyuarat Baharu",
     loadMeetingsContext: "Muatkan mesyuarat",
     networkLoadError: "Ralat rangkaian semasa memuatkan mesyuarat.",
@@ -3277,10 +3468,12 @@ const ms: Translations = {
     typeSowReview: "Tinjauan SOW",
     typeCustom: "Tersuai",
     deleteMeetingTitle: "Padam Mesyuarat?",
-    deleteMeetingMsg: "Ini akan memadam mesyuarat ini secara kekal. Tindakan ini tidak boleh diundur.",
+    deleteMeetingMsg:
+      "Ini akan memadam mesyuarat ini secara kekal. Tindakan ini tidak boleh diundur.",
     deleteMeetingConfirm: "Padam Mesyuarat",
     cancelMeetingTitle: "Batalkan Mesyuarat?",
-    cancelMeetingMsg: "Ini akan menandakan mesyuarat sebagai dibatalkan. Anda masih boleh melihatnya dalam penapis dibatalkan.",
+    cancelMeetingMsg:
+      "Ini akan menandakan mesyuarat sebagai dibatalkan. Anda masih boleh melihatnya dalam penapis dibatalkan.",
     cancelMeetingConfirm: "Batalkan Mesyuarat",
     scheduleFromTpl: "Jadualkan: {tpl}",
     newMeetingTitle: "Mesyuarat Baharu",
@@ -3351,7 +3544,8 @@ const ms: Translations = {
     notes: "Nota",
     saveChanges: "Simpan Perubahan",
     deleteRecipeTitle: "Padam Resipi?",
-    deleteRecipeMsg: "Ini akan memadam resipi ini secara kekal daripada perpustakaan. Tindakan ini tidak boleh diundur.",
+    deleteRecipeMsg:
+      "Ini akan memadam resipi ini secara kekal daripada perpustakaan. Tindakan ini tidak boleh diundur.",
     deleteRecipeConfirm: "Padam Resipi",
     recipeCreated: "Resipi dicipta",
     failedCreate: "Gagal mencipta resipi",
@@ -3359,7 +3553,7 @@ const ms: Translations = {
     failedUpdate: "Gagal mengemas kini resipi",
     recipeDeleted: "Resipi dipadam",
     failedDelete: "Gagal memadam resipi",
-    recipeCloned: "Resipi diklon sebagai \"{name}\"",
+    recipeCloned: 'Resipi diklon sebagai "{name}"',
     failedClone: "Gagal mengklon resipi",
     copySuffix: "(Salinan)",
   },
@@ -3420,7 +3614,7 @@ const ms: Translations = {
     estimatedTotal: "Anggaran Jumlah:",
     cancelBtn: "Batal",
     createBtn: "Cipta PO & Simpan Draf",
-    noRequestsWithStatus: "Tiada permintaan ujian berstatus \"{label}\"",
+    noRequestsWithStatus: 'Tiada permintaan ujian berstatus "{label}"',
     noRequestsYet: "Belum ada permintaan ujian",
     createFirst: "Cipta permintaan ujian pertama anda",
     returnedForRevision: "Dipulangkan untuk pembetulan",
@@ -3537,7 +3731,7 @@ const ms: Translations = {
     manageCategoryTooltip: "Urus kategori",
     noDocsThisCategory: "Tiada dokumen dalam kategori ini.",
     noDocsYet: "Belum ada dokumen pematuhan dimuat naik.",
-    getStartedHint: "Klik \"Muat Naik Dokumen\" untuk bermula.",
+    getStartedHint: 'Klik "Muat Naik Dokumen" untuk bermula.',
     colDocument: "Dokumen",
     colCategory: "Kategori",
     colVersion: "Versi",
@@ -3575,7 +3769,8 @@ const ms: Translations = {
     saveChanges: "Simpan Perubahan",
     cancel: "Batal",
     deleteDocConfirmTitle: "Padam Dokumen?",
-    deleteDocConfirmMsg: "Ini akan membuang dokumen pematuhan ini daripada perpustakaan secara kekal. Tindakan ini tidak boleh diundur.",
+    deleteDocConfirmMsg:
+      "Ini akan membuang dokumen pematuhan ini daripada perpustakaan secara kekal. Tindakan ini tidak boleh diundur.",
     deleteDocConfirmBtn: "Padam Dokumen",
     manageHeaderTemplate: "Urus: {icon} {label}",
     inCategoryCount: "{count} {label} dalam kategori ini",
@@ -3587,7 +3782,8 @@ const ms: Translations = {
     renameCount: "Namakan semula {count} {label}",
     renaming: "Menamakan semula...",
     back: "Kembali",
-    deleteCategoryWarning: "Kesemua {count} {label} akan dipindahkan ke kategori yang anda pilih di bawah.",
+    deleteCategoryWarning:
+      "Kesemua {count} {label} akan dipindahkan ke kategori yang anda pilih di bawah.",
     moveDocsTo: "Pindahkan dokumen ke",
     deleting: "Memadam...",
     deleteCategoryConfirm: "Padam Kategori & Pindahkan Dokumen",
@@ -3626,20 +3822,26 @@ const ms: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "Protokol Ujian Bertauliah FUZE",
-    metaDescription: "Protokol ujian wajib untuk fabrik dirawat FUZE. Pengesahan ICP-dahulu, pensterilan UV sahaja, medium pertumbuhan rendah sulfur, ASTM E2149 sebagai ujian utama.",
+    metaDescription:
+      "Protokol ujian wajib untuk fabrik dirawat FUZE. Pengesahan ICP-dahulu, pensterilan UV sahaja, medium pertumbuhan rendah sulfur, ASTM E2149 sebagai ujian utama.",
     breadcrumbEducation: "Pendidikan",
     breadcrumbCurrent: "Protokol Ujian Bertauliah",
     requiredReadingBadge: "Bacaan wajib",
     pageTitle: "Protokol Ujian Bertauliah FUZE",
-    heroBlurb: "Ini adalah satu-satunya protokol ujian yang akan disokong oleh FUZE Technologies. Sebarang penyimpangan — pensterilan berbeza, medium pertumbuhan berbeza, tempoh kontak berbeza, atau melangkau pengesahan ICP — membatalkan keputusan dan membazirkan masa dan wang semua orang. Baca halaman ini sepenuhnya sebelum meminta ujian, memohon akses Atlas, atau menghantar sampel ke mana-mana makmal.",
+    heroBlurb:
+      "Ini adalah satu-satunya protokol ujian yang akan disokong oleh FUZE Technologies. Sebarang penyimpangan — pensterilan berbeza, medium pertumbuhan berbeza, tempoh kontak berbeza, atau melangkau pengesahan ICP — membatalkan keputusan dan membazirkan masa dan wang semua orang. Baca halaman ini sepenuhnya sebelum meminta ujian, memohon akses Atlas, atau menghantar sampel ke mana-mana makmal.",
     sevenRulesLabel: "Tujuh peraturan",
-    rule1: "ICP dahulu. Tiada ujian antimikrob bermula tanpa pengesahan ICP muatan fabrik dalam mg/kg.",
-    rule2: "Pensterilan adalah UV SAHAJA. Autoklaf pada 120°C membuka nilon, poliester, dan campuran sintetik — memusnahkan ujian.",
+    rule1:
+      "ICP dahulu. Tiada ujian antimikrob bermula tanpa pengesahan ICP muatan fabrik dalam mg/kg.",
+    rule2:
+      "Pensterilan adalah UV SAHAJA. Autoklaf pada 120°C membuka nilon, poliester, dan campuran sintetik — memusnahkan ujian.",
     rule3: "Medium pertumbuhan adalah rendah sulfur. Mueller Hinton Broth diutamakan.",
     rule4: "Masa kontak ASTM E2149 adalah minimum 24 jam. Gunakan E. coli sebagai organisma ujian.",
     rule5: "ASTM E2149 ialah ujian utama yang disyorkan untuk setiap tier FUZE.",
-    rule6: "AATCC 100, ISO 20743, dan JIS L 1902 hanya disokong pada ICP ≥ 1.0 mg/kg (F1 Full Spectrum) dengan pensterilan UV.",
-    rule7: "Gunakan organisma ujian yang betul mengikut kaedah (lihat jadual di §4b). Untuk tuntutan anti-bau / pakaian aktif, jalankan Moraxella osloensis.",
+    rule6:
+      "AATCC 100, ISO 20743, dan JIS L 1902 hanya disokong pada ICP ≥ 1.0 mg/kg (F1 Full Spectrum) dengan pensterilan UV.",
+    rule7:
+      "Gunakan organisma ujian yang betul mengikut kaedah (lihat jadual di §4b). Untuk tuntutan anti-bau / pakaian aktif, jalankan Moraxella osloensis.",
     section1Title: "ICP Dahulu — Tiada Pengecualian",
     section2Title: "Pensterilan — UV Sahaja",
     section3Title: "Medium Pertumbuhan — Rendah Sulfur",
@@ -3664,20 +3866,25 @@ const ms: Translations = {
     antiOdorBadge: "Penempatan anti-bau — mengapa Moraxella penting",
     runItLabel: "Cara menjalankannya:",
     questionsCardTitle: "Soalan tentang protokol?",
-    questionsCardBlurb: "Tanya dalam sembang FAQ AI FUZE — ia mempunyai protokol ini diindeks dan boleh menjawab soalan khusus tentang ambang ICP, pemilihan makmal, penyediaan sampel, urutan ujian, atau cara meminta makmal anda untuk syarat yang betul.",
+    questionsCardBlurb:
+      "Tanya dalam sembang FAQ AI FUZE — ia mempunyai protokol ini diindeks dan boleh menjawab soalan khusus tentang ambang ICP, pemilihan makmal, penyediaan sampel, urutan ujian, atau cara meminta makmal anda untuk syarat yang betul.",
     openFaqBtn: "Buka FAQ AI FUZE →",
-    versionFooter: "Protokol v1.0 · Diterbitkan 2026-05-20 · Berdasarkan bateri pengesahan BV Hong Kong (Mei 2026) dan siasatan kegagalan CAI-Textile. Kemas kini diterbitkan setiap suku tahun.",
+    versionFooter:
+      "Protokol v1.0 · Diterbitkan 2026-05-20 · Berdasarkan bateri pengesahan BV Hong Kong (Mei 2026) dan siasatan kegagalan CAI-Textile. Kemas kini diterbitkan setiap suku tahun.",
   },
 
   educationLifecycle: {
     metaTitle: "Analisis Kitaran Hidup FUZE",
-    metaDescription: "LCA buaian-ke-kubur untuk rawatan tekstil antimikrob FUZE — pengeluaran, pengedaran, aplikasi, fasa penggunaan, akhir hayat.",
+    metaDescription:
+      "LCA buaian-ke-kubur untuk rawatan tekstil antimikrob FUZE — pengeluaran, pengedaran, aplikasi, fasa penggunaan, akhir hayat.",
     backLink: "← Kembali ke Asas FUZE",
     heroEyebrow: "Analisis Kitaran Hidup",
     heroTitle: "FUZE — Buaian ke Kubur",
-    heroBlurbPrefix: "Profil persekitaran lima peringkat berstruktur untuk rawatan antimikrob FUZE, mengikut",
+    heroBlurbPrefix:
+      "Profil persekitaran lima peringkat berstruktur untuk rawatan antimikrob FUZE, mengikut",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " rangka kerja LCA. Unit fungsi: satu meter persegi fabrik kait dirawat F1 (200 g/m², 100 kitaran basuh industri). Sempadan sistem: buaian-ke-kubur, tiada pengecualian.",
+    heroBlurbSuffix:
+      " rangka kerja LCA. Unit fungsi: satu meter persegi fabrik kait dirawat F1 (200 g/m², 100 kitaran basuh industri). Sempadan sistem: buaian-ke-kubur, tiada pengecualian.",
     badgeBrandTeams: "Untuk pasukan kemampanan jenama",
     badgeFramework: "Rangka kerja ISO 14040 / 14044",
     badgeCradle: "Buaian-ke-kubur",
@@ -3686,43 +3893,55 @@ const ms: Translations = {
     stageOfTemplate: "Peringkat {n} daripada 5 — {label}",
     compareEyebrow: "Analisis perbandingan",
     compareTitle: "FUZE berbanding kimia antimikrob konvensional",
-    compareBlurb: "Perbandingan bersebelahan terhadap tiga kimia konvensional paling lazim digunakan dalam kemasan pakaian dan tekstil rumah.",
+    compareBlurb:
+      "Perbandingan bersebelahan terhadap tiga kimia konvensional paling lazim digunakan dalam kemasan pakaian dan tekstil rumah.",
     compareColAttribute: "Atribut",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "Perbezaan paling material ialah muatan aktif pada fabrik. FUZE mencapai prestasi antimikrob setara atau lebih baik pada muatan aktif 50–500× lebih rendah daripada kimia peresap konvensional — pemacu asas profil persekitaran FUZE merentas setiap peringkat kitaran hidup hiliran.",
+    compareFooter:
+      "Perbezaan paling material ialah muatan aktif pada fabrik. FUZE mencapai prestasi antimikrob setara atau lebih baik pada muatan aktif 50–500× lebih rendah daripada kimia peresap konvensional — pemacu asas profil persekitaran FUZE merentas setiap peringkat kitaran hidup hiliran.",
     headlineEyebrow: "Tajuk utama",
     headlineNumber: "50–500×",
     headlineMid: " muatan aktif lebih rendah pada fabrik dengan ",
     headlineEquivalent: "setara atau lebih baik",
     headlineSuffix: " prestasi antimikrob",
-    headlineBlurb: "berbanding kemasan ion logam (Silvadur, Polygiene) dan ammonium kuaterner konvensional. Kurang bahan aktif bermakna kurang bahan suapan, kurang efluen basuh, kurang beban rawatan air sisa, dan kurang pelepasan persekitaran hiliran pada setiap peringkat kitaran hidup berikutnya.",
+    headlineBlurb:
+      "berbanding kemasan ion logam (Silvadur, Polygiene) dan ammonium kuaterner konvensional. Kurang bahan aktif bermakna kurang bahan suapan, kurang efluen basuh, kurang beban rawatan air sisa, dan kurang pelepasan persekitaran hiliran pada setiap peringkat kitaran hidup berikutnya.",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® diluluskan",
     badgeEPA: "Berdaftar persekutuan EPA",
     badgePFASfree: "PFAS-free",
     esgTitle: "Apa ini bermakna dalam laporan ESG / kemampanan anda",
     esgBullet1Title: "Tuntutan bahan suapan kitaran",
-    esgBullet1Text: " — FUZE dihasilkan daripada elektronik akhir hayat, menyokong komitmen ekonomi kitaran anda.",
+    esgBullet1Text:
+      " — FUZE dihasilkan daripada elektronik akhir hayat, menyokong komitmen ekonomi kitaran anda.",
     esgBullet2Title: "Pengeluaran berkeupayaan sifar-bersih",
-    esgBullet2Text: " — sel pengeluaran serasi solar, menyokong komitmen tenaga boleh diperbaharui di hulu rantaian bekalan anda.",
+    esgBullet2Text:
+      " — sel pengeluaran serasi solar, menyokong komitmen tenaga boleh diperbaharui di hulu rantaian bekalan anda.",
     esgBullet3Title: "Sifar pelepasan logam efluen basuh",
-    esgBullet3Text: " — FUZE adalah tidak meresap mengikut reka bentuk. Sumbangan hiliran anda kepada beban rawatan air perbandaran daripada kemasan ini = 0.",
+    esgBullet3Text:
+      " — FUZE adalah tidak meresap mengikut reka bentuk. Sumbangan hiliran anda kepada beban rawatan air perbandaran daripada kemasan ini = 0.",
     esgBullet4Title: "PFAS-free, bebas formaldehid, bebas pengikat",
-    esgBullet4Text: " — setiap input petrokimia yang diperlukan oleh saingan, FUZE menghapuskannya.",
+    esgBullet4Text:
+      " — setiap input petrokimia yang diperlukan oleh saingan, FUZE menghapuskannya.",
     esgBullet5Title: "Serasi kitar semula mekanikal dan kimia",
-    esgBullet5Text: " — artikel dirawat boleh kembali ke program kitaran anda tanpa mencemari aliran gentian terpulih.",
+    esgBullet5Text:
+      " — artikel dirawat boleh kembali ke program kitaran anda tanpa mencemari aliran gentian terpulih.",
     esgBullet6Title: "Serasi ZDHC MRSL",
     esgBullet6Text: " — tiada bahan yang ditandakan. Serasi dengan ZDHC Conformance Level 3.",
     methodologyEyebrow: "Nota metodologi",
     methodologyTitle: "Mengapa ASTM E2149 adalah ujian keberkesanan utama FUZE",
-    methodologyPara1: "Pasukan kemampanan jenama sering bertanya mengapa ujian keberkesanan utama FUZE dilaporkan di bawah ASTM E2149 dan bukan AATCC 100 pada F3 dan F4. Jawapan ringkas: ASTM E2149 adalah ujian kontak dinamik yang direka untuk kimia pembunuhan kontak bukan-meresap. Ia memberi ganjaran kepada kontak fizikal langsung antara sel bakteria dan permukaan gentian terikat metamaterial — iaitu tepat mekanisme FUZE.",
-    methodologyPara2Lead: "AATCC 100 menyusun lapisan fabrik di sekeliling kupon yang diinokulasi dan mengukur unit pembentuk koloni yang terselamat. Ia direka untuk antimikrob ",
+    methodologyPara1:
+      "Pasukan kemampanan jenama sering bertanya mengapa ujian keberkesanan utama FUZE dilaporkan di bawah ASTM E2149 dan bukan AATCC 100 pada F3 dan F4. Jawapan ringkas: ASTM E2149 adalah ujian kontak dinamik yang direka untuk kimia pembunuhan kontak bukan-meresap. Ia memberi ganjaran kepada kontak fizikal langsung antara sel bakteria dan permukaan gentian terikat metamaterial — iaitu tepat mekanisme FUZE.",
+    methodologyPara2Lead:
+      "AATCC 100 menyusun lapisan fabrik di sekeliling kupon yang diinokulasi dan mengukur unit pembentuk koloni yang terselamat. Ia direka untuk antimikrob ",
     methodologyPara2Em: "peresap",
-    methodologyPara2Suffix: " — kimia yang melepaskan ion ke dalam lembapan sekeliling dan membunuh bakteria melalui medan ion itu. Geometri berlapis membantu kimia peresap; ion yang dilepaskan menepu ruang antara lapisan.",
-    methodologyPara3: "FUZE lulus AATCC 100 pada tier yang lebih tinggi (F1 dan F2) di mana ketumpatan metamaterial mencukupi untuk mengatasi geometri ujian. Untuk F3 dan F4, ujian keberkesanan utama yang sesuai ialah ASTM E2149. Audit jenama menerima ASTM E2149 merentas keempat-empat tier dengan AATCC 100 di sebelah pada F1 dan F2 sebagai pandangan pelengkap.",
+    methodologyPara2Suffix:
+      " — kimia yang melepaskan ion ke dalam lembapan sekeliling dan membunuh bakteria melalui medan ion itu. Geometri berlapis membantu kimia peresap; ion yang dilepaskan menepu ruang antara lapisan.",
+    methodologyPara3:
+      "FUZE lulus AATCC 100 pada tier yang lebih tinggi (F1 dan F2) di mana ketumpatan metamaterial mencukupi untuk mengatasi geometri ujian. Untuk F3 dan F4, ujian keberkesanan utama yang sesuai ialah ASTM E2149. Audit jenama menerima ASTM E2149 merentas keempat-empat tier dengan AATCC 100 di sebelah pada F1 dan F2 sebagai pandangan pelengkap.",
     ctaBack: "← Kembali ke Asas FUZE",
     ctaStory: "Kisah FUZE →",
     ctaApplication: "Kaedah aplikasi →",
@@ -3811,12 +4030,14 @@ const ms: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "Permohonan Dihantar",
-    submittedBlurb: "Terima kasih atas minat anda menjadi kilang rakan kongsi FUZE. Pasukan kami akan menyemak permohonan anda dan menghubungi dalam masa 2-3 hari bekerja.",
+    submittedBlurb:
+      "Terima kasih atas minat anda menjadi kilang rakan kongsi FUZE. Pasukan kami akan menyemak permohonan anda dan menghubungi dalam masa 2-3 hari bekerja.",
     alreadyHaveAccount: "Sudah ada akaun?",
     signIn: "Log masuk",
     pageEyebrow: "Permohonan Akses Portal Kilang",
     cardTitle: "Mohon Akses Portal",
-    cardBlurb: "Lengkapkan borang di bawah untuk memohon akses ke Portal Kilang FUZE. Urus penyerahan fabrik, jejak rawatan FUZE, dan bekerjasama dengan jenama.",
+    cardBlurb:
+      "Lengkapkan borang di bawah untuk memohon akses ke Portal Kilang FUZE. Urus penyerahan fabrik, jejak rawatan FUZE, dan bekerjasama dengan jenama.",
     section1Title: "Maklumat Anda",
     section2Title: "Butiran Kilang",
     section3Title: "Keupayaan Kilang",
@@ -3857,7 +4078,8 @@ const ms: Translations = {
     productTypesPlaceholder: "cth., Pakaian sukan, Denim, Tekstil perubatan",
     methodsLabel: "Kaedah Aplikasi FUZE yang Diminati",
     notesLabel: "Nota Tambahan",
-    notesPlaceholder: "Beritahu kami tentang kilang anda dan mengapa anda berminat bekerjasama dengan FUZE...",
+    notesPlaceholder:
+      "Beritahu kami tentang kilang anda dan mengapa anda berminat bekerjasama dengan FUZE...",
     submittingBtn: "Menghantar...",
     submitBtn: "Hantar Permohonan Akses",
     pageFooter: "FUZE Biotech Inc. · Platform Perisikan Tekstil",
@@ -3924,7 +4146,7 @@ const ms: Translations = {
     modalTitle: "Luluskan Permohonan Akses",
     modalFromTemplate: " daripada ",
     modalProvidedLabel: "Nama syarikat yang mereka berikan:",
-    modalSaveAsLabel: "Simpan sebagai (sunting jika perlu — cth. tambah bandar \"BV Xiaoxing\"):",
+    modalSaveAsLabel: 'Simpan sebagai (sunting jika perlu — cth. tambah bandar "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "Nama syarikat kanonikal",
     modalRequestSuffix: " permohonan",
     modalTypeChangedTemplate: "(asalnya {type} — anda mengubahnya)",
@@ -3943,18 +4165,20 @@ const ms: Translations = {
     modalRoleSalesManager: "Pengurus Jualan",
     modalRoleEmployee: "Pekerja",
     modalRoleAdmin: "Pentadbir",
-    modalInternalNote: "✓ Pengguna dalaman — tidak akan mencipta atau memautkan mana-mana jenama/kilang/makmal/pengedar.",
+    modalInternalNote:
+      "✓ Pengguna dalaman — tidak akan mencipta atau memautkan mana-mana jenama/kilang/makmal/pengedar.",
     modalLinkExisting: "Pautkan ke {entity} sedia ada:",
     modalSearchPlaceholder: "Cari {entities}...",
     modalNoMatching: "Tiada {entities} sepadan dijumpai",
-    modalCrossTypeHeader: "💡 Menemui padanan dalam jenis entiti lain — mungkin salah satu daripadanya?",
+    modalCrossTypeHeader:
+      "💡 Menemui padanan dalam jenis entiti lain — mungkin salah satu daripadanya?",
     modalSwitchToTemplate: "tukar ke {type}",
     modalCreateNew: "+ Cipta {entity} baharu:",
     modalSelectOrCreate: "Sila pilih {entity} sedia ada atau pilih untuk mencipta yang baharu",
     modalCancelBtn: "Batal",
     modalApproveAsTemplate: "Luluskan sebagai {role}",
     modalApproveLinkTemplate: "Luluskan & Pautkan ke {name}",
-    modalApproveCreateTemplate: "Luluskan & Cipta \"{name}\"",
+    modalApproveCreateTemplate: 'Luluskan & Cipta "{name}"',
     modalApproveCreateFallback: "Syarikat",
     factoriesPlural: "kilang",
     entityPluralSuffix: "",
@@ -3972,7 +4196,8 @@ const ms: Translations = {
     cancelBtn: "Batal",
     addUserBtn: "+ Tambah Pengguna",
     unassignedHeaderTemplate: "{count} {label} aktif tiada tugasan entiti",
-    unassignedBlurb: "Pengguna ini mempunyai peranan yang memerlukan pautan jenama/kilang/pengedar/makmal, tetapi tiada yang ditetapkan. Mereka boleh log masuk tetapi portal mereka akan kosong sehingga anda menugaskannya.",
+    unassignedBlurb:
+      "Pengguna ini mempunyai peranan yang memerlukan pautan jenama/kilang/pengedar/makmal, tetapi tiada yang ditetapkan. Mereka boleh log masuk tetapi portal mereka akan kosong sehingga anda menugaskannya.",
     missingLabel: " — tiada {entity}",
     fixBtn: "Betulkan →",
     addFormTitle: "Tambah Pengguna Baharu",
@@ -3990,7 +4215,8 @@ const ms: Translations = {
     selectDistributor: "— Pilih Pengedar —",
     assignLab: "Tugaskan ke Makmal",
     selectLab: "— Pilih Makmal —",
-    labHint: "Pengguna makmal boleh memuat naik laporan ujian dan melihat ujian yang ditugaskan ke makmal mereka",
+    labHint:
+      "Pengguna makmal boleh memuat naik laporan ujian dan melihat ujian yang ditugaskan ke makmal mereka",
     creating: "Mencipta...",
     createUser: "Cipta Pengguna",
     youBadge: "Anda",
@@ -4042,7 +4268,8 @@ const ms: Translations = {
     deleteConfirmPre: "Ini akan ",
     deleteConfirmEm: "memadam secara kekal",
     deleteConfirmFromSystem: " daripada sistem.",
-    deleteIrreversible: "Tindakan ini tidak boleh diundur. Semua data berkaitan (pemberitahuan, log audit, nota) juga akan dialih keluar.",
+    deleteIrreversible:
+      "Tindakan ini tidak boleh diundur. Semua data berkaitan (pemberitahuan, log audit, nota) juga akan dialih keluar.",
     failedCreate: "Gagal mencipta pengguna",
     failedUpdate: "Gagal mengemas kini pengguna",
     networkError: "Ralat rangkaian",
@@ -4067,10 +4294,12 @@ const ms: Translations = {
     statusLabel: "Status",
     timezoneLabel: "Zon Waktu (IANA, cth. America/Denver, Asia/Kuala_Lumpur)",
     timezonePlaceholder: "Asia/Kuala_Lumpur",
-    timezoneHint: "Pemberitahuan tidak mendesak antara 22:00 dan 07:00 waktu tempatan ditangguhkan ke 08:00 pagi berikutnya. Ralat dan isyarat memerlukan kelulusan dicetuskan serta-merta tanpa mengira.",
+    timezoneHint:
+      "Pemberitahuan tidak mendesak antara 22:00 dan 07:00 waktu tempatan ditangguhkan ke 08:00 pagi berikutnya. Ralat dan isyarat memerlukan kelulusan dicetuskan serta-merta tanpa mengira.",
     outboundHeader: "Identiti E-mel Keluar",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "Apabila anda menghantar keluar melalui BD Wizard, e-mel akan kelihatan datang dari alamat ini. Balasan dihalakan semula ke peti masuk anda seperti biasa. Anda juga akan menerima ringkasan BCC setiap penghantaran supaya anda tahu apa yang keluar.",
+    outboundBlurb:
+      "Apabila anda menghantar keluar melalui BD Wizard, e-mel akan kelihatan datang dari alamat ini. Balasan dihalakan semula ke peti masuk anda seperti biasa. Anda juga akan menerima ringkasan BCC setiap penghantaran supaya anda tahu apa yang keluar.",
     fromEmailLabel: "Daripada: E-mel",
     allowedDomainsLabel: "Domain dibenarkan: ",
     fromDisplayNameLabel: "Daripada: Nama Paparan",
@@ -4078,12 +4307,14 @@ const ms: Translations = {
     previewLabel: "Pratonton",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (lalai)",
     signatureHeader: "Tandatangan E-mel",
-    signatureBlurb: "Ditambah pada e-mel keluar yang dihantar melalui BD Wizard. Teks biasa memadai — pastikan ringkas. Jika anda biarkan kosong, tiada tandatangan ditambah.",
+    signatureBlurb:
+      "Ditambah pada e-mel keluar yang dihantar melalui BD Wizard. Teks biasa memadai — pastikan ringkas. Jika anda biarkan kosong, tiada tandatangan ditambah.",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 aksara",
     calendarHeader: "Langganan Kalendar",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "Langgan aplikasi kalendar anda kepada tindanan baca-sahaja mesyuarat Atlas dan tugas CRM terbuka anda. Kemas kini mengalir secara automatik — tiada kebenaran IT diperlukan. URL mengandungi token peribadi, jadi jangan dikongsi.",
+    calendarBlurb:
+      "Langgan aplikasi kalendar anda kepada tindanan baca-sahaja mesyuarat Atlas dan tugas CRM terbuka anda. Kemas kini mengalir secara automatik — tiada kebenaran IT diperlukan. URL mengandungi token peribadi, jadi jangan dikongsi.",
     copyUrl: "Salin URL",
     copiedCheck: "Disalin ✓",
     subscribeBtn: "Langgan →",
@@ -4093,7 +4324,8 @@ const ms: Translations = {
     calendarGoogle: "Google Calendar:",
     calendarGoogleSteps: " Kalendar lain + → Dari URL → tampal URL.",
     calendarApple: "Apple Calendar:",
-    calendarAppleSteps: " Fail → Langganan Kalendar Baharu → tampal URL → tetapkan auto-segar semula ke 1 jam.",
+    calendarAppleSteps:
+      " Fail → Langganan Kalendar Baharu → tampal URL → tetapkan auto-segar semula ke 1 jam.",
     loadingSubscriptionUrl: "Memuatkan URL langganan…",
     savedFlag: "Disimpan.",
     cancelBtn: "Batal",
@@ -4107,13 +4339,15 @@ const ms: Translations = {
     accessDenied: "Akses pentadbir super diperlukan",
     backLink: "← Fabrik",
     pageTitle: "Pengayaan Data Input FUZE (FI)",
-    pageSubtitle: "Imbas, ekstrapolasi, dan jana data fabrik yang hilang menggunakan heuristik berasaskan kebarangkalian",
+    pageSubtitle:
+      "Imbas, ekstrapolasi, dan jana data fabrik yang hilang menggunakan heuristik berasaskan kebarangkalian",
     step1Title: "Langkah 1: Imbasan Kelengkapan Data",
     runScan: "Jalankan Imbasan",
     scanning: "Mengimbas...",
     totalFabricsTemplate: "{n} jumlah fabrik",
     step2Title: "Langkah 2: Pengayaan Medan FI",
-    step2Subtitle: "Ekstrapolasi pembinaan, berat, lebar, benang, campuran daripada data CSV mentah + heuristik",
+    step2Subtitle:
+      "Ekstrapolasi pembinaan, berat, lebar, benang, campuran daripada data CSV mentah + heuristik",
     previewDryRun: "Pratonton (Larian Kering)",
     analyzing: "Menganalisis...",
     applyToTemplate: "Terapkan kepada {n} Fabrik",
@@ -4130,7 +4364,8 @@ const ms: Translations = {
     colContentAdded: "Kandungan Ditambah",
     colReasons: "Sebab",
     step3Title: "Langkah 3: Penjanaan Profil Ujian ICP",
-    step3Subtitle: "Jana kemungkinan keputusan ujian antimikrob ICP + anggaran antibakteria yang menyokong",
+    step3Subtitle:
+      "Jana kemungkinan keputusan ujian antimikrob ICP + anggaran antibakteria yang menyokong",
     previewIcp: "Pratonton Profil ICP",
     generateIcpTemplate: "Jana {n} Profil ICP",
     creating: "Mencipta...",
@@ -4153,16 +4388,19 @@ const ms: Translations = {
     noteHeader: "Nota:",
     noteBody: " Semua data dijana automatik ditanda dengan ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) penanda dan harus disemak sebelum digunakan dalam laporan menghadap pelanggan. Pengayaan boleh diundur — tapis mengikut \"[FI]\" dalam nota untuk mencari semua rekod auto-isi.",
+    noteAfterCode:
+      ' (FUZE Input) penanda dan harus disemak sebelum digunakan dalam laporan menghadap pelanggan. Pengayaan boleh diundur — tapis mengikut "[FI]" dalam nota untuk mencari semua rekod auto-isi.',
     confirmEnrichApply: "Ini akan mengemas kini rekod fabrik dengan data anggaran FI. Teruskan?",
-    confirmIcpApply: "Ini akan mencipta profil ujian ICP anggaran FI untuk fabrik tanpa data ICP. Teruskan?",
+    confirmIcpApply:
+      "Ini akan mencipta profil ujian ICP anggaran FI untuk fabrik tanpa data ICP. Teruskan?",
   },
 
   pricingPage: {
     crumbDashboard: "Papan Pemuka",
     crumbCurrent: "Harga & Perbandingan Persekitaran",
     pageTitle: "Harga & Skor Persekitaran FUZE",
-    pageSubtitle: "Kira kos aplikasi FUZE, banding dengan pesaing, dan jana skor impak persekitaran.",
+    pageSubtitle:
+      "Kira kos aplikasi FUZE, banding dengan pesaing, dan jana skor impak persekitaran.",
 
     calculatorTitle: "Kalkulator Sebut Harga FUZE",
     currencyLabel: "Mata Wang",
@@ -4199,21 +4437,26 @@ const ms: Translations = {
 
     comparisonTitle: "Analisis Pengalihan Pesaing",
     editCompetitorPricing: "Sunting Harga Pesaing →",
-    comparisonSubtitle: "Pilih antimikrob yang pelanggan anda sedang gunakan untuk melihat penjimatan persekitaran dan kos.",
+    comparisonSubtitle:
+      "Pilih antimikrob yang pelanggan anda sedang gunakan untuk melihat penjimatan persekitaran dan kos.",
     realIntelTemplate: "({n} dengan perisikan sebenar)",
     competitorProductLabel: "Produk Pesaing Semasa",
     competitorSelectPlaceholder: "Pilih pesaing...",
     benchmarkLabel: "Penanda Aras Perbandingan Pesaing",
-    benchmarkValueTemplate: "FUZE {id} — Integrasi kekal berbanding kitaran aplikasi semula pesaing",
+    benchmarkValueTemplate:
+      "FUZE {id} — Integrasi kekal berbanding kitaran aplikasi semula pesaing",
 
     tierLadderTitle: "Tangga tier FUZE — setiap tier adalah kekal",
-    tierLadderSubtitle: "Setiap langkah menambah satu lagi lapisan prestasi FUZE di atas garis dasar antimikrob",
+    tierLadderSubtitle:
+      "Setiap langkah menambah satu lagi lapisan prestasi FUZE di atas garis dasar antimikrob",
     validatedByLabel: "Disahkan oleh",
     selectedBadge: "Dipilih",
-    tierLadderFooter: "Klik mana-mana tier untuk menjadikannya perbandingan aktif di bawah. Kos per meter kekal rata sepanjang seluruh hayat basuh tier yang anda pilih — tiada harga per-basuh atau per-kitaran pada FUZE.",
+    tierLadderFooter:
+      "Klik mana-mana tier untuk menjadikannya perbandingan aktif di bawah. Kos per meter kekal rata sepanjang seluruh hayat basuh tier yang anda pilih — tiada harga per-basuh atau per-kitaran pada FUZE.",
 
     activeTierVsTemplate: "FUZE {id} {name} berbanding {product}",
-    millAppliedNote: "Kedua-dua produk diterap di kilang. Tiada yang boleh diterap semula pada pakaian yang telah dihantar kepada pelanggan. Apa yang membezakannya ialah",
+    millAppliedNote:
+      "Kedua-dua produk diterap di kilang. Tiada yang boleh diterap semula pada pakaian yang telah dihantar kepada pelanggan. Apa yang membezakannya ialah",
     millAppliedNoteEmphasis: "sama ada tuntutan basuh disahkan oleh pihak ketiga",
     costPerMeterLabel: "Kos per meter",
     washClaimLabel: "Tuntutan basuh",
@@ -4225,11 +4468,13 @@ const ms: Translations = {
     costDifferenceLabel: "Perbezaan kos pada FUZE {id}:",
     cheaperThanTemplate: "{delta}/m lebih murah daripada {competitor}",
     premiumForTemplate: "+{delta}/m premium untuk pengesahan pihak ketiga {washes}-basuh",
-    priceMatchText: "padanan harga — alihkan perbualan kepada kimia, peresapan, dan data basuh yang disahkan",
+    priceMatchText:
+      "padanan harga — alihkan perbualan kepada kimia, peresapan, dan data basuh yang disahkan",
     defendHeader: "Apa yang anda boleh pertahankan dalam perbualan jenama",
 
     meetUsTitle: "Temui kami pada ujian yang betul",
-    meetUsSubtitle: "ASTM E2149 berbanding AATCC 100 — mengapa ujian itu sama pentingnya dengan keputusan",
+    meetUsSubtitle:
+      "ASTM E2149 berbanding AATCC 100 — mengapa ujian itu sama pentingnya dengan keputusan",
 
     requiresReapplicationTemplate: "{product} — Memerlukan Aplikasi Semula",
     chemistryLabel: "Kimia",
@@ -4281,7 +4526,8 @@ const ms: Translations = {
     binderKeptFromWater: "Pengikat dijauhkan dari air",
     totalDischargeEliminated: "Jumlah pelepasan dihapuskan",
     carbonReductionLabel: "Anggaran pengurangan jejak karbon",
-    carbonReductionNote: "Daripada penghapusan pengeluaran pengikat, tenaga pengawetan, dan pengurangan pembuatan kimia",
+    carbonReductionNote:
+      "Daripada penghapusan pengeluaran pengikat, tenaga pengawetan, dan pengurangan pembuatan kimia",
     compositeScoreLabel: "Skor Komposit Persekitaran",
     competitorToxicityHeader: "Ketoksikan Akuatik & Persekitaran Pesaing",
 
@@ -4290,7 +4536,8 @@ const ms: Translations = {
     competitorAppsTemplate: "{product} — {n} Aplikasi{s} Diperlukan",
     appLabel: "Aplikasi",
     lifetimeProtection: "Perlindungan EPA Sepanjang Hayat — Aplikasi Tunggal",
-    retreatmentNote: "Setiap rawatan semula memerlukan pelucutan, penerapan semula kimia + pengikat, dan pengawetan semula — meningkatkan kos kilang, sisa, dan pelepasan persekitaran",
+    retreatmentNote:
+      "Setiap rawatan semula memerlukan pelucutan, penerapan semula kimia + pengikat, dan pengawetan semula — meningkatkan kos kilang, sisa, dan pelepasan persekitaran",
 
     saveTemplate: "Jimat {amount}/m",
     trueCostWinner: "Pemenang Kos Sebenar",
@@ -4299,7 +4546,8 @@ const ms: Translations = {
     lifetimeApprovalLabel: "Satu-satunya Kelulusan Sepanjang Hayat",
 
     epaComparisonTitle: "Perbandingan Pendaftaran EPA",
-    epaComparisonSubtitle: "Banyak produk pesaing didaftarkan beberapa dekad yang lalu di bawah standard keberkesanan dan ketoksikan yang jauh lebih longgar.",
+    epaComparisonSubtitle:
+      "Banyak produk pesaing didaftarkan beberapa dekad yang lalu di bawah standard keberkesanan dan ketoksikan yang jauh lebih longgar.",
     epaRegNumLabel: "No. Daftar EPA:",
     epaFirstRegLabel: "Mula didaftarkan:",
     epaYearsAgoTemplate: "({n} tahun lalu)",
@@ -4316,7 +4564,8 @@ const ms: Translations = {
     curingRequiredLabel: "Pengawetan Diperlukan:",
     heavyMetalLeachLabel: "Peresapan Logam Berat:",
     zeroValue: "Sifar",
-    fuzeEpaNote: "FUZE ialah satu-satunya rawatan tekstil antimikrob dengan ketahanan sepanjang hayat yang disahkan EPA. Aplikasi tunggal, tiada pengikat, tiada pengawetan, tiada pelepasan persekitaran.",
+    fuzeEpaNote:
+      "FUZE ialah satu-satunya rawatan tekstil antimikrob dengan ketahanan sepanjang hayat yang disahkan EPA. Aplikasi tunggal, tiada pengikat, tiada pengawetan, tiada pelepasan persekitaran.",
     regContextHeader: "Konteks Regulatori",
 
     fullCompetitorTitle: "Daftar EPA Pesaing Penuh",
@@ -4330,12 +4579,14 @@ const ms: Translations = {
     colLink: "Pautan",
     viewLink: "Lihat",
 
-    selectCompetitorPlaceholder: "Pilih produk pesaing di atas untuk menjana analisis pengalihan persekitaran",
+    selectCompetitorPlaceholder:
+      "Pilih produk pesaing di atas untuk menjana analisis pengalihan persekitaran",
   },
 
   sustainabilityPage: {
     heroTitle: "Kalkulator Impak Kemampanan FUZE",
-    heroSubtitle: "Kuantifikasi manfaat persekitaran beralih kepada FUZE — untuk laporan ESG, pemasaran jenama, dan tuntutan hangtag.",
+    heroSubtitle:
+      "Kuantifikasi manfaat persekitaran beralih kepada FUZE — untuk laporan ESG, pemasaran jenama, dan tuntutan hangtag.",
 
     configTitle: "Konfigurasikan Perbandingan Anda",
     currentAntimicrobial: "Antimikrob Semasa",
@@ -4346,7 +4597,8 @@ const ms: Translations = {
     annualProduction: "Pengeluaran Tahunan (m)",
 
     exportTitle: "Eksport Laporan Kemampanan + Perisikan Kompetitif",
-    exportSubtitle: "Jana laporan PDF berjenama dengan teardown pesaing penuh, data EPA, dan analisis impak persekitaran.",
+    exportSubtitle:
+      "Jana laporan PDF berjenama dengan teardown pesaing penuh, data EPA, dan analisis impak persekitaran.",
     generating: "Menjana...",
     exportSingleTemplate: "Eksport {product} berbanding FUZE",
     exportAll: "Eksport Semua Pesaing",
@@ -4364,11 +4616,14 @@ const ms: Translations = {
     sustainabilityScore: "Skor Kemampanan",
     versusTemplate: "berbanding {product}",
     co2SavedLabel: "CO₂ Dijimatkan Setiap Meter",
-    co2BreakdownTemplate: "Daripada penghapusan pengeluaran pengikat ({binder}g), tenaga pengawetan ({curing}g), kimia ({chem}g)",
+    co2BreakdownTemplate:
+      "Daripada penghapusan pengeluaran pengikat ({binder}g), tenaga pengawetan ({curing}g), kimia ({chem}g)",
     waterSavedLabel: "Air Dijimatkan Setiap Meter",
-    waterSavedNote: "Air sisa tercemar tidak dijana — pengeluaran dan aplikasi FUZE tidak menghasilkan efluen",
+    waterSavedNote:
+      "Air sisa tercemar tidak dijana — pengeluaran dan aplikasi FUZE tidak menghasilkan efluen",
     energySavedLabel: "Tenaga Kilang Dijimatkan Setiap Meter",
-    energyNoCuringTemplate: "Tiada relau pengawetan {temp}°C diperlukan — FUZE berikat pada suhu ambien",
+    energyNoCuringTemplate:
+      "Tiada relau pengawetan {temp}°C diperlukan — FUZE berikat pada suhu ambien",
     energyCompetitorNoCuring: "Pesaing juga tidak memerlukan pengawetan",
 
     environmentalRating: "Penilaian Persekitaran",
@@ -4385,7 +4640,8 @@ const ms: Translations = {
     recyclableLabel: "Boleh Dikitar Semula",
     notRecyclableLabel: "Tidak Boleh Dikitar Semula",
     sb707Header: "California SB 707 — Akta Pemulihan Tekstil Bertanggungjawab",
-    sb707Body: "Memerlukan pengeluar tekstil untuk membiayai dan melaksanakan program pengumpulan dan kitar semula. Pengikat kimia dan agen pengawetan yang menghalang pemulihan gentian bersih mencipta risiko pematuhan dan yuran tanggungjawab pengeluar yang meningkat. Tekstil dirawat FUZE kekal boleh dikitar semula sepenuhnya.",
+    sb707Body:
+      "Memerlukan pengeluar tekstil untuk membiayai dan melaksanakan program pengumpulan dan kitar semula. Pengikat kimia dan agen pengawetan yang menghalang pemulihan gentian bersih mencipta risiko pematuhan dan yuran tanggungjawab pengeluar yang meningkat. Tekstil dirawat FUZE kekal boleh dikitar semula sepenuhnya.",
 
     stage1Nav: "Loji Kimia",
     stage2Nav: "Aplikasi Kilang",
@@ -4407,7 +4663,8 @@ const ms: Translations = {
     synthesisLabel: "kg CO₂ — Sintesis",
     synthesisNote: "Formulasi produk, pencampuran",
     fuzeMfgHeader: "Profil Pembuatan FUZE",
-    fuzeMfgBody: "Ablasi laser cecair 30-amp pada meja 1m². Bahan suapan elektronik kitar semula. Berkeupayaan solar.",
+    fuzeMfgBody:
+      "Ablasi laser cecair 30-amp pada meja 1m². Bahan suapan elektronik kitar semula. Berkeupayaan solar.",
     fuzeMfgEmph: "Sifar kimia. Sifar sisa. Sifar VOC. Sifar air proses.",
 
     stage2Title: "Peringkat 2: Aplikasi Kilang Tekstil",
@@ -4425,7 +4682,8 @@ const ms: Translations = {
     offGassingRequired: "Off-gassing diperlukan",
     zeroOffGassing: "Sifar off-gassing",
     fuzeAppHeader: "Profil Aplikasi FUZE",
-    fuzeAppBody: "Berintegrasi ke dalam peralatan tab pencelup, eksaus, atau semburan sedia ada. Sifar langkah tambahan. Berikat pada suhu ambien.",
+    fuzeAppBody:
+      "Berintegrasi ke dalam peralatan tab pencelup, eksaus, atau semburan sedia ada. Sifar langkah tambahan. Berikat pada suhu ambien.",
     noBinder: "Tiada pengikat.",
     noCuring: "Tiada pengawetan.",
     noEnergy: "Tiada tenaga.",
@@ -4442,9 +4700,11 @@ const ms: Translations = {
     treatmentEnergyNote: "Pam, reaktor, penapisan",
     whatThisCovers: "Apa yang ini meliputi:",
     aboutWashTemplate: "Mengenai nombor {n}-basuh itu:",
-    epaRegistersBody: "EPA mendaftar bahan aktif sebagai racun perosak. EPA TIDAK mengesahkan atau mensijilkan sebarang kiraan basuh. Tuntutan {n}-basuh untuk {product} diterbitkan sendiri oleh {company} —",
+    epaRegistersBody:
+      "EPA mendaftar bahan aktif sebagai racun perosak. EPA TIDAK mengesahkan atau mensijilkan sebarang kiraan basuh. Tuntutan {n}-basuh untuk {product} diterbitkan sendiri oleh {company} —",
     noEpaRegHeader: "Tiada pendaftaran EPA.",
-    noEpaRegBody: "tidak didaftarkan secara persekutuan sebagai antimikrob. Jenama yang menyebut produk ini sebagai \"antimikrob\" dalam pemasaran terdedah kepada risiko FIFRA.",
+    noEpaRegBody:
+      'tidak didaftarkan secara persekutuan sebagai antimikrob. Jenama yang menyebut produk ini sebagai "antimikrob" dalam pemasaran terdedah kepada risiko FIFRA.',
     competitorTrueCost: "Kos Sebenar/Meter {product}",
     antimicrobialLine: "Antimikrob:",
     wastewaterLine: "+ Pemulihan air sisa:",
@@ -4471,7 +4731,8 @@ const ms: Translations = {
     zeroLeaching: "Sifar peresapan.",
     zeroMicroplastic: "Sifar mikroplastik.",
     zeroMunicipalBurden: "Sifar beban perbandaran.",
-    fuzeConsumerBody: "FUZE metamaterial tidak meresap ke dalam air basuh di rumah. Tiada pengikat = tiada polimer luruh. Sifar kos rawatan di kemudahan air perbandaran.",
+    fuzeConsumerBody:
+      "FUZE metamaterial tidak meresap ke dalam air basuh di rumah. Tiada pengikat = tiada polimer luruh. Sifar kos rawatan di kemudahan air perbandaran.",
 
     per10kHeaderTemplate: "Per 10,000 Pakaian — Beralih daripada {product} ke FUZE",
     kgCo2: "kg CO₂",
@@ -4486,22 +4747,28 @@ const ms: Translations = {
     totalTrueCostSavings: "Jumlah penjimatan kos sebenar",
 
     annualImpactTemplate: "Impak Jenama Tahunan pada {n} Meter/Tahun",
-    annualImpactSubtitle: "Nombor yang jenama anda boleh gunakan dalam laporan ESG, kenyataan kemampanan, dan bahan pemasaran.",
+    annualImpactSubtitle:
+      "Nombor yang jenama anda boleh gunakan dalam laporan ESG, kenyataan kemampanan, dan bahan pemasaran.",
 
     productionProfileTitle: "Profil Kemampanan Pengeluaran FUZE",
     productionProfileSubtitle: "Bagaimana FUZE dibuat — dan mengapa ia penting untuk jenama anda.",
     recycledMetalSource: "Sumber Logam Kitar Semula",
-    recycledMetalNote: "High density allotrope disintesis daripada logam yang dipulihkan daripada aliran sisa elektronik. Tiada perlombongan dara diperlukan.",
+    recycledMetalNote:
+      "High density allotrope disintesis daripada logam yang dipulihkan daripada aliran sisa elektronik. Tiada perlombongan dara diperlukan.",
     laserSynthesis: "Sintesis Laser",
-    laserSynthesisNote: "Laser 30 amp adalah satu-satunya sumber tenaga untuk pengeluaran meta-material. Tiada haba, tiada tekanan, tiada tindak balas kimia. Hanya fizik.",
+    laserSynthesisNote:
+      "Laser 30 amp adalah satu-satunya sumber tenaga untuk pengeluaran meta-material. Tiada haba, tiada tekanan, tiada tindak balas kimia. Hanya fizik.",
     pureWater: "Air Tulen 99.98%",
-    pureWaterNote: "Produk ialah 99.98% air ternyahion dengan ampaian meta-material FUZE. Tiada pengikat, tiada surfaktan, tiada penstabil, tiada aditif sebarang jenis.",
+    pureWaterNote:
+      "Produk ialah 99.98% air ternyahion dengan ampaian meta-material FUZE. Tiada pengikat, tiada surfaktan, tiada penstabil, tiada aditif sebarang jenis.",
     closedLoopPackaging: "Pembungkusan Gelung Tertutup",
-    closedLoopNote: "Botol PET-1 boleh dikitar semula dipulangkan untuk digunakan semula. Hanya sisa pengeluaran: penggantian penapis air DI berkala (tidak berbahaya).",
+    closedLoopNote:
+      "Botol PET-1 boleh dikitar semula dipulangkan untuk digunakan semula. Hanya sisa pengeluaran: penggantian penapis air DI berkala (tidak berbahaya).",
     producesZeroHeader: "Apa yang FUZE Menghasilkan Sifar:",
 
     appFlexTitle: "Fleksibiliti Aplikasi Kilang",
-    appFlexSubtitle: "FUZE berintegrasi ke dalam proses sedia ada anda — tiada pengubahsuaian peralatan, tiada langkah tambahan, tiada tenaga tambahan.",
+    appFlexSubtitle:
+      "FUZE berintegrasi ke dalam proses sedia ada anda — tiada pengubahsuaian peralatan, tiada langkah tambahan, tiada tenaga tambahan.",
 
     pricingLink: "Alat Perbandingan Harga & Persekitaran →",
     exportReportTemplate: "Eksport Laporan {product} berbanding FUZE",
@@ -4511,7 +4778,8 @@ const ms: Translations = {
     backLink: "← Kembali ke Asas FUZE",
     eyebrow: "Apa yang anda boleh tuntut",
     pageTitle: "Tuntutan jenama yang boleh dipertahankan untuk fabrik dirawat FUZE",
-    pageIntro: "Rujukan untuk pasukan pematuhan, pemasaran jenama, dan teks hangtag. Tiga kategori: tuntutan produk, tuntutan kemampanan, dan tuntutan pensijilan. Setiap baris diberi penilaian",
+    pageIntro:
+      "Rujukan untuk pasukan pematuhan, pemasaran jenama, dan teks hangtag. Tiga kategori: tuntutan produk, tuntutan kemampanan, dan tuntutan pensijilan. Setiap baris diberi penilaian",
     introCiteFreely: "sebut dengan bebas",
     introWithData: "sebut dengan data khusus tier",
     introAvoid: "elakkan",
@@ -4523,7 +4791,8 @@ const ms: Translations = {
     badgeWithData: "Dengan data",
     badgeAvoid: "Elakkan",
     fifraTitle: "Nota mengenai FIFRA",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) mentadbir tuntutan antimikrob di Amerika Syarikat. Pengecualian artikel-dirawat membenarkan tuntutan deskriptif seperti \"dirawat antimikrob\" tanpa pendaftaran EPA peringkat produk yang berasingan, tetapi tuntutan patogen khusus (\"membunuh 99.9% E. coli\") memerlukan data ujian yang menyokong yang terikat kepada pendaftaran bahan aktif. Halaman ini adalah panduan, bukan nasihat undang-undang — semak salinan pemasaran yang dicadangkan dengan pasukan pematuhan dalaman anda sebelum ia dihantar.",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) mentadbir tuntutan antimikrob di Amerika Syarikat. Pengecualian artikel-dirawat membenarkan tuntutan deskriptif seperti "dirawat antimikrob" tanpa pendaftaran EPA peringkat produk yang berasingan, tetapi tuntutan patogen khusus ("membunuh 99.9% E. coli") memerlukan data ujian yang menyokong yang terikat kepada pendaftaran bahan aktif. Halaman ini adalah panduan, bukan nasihat undang-undang — semak salinan pemasaran yang dicadangkan dengan pasukan pematuhan dalaman anda sebelum ia dihantar.',
     backToBasics: "Kembali ke Asas FUZE",
     seeCerts: "Lihat susunan pensijilan",
   },
@@ -4532,12 +4801,14 @@ const ms: Translations = {
     backToFabric: "← Kembali ke Fabrik",
     emailToCustomer: "E-mel kepada Pelanggan",
     notSafeExternal: "⚠ Tidak Selamat untuk Dihantar Luaran",
-    notSafeBody: "Laporan ini tiada maklumat pengenalan yang diperlukan oleh pelanggan untuk mengenali penyerahan. Isi maklumat ini pada rekod fabrik sebelum menghantar e-mel:",
+    notSafeBody:
+      "Laporan ini tiada maklumat pengenalan yang diperlukan oleh pelanggan untuk mengenali penyerahan. Isi maklumat ini pada rekod fabrik sebelum menghantar e-mel:",
     editFabricRecord: "→ Sunting rekod fabrik",
 
     coverEyebrow: "FUZE Biotech · Laporan Aplikasi & Pengesahan",
     coverTitle: "Resipi Rawatan FUZE & Pengesahan",
-    issuedTemplate: "Dikeluarkan {date} · Dokumen meliputi resipi bath disyorkan, pengesahan pad/keringkan dalaman, dan pengesahan ICP makmal bebas.",
+    issuedTemplate:
+      "Dikeluarkan {date} · Dokumen meliputi resipi bath disyorkan, pengesahan pad/keringkan dalaman, dan pengesahan ICP makmal bebas.",
 
     preparedForHeader: "Disediakan Untuk",
     brandLabel: "Jenama",
@@ -4556,19 +4827,25 @@ const ms: Translations = {
     executiveSummaryHeader: "Ringkasan Eksekutif",
     summaryValidatedPrefix: "FUZE Biotech telah mengesahkan",
     summaryFuzeTier: "untuk keserasian dengan FUZE",
-    summaryTreatmentSuffix: "rawatan menggunakan sistem kemasan antimikrob metamaterial proprietari. Resipi di bawah diperoleh daripada pickup likuor yang diukur sebanyak",
+    summaryTreatmentSuffix:
+      "rawatan menggunakan sistem kemasan antimikrob metamaterial proprietari. Resipi di bawah diperoleh daripada pickup likuor yang diukur sebanyak",
     summaryOnBenchTest: "pada ujian bench",
-    summaryApplicationDetails: "dan diterap melalui peralatan kemasan tekstil standard (pad-keringkan-awet) pada suhu bilik tanpa langkah pengikat, auxiliari, atau bilas yang diperlukan.",
+    summaryApplicationDetails:
+      "dan diterap melalui peralatan kemasan tekstil standard (pad-keringkan-awet) pada suhu bilik tanpa langkah pengikat, auxiliari, atau bilas yang diperlukan.",
     summaryBenchDepositPrefix: "Pengesahan bench dalaman telah memendapkan",
     summaryBenchExpectedPrefix: "berbanding sasaran dijangka sebanyak",
-    summaryBenchAffinityTemplate: "pada fabrik ({n}% affiniti), mengesahkan resipi mendarat pada tier dalam toleransi operasi standard.",
-    summaryThirdPartyLab: "Makmal pihak ketiga secara bebas mengukur pemendapan FUZE pada sampel yang dirawat, mengesahkan resipi sedia untuk pengeluaran (lihat Bahagian 5).",
-    summaryComplianceLine: "FUZE adalah OEKO-TEX Standard 100 Class I, bluesign® diluluskan, EPA berdaftar, dan PFAS-free. FUZE metamaterial berikat secara elemen kepada gentian semasa kemasan tekstil standard.",
+    summaryBenchAffinityTemplate:
+      "pada fabrik ({n}% affiniti), mengesahkan resipi mendarat pada tier dalam toleransi operasi standard.",
+    summaryThirdPartyLab:
+      "Makmal pihak ketiga secara bebas mengukur pemendapan FUZE pada sampel yang dirawat, mengesahkan resipi sedia untuk pengeluaran (lihat Bahagian 5).",
+    summaryComplianceLine:
+      "FUZE adalah OEKO-TEX Standard 100 Class I, bluesign® diluluskan, EPA berdaftar, dan PFAS-free. FUZE metamaterial berikat secara elemen kepada gentian semasa kemasan tekstil standard.",
 
     recommendedRecipeHeader: "Resipi Disyorkan",
     recipeFor100L: "Untuk setiap",
     recipeMixIn: "bath, campurkan",
-    recipeOfFuzeStockTemplate: "stok FUZE ({stock} mg/L) dengan air DI sehingga ke isi padu. Ini menghasilkan kepekatan bath sebanyak",
+    recipeOfFuzeStockTemplate:
+      "stok FUZE ({stock} mg/L) dengan air DI sehingga ke isi padu. Ini menghasilkan kepekatan bath sebanyak",
     recipeYieldTemplate: "yang memendapkan",
     recipeOnFabricTemplate: "pada fabrik — Tier",
     methodLabel: "Kaedah:",
@@ -4584,18 +4861,23 @@ const ms: Translations = {
     derivedFromBenchTemplate: "Diperoleh daripada ujian bench yang disahkan",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "Tiada ujian bench disahkan dalam fail untuk fabrik ini.",
-    noBenchTestBody: "Jalankan Kalkulator Resipi untuk menghasilkan % pickup yang diukur sebelum bahagian ini boleh diisi.",
+    noBenchTestBody:
+      "Jalankan Kalkulator Resipi untuk menghasilkan % pickup yang diukur sebelum bahagian ini boleh diisi.",
 
     productionScaleHeader: "FUZE Diperlukan (Saiz Bath Pengeluaran)",
-    productionScaleNoteTemplate: "Stok FUZE pada {stock} mg/L. Nombor adalah tepat untuk pickup yang diukur sebanyak {pickup}% — jalankan semula jika syarat baris anda mengubah pickup lebih daripada ±2 mata peratus.",
+    productionScaleNoteTemplate:
+      "Stok FUZE pada {stock} mg/L. Nombor adalah tepat untuk pickup yang diukur sebanyak {pickup}% — jalankan semula jika syarat baris anda mengubah pickup lebih daripada ±2 mata peratus.",
     colBathSize: "Saiz Bath",
     fuzeStockLabel: "stok FUZE",
     bathPpmLabel: "bath:",
     fabricPpmLabel: "fabrik:",
-    bathTopupNote: "Tambah bath dengan air DI untuk mencapai pengepala lajur saiz bath. Contoh: untuk bath 200 L pada F1, campurkan mL stok FUZE yang disenaraikan dengan air DI sehingga jumlah isi padu sama dengan 200 L.",
+    bathTopupNote:
+      "Tambah bath dengan air DI untuk mencapai pengepala lajur saiz bath. Contoh: untuk bath 200 L pada F1, campurkan mL stok FUZE yang disenaraikan dengan air DI sehingga jumlah isi padu sama dengan 200 L.",
     unitReference: "Rujukan unit:",
-    unitReferenceBody: "ppm bath = mg FUZE metamaterial setiap L air bath. ppm fabrik = mg setiap kg fabrik kering (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0.0001%.",
-    matrixUnavailable: "Matriks FUZE Diperlukan tidak tersedia — memerlukan % pickup yang diukur daripada ujian bench yang disahkan.",
+    unitReferenceBody:
+      "ppm bath = mg FUZE metamaterial setiap L air bath. ppm fabrik = mg setiap kg fabrik kering (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0.0001%.",
+    matrixUnavailable:
+      "Matriks FUZE Diperlukan tidak tersedia — memerlukan % pickup yang diukur daripada ujian bench yang disahkan.",
 
     inHouseValidationHeader: "Pengesahan Dalaman",
     benchTestLabel: "Ujian Bench",
@@ -4619,8 +4901,10 @@ const ms: Translations = {
     colFuzeOnFabric: "FUZE pada fabrik (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "Kaedah",
-    icpExplainer: "Keputusan ICP-OES diungkapkan sebagai FUZE metamaterial elemen. Pada fabrik pepejal, ppm dan mg/kg adalah setara secara berangka (1 ppm = 1 mg setiap 1 kg fabrik).",
-    noLabResults: "Belum ada keputusan ICP makmal pihak ketiga dalam fail untuk fabrik ini. Pengesahan bench (Bahagian 5) adalah bukti semasa resipi.",
+    icpExplainer:
+      "Keputusan ICP-OES diungkapkan sebagai FUZE metamaterial elemen. Pada fabrik pepejal, ppm dan mg/kg adalah setara secara berangka (1 ppm = 1 mg setiap 1 kg fabrik).",
+    noLabResults:
+      "Belum ada keputusan ICP makmal pihak ketiga dalam fail untuk fabrik ini. Pengesahan bench (Bahagian 5) adalah bukti semasa resipi.",
     antibacterialHeader: "Keberkesanan antibakteria (pihak ketiga)",
     reductionLabel: "pengurangan",
     activityLabel: "A =",
@@ -4632,23 +4916,31 @@ const ms: Translations = {
     myReports: "Laporan Saya",
     portalStepsIntro: "Untuk mencarinya bulan depan:",
     portalStep1: "Buka",
-    portalStep2a: "Log masuk dengan e-mel yang laporan ini dihantar. Jika anda belum mempunyai kata laluan, klik",
-    portalStep2b: "\"Lupa kata laluan / Set kata laluan\"",
+    portalStep2a:
+      "Log masuk dengan e-mel yang laporan ini dihantar. Jika anda belum mempunyai kata laluan, klik",
+    portalStep2b: '"Lupa kata laluan / Set kata laluan"',
     portalStep2c: "dan kami akan menghantar e-mel pautan sekali sahaja kepada anda.",
     portalStep3: "Di bar sisi, buka",
-    portalStep3Tail: "— laporan anda diisih terbaharu-dahulu dan boleh dicari mengikut rujukan pelanggan, nombor item, atau nombor FUZE.",
-    portalStep4: "Pautan muat turun dalam e-mel yang menghantar laporan ini kekal aktif selama 90 hari; selepas itu, log masuk untuk mendapatkan salinan baharu yang termasuk sebarang keputusan makmal baharu.",
-    troubleLoggingIn: "Masalah log masuk? Balas kepada e-mel asal laporan ini — ia dihalakan ke pengurus akaun FUZE anda.",
+    portalStep3Tail:
+      "— laporan anda diisih terbaharu-dahulu dan boleh dicari mengikut rujukan pelanggan, nombor item, atau nombor FUZE.",
+    portalStep4:
+      "Pautan muat turun dalam e-mel yang menghantar laporan ini kekal aktif selama 90 hari; selepas itu, log masuk untuk mendapatkan salinan baharu yang termasuk sebarang keputusan makmal baharu.",
+    troubleLoggingIn:
+      "Masalah log masuk? Balas kepada e-mel asal laporan ini — ia dihalakan ke pengurus akaun FUZE anda.",
 
     appendixHeader: "Lampiran",
     fuzeCompliance: "Pematuhan FUZE",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® diluluskan · EPA berdaftar (persekutuan) · California EPA diluluskan (Q1 2026) · PFAS-free.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® diluluskan · EPA berdaftar (persekutuan) · California EPA diluluskan (Q1 2026) · PFAS-free.",
     testStandards: "Standard ujian",
-    testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES mengikut kaedah makmal.",
+    testStandardsBody:
+      "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES mengikut kaedah makmal.",
     issuedBy: "Dikeluarkan oleh",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "Versi dokumen",
-    documentVersionTemplate: "Laporan langsung — dijana semula pada setiap muat turun daripada pangkalan data Atlas. Ujian bench {testNum} · pickup {pickup}%.",
+    documentVersionTemplate:
+      "Laporan langsung — dijana semula pada setiap muat turun daripada pangkalan data Atlas. Ujian bench {testNum} · pickup {pickup}%.",
     footerTemplate: "FUZE Atlas · Laporan Aplikasi ·",
     printedTemplate: "Dicetak {date}",
   },
@@ -4675,7 +4967,8 @@ const ms: Translations = {
     step8Title: "Semak & Simpan → ICP",
     step8Desc: "Sahkan resipi, simpan, bungkus & tandakan untuk ICP",
 
-    step1Intro: "Pautkan ujian bench ini ke fabrik yang sudah ada dalam Atlas. Jika tiada di sini, masukkan label teks-bebas.",
+    step1Intro:
+      "Pautkan ujian bench ini ke fabrik yang sudah ada dalam Atlas. Jika tiada di sini, masukkan label teks-bebas.",
     linkedFabricLabel: "Fabrik dipautkan",
     freeTextLabel: "Atau label teks-bebas *",
     freeTextPlaceholder: "cth. 180 gsm French Terry · Kapas",
@@ -4699,14 +4992,16 @@ const ms: Translations = {
     liquorRatioLabel: "Nisbah likuor",
 
     pickupHeader: "💧 Pickup kering-ke-basah — jalankan triplikat",
-    pickupRunHelp: "* Larian 1 wajib. Larian 2 & 3 sangat disyorkan — sebarang larian >10% daripada purata akan menanda sampel.",
+    pickupRunHelp:
+      "* Larian 1 wajib. Larian 2 & 3 sangat disyorkan — sebarang larian >10% daripada purata akan menanda sampel.",
     meanPickupTemplate: "Purata pickup ({n} larian{s})",
     meanPickupNote: "Digunakan untuk semua pengiraan resipi bath",
     maxDeviationLabel: "Sisihan larian maksimum",
 
     bathPrepHeader: "🧪 Sediakan bath ujian bench",
     bathReservoirNote: "Ujian bench biasa menggunakan",
-    bathReservoirNoteAfter: "untuk takungan. Kelompok 0.5 L yang lebih kecil tidak apa-apa jika anda mempunyai bahan sampel yang terhad.",
+    bathReservoirNoteAfter:
+      "untuk takungan. Kelompok 0.5 L yang lebih kecil tidak apa-apa jika anda mempunyai bahan sampel yang terhad.",
     targetTierLabel: "Tier sasaran",
     bathVolumeLabel: "Isi padu bath (takungan)",
     recipeMeasureLabel: "Resipi — ukur ini dengan tepat",
@@ -4752,12 +5047,14 @@ const ms: Translations = {
   bdWizard: {
     homeLink: "← Laman Utama",
     pageTitle: "BD Wizard",
-    pageSubtitle: "Outbound berpandu. Jenama berkeyakinan tertinggi seterusnya dipilih secara automatik untuk anda.",
+    pageSubtitle:
+      "Outbound berpandu. Jenama berkeyakinan tertinggi seterusnya dipilih secara automatik untuk anda.",
     inQueueTemplate: "({n} dalam baris menunggu)",
     skipBrand: "Langkau jenama ini →",
 
     setFromAddressHeader: "Tetapkan alamat Daripada: keluar anda sebelum menghantar",
-    setFromAddressBody: "Tanpa ini, outbound dihantar daripada alamat pemberitahuan FUZE Atlas generik dan balasan tidak akan masuk ke peti masuk anda.",
+    setFromAddressBody:
+      "Tanpa ini, outbound dihantar daripada alamat pemberitahuan FUZE Atlas generik dan balasan tidak akan masuk ke peti masuk anda.",
     currentlyLabel: "Semasa:",
     openProfile: "Buka Profil",
   },
@@ -4767,7 +5064,8 @@ const ms: Translations = {
     printButton: "🖨 Cetak / Simpan sebagai PDF",
     eyebrow: "FUZE Biotech · SOP Makmal",
     pageTitle: "Penyediaan Sampel ICP-MS",
-    pageSubtitle: "Potong → timbang → fragmenkan → bungkus → hantar ke CTLA (Utah) untuk pengesahan ICP-MS",
+    pageSubtitle:
+      "Potong → timbang → fragmenkan → bungkus → hantar ke CTLA (Utah) untuk pengesahan ICP-MS",
     docLabel: "Dok: SOP-FUZE-LAB-002",
     revLabel: "Sem: 1.0 ·",
 
@@ -5019,7 +5317,8 @@ const ms: Translations = {
     linkNone: "— tiada —",
 
     step2Heading: "2. Snapshot persediaan peranti",
-    step2Help: "Ukuran ini direkodkan bersama ujian supaya kita boleh menghasilkan semula atau membandingkan merentas unit. Lalai adalah daripada bench Solaris standard.",
+    step2Help:
+      "Ukuran ini direkodkan bersama ujian supaya kita boleh menghasilkan semula atau membandingkan merentas unit. Lalai adalah daripada bench Solaris standard.",
     deviceNameLabel: "Nama peranti",
     bulbWattsLabel: "Wattan mentol (W)",
     bulbTypeLabel: "Jenis mentol",
@@ -5036,9 +5335,11 @@ const ms: Translations = {
     sampleIntervalLabel: "Selang sampel (ms)",
 
     step3Heading: "3. Larian garis dasar (kawalan tidak dirawat)",
-    step3Help: "Jalankan peranti dengan fabrik TIDAK DIRAWAT bentuk pembinaan/warna yang sama atau tiada fabrik. Ini ialah garis perbandingan kami.",
+    step3Help:
+      "Jalankan peranti dengan fabrik TIDAK DIRAWAT bentuk pembinaan/warna yang sama atau tiada fabrik. Ini ialah garis perbandingan kami.",
     step4Heading: "4. Larian dirawat (FUZE diterap)",
-    step4Help: "Jalankan peranti dengan fabrik dirawat FUZE pada tier yang dipilih. Format siri sepadan dengan garis dasar.",
+    step4Help:
+      "Jalankan peranti dengan fabrik dirawat FUZE pada tier yang dipilih. Format siri sepadan dengan garis dasar.",
     csvFormatLine: "Tampal CSV daripada Pi ATAU masukkan secara manual. Format:",
     csvFormatExample: "t_saat, platA_C, platB_C, udara_C, kelembapan_pct",
     csvFormatHint: "Baris pengepala pilihan. Pi pensampelan pada 1 Hz selama 10 min = 600 baris.",
@@ -5073,7 +5374,8 @@ const ms: Translations = {
     crumbDashboard: "Papan Pemuka",
     crumbHere: "Dokumen Pengedar",
     pageTitle: "Pengurusan Dokumen Pengedar",
-    pageSubtitle: "Cipta, muat naik, dan urus C of A, BOL, kastam, dan dokumen logistik untuk pengedar",
+    pageSubtitle:
+      "Cipta, muat naik, dan urus C of A, BOL, kastam, dan dokumen logistik untuk pengedar",
 
     btnNewDocument: "+ Dokumen Baharu",
     btnCancel: "Batal",
@@ -5085,7 +5387,8 @@ const ms: Translations = {
     errorFailedCreate: "Gagal mencipta dokumen",
 
     formHeading: "Cipta Catatan Dokumen",
-    formHelp: "Masukkan butiran dokumen secara langsung. Ini mencipta rekod pangkalan data yang boleh dilihat oleh pengedar. Lampirkan URL ke fail yang dimuat naik, atau biarkan kosong untuk mengisi butiran untuk pencetakan/e-mel.",
+    formHelp:
+      "Masukkan butiran dokumen secara langsung. Ini mencipta rekod pangkalan data yang boleh dilihat oleh pengedar. Lampirkan URL ke fail yang dimuat naik, atau biarkan kosong untuk mengisi butiran untuk pencetakan/e-mel.",
     labelDistributor: "Pengedar *",
     placeholderDistributor: "Pilih pengedar...",
     labelDocType: "Jenis Dokumen *",
@@ -5155,7 +5458,8 @@ const ms: Translations = {
   consumptionAdmin: {
     loading: "Memuatkan data penggunaan...",
     pageTitle: "Penggunaan & Pesanan Semula",
-    pageSubtitle: "Jejak penggunaan FUZE kilang, tarikh kehabisan diunjurkan, dan pencetus pesanan semula automatik",
+    pageSubtitle:
+      "Jejak penggunaan FUZE kilang, tarikh kehabisan diunjurkan, dan pencetus pesanan semula automatik",
 
     btnNewOrder: "+ Pesanan Baharu",
     btnLogUsage: "+ Log Penggunaan",
@@ -5313,7 +5617,8 @@ const ms: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "Penemuan Jenama",
     pageTitle: "🌎 Penemuan Jenama Seluruh Dunia",
-    pageSubtitle: "Enjin multi-AI — mencari + mengesahkan jenama tekstil merentas Anthropic, OpenAI, dan Grok, kemudian melampirkan kenalan Apollo secara automatik kepada setiap jenama baharu supaya BD Wizard boleh menggunakannya serta-merta.",
+    pageSubtitle:
+      "Enjin multi-AI — mencari + mengesahkan jenama tekstil merentas Anthropic, OpenAI, dan Grok, kemudian melampirkan kenalan Apollo secara automatik kepada setiap jenama baharu supaya BD Wizard boleh menggunakannya serta-merta.",
 
     statTotalLabel: "Jumlah Jenama dalam DB",
     backToWizard: "← Kembali ke Wizard",
@@ -5324,7 +5629,8 @@ const ms: Translations = {
     statsNetworkError: "Ralat rangkaian semasa memuatkan statistik penemuan.",
 
     autoEnrichTitle: "Auto-pengayaan aktif",
-    autoEnrichBody: "Setiap jenama baharu yang dicipta di sini mendapat sehingga 8 kenalan senior (pengasas / C-suite / VP / ketua / pengarah) yang dilampirkan melalui carian Apollo mengikut domain. Penapis BD Wizard membenarkan jenama ini melalui serta-merta — tiada laluan pengayaan berasingan diperlukan.",
+    autoEnrichBody:
+      "Setiap jenama baharu yang dicipta di sini mendapat sehingga 8 kenalan senior (pengasas / C-suite / VP / ketua / pengarah) yang dilampirkan melalui carian Apollo mengikut domain. Penapis BD Wizard membenarkan jenama ini melalui serta-merta — tiada laluan pengayaan berasingan diperlukan.",
 
     settingsHeading: "Tetapan Penemuan",
     labelCategory: "Kategori",
@@ -5335,7 +5641,8 @@ const ms: Translations = {
     btnRunning: "Berjalan...",
     btnAllCategories: "🌍 Semua Kategori",
 
-    runningBanner: "⏳ Menjalankan penemuan multi-AI merentas Anthropic + OpenAI + Grok... Ini mengambil 30-60 saat per kategori.",
+    runningBanner:
+      "⏳ Menjalankan penemuan multi-AI merentas Anthropic + OpenAI + Grok... Ini mengambil 30-60 saat per kategori.",
     errorPrefix: "❌",
     errorDefault: "Penemuan gagal",
 
@@ -5388,9 +5695,11 @@ const ms: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "Ujian Diminta",
-    requestedTestsBody: "Penentuan kuantitatif ICP-MS FUZE metamaterial pada fabrik dirawat. Hadaman aqua regia berbantu microwave. 0.5 g setiap larian hadaman. Laporkan kandungan FUZE metamaterial dalam mg/kg (ppm) berdasarkan berat fabrik setiap nombor penyerahan fabrik.",
+    requestedTestsBody:
+      "Penentuan kuantitatif ICP-MS FUZE metamaterial pada fabrik dirawat. Hadaman aqua regia berbantu microwave. 0.5 g setiap larian hadaman. Laporkan kandungan FUZE metamaterial dalam mg/kg (ppm) berdasarkan berat fabrik setiap nombor penyerahan fabrik.",
     billingLabel: "Pengebilan:",
-    billingBody: "Sila keluarkan invois setiap nombor penyerahan fabrik supaya kami boleh menyesuaikannya dengan item baris PO Atlas di atas.",
+    billingBody:
+      "Sila keluarkan invois setiap nombor penyerahan fabrik supaya kami boleh menyesuaikannya dengan item baris PO Atlas di atas.",
 
     manifestHeading: "Manifes Sampel",
     colIndex: "#",
@@ -5450,7 +5759,8 @@ const ms: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "Inventori Seluruh Dunia",
-    pageSubtitle: "Tahap stok FUZE global, trend penggunaan, inventori hangtag, dan penjejakan penghantaran — pandangan CFO/papan pemuka.",
+    pageSubtitle:
+      "Tahap stok FUZE global, trend penggunaan, inventori hangtag, dan penjejakan penghantaran — pandangan CFO/papan pemuka.",
     sidelineLead: "Mencari pemeriksaan pantas siapa yang hampir kehabisan?",
     sidelineLink: "Buka pandangan kadar pembakaran / hari stok →",
     updatedPrefix: "Dikemas kini:",
@@ -5496,7 +5806,8 @@ const ms: Translations = {
     mobileBottlesCol: "Botol",
 
     weeklyHeading: "Penggunaan Mingguan (12 Minggu Lepas)",
-    weeklySubtitle: "Liter dihantar setiap minggu daripada pesanan diserahkan, mengurangkan inventori seluruh dunia",
+    weeklySubtitle:
+      "Liter dihantar setiap minggu daripada pesanan diserahkan, mengurangkan inventori seluruh dunia",
     weeklyEmpty: "Tiada pesanan diserahkan dalam 12 minggu lepas",
     weeklyOrders: "pesanan",
     weeklyAverage: "Purata Mingguan",
@@ -5777,7 +6088,8 @@ const ms: Translations = {
     crumbPartners: "Rakan Kongsi Jenama",
     crumbHere: "Portfolio Fabrik",
     titleSuffix: "— Portfolio Fabrik",
-    subtitle: "Semua fabrik merentas semua kilang untuk jenama ini. {shown} daripada {total} fabrik ditunjukkan.",
+    subtitle:
+      "Semua fabrik merentas semua kilang untuk jenama ini. {shown} daripada {total} fabrik ditunjukkan.",
     btnExportCsv: "⬇ Eksport CSV",
 
     searchPlaceholder: "Cari no. fabrik, kod pelanggan, kandungan…",
@@ -5818,7 +6130,8 @@ const ms: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · Kualiti & Makmal",
     headerTitle: "Penyediaan Sampel ICP",
-    headerSubtitle: "Bina pakej penyerahan CTLA dengan satu atau lebih sampel fabrik dirawat FUZE. Satu PO meliputi keseluruhan kelompok; CTLA mengebil setiap nombor penyerahan fabrik.",
+    headerSubtitle:
+      "Bina pakej penyerahan CTLA dengan satu atau lebih sampel fabrik dirawat FUZE. Satu PO meliputi keseluruhan kelompok; CTLA mengebil setiap nombor penyerahan fabrik.",
     btnHowTo: "📋 Cara Buat (SOP)",
 
     stepPick: "Pilih fabrik",
@@ -5836,7 +6149,8 @@ const ms: Translations = {
     btnContinue: "Teruskan →",
 
     step2Heading: "2. Sahkan butiran fabrik yang kami ambil daripada perpustakaan",
-    step2Sub: "Ini datang terus daripada rekod fabrik Atlas — tiada menaip semula. Buang sebarang baris yang sebenarnya tiada dalam beg, atau kembali untuk menambah lagi.",
+    step2Sub:
+      "Ini datang terus daripada rekod fabrik Atlas — tiada menaip semula. Buang sebarang baris yang sebenarnya tiada dalam beg, atau kembali untuk menambah lagi.",
     colFuze: "No. FUZE",
     colCustomerCode: "Kod pelanggan",
     colFactoryCode: "Kod kilang",
@@ -5848,10 +6162,12 @@ const ms: Translations = {
     btnBack: "← Kembali",
 
     step3Heading: "3. Terap FUZE — bina bath, pad, dan keringkan",
-    step3Sub: "Tarik resipi terus daripada Ujian Bench Resipi terkini fabrik ini. Pilih tier FUZE dan isi padu bath — kami mengira mL stok FUZE 30 ppm + mL air DI secara serta-merta. Pad melalui padder mikro menegak pada tetapan yang disimpan, keringkan dalam ruang, kemudian klik Pad + keringkan selesai untuk merekodkan SampleApplication.",
+    step3Sub:
+      "Tarik resipi terus daripada Ujian Bench Resipi terkini fabrik ini. Pilih tier FUZE dan isi padu bath — kami mengira mL stok FUZE 30 ppm + mL air DI secara serta-merta. Pad melalui padder mikro menegak pada tetapan yang disimpan, keringkan dalam ruang, kemudian klik Pad + keringkan selesai untuk merekodkan SampleApplication.",
     sampleFallback: "Sampel",
     noRecipeTitle: "Tiada Ujian Bench Resipi dipautkan ke fabrik ini.",
-    noRecipeBody: "Anda mesti menjalankan Kalkulator Resipi dahulu — di situlah kami mengukur % pickup dan menyimpan pencairan setiap tier. Tanpa itu kami tidak dapat membina bath.",
+    noRecipeBody:
+      "Anda mesti menjalankan Kalkulator Resipi dahulu — di situlah kami mengukur % pickup dan menyimpan pencairan setiap tier. Tanpa itu kami tidak dapat membina bath.",
     openRecipeCalc: "Buka Kalkulator Resipi →",
     labelRecipeBench: "Ujian Bench Resipi",
     pickupPrefix: "Pickup:",
@@ -5881,11 +6197,13 @@ const ms: Translations = {
     btnPadDryComplete: "Pad + keringkan selesai →",
     recordedCount: "direkodkan",
 
-    errorNoBench: "Tiada ujian bench resipi dipautkan ke fabrik ini. Jalankan Kalkulator Resipi dahulu.",
+    errorNoBench:
+      "Tiada ujian bench resipi dipautkan ke fabrik ini. Jalankan Kalkulator Resipi dahulu.",
     errorBathVolume: "Isi padu bath mesti lebih besar daripada 0 L.",
 
     step4Heading: "4. Timbang setiap sampel + sahkan tier",
-    step4SubTpl: "Potong dengan roda {wheel} cm², fragmenkan kepada cebisan ~5 mm, dan timbang seluruh beg. Kami memerlukan lebih daripada {ship} g setiap fabrik — CTLA menghadam {digest} g pada satu masa.",
+    step4SubTpl:
+      "Potong dengan roda {wheel} cm², fragmenkan kepada cebisan ~5 mm, dan timbang seluruh beg. Kami memerlukan lebih daripada {ship} g setiap fabrik — CTLA menghadam {digest} g pada satu masa.",
     labelSampleMass: "Jisim sampel (g)",
     massBelow: "⚠ Di bawah minimum hantar {ship} g — potong lebih.",
     labelTierLocked: "Tier FUZE (dikunci dari Langkah 3)",
@@ -5897,7 +6215,8 @@ const ms: Translations = {
     underSummary: "bawah",
 
     step5Heading: "5. Semak & hantar ke CTLA",
-    step5Sub: "Penyerahan mencipta PO FUZE, menambah baris setiap fabrik secara automatik (supaya CTLA boleh mengebil setiap nombor penyerahan), dan membuka pakej boleh cetak untuk dimasukkan ke dalam beg penghantaran.",
+    step5Sub:
+      "Penyerahan mencipta PO FUZE, menambah baris setiap fabrik secara automatik (supaya CTLA boleh mengebil setiap nombor penyerahan), dan membuka pakej boleh cetak untuk dimasukkan ke dalam beg penghantaran.",
     labelPriority: "Keutamaan",
     priorityNormal: "Biasa",
     priorityHigh: "Tinggi",
@@ -5912,7 +6231,8 @@ const ms: Translations = {
     colConstructionColor: "Pembinaan / warna",
     totalRow: "Jumlah",
     warningShort: "sampel di bawah",
-    warningShortTail: "g. CTLA memerlukan sekurang-kurangnya {digest} g setiap larian hadaman — hantar tambahan supaya mereka boleh mengulang jika perlu.",
+    warningShortTail:
+      "g. CTLA memerlukan sekurang-kurangnya {digest} g setiap larian hadaman — hantar tambahan supaya mereka boleh mengulang jika perlu.",
     btnSubmitting: "Menghantar…",
     btnCreatePo: "Cipta PO & Buka Pakej Boleh Cetak →",
   },
@@ -5921,15 +6241,18 @@ const ms: Translations = {
     crumbAdmin: "Pentadbir",
     crumbHere: "Kebersihan Kenalan",
     pageTitle: "Kebersihan Kenalan",
-    pageSubtitle: "Menanda kenalan placeholder, peti mel peranan, dan tidak terbentuk supaya wakil berhenti membazirkan jangkauan pada Jane Doe. Boleh diundur — nyahsembunyikan untuk membawa kenalan kembali ke wizard.",
+    pageSubtitle:
+      "Menanda kenalan placeholder, peti mel peranan, dan tidak terbentuk supaya wakil berhenti membazirkan jangkauan pada Jane Doe. Boleh diundur — nyahsembunyikan untuk membawa kenalan kembali ke wizard.",
 
     btnPreviewScan: "🔍 Pratonton imbasan",
     btnAutoHide: "🙈 Imbas + auto-sembunyikan",
     btnScanning: "Mengimbas…",
     btnHiding: "Menyembunyikan…",
-    titlePreviewScan: "Jalankan semula snapshot kebersihan pada setiap kenalan, tanpa mengubah keterlihatan",
+    titlePreviewScan:
+      "Jalankan semula snapshot kebersihan pada setiap kenalan, tanpa mengubah keterlihatan",
     titleAutoHide: "Imbas + auto-sembunyikan kenalan placeholder daripada BD Wizard",
-    confirmAutoHide: "Auto-sembunyikan akan menukar hiddenFromWizard = true untuk setiap kenalan yang diimbas sebagai placeholder atau e-mel tidak sah. Ini boleh diundur (anda boleh nyahsembunyikan dari halaman ini) tetapi mempengaruhi BD Wizard setiap wakil dengan serta-merta. Teruskan?",
+    confirmAutoHide:
+      "Auto-sembunyikan akan menukar hiddenFromWizard = true untuk setiap kenalan yang diimbas sebagai placeholder atau e-mel tidak sah. Ini boleh diundur (anda boleh nyahsembunyikan dari halaman ini) tetapi mempengaruhi BD Wizard setiap wakil dengan serta-merta. Teruskan?",
     promptHide: "Sembunyikan kenalan ini dari BD Wizard? Sebab (pilihan):",
     promptUnhide: "Nyahsembunyikan kenalan ini? Sebab (pilihan, ditulis pada nota mereka):",
     failedPrefix: "Gagal:",
@@ -5965,7 +6288,7 @@ const ms: Translations = {
     searchPlaceholder: "Cari nama atau e-mel…",
 
     emptyTitle: "Tiada kenalan sepadan dengan penapis semasa.",
-    emptyUnscannedTpl: "{n} kenalan belum pernah diimbas — klik \"Pratonton imbasan\" untuk mengisi.",
+    emptyUnscannedTpl: '{n} kenalan belum pernah diimbas — klik "Pratonton imbasan" untuk mengisi.',
 
     colContact: "Kenalan",
     colBrandFactory: "Jenama / Kilang",
@@ -5984,7 +6307,8 @@ const ms: Translations = {
     actionHide: "Sembunyikan",
     actionUnhide: "Nyahsembunyikan",
 
-    helpFooter: "Imbas berjalan melalui setiap kenalan dan snapshot keputusan + bendera pada baris. Pratonton hanya merekod keputusan; Imbas + auto-sembunyikan juga menukar hiddenFromWizard untuk placeholder dan kenalan e-mel tidak sah. Kedua-duanya boleh diundur — klik \"Nyahsembunyikan\" untuk memulihkan kenalan, yang juga menjalankan semula snapshot sekiranya data telah dibetulkan.",
+    helpFooter:
+      'Imbas berjalan melalui setiap kenalan dan snapshot keputusan + bendera pada baris. Pratonton hanya merekod keputusan; Imbas + auto-sembunyikan juga menukar hiddenFromWizard untuk placeholder dan kenalan e-mel tidak sah. Kedua-duanya boleh diundur — klik "Nyahsembunyikan" untuk memulihkan kenalan, yang juga menjalankan semula snapshot sekiranya data telah dibetulkan.',
 
     verdictReal: "sebenar",
     verdictSuspect: "mencurigakan",
@@ -5996,12 +6320,13 @@ const ms: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← Tetapan",
     pageTitle: "Templat E-mel",
-    pageSubtitle: "Rangka e-mel boleh guna semula untuk jangkauan. Gunakan {firstName}, {company}, dll. untuk peribadikan secara serta-merta.",
+    pageSubtitle:
+      "Rangka e-mel boleh guna semula untuk jangkauan. Gunakan {firstName}, {company}, dll. untuk peribadikan secara serta-merta.",
     btnNew: "+ Templat Baharu",
     errorRequired: "Tajuk, subjek, dan badan diperlukan.",
     errorLoadUser: "Gagal memuatkan pengguna",
     errorLoadTemplates: "Gagal memuatkan templat",
-    confirmArchive: "Arkibkan \"{title}\"? Ia tidak akan dipaparkan dalam pemilih lagi.",
+    confirmArchive: 'Arkibkan "{title}"? Ia tidak akan dipaparkan dalam pemilih lagi.',
 
     formHeadingEdit: "Sunting templat",
     formHeadingNew: "Templat baharu",
@@ -6027,7 +6352,8 @@ const ms: Translations = {
     previewBodyLabel: "Badan",
 
     slotsHeading: "Slot pilih-pantas BD Wizard",
-    slotsHelp: "Pin sehingga 10 templat anda ke slot bernombor. Pada langkah Draf wizard, anda akan melihat jalur butang 1–10 yang mengisi subjek dan badan dengan satu klik.",
+    slotsHelp:
+      "Pin sehingga 10 templat anda ke slot bernombor. Pada langkah Draf wizard, anda akan melihat jalur butang 1–10 yang mengisi subjek dan badan dengan satu klik.",
     openBdWizard: "Buka BD Wizard →",
     slotEmptyTitle: "Slot kosong — tugaskan di bawah.",
     slotEmpty: "kosong",
@@ -6091,7 +6417,8 @@ const ms: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "Perpustakaan Fabrik FUZE",
-    pageSubtitle: "Lihat fabrik dirawat FUZE dan keputusan ujian yang disahkan merentas rangkaian global kami. Semua data tanpa nama — identiti kilang dan jenama adalah sulit.",
+    pageSubtitle:
+      "Lihat fabrik dirawat FUZE dan keputusan ujian yang disahkan merentas rangkaian global kami. Semua data tanpa nama — identiti kilang dan jenama adalah sulit.",
 
     statFabrics: "Fabrik Diuji",
     statTests: "Jumlah Ujian",
@@ -6214,25 +6541,38 @@ const ms: Translations = {
     backLink: "← Kembali ke Asas FUZE",
     kicker: "Kaedah Aplikasi",
     heroTitle: "FUZE berfungsi dalam baris kemasan sedia ada anda",
-    heroBody: "Anda tidak memerlukan tangki baharu, relau baharu, atau peralatan baharu untuk menerap FUZE. Tiga laluan aplikasi meliputi setiap persediaan pengeluaran tekstil yang beroperasi hari ini. F4 Essential Protection langsung tidak memerlukan relau pengawetan pada banyak substrat.",
+    heroBody:
+      "Anda tidak memerlukan tangki baharu, relau baharu, atau peralatan baharu untuk menerap FUZE. Tiga laluan aplikasi meliputi setiap persediaan pengeluaran tekstil yang beroperasi hari ini. F4 Essential Protection langsung tidak memerlukan relau pengawetan pada banyak substrat.",
     methodExhaustName: "Eksaus (tab pencelup)",
-    methodExhaustDesc: "Tambah FUZE ke tab pencelup. Metamaterial berikat semasa proses eksaus pencelupan sedia ada. Tiada tangki baharu, tiada bekas baharu, tiada baris baharu.",
-    methodExhaustWhen: "Terbaik untuk pencelupan berterusan isi padu tinggi. Metamaterial berintegrasi dengan langkah pengikatan pencelup.",
+    methodExhaustDesc:
+      "Tambah FUZE ke tab pencelup. Metamaterial berikat semasa proses eksaus pencelupan sedia ada. Tiada tangki baharu, tiada bekas baharu, tiada baris baharu.",
+    methodExhaustWhen:
+      "Terbaik untuk pencelupan berterusan isi padu tinggi. Metamaterial berintegrasi dengan langkah pengikatan pencelup.",
     methodPdcName: "Pad-Keringkan-Awet",
-    methodPdcDesc: "Jalankan fabrik melalui padder standard yang diisi dengan bath FUZE cair. Perah, keringkan, awetkan seperti biasa. Suhu pengawetan 150-170°C.",
-    methodPdcWhen: "Laluan aplikasi paling biasa. Serasi dengan setiap baris kemasan tekstil yang beroperasi hari ini.",
+    methodPdcDesc:
+      "Jalankan fabrik melalui padder standard yang diisi dengan bath FUZE cair. Perah, keringkan, awetkan seperti biasa. Suhu pengawetan 150-170°C.",
+    methodPdcWhen:
+      "Laluan aplikasi paling biasa. Serasi dengan setiap baris kemasan tekstil yang beroperasi hari ini.",
     methodSprayName: "Semburan (jarak kepala)",
-    methodSprayDesc: "Jarak kepala 6 inci, kelajuan baris 15 m/min. Atomisasi FUZE cair ke permukaan fabrik, kemudian keringkan/awetkan. Sesuai untuk pakaian yang telah siap atau substrat bukan tenunan.",
-    methodSprayWhen: "Pakaian yang sudah dipotong/dijahit, atau substrat khusus di mana eksaus/PDC tidak terpakai.",
+    methodSprayDesc:
+      "Jarak kepala 6 inci, kelajuan baris 15 m/min. Atomisasi FUZE cair ke permukaan fabrik, kemudian keringkan/awetkan. Sesuai untuk pakaian yang telah siap atau substrat bukan tenunan.",
+    methodSprayWhen:
+      "Pakaian yang sudah dipotong/dijahit, atau substrat khusus di mana eksaus/PDC tidak terpakai.",
     whenToUseLabel: "Bila digunakan",
     operatorTitle: "Mengapa ini penting kepada operator kilang",
-    operatorBullet1: "✓ Tiada peralatan modal baharu. FUZE jatuh ke dalam baris pad/celup/semburan sedia ada anda.",
-    operatorBullet2: "✓ Tiada pengikat, tiada crosslinker, tiada formaldehid. Kurang inventori untuk diurus, tiada protokol pengendalian bahan karsinogenik.",
-    operatorBullet3: "✓ Tiada kebergantungan relau pengawetan pada F4. Aplikasi tier-lebih rendah boleh kering udara; F1-F3 menggunakan 150-170°C, julat sama seperti kemasan PDC standard.",
-    operatorBullet4: "✓ Tiada hayat simpanan pada FUZE disimpan. Drum dan carboy boleh duduk di ruang kemasan anda selama-lamanya tanpa terdegradasi.",
-    operatorBullet5: "✓ Carboy standard 19L ialah unit pesanan terkecil. Pesan isi padu tersuai (47L, 285L, 1300L) apabila anda memerlukan padanan tepat.",
+    operatorBullet1:
+      "✓ Tiada peralatan modal baharu. FUZE jatuh ke dalam baris pad/celup/semburan sedia ada anda.",
+    operatorBullet2:
+      "✓ Tiada pengikat, tiada crosslinker, tiada formaldehid. Kurang inventori untuk diurus, tiada protokol pengendalian bahan karsinogenik.",
+    operatorBullet3:
+      "✓ Tiada kebergantungan relau pengawetan pada F4. Aplikasi tier-lebih rendah boleh kering udara; F1-F3 menggunakan 150-170°C, julat sama seperti kemasan PDC standard.",
+    operatorBullet4:
+      "✓ Tiada hayat simpanan pada FUZE disimpan. Drum dan carboy boleh duduk di ruang kemasan anda selama-lamanya tanpa terdegradasi.",
+    operatorBullet5:
+      "✓ Carboy standard 19L ialah unit pesanan terkecil. Pesan isi padu tersuai (47L, 285L, 1300L) apabila anda memerlukan padanan tepat.",
     runNumbersTitle: "Jalankan nombor anda",
-    runNumbersBody: "Kalkulator aplikasi mengira isi padu FUZE yang tepat diperlukan setiap meter persegi fabrik pada tier pilihan anda. Pasangkan berat fabrik (gsm), lebar, dan tier sasaran — dapatkan liter bath FUZE, mL stok kepekatan, dan dolar per meter linear.",
+    runNumbersBody:
+      "Kalkulator aplikasi mengira isi padu FUZE yang tepat diperlukan setiap meter persegi fabrik pada tier pilihan anda. Pasangkan berat fabrik (gsm), lebar, dan tier sasaran — dapatkan liter bath FUZE, mL stok kepekatan, dan dolar per meter linear.",
     runNumbersCta: "Buka kalkulator aplikasi →",
     backBasicsBtn: "Kembali ke Asas FUZE",
     seePricingBtn: "Lihat harga & tier",
@@ -6243,8 +6583,10 @@ const ms: Translations = {
     crumbDistributors: "Pengedar",
     crumbInventory: "Inventori",
     title: "Inventori Pengedar & Kadar Pembakaran",
-    subtitle: "Stok di tangan, kadar pembakaran 90-hari, kehabisan diunjurkan — pandangan pemeriksaan boleh diisih merentas setiap pengedar aktif.",
-    worldwideHintPrefix: "Mencari inventori hangtag, carta penggunaan mingguan, atau penjejakan penghantaran dalam transit? ",
+    subtitle:
+      "Stok di tangan, kadar pembakaran 90-hari, kehabisan diunjurkan — pandangan pemeriksaan boleh diisih merentas setiap pengedar aktif.",
+    worldwideHintPrefix:
+      "Mencari inventori hangtag, carta penggunaan mingguan, atau penjejakan penghantaran dalam transit? ",
     worldwideHintLink: "Buka pandangan papan pemuka seluruh dunia →",
     sumDistributors: "Pengedar",
     sumTotalStock: "Jumlah Stok",
@@ -6269,7 +6611,8 @@ const ms: Translations = {
     healthyBadge: "✓ sihat",
     neverLabel: "tidak pernah",
     burnSuffix: "L/hari",
-    footerNote: "Diisih: stok-rendah dahulu, kemudian tidak-aktif, kemudian mengikut hari-stok-tinggal menaik. Pembakaran harian = purata bergulir 90-hari liter dihantar ke kilang. Hari berbaki = stok semasa bahagi pembakaran harian. Tidak aktif = tiada pesanan kilang dalam 90 hari lepas. Tiada harga bermakna kadar borong FUZE belum ditetapkan; pengedar tidak boleh menempah semula. Sunting pada halaman per-pengedar.",
+    footerNote:
+      "Diisih: stok-rendah dahulu, kemudian tidak-aktif, kemudian mengikut hari-stok-tinggal menaik. Pembakaran harian = purata bergulir 90-hari liter dihantar ke kilang. Hari berbaki = stok semasa bahagi pembakaran harian. Tidak aktif = tiada pesanan kilang dalam 90 hari lepas. Tiada harga bermakna kadar borong FUZE belum ditetapkan; pengedar tidak boleh menempah semula. Sunting pada halaman per-pengedar.",
   },
 
   conversionTracking: {
@@ -6299,7 +6642,8 @@ const ms: Translations = {
 
   testCatalogAdmin: {
     title: "Katalog Ujian & Harga",
-    subtitle: "Urus jenis ujian, harga, masa pulangan, dan keperluan sampel. Perubahan dicerminkan serta-merta pada borang permintaan ujian kilang.",
+    subtitle:
+      "Urus jenis ujian, harga, masa pulangan, dan keperluan sampel. Perubahan dicerminkan serta-merta pada borang permintaan ujian kilang.",
     sourcePrefix: "Sumber:",
     sourceDb: "Pangkalan data (diurus pentadbir)",
     sourceStatic: "Lalai statik",
@@ -6440,7 +6784,8 @@ const ms: Translations = {
     failLabel: "GAGAL",
     emptyEmoji: "🔎",
     emptyTitle: "Tiada ujian sepadan dengan penapis ini",
-    emptyBody: "Cuba luaskan julat tarikh, kosongkan penapis tier/lulus, atau buang kekangan jenis-ujian.",
+    emptyBody:
+      "Cuba luaskan julat tarikh, kosongkan penapis tier/lulus, atau buang kekangan jenis-ujian.",
     compareHeader: "Banding",
     rowTestType: "Jenis ujian",
     rowDate: "Tarikh",
@@ -6464,7 +6809,8 @@ const ms: Translations = {
 
   batchesAdmin: {
     title: "Kelompok Pengeluaran",
-    subtitle: "Setiap kelompok mendapat reka bentuk pelekat QR yang dicetak dan dilekatkan secara identik pada setiap carboy 19L daripada kelompok itu.",
+    subtitle:
+      "Setiap kelompok mendapat reka bentuk pelekat QR yang dicetak dan dilekatkan secara identik pada setiap carboy 19L daripada kelompok itu.",
     newBatchBtn: "+ Kelompok Baharu",
     formTitle: "Log Kelompok Pengeluaran Baharu",
     fProductionDate: "Tarikh Pengeluaran",
@@ -6500,7 +6846,8 @@ const ms: Translations = {
 
   competitorPricing: {
     title: "Landskap Pasaran",
-    subtitle: "Pasaran rawatan tekstil antimikrob — harga, kimia, dan perbandingan produk merentas pembekal.",
+    subtitle:
+      "Pasaran rawatan tekstil antimikrob — harga, kimia, dan perbandingan produk merentas pembekal.",
     legendVerified: "Data disahkan",
     legendEstimated: "Anggaran",
     loading: "Memuatkan...",
@@ -6542,9 +6889,10 @@ const ms: Translations = {
     crumbAdmin: "Pentadbir",
     crumbCurrent: "Kemasukan data",
     title: "Hab kemasukan data",
-    subtitle: "Mini-borang pantas untuk tugas persediaan biasa. Setiap satu ialah laluan pantas; penyuntingan lebih kaya berada pada halaman per-entiti.",
+    subtitle:
+      "Mini-borang pantas untuk tugas persediaan biasa. Setiap satu ialah laluan pantas; penyuntingan lebih kaya berada pada halaman per-entiti.",
     toastSpecSavedTpl: "Spesifikasi disimpan untuk {name}",
-    toastPricingSavedTpl: "Tier harga \"{label}\" disimpan",
+    toastPricingSavedTpl: 'Tier harga "{label}" disimpan',
     toastLinkedTpl: "Dipautkan {brand} → {factory}",
     toastCatalogSavedTpl: "Baris katalog untuk {test} disimpan",
     cliHeader: "Atau gunakan CLI untuk seeding pukal:",
@@ -6552,7 +6900,8 @@ const ms: Translations = {
     fallbackFactory: "kilang",
     errSave: "Penyimpanan gagal",
     secSpecTitle: "Tetapkan spesifikasi jenama",
-    secSpecHint: "Tier + irama ICP + dokumen protokol. Mencetuskan cron irama + papan pemuka rantaian bekalan.",
+    secSpecHint:
+      "Tier + irama ICP + dokumen protokol. Mencetuskan cron irama + papan pemuka rantaian bekalan.",
     secSpecDeepLinkPrefix: "Atau pergi dalam: ",
     pickBrand: "— pilih jenama —",
     cadenceBatchesPlaceholder: "irama (kelompok)",
@@ -6565,7 +6914,8 @@ const ms: Translations = {
     discountPlaceholder: "diskaun %",
     pricingLabelPlaceholder: "label (Gangsa / Keluli / Emas)",
     secLinkTitle: "Pautkan jenama ke kilang",
-    secLinkHint: "Menambah SupplyChainLink — jenama melihat kilang ini dalam papan pemuka rantaian bekalan mereka.",
+    secLinkHint:
+      "Menambah SupplyChainLink — jenama melihat kilang ini dalam papan pemuka rantaian bekalan mereka.",
     pickBrandShort: "— jenama —",
     pickFactory: "— kilang —",
     linkBtn: "Pautkan",
@@ -6588,22 +6938,26 @@ const ms: Translations = {
     errDraftFailed: "Draf gagal",
     errSendFailed: "Penghantaran gagal",
     sentTitle: "Balasan dihantar",
-    sentBodyTpl: "Balasan anda kepada {contact} di {brand} telah dihantar dan dilog ke garis masa kenalan.",
+    sentBodyTpl:
+      "Balasan anda kepada {contact} di {brand} telah dihantar dan dilog ke garis masa kenalan.",
     openBrandTpl: "Buka {brand}",
     allSequences: "Semua urutan",
     acmTasks: "Tugas ACM",
     kicker: "BD Wizard — Balasan",
     draftTitleTpl: "Draf balasan kepada {contact}",
     exitedRepliedBadge: "✓ Urutan dikeluarkan — dibalas",
-    stillActiveBadge: "Urutan masih aktif — ia akan dikeluarkan sebagai \"dibalas\" pada pengesanan auto pertama.",
+    stillActiveBadge:
+      'Urutan masih aktif — ia akan dikeluarkan sebagai "dibalas" pada pengesanan auto pertama.',
     originalColdLabel: "E-mel sejuk asal",
     subjectPrefix: "Subjek:",
     noSubject: "(tiada subjek)",
     sentAtTpl: "Dihantar {when}",
     noPriorSent: "Tiada e-mel dihantar terdahulu dalam urutan ini.",
     summaryLabel: "Apa yang mereka kata? (ringkasan balasan)",
-    summaryPlaceholder: "Mereka berminat tetapi mahu tahu bagaimana FUZE F1 dibandingkan dengan rawatan sedia ada. Juga bertanya tentang MOQ untuk larian sampel.",
-    summaryHint: "Ini memberi maklum balas kepada penjana draf — draf akan memimpin dengan balasan mereka, bukan dengan FUZE. Pastikan ia perbualan, 1-3 ayat.",
+    summaryPlaceholder:
+      "Mereka berminat tetapi mahu tahu bagaimana FUZE F1 dibandingkan dengan rawatan sedia ada. Juga bertanya tentang MOQ untuk larian sampel.",
+    summaryHint:
+      "Ini memberi maklum balas kepada penjana draf — draf akan memimpin dengan balasan mereka, bukan dengan FUZE. Pastikan ia perbualan, 1-3 ayat.",
     draftingBtn: "Merangka…",
     regenerateBtn: "Jana semula draf",
     generateBtn: "Jana draf",
@@ -6611,7 +6965,8 @@ const ms: Translations = {
     reviewTitle: "Semak & hantar",
     subjectFieldLabel: "Subjek",
     bodyFieldLabel: "Badan",
-    scrubberFlagTpl: "Penanda anti-AI: {list}. Imbas badan dan tulis semula sebarang frasa yang masih terasa berlebihan.",
+    scrubberFlagTpl:
+      "Penanda anti-AI: {list}. Imbas badan dan tulis semula sebarang frasa yang masih terasa berlebihan.",
     sendingBtn: "Menghantar…",
     sendBtnTpl: "Hantar kepada {recipient}",
     clearDraft: "Kosongkan draf",
@@ -6621,7 +6976,8 @@ const ms: Translations = {
 
   productDocumentsAdmin: {
     title: "Dokumen Produk",
-    introPrefix: "Dokumen seluruh produk (TDS, SDS, Panduan Aplikasi). Ini adalah statik dan terpakai untuk setiap kelompok. COA khusus-kelompok dimuat naik setiap kelompok dalam ",
+    introPrefix:
+      "Dokumen seluruh produk (TDS, SDS, Panduan Aplikasi). Ini adalah statik dan terpakai untuk setiap kelompok. COA khusus-kelompok dimuat naik setiap kelompok dalam ",
     introLink: "Kelompok Pengeluaran",
     introSuffix: ".",
     docTypeTDSLabel: "Lembaran Data Teknikal (TDS)",
@@ -6694,7 +7050,8 @@ const ms: Translations = {
     colPipeline: "Saluran Paip $",
     colRefs: "Rujukan",
     colWon: "Menang (90h)",
-    footerTpl: "Tetingkap bermula {date}. Segar setiap 5 minit. E-mel = setiap e-mel keluar yang dihantar oleh wakil (wizard + halaman jenama + halaman kenalan). Urutan ialah subset yang berjalan melalui irama berbilang langkah. Kenalan ialah bilangan unik manusia yang disentuh wakil melalui e-mel atau LinkedIn. Ditukar = jenama dipindahkan melepasi peringkat PRESENTATION dalam tetingkap. Penyerahan ACM mengekalkan wakil sumber sebagai pengurus akaun — atribusi komisen dikekalkan.",
+    footerTpl:
+      "Tetingkap bermula {date}. Segar setiap 5 minit. E-mel = setiap e-mel keluar yang dihantar oleh wakil (wizard + halaman jenama + halaman kenalan). Urutan ialah subset yang berjalan melalui irama berbilang langkah. Kenalan ialah bilangan unik manusia yang disentuh wakil melalui e-mel atau LinkedIn. Ditukar = jenama dipindahkan melepasi peringkat PRESENTATION dalam tetingkap. Penyerahan ACM mengekalkan wakil sumber sebagai pengurus akaun — atribusi komisen dikekalkan.",
   },
 
   brandPricingTiers: {
@@ -6704,9 +7061,11 @@ const ms: Translations = {
     backToBrandTpl: "← Kembali ke {name}",
     titlePrefix: "Harga Volum",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "Ambang penggunaan kumulatif dan diskaun yang jenama layak setelah mereka melepasi setiap tahap. Dipaparkan pada papan pemuka ",
+    introPrefix:
+      "Ambang penggunaan kumulatif dan diskaun yang jenama layak setelah mereka melepasi setiap tahap. Dipaparkan pada papan pemuka ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " jenama. Perubahan harga adalah kontraktual — hanya ADMIN / EMPLOYEE / SALES_MANAGER boleh menyunting.",
+    introSuffix:
+      " jenama. Perubahan harga adalah kontraktual — hanya ADMIN / EMPLOYEE / SALES_MANAGER boleh menyunting.",
     formAddTitle: "Tambah tahap harga baharu",
     formEditTitle: "Sunting tahap harga",
     fieldThresholdLabel: "Ambang liter",
@@ -6740,7 +7099,8 @@ const ms: Translations = {
     configuredHintSuffix: " untuk memuatkan baris ke dalam borang di atas.",
     emptyEmoji: "📊",
     emptyTitle: "Belum ada harga volum dikonfigurasikan",
-    emptyBody: "Tambah tahap pertama di atas. Jenama tanpa sebarang harga aktif melihat mesej harga-standard mesra pada halaman harga mereka.",
+    emptyBody:
+      "Tambah tahap pertama di atas. Jenama tanpa sebarang harga aktif melihat mesej harga-standard mesra pada halaman harga mereka.",
     colThreshold: "Ambang",
     colDiscount: "Diskaun",
     colLabel: "Label",
@@ -6762,7 +7122,8 @@ const ms: Translations = {
     backShort: "← Kembali",
     printButton: "🖨 Cetak / Simpan sebagai PDF",
     unsafeBadge: "⚠ Tidak selamat untuk dikongsi luaran",
-    unsafeIntro: "Laporan ini tiada konteks pelanggan yang penerima perlukan untuk mengenal pasti. Isi maklumat berikut pada rekod fabrik sebelum menghantar:",
+    unsafeIntro:
+      "Laporan ini tiada konteks pelanggan yang penerima perlukan untuk mengenal pasti. Isi maklumat berikut pada rekod fabrik sebelum menghantar:",
     unsafeEditPrefix: "Sunting fabrik → ",
     unsafeOpenLink: "buka halaman fabrik",
     missingBrand: "Jenama",
@@ -6802,7 +7163,8 @@ const ms: Translations = {
     preWetLabel: "Sampel pra-basah",
     wetFromPreWetLabel: "Basah selepas pad (daripada pra-basah)",
     pickupWetWetLabel: "Pickup (basah → basah)",
-    pickupUsedTpl: "Pickup digunakan untuk pengiraan pencairan: {kind} ({pct} %) · Stok FUZE: {stock} mg/L",
+    pickupUsedTpl:
+      "Pickup digunakan untuk pengiraan pencairan: {kind} ({pct} %) · Stok FUZE: {stock} mg/L",
     pickupWetToWet: "Basah-ke-basah",
     pickupDryToWet: "Kering-ke-basah",
     bathRecipeTitle: "Resipi Bath — Semua Tier",
@@ -6812,7 +7174,8 @@ const ms: Translations = {
     forKgPrefixTpl: "Untuk {kg} kg",
     targetProdTpl: "Sasaran pengeluaran: {kg} kg fabrik · Jumlah isi padu bath: {volume} L",
     quickBathTitle: "Rujukan bath pantas — stok FUZE per bath",
-    quickBathFootTpl: "Pickup {pickup}% · Stok {stock} mg/L · Tambah air untuk mencapai isi padu bath.",
+    quickBathFootTpl:
+      "Pickup {pickup}% · Stok {stock} mg/L · Tambah air untuk mencapai isi padu bath.",
     notesTitle: "Nota",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "Dicetak {when}",
@@ -6823,11 +7186,13 @@ const ms: Translations = {
     crumbAdmin: "Pentadbir",
     crumbCurrent: "Import HubSpot",
     title: "Migrasi HubSpot → Atlas",
-    intro: "Hari 1 — tarik setiap Syarikat dan Kenalan daripada akaun HubSpot anda ke Atlas. Idempoten: jalankan semula sambung dari di mana ia berhenti dan mengemas kini baris sedia ada bukannya menduplikasi. Hari 2 akan menambah Nota + Engagement.",
+    intro:
+      "Hari 1 — tarik setiap Syarikat dan Kenalan daripada akaun HubSpot anda ke Atlas. Idempoten: jalankan semula sambung dari di mana ia berhenti dan mengemas kini baris sedia ada bukannya menduplikasi. Hari 2 akan menambah Nota + Engagement.",
     authChecking: "Memeriksa sambungan HubSpot…",
     authReady: "✓ Kunci HubSpot berfungsi. Sedia untuk import.",
     authFailed: "Sambungan HubSpot gagal:",
-    authHint: "Tetapkan HUBSPOT_API_KEY dalam Vercel Settings → Environment Variables (skop Production). Token ialah token akses Private App (Settings → Integrations → Private Apps dalam HubSpot). Selepas menambah, redeploy atau muat semula keras.",
+    authHint:
+      "Tetapkan HUBSPOT_API_KEY dalam Vercel Settings → Environment Variables (skop Production). Token ialah token akses Private App (Settings → Integrations → Private Apps dalam HubSpot). Selepas menambah, redeploy atau muat semula keras.",
     previewTitle: "Pratonton sumber",
     previewRefresh: "↻ Segarkan",
     previewRefreshing: "Menyegarkan…",
@@ -6839,13 +7204,17 @@ const ms: Translations = {
     previewNoCompanies: "Tiada syarikat",
     previewMostRecent: "5 paling terkini",
     previewNoName: "(tiada nama)",
-    previewFooter: "Ini ialah jumlah yang anda patut jangka mendarat di Atlas selepas menjalankan kedua-dua fasa di bawah. Baris sampel ialah 5 yang paling terkini diubah suai — berguna untuk mengesan kemerosotan medan (e-mel hilang, domain sampah, kenalan penghantaran-borang lapuk).",
+    previewFooter:
+      "Ini ialah jumlah yang anda patut jangka mendarat di Atlas selepas menjalankan kedua-dua fasa di bawah. Baris sampel ialah 5 yang paling terkini diubah suai — berguna untuk mengesan kemerosotan medan (e-mel hilang, domain sampah, kenalan penghantaran-borang lapuk).",
     apiPathLabel: "Laluan API (legasi — memerlukan token HubSpot yang berfungsi)",
-    apiPathHint: "Gunakan ini jika anda mempunyai token akses Private App dalam HUBSPOT_API_KEY. Jatuh ke laluan CSV di atas jika auth gagal.",
+    apiPathHint:
+      "Gunakan ini jika anda mempunyai token akses Private App dalam HUBSPOT_API_KEY. Jatuh ke laluan CSV di atas jika auth gagal.",
     step1Title: "1. Tarik Syarikat → Jenama",
-    step1Description: "Berjalan dahulu. Syarikat HubSpot menjadi baris Jenama Atlas dalam peringkat LEAD. Dipadankan mengikut hubspotId → domain laman web → nama. Kenalan seterusnya akan memautkan ke jenama melalui padanan ini.",
+    step1Description:
+      "Berjalan dahulu. Syarikat HubSpot menjadi baris Jenama Atlas dalam peringkat LEAD. Dipadankan mengikut hubspotId → domain laman web → nama. Kenalan seterusnya akan memautkan ke jenama melalui padanan ini.",
     step2Title: "2. Tarik Kenalan",
-    step2Description: "Berjalan selepas syarikat supaya setiap kenalan boleh memautkan ke Jenama melalui persatuan syarikat HubSpot. Dipadankan mengikut hubspotId → e-mel. Kenalan yang syarikatnya belum diimport akan mendarat tidak dipautkan — jalankan semula syarikat kemudian kenalan untuk membetulkan.",
+    step2Description:
+      "Berjalan selepas syarikat supaya setiap kenalan boleh memautkan ke Jenama melalui persatuan syarikat HubSpot. Dipadankan mengikut hubspotId → e-mel. Kenalan yang syarikatnya belum diimport akan mendarat tidak dipautkan — jalankan semula syarikat kemudian kenalan untuk membetulkan.",
     pullNext50: "Tarik 50 berikutnya",
     pullUntilDone: "Tarik sehingga selesai",
     pullingState: "⏳ Menarik…",
@@ -6854,7 +7223,8 @@ const ms: Translations = {
     allPulled: "✓ Semua baris HubSpot ditarik",
     resumeNote: "Kursor sambung disimpan — klik seterusnya menyambung dari di mana anda berhenti.",
     requireCompaniesFirst: "Tarik syarikat dahulu supaya kenalan boleh memautkan ke jenama mereka.",
-    day2Note: "Hari 2 (penghantaran seterusnya): Nota + Engagement (panggilan, e-mel, mesyuarat) → menjadi baris Nota Atlas pada brandId yang betul dengan pengarang asal + cap masa dikekalkan.",
+    day2Note:
+      "Hari 2 (penghantaran seterusnya): Nota + Engagement (panggilan, e-mel, mesyuarat) → menjadi baris Nota Atlas pada brandId yang betul dengan pengarang asal + cap masa dikekalkan.",
     statPulled: "Ditarik",
     statBatches: "Kelompok",
     statBrandsCreated: "Jenama dicipta",
@@ -6890,9 +7260,11 @@ const ms: Translations = {
     screenshotLabel: "Tangkapan skrin",
     screenshotAlt: "Tangkapan skrin laporan",
     triageNotesLabel: "Nota triage (dalaman)",
-    triageNotesPlaceholder: "Hanya dalaman — mengapa ini sah / apa yang perlu dilakukan / siapa yang memilikinya",
+    triageNotesPlaceholder:
+      "Hanya dalaman — mengapa ini sah / apa yang perlu dilakukan / siapa yang memilikinya",
     resolutionLabel: "Resolusi (ditunjukkan kepada pengguna dalam e-mel pemberitahuan)",
-    resolutionPlaceholder: 'Cth. \"Menu juntai kilang kini menunjukkan semua kilang yang diluluskan. Cuba lagi pada halaman yang sama.\"',
+    resolutionPlaceholder:
+      'Cth. \"Menu juntai kilang kini menunjukkan semua kilang yang diluluskan. Cuba lagi pada halaman yang sama.\"',
     changeStatusLabel: "Tukar status →",
     fixPromptMessage: "Tambah nota resolusi satu baris (ditunjukkan kepada pengguna dalam e-mel):",
     catBroken: "Rosak",
@@ -6950,11 +7322,16 @@ const ms: Translations = {
     deleteIrrelevantTpl: "Tidak Relevan ({count})",
     deleteUnknownTpl: "Tidak Diketahui ({count})",
     deleteNote: "Hanya jenama dengan sifar aktiviti dipadam",
-    confirmDeleteDead: "PADAM semua jenama mati/tidak wujud tanpa aktiviti? Ini tidak boleh diundur.",
-    confirmDeleteIrrelevant: "PADAM semua jenama tidak relevan tanpa aktiviti? Ini tidak boleh diundur.",
-    confirmDeleteUnknown: "PADAM semua jenama tidak diketahui tanpa aktiviti? Ini tidak boleh diundur.",
-    confirmArchiveIrrelevant: "ARKIBKAN semua jenama LEAD tidak relevan? Mereka akan dipindahkan ke peringkat Arkib.",
-    confirmArchiveUnknown: "ARKIBKAN semua jenama LEAD tidak diketahui? Mereka akan dipindahkan ke peringkat Arkib.",
+    confirmDeleteDead:
+      "PADAM semua jenama mati/tidak wujud tanpa aktiviti? Ini tidak boleh diundur.",
+    confirmDeleteIrrelevant:
+      "PADAM semua jenama tidak relevan tanpa aktiviti? Ini tidak boleh diundur.",
+    confirmDeleteUnknown:
+      "PADAM semua jenama tidak diketahui tanpa aktiviti? Ini tidak boleh diundur.",
+    confirmArchiveIrrelevant:
+      "ARKIBKAN semua jenama LEAD tidak relevan? Mereka akan dipindahkan ke peringkat Arkib.",
+    confirmArchiveUnknown:
+      "ARKIBKAN semua jenama LEAD tidak diketahui? Mereka akan dipindahkan ke peringkat Arkib.",
     confirmGeneric: "Jalankan tindakan pembersihan: {action}?",
     validationLogTitle: "Log Pengesahan",
     validationLogClear: "Kosongkan",
@@ -6979,13 +7356,15 @@ const ms: Translations = {
     colReason: "Sebab",
     colStage: "Peringkat",
     statusPending: "MENUNGGU",
-    truncatedNotice: "Menunjukkan 100 pertama daripada {total} jenama. Gunakan penapis untuk menyempitkan.",
+    truncatedNotice:
+      "Menunjukkan 100 pertama daripada {total} jenama. Gunakan penapis untuk menyempitkan.",
   },
 
   shipmentTrackerPage: {
     notFoundTitle: "Penghantaran Tidak Dijumpai",
     notFoundBodyTpl: "Kami tidak menemui pesanan {order}.",
-    notFoundFooter: "Jika anda menerima kod QR ini pada penghantaran FUZE, hubungi andrew@fuze47.com.",
+    notFoundFooter:
+      "Jika anda menerima kod QR ini pada penghantaran FUZE, hubungi andrew@fuze47.com.",
 
     headerBadge: "FUZE Biotech · Salt Lake City",
     headerSubtitle: "Pengesahan Penghantaran",
@@ -7014,7 +7393,8 @@ const ms: Translations = {
 
     sectionTimeline: "Garis Masa Kitaran Hidup",
     viewDocument: "Lihat dokumen →",
-    timelineEmpty: "Tiada peristiwa kitaran hidup dilog. Garis masa akan dipenuhi semasa penghantaran bergerak.",
+    timelineEmpty:
+      "Tiada peristiwa kitaran hidup dilog. Garis masa akan dipenuhi semasa penghantaran bergerak.",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "Soalan?",
@@ -7060,9 +7440,11 @@ const ms: Translations = {
     colPerLab: "Keputusan per-makmal",
     emptyTitle: "Belum ada fabrik multi-makmal",
     emptyBodyBefore: "Varians antara-makmal membandingkan fabrik yang diuji oleh ≥2 makmal dalam",
-    emptyBodyAfter: "hari terakhir. Sebaik sahaja anda mempunyai fabrik yang sama diuji di makmal rakan kongsi DAN di FUZE USA (atau mana-mana pasangan 2-makmal), ia akan dipaparkan di sini.",
+    emptyBodyAfter:
+      "hari terakhir. Sebaik sahaja anda mempunyai fabrik yang sama diuji di makmal rakan kongsi DAN di FUZE USA (atau mana-mana pasangan 2-makmal), ia akan dipaparkan di sini.",
     biasTitle: "Bias kalibrasi per-makmal",
-    biasHint: "Purata (keputusan makmal ini − purata kumpulan) merentas setiap fabrik dikongsi. Positif = berjalan lebih tinggi daripada makmal rakan; negatif = berjalan lebih rendah.",
+    biasHint:
+      "Purata (keputusan makmal ini − purata kumpulan) merentas setiap fabrik dikongsi. Positif = berjalan lebih tinggi daripada makmal rakan; negatif = berjalan lebih rendah.",
     emptyBias: "Belum ada data bias.",
   },
 
@@ -7091,7 +7473,8 @@ const ms: Translations = {
     crumbSalesPipeline: "Jualan & Saluran Paip",
     crumbBdFunnel: "Corong BD",
     title: "Corong saluran paip",
-    subtitle: "Aliran masuk / keluar sepanjang 30 / 60 / 90 hari lepas, ditambah kadar penukaran peringkat-ke-peringkat. Bersumberkan baris BrandStageTransition yang ditulis pada setiap pertukaran Brand.pipelineStage.",
+    subtitle:
+      "Aliran masuk / keluar sepanjang 30 / 60 / 90 hari lepas, ditambah kadar penukaran peringkat-ke-peringkat. Bersumberkan baris BrandStageTransition yang ditulis pada setiap pertukaran Brand.pipelineStage.",
     colStage: "Peringkat",
     colCurrent: "Semasa",
     colIn30: "Masuk 30h",
@@ -7102,7 +7485,8 @@ const ms: Translations = {
     colOut90: "Keluar 90h",
     colAvgDwell: "Purata duduk",
     colToNext: "→ berikutnya",
-    footerHint: "Penukaran = keluar yang mendarat pada peringkat berikutnya kanonikal / jumlah keluar diperhatikan dalam 90 hari lepas. Peringkat tanpa keluar dalam tetingkap menunjukkan n=0 — mereka perlahan atau stabil, bukan teruk.",
+    footerHint:
+      "Penukaran = keluar yang mendarat pada peringkat berikutnya kanonikal / jumlah keluar diperhatikan dalam 90 hari lepas. Peringkat tanpa keluar dalam tetingkap menunjukkan n=0 — mereka perlahan atau stabil, bukan teruk.",
     errLoadFailed: "Gagal memuatkan corong",
   },
 
@@ -7142,7 +7526,8 @@ const ms: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "Pesanan",
     scanToVerifyTitle: "Imbas untuk mengesahkan",
-    scanToVerifyBody: "Buka label ini pada kamera telefon untuk memuatkan status penghantaran, kitaran hidup, SDS, dan COA.",
+    scanToVerifyBody:
+      "Buka label ini pada kamera telefon untuk memuatkan status penghantaran, kitaran hidup, SDS, dan COA.",
     tierLabel: "Tier",
     volumeLabel: "Isi Padu",
     bottlesSuffix: "botol",
@@ -7159,7 +7544,8 @@ const ms: Translations = {
 
   pressKitAdmin: {
     title: "Kit akhbar",
-    subtitle: "Urus apa yang dipaparkan di halaman /press awam. Menukar aktif menyembunyikan baris tanpa memadamnya.",
+    subtitle:
+      "Urus apa yang dipaparkan di halaman /press awam. Menukar aktif menyembunyikan baris tanpa memadamnya.",
     addItemTitle: "Tambah item",
     urlPlaceholder: "URL",
     captionPlaceholder: "kapsyen",
@@ -7182,7 +7568,8 @@ const ms: Translations = {
 
   accountsAdmin: {
     title: "Akaun",
-    subtitleBefore: "Jenama yang melepasi peringkat Lead — menerima persembahan, dalam ujian, mengeluarkan, atau sudah pelanggan. Untuk prospek baharu, pergi ke",
+    subtitleBefore:
+      "Jenama yang melepasi peringkat Lead — menerima persembahan, dalam ujian, mengeluarkan, atau sudah pelanggan. Untuk prospek baharu, pergi ke",
     brandPipelineLink: "Saluran Paip Jenama",
     allFilter: "Semua",
     stagePresentation: "Persembahan",
@@ -7208,7 +7595,8 @@ const ms: Translations = {
     title: "Globe rantaian bekalan",
     emptyTitle: "Belum ada entiti dengan koordinat geo",
     emptyHint: "Jalankan geocoder untuk mengisi lat/lng daripada bandar + negara setiap entiti:",
-    emptyFooter: "Nominatim mempunyai had kadar 1 req/saat — laluan penuh mengambil masa beberapa minit. Larian semula melangkau baris yang sudah mempunyai koordinat.",
+    emptyFooter:
+      "Nominatim mempunyai had kadar 1 req/saat — laluan penuh mengambil masa beberapa minit. Larian semula melangkau baris yang sudah mempunyai koordinat.",
     factoriesLabel: "kilang",
     brandsLabel: "jenama",
     labsLabel: "makmal",
@@ -7236,14 +7624,16 @@ const ms: Translations = {
     crumbDistributors: "Pengedar",
     crumbTiers: "Tier",
     headerPrefix: "Tier Harga —",
-    subtitle: "Sediakan sehingga 5 tier harga untuk pengedar ini. Tier adalah generik mengikut nama (Tier 1…Tier 5); pengedar memutuskan apa yang setiap tier maksudkan — geografi, jalur penghantaran/tarif, margin penggunaan akhir, kedudukan dalam rantaian. Kilang yang ditugaskan kepada pengedar ini diletakkan ke dalam tier di bawah.",
+    subtitle:
+      "Sediakan sehingga 5 tier harga untuk pengedar ini. Tier adalah generik mengikut nama (Tier 1…Tier 5); pengedar memutuskan apa yang setiap tier maksudkan — geografi, jalur penghantaran/tarif, margin penggunaan akhir, kedudukan dalam rantaian. Kilang yang ditugaskan kepada pengedar ini diletakkan ke dalam tier di bawah.",
     subDistNoteBefore: "Nota: pengedar ini adalah sub kepada",
     subDistNoteAfter: "Tempahan semula mereka memesan daripada master, bukan daripada FUZE.",
     distributorNotFound: "Pengedar tidak dijumpai.",
     savedMsg: "Disimpan.",
     saveBtn: "💾 Simpan Jadual Tier",
     savingBtn: "Menyimpan...",
-    saveHint: "$/L kosong mengosongkan tier itu. Kilang yang ditugaskan ke tier yang dikosongkan akan kembali ke baris harga lalai.",
+    saveHint:
+      "$/L kosong mengosongkan tier itu. Kilang yang ditugaskan ke tier yang dikosongkan akan kembali ke baris harga lalai.",
     colTier: "Tier",
     colName: "Nama",
     colPricePerL: "$/L",
@@ -7255,7 +7645,8 @@ const ms: Translations = {
     colFactories: "Kilang",
     optionalPlaceholder: "pilihan",
     assignTitle: "Tugaskan Kilang kepada Tier",
-    noFactoriesLinked: "Belum ada kilang dipautkan kepada pengedar ini — tugaskan mereka pada halaman sunting kilang.",
+    noFactoriesLinked:
+      "Belum ada kilang dipautkan kepada pengedar ini — tugaskan mereka pada halaman sunting kilang.",
     factorySingularPart: "kilang adalah",
     factoryPluralPart: "kilang adalah",
     linkedToPrefix: "dipautkan kepada",
@@ -7275,7 +7666,8 @@ const ms: Translations = {
     crumbAdmin: "Pentadbir",
     crumbSampleRequests: "Permintaan Sampel",
     title: "Permintaan Sampel Kilang",
-    subtitle: "Permintaan sampel / percubaan FUZE masuk daripada kilang. Baris perlukan tindakan (SUBMITTED, UNDER_REVIEW, ICP_PENDING) muncul ke atas supaya tidak terlepas.",
+    subtitle:
+      "Permintaan sampel / percubaan FUZE masuk daripada kilang. Baris perlukan tindakan (SUBMITTED, UNDER_REVIEW, ICP_PENDING) muncul ke atas supaya tidak terlepas.",
     tileTotal: "Jumlah",
     tileSubmitted: "Dihantar",
     tileUnderReview: "Dalam semakan",
@@ -7313,7 +7705,8 @@ const ms: Translations = {
     crumbSOWs: "SOW",
     crumbDashboard: "Papan Pemuka",
     title: "Papan Pemuka SOW",
-    subtitle: "Setiap SOW aktif merentas portfolio pelanggan. Engagement lapuk dan ditandatangani-tetapi-tiada-kemajuan muncul ke atas supaya tidak terlepas. Klik ke jenama untuk bertindak.",
+    subtitle:
+      "Setiap SOW aktif merentas portfolio pelanggan. Engagement lapuk dan ditandatangani-tetapi-tiada-kemajuan muncul ke atas supaya tidak terlepas. Klik ke jenama untuk bertindak.",
     cardTotal: "Jumlah SOW",
     cardStale: "Lapuk 14+h",
     cardSignedNoProgress: "Ditandatangani, tiada kemajuan",
@@ -7339,12 +7732,14 @@ const ms: Translations = {
     duePrefix: "tarikh tamat",
     daysAgoSuffix: "h lalu",
     healthyLabel: "✓ sihat",
-    footerHint: "Lapuk = 14+ hari tiada aktiviti semasa masih dalam DRAFT/SENT/SIGNED/ACTIVE. Ditandatangani-tiada-kemajuan = SIGNED atau ACTIVE selama 30+ hari dengan pencapaian ditakrifkan tetapi tiada selesai. Aktiviti terakhir ialah paling terkini suntingan SOW, penyelesaian pencapaian, atau penyerahan permintaan ujian.",
+    footerHint:
+      "Lapuk = 14+ hari tiada aktiviti semasa masih dalam DRAFT/SENT/SIGNED/ACTIVE. Ditandatangani-tiada-kemajuan = SIGNED atau ACTIVE selama 30+ hari dengan pencapaian ditakrifkan tetapi tiada selesai. Aktiviti terakhir ialah paling terkini suntingan SOW, penyelesaian pencapaian, atau penyerahan permintaan ujian.",
   },
 
   acmTasks: {
     title: "🗓️ Tugas ACM",
-    subtitle: "Peringatan minggu-sebelum + sehari-sebelum dihantar secara automatik melalui loceng + e-mel pada 8 pagi Taipei.",
+    subtitle:
+      "Peringatan minggu-sebelum + sehari-sebelum dihantar secara automatik melalui loceng + e-mel pada 8 pagi Taipei.",
     tabOpen: "Terbuka",
     tabCompleted: "Selesai",
     onlyMine: "Saya sahaja",
@@ -7391,7 +7786,8 @@ const ms: Translations = {
     resumeBtn: "Sambung Semula",
     exitPrompt: "Sebab keluar (replied / meeting_booked / unqualified / manual_stop / replaced):",
     replyPromptBefore: "Apa yang",
-    replyPromptAfter: "katakan? (ringkasan pendek — wizard balasan menggunakan ini untuk draf respons)",
+    replyPromptAfter:
+      "katakan? (ringkasan pendek — wizard balasan menggunakan ini untuk draf respons)",
     statusLabel: "Status:",
     progressLabel: "Kemajuan:",
     sentLabel: "dihantar",
@@ -7432,15 +7828,20 @@ const ms: Translations = {
     printBtn: "🖨 Cetak",
     instructionsTitle: "Dua helaian 4×6 akan dicetak:",
     page1TitleBold: "Halaman 1 — helaian pelekat pembawa:",
-    page1Body: "5 label berbeza disusun menegak. Potong sepanjang garis putus dan terapkan satu kepada setiap sampel yang dipotong.",
+    page1Body:
+      "5 label berbeza disusun menegak. Potong sepanjang garis putus dan terapkan satu kepada setiap sampel yang dipotong.",
     page2TitleBold: "Halaman 2 — pelekat baggie:",
-    page2Body: "satu 4×6 penuh dengan maklumat fabrik + data permintaan ICP (No. PO, tier, makmal). Lekatkan pada luar beg plastik yang memegang sampel dipotong.",
-    paperHint: "Kedua-dua halaman menggunakan saiz kertas 4×6 yang sama — tetapkan pencetak label anda ke 4 × 6 inci + skala saiz sebenar dan jalankannya sebagai satu kerja.",
+    page2Body:
+      "satu 4×6 penuh dengan maklumat fabrik + data permintaan ICP (No. PO, tier, makmal). Lekatkan pada luar beg plastik yang memegang sampel dipotong.",
+    paperHint:
+      "Kedua-dua halaman menggunakan saiz kertas 4×6 yang sama — tetapkan pencetak label anda ke 4 × 6 inci + skala saiz sebenar dan jalankannya sebagai satu kerja.",
     multiRequestsTitleBefore: "Fabrik ini mempunyai",
     multiRequestsTitleAfter: "permintaan ujian dalam fail",
-    multiRequestsBody: "Pelekat baggie menarik daripada permintaan yang dipilih. Lalai ialah paling terkini. Pilih yang berbeza untuk mencetak semula label untuk larian ICP lepas:",
+    multiRequestsBody:
+      "Pelekat baggie menarik daripada permintaan yang dipilih. Lalai ialah paling terkini. Pilih yang berbeza untuk mencetak semula label untuk larian ICP lepas:",
     noRequestWarn: "⚠ Tiada permintaan ICP dipautkan ke fabrik ini lagi.",
-    noRequestBody: "Pelekat baggie akan mencetak identiti fabrik tetapi tidak akan mempunyai No. PO, tier, atau makmal. Jalankan wizard Penyediaan Sampel ICP di",
+    noRequestBody:
+      "Pelekat baggie akan mencetak identiti fabrik tetapi tidak akan mempunyai No. PO, tier, atau makmal. Jalankan wizard Penyediaan Sampel ICP di",
     noRequestSuffix: "dahulu jika ini akan dihantar ke makmal.",
     ofLabel: "daripada",
     icpSampleSubmission: "Penyerahan Sampel ICP",
@@ -7449,7 +7850,8 @@ const ms: Translations = {
     appliedRecipePrefix: "Resipi diterap:",
     bathSuffix: "bath",
     driedPrefix: "dikeringkan",
-    noIcpRequestBox: "Tiada permintaan ICP dipautkan. Jalankan wizard Penyediaan Sampel sebelum penghantaran atau tulis No. PO pada label ini dengan tangan.",
+    noIcpRequestBox:
+      "Tiada permintaan ICP dipautkan. Jalankan wizard Penyediaan Sampel sebelum penghantaran atau tulis No. PO pada label ini dengan tangan.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "Jenama",
     fieldFactory: "Kilang",
@@ -7502,7 +7904,8 @@ const ms: Translations = {
     resettingBtn: "Menetapkan semula...",
     backToSignIn: "Kembali ke Log Masuk",
     successTitle: "Set Semula Kata Laluan Berjaya",
-    successBody: "Kata laluan anda telah berjaya ditetapkan semula. Anda kini boleh log masuk dengan kata laluan baharu anda.",
+    successBody:
+      "Kata laluan anda telah berjaya ditetapkan semula. Anda kini boleh log masuk dengan kata laluan baharu anda.",
     signInBtn: "Log Masuk",
     invalidLinkTitle: "Pautan Set Semula Tidak Sah",
     invalidLinkBody: "Pautan set semula tidak sah atau telah tamat tempoh. Sila minta yang baharu.",
@@ -7525,7 +7928,8 @@ const ms: Translations = {
     failedTitle: "Pengesahan Gagal",
     resendVerificationBtn: "Hantar Semula E-mel Pengesahan",
     checkEmailTitle: "Semak E-mel Anda",
-    checkEmailBody: "Pautan pengesahan telah dihantar ke alamat e-mel anda. Klik pautan untuk mengesahkan akaun anda.",
+    checkEmailBody:
+      "Pautan pengesahan telah dihantar ke alamat e-mel anda. Klik pautan untuk mengesahkan akaun anda.",
     resendEmailBtn: "Hantar Semula E-mel",
     sendingBtn: "Menghantar...",
     errVerifyFailed: "Gagal mengesahkan e-mel",
@@ -7537,7 +7941,8 @@ const ms: Translations = {
     crumbPublicDocs: "Dokumen Awam",
     headerPrefix: "FUZE",
     headerLeadBefore: "Dokumen rujukan awam untuk barisan produk FUZE",
-    headerLeadAfter: ". Untuk dokumen peribadi (TDS/SDS penuh, harga dalaman, panduan aplikasi), log masuk ke portal FUZE Atlas untuk peranan anda.",
+    headerLeadAfter:
+      ". Untuk dokumen peribadi (TDS/SDS penuh, harga dalaman, panduan aplikasi), log masuk ke portal FUZE Atlas untuk peranan anda.",
     catTdsSds: "TDS / SDS",
     catToxicology: "Toksikologi",
     catPricing: "Harga",
@@ -7587,21 +7992,31 @@ const ms: Translations = {
     backLink: "← Kembali ke Asas FUZE",
     kicker: "Kisah FUZE",
     heroTitle: "Daripada elektronik kitar semula kepada antimikrob kekal",
-    heroBody: "FUZE metamaterial dihasilkan melalui ablasi laser cecair: laser 30-amp, meja pengeluaran 1m², dan bahan suapan elektronik kitar semula. Keseluruhan sel pengeluaran boleh dikuasakan oleh solar. Kami bukan sahaja antimikrob — kami adalah operasi peningkatan kitar e-sisa yang berakhir dalam fabrik anda.",
+    heroBody:
+      "FUZE metamaterial dihasilkan melalui ablasi laser cecair: laser 30-amp, meja pengeluaran 1m², dan bahan suapan elektronik kitar semula. Keseluruhan sel pengeluaran boleh dikuasakan oleh solar. Kami bukan sahaja antimikrob — kami adalah operasi peningkatan kitar e-sisa yang berakhir dalam fabrik anda.",
     card1Title: "Bahan suapan kitar semula",
-    card1Body: "Setiap gram agen aktif FUZE berasal daripada logam berharga elemen yang dipulihkan daripada elektronik akhir hayat. Kami tidak melombong. Kami tidak menapis bahan dara. Kami menarik logam yang sebaliknya akan duduk di tapak pelupusan atau dibakar.",
+    card1Body:
+      "Setiap gram agen aktif FUZE berasal daripada logam berharga elemen yang dipulihkan daripada elektronik akhir hayat. Kami tidak melombong. Kami tidak menapis bahan dara. Kami menarik logam yang sebaliknya akan duduk di tapak pelupusan atau dibakar.",
     card2Title: "Ablasi laser cecair",
-    card2Body: "Denyutan laser 30-amp menyejat bahan suapan logam yang direndam dalam air DI 99.998% ultratulen 18-megaohm. Apa yang terpeluwap keluar ialah FUZE metamaterial — allotrope elemen ketumpatan tinggi, 20 ppm dalam kepekatan stok yang dihantar. Tiada pelarut. Tiada kimia pendahulu. Tiada surfaktan.",
+    card2Body:
+      "Denyutan laser 30-amp menyejat bahan suapan logam yang direndam dalam air DI 99.998% ultratulen 18-megaohm. Apa yang terpeluwap keluar ialah FUZE metamaterial — allotrope elemen ketumpatan tinggi, 20 ppm dalam kepekatan stok yang dihantar. Tiada pelarut. Tiada kimia pendahulu. Tiada surfaktan.",
     card3Title: "Pengeluaran berkeupayaan solar",
-    card3Body: "Sel pengeluaran 1m² berjalan pada kira-kira elektrik yang dihasilkan oleh tatasusunan solar kediaman pada hari cerah. Jenama yang komited kepada FUZE adalah komited kepada rantaian bekalan antimikrob yang boleh mencapai sifar-bersih pada langkah pengeluaran — sesuatu yang tiada pesaing ion logam / zink / QAC boleh tuntut.",
+    card3Body:
+      "Sel pengeluaran 1m² berjalan pada kira-kira elektrik yang dihasilkan oleh tatasusunan solar kediaman pada hari cerah. Jenama yang komited kepada FUZE adalah komited kepada rantaian bekalan antimikrob yang boleh mencapai sifar-bersih pada langkah pengeluaran — sesuatu yang tiada pesaing ion logam / zink / QAC boleh tuntut.",
     esgTitle: "Apa ini bermakna dalam laporan ESG anda",
-    esgBullet1: "✓ Tuntutan bahan suapan kitaran — FUZE dihasilkan daripada elektronik akhir hayat, menyokong komitmen ekonomi kitaran anda.",
-    esgBullet2: "✓ Pengeluaran berkeupayaan sifar-bersih — sel pengeluaran serasi solar. Pasangkan dengan kontrak bekalan boleh diperbaharui dan langkah antimikrob menyumbang sifar pelepasan skop-2.",
-    esgBullet3: "✓ Sifar sumbangan perlombongan dara — tiada penyelarasan diperlukan dengan rantaian bekalan mineral konflik atau berasaskan perlombongan.",
-    esgBullet4: "✓ PFAS-free, bebas formaldehid, bebas pengikat, bebas relau pengawetan — setiap input petrokimia yang diperlukan oleh saingan, FUZE menghapuskannya.",
-    esgBullet5: "✓ Kebersihan air didokumenkan — FUZE meresap apa-apa ke dalam air basuh. Sumbangan hiliran anda kepada beban rawatan air perbandaran = 0.",
+    esgBullet1:
+      "✓ Tuntutan bahan suapan kitaran — FUZE dihasilkan daripada elektronik akhir hayat, menyokong komitmen ekonomi kitaran anda.",
+    esgBullet2:
+      "✓ Pengeluaran berkeupayaan sifar-bersih — sel pengeluaran serasi solar. Pasangkan dengan kontrak bekalan boleh diperbaharui dan langkah antimikrob menyumbang sifar pelepasan skop-2.",
+    esgBullet3:
+      "✓ Sifar sumbangan perlombongan dara — tiada penyelarasan diperlukan dengan rantaian bekalan mineral konflik atau berasaskan perlombongan.",
+    esgBullet4:
+      "✓ PFAS-free, bebas formaldehid, bebas pengikat, bebas relau pengawetan — setiap input petrokimia yang diperlukan oleh saingan, FUZE menghapuskannya.",
+    esgBullet5:
+      "✓ Kebersihan air didokumenkan — FUZE meresap apa-apa ke dalam air basuh. Sumbangan hiliran anda kepada beban rawatan air perbandaran = 0.",
     differentTitle: "Syarikat antimikrob yang berbeza",
-    differentBody: "Kebanyakan syarikat antimikrob tekstil adalah syarikat kimia. Mereka mencampur, mencairkan, memformulasi, dan menghantar drum kimia tersintesis ke kilang. Kami adalah operasi sains bahan: kami mengabasi logam dalam air dan menghantar hasilnya. Kesederhanaan adalah pembeza. Kurang kimia pada fabrik. Kurang kimia dalam air basuh. Kurang kimia dalam baris pengeluaran. Kurang kimia dalam laporan ESG anda.",
+    differentBody:
+      "Kebanyakan syarikat antimikrob tekstil adalah syarikat kimia. Mereka mencampur, mencairkan, memformulasi, dan menghantar drum kimia tersintesis ke kilang. Kami adalah operasi sains bahan: kami mengabasi logam dalam air dan menghantar hasilnya. Kesederhanaan adalah pembeza. Kurang kimia pada fabrik. Kurang kimia dalam air basuh. Kurang kimia dalam baris pengeluaran. Kurang kimia dalam laporan ESG anda.",
     backBasicsBtn: "Kembali ke Asas FUZE",
     seeSustainabilityBtn: "Lihat impak kemampanan",
   },
@@ -7610,8 +8025,10 @@ const ms: Translations = {
     heroTitle: "Kit akhbar",
     heroSubtitle: "Logo, imageri, siaran, dan latar belakang syarikat untuk FUZE Biotech.",
     aboutTitle: "Tentang FUZE Biotech",
-    aboutBody1: "FUZE Biotech, beribu pejabat di Salt Lake City, Utah, membangunkan rawatan tekstil antimikrob proprietari yang dibina di sekitar FUZE metamaterial. Rawatan berikat secara kekal kepada gentian semasa kemasan tekstil standard — tiada PFAS, tiada pengikat, tiada perubahan kimia kepada tangan atau kebolehbernafasan fabrik.",
-    aboutBody2: "Produk adalah berdaftar EPA (persekutuan), diluluskan California EPA (Q1 2026), OEKO-TEX Standard 100 Class I, dan bluesign® diluluskan. Prestasi disahkan kepada ASTM E2149, AATCC 100, AATCC 30, ISO 18184, dan ISO 20743 oleh makmal pihak ketiga bebas.",
+    aboutBody1:
+      "FUZE Biotech, beribu pejabat di Salt Lake City, Utah, membangunkan rawatan tekstil antimikrob proprietari yang dibina di sekitar FUZE metamaterial. Rawatan berikat secara kekal kepada gentian semasa kemasan tekstil standard — tiada PFAS, tiada pengikat, tiada perubahan kimia kepada tangan atau kebolehbernafasan fabrik.",
+    aboutBody2:
+      "Produk adalah berdaftar EPA (persekutuan), diluluskan California EPA (Q1 2026), OEKO-TEX Standard 100 Class I, dan bluesign® diluluskan. Prestasi disahkan kepada ASTM E2149, AATCC 100, AATCC 30, ISO 18184, dan ISO 20743 oleh makmal pihak ketiga bebas.",
     foundedLabel: "Diasaskan",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "Alamat",
@@ -7630,7 +8047,8 @@ const ms: Translations = {
   changePassword: {
     titleDefault: "Tukar Kata Laluan",
     titleForced: "Tetapkan Kata Laluan Baharu Anda",
-    forcedBanner: "Anda telah ditugaskan kata laluan sementara. Sila cipta kata laluan selamat untuk meneruskan.",
+    forcedBanner:
+      "Anda telah ditugaskan kata laluan sementara. Sila cipta kata laluan selamat untuk meneruskan.",
     currentPasswordLabel: "Kata Laluan Semasa",
     newPasswordLabel: "Kata Laluan Baharu",
     newPasswordPlaceholder: "Min 8 aksara, 1 huruf besar, 1 nombor",
@@ -7654,29 +8072,42 @@ const ms: Translations = {
 
   claimsLandingPage: {
     heroTitle: "Tuntutan, pensijilan & metodologi",
-    heroSubtitle: "Bagaimana FUZE berfungsi, untuk apa ia disahkan, dan mengapa kami mengujinya seperti yang kami buat.",
+    heroSubtitle:
+      "Bagaimana FUZE berfungsi, untuk apa ia disahkan, dan mengapa kami mengujinya seperti yang kami buat.",
     techTitle: "Teknologi FUZE",
-    techBody1: "FUZE ialah rawatan tekstil antimikrob proprietari yang dibina di sekitar FUZE metamaterial — dihasilkan melalui ablasi laser cecair daripada elektronik kitar semula di kemudahan kami di Salt Lake City. Rawatan berikat secara kekal kepada gentian semasa kemasan tekstil standard (eksaus, pad-keringkan-awet, atau aplikasi semburan) tanpa mengubah tangan, pencelup, drape, atau kebolehbernafasan fabrik.",
-    techBody2: "FUZE adalah tidak meresap mengikut reka bentuk. Pengurangan bakteria berlaku melalui kontak fizikal langsung antara sel bakteria dan FUZE metamaterial terikat pada permukaan gentian — tiada kimia dilepaskan ke dalam air basuh, tiada PFAS, tiada pengikat, tiada kimia pengawetan. Postur ini meletakkan FUZE di sisi yang betul dalam setiap tren regulatori (siasatan PFAS Texas AG, California SB-707).",
-    techBody3: "Tier rawatan: F1 Full Spectrum (1.0 mg/kg, 100 basuh disahkan) · F2 Advanced (0.75 mg/kg, 75 basuh) · F3 Core (0.5 mg/kg, 50 basuh) · F4 Foundation (0.25 mg/kg, 25 basuh). Kiraan basuh didokumenkan melalui ujian AATCC 100 + ISO 20743 makmal bebas, diterbitkan atas permintaan.",
+    techBody1:
+      "FUZE ialah rawatan tekstil antimikrob proprietari yang dibina di sekitar FUZE metamaterial — dihasilkan melalui ablasi laser cecair daripada elektronik kitar semula di kemudahan kami di Salt Lake City. Rawatan berikat secara kekal kepada gentian semasa kemasan tekstil standard (eksaus, pad-keringkan-awet, atau aplikasi semburan) tanpa mengubah tangan, pencelup, drape, atau kebolehbernafasan fabrik.",
+    techBody2:
+      "FUZE adalah tidak meresap mengikut reka bentuk. Pengurangan bakteria berlaku melalui kontak fizikal langsung antara sel bakteria dan FUZE metamaterial terikat pada permukaan gentian — tiada kimia dilepaskan ke dalam air basuh, tiada PFAS, tiada pengikat, tiada kimia pengawetan. Postur ini meletakkan FUZE di sisi yang betul dalam setiap tren regulatori (siasatan PFAS Texas AG, California SB-707).",
+    techBody3:
+      "Tier rawatan: F1 Full Spectrum (1.0 mg/kg) · F2 Advanced (0.75 mg/kg) · F3 Core (0.5 mg/kg) · F4 Foundation (0.25 mg/kg). Setiap tier melekat secara kekal pada gentian; tier menentukan muatan pada fabrik, bukan bilangan basuhan. Laporan AATCC 100 dan ISO 20743 daripada makmal bebas ke atas fabrik yang telah dibasuh disediakan atas permintaan.",
     certsTitle: "Pensijilan",
     certEpaTitle: "Berdaftar EPA (persekutuan)",
-    certEpaBody: "Kimia FUZE didaftarkan dengan U.S. Environmental Protection Agency sebagai racun perosak antimikrob.",
+    certEpaBody:
+      "Kimia FUZE didaftarkan dengan U.S. Environmental Protection Agency sebagai racun perosak antimikrob.",
     certCaEpaTitle: "Diluluskan California EPA (Q1 2026)",
-    certCaEpaBody: "Diluluskan untuk pakaian aktif, tekstil bayi/kanak-kanak, dan kes penggunaan penjagaan kesihatan di bawah rejim California yang lebih ketat.",
+    certCaEpaBody:
+      "Diluluskan untuk pakaian aktif, tekstil bayi/kanak-kanak, dan kes penggunaan penjagaan kesihatan di bawah rejim California yang lebih ketat.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
-    certOekoBody: "Disahkan selamat untuk kontak kulit langsung — termasuk pakaian bayi dan dalaman.",
+    certOekoBody:
+      "Disahkan selamat untuk kontak kulit langsung — termasuk pakaian bayi dan dalaman.",
     certBluesignTitle: "bluesign® diluluskan",
-    certBluesignBody: "Kimia disahkan selamat untuk pekerja, pengguna, dan persekitaran di bawah kriteria bluesign.",
+    certBluesignBody:
+      "Kimia disahkan selamat untuk pekerja, pengguna, dan persekitaran di bawah kriteria bluesign.",
     certPfasTitle: "PFAS-free",
-    certPfasBody: "Sifar bahan per- dan polifluoroalkil di mana-mana dalam formulasi. Tiada pengikat, tiada bantuan pengawetan.",
+    certPfasBody:
+      "Sifar bahan per- dan polifluoroalkil di mana-mana dalam formulasi. Tiada pengikat, tiada bantuan pengawetan.",
     certStandardsTitle: "Standard disahkan",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — laporan pihak ketiga tersedia atas permintaan.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — laporan pihak ketiga tersedia atas permintaan.",
     standardsTitle: "Standard ujian",
-    standardsBody: "Prestasi antimikrob untuk tekstil bukan satu nombor — ia bergantung pada standard mana anda menjalankan ujian, dan sama ada standard itu sesuai dengan kimia. Inilah cara FUZE memetakan kepada kaedah.",
+    standardsBody:
+      "Prestasi antimikrob untuk tekstil bukan satu nombor — ia bergantung pada standard mana anda menjalankan ujian, dan sama ada standard itu sesuai dengan kimia. Inilah cara FUZE memetakan kepada kaedah.",
     jabTitle: "Mengapa kami memimpin dengan ASTM E2149",
-    jabBody: "Kami menguji pada ASTM E2149 kerana ia adalah ujian yang direka untuk antimikrob bukan-meresap. Kimia pesaing yang bergantung pada AATCC 100 melakukannya kerana geometri lapisan-bertindan AATCC 100 membantu ion peresap menepu ruang antara-lapisan — ujian memihak peresapan mengikut binaan. FUZE tidak meresap, mengikut reka bentuk. Temui kami pada ujian yang betul.",
-    jabFootnote: "(Atribusi pesaing: amaran ujian-berlapis terpakai kepada kemasan berasaskan ion logam dan ammonium kuaterner — bukan kepada FUZE.)",
+    jabBody:
+      "Kami menguji pada ASTM E2149 kerana ia adalah ujian yang direka untuk antimikrob bukan-meresap. Kimia pesaing yang bergantung pada AATCC 100 melakukannya kerana geometri lapisan-bertindan AATCC 100 membantu ion peresap menepu ruang antara-lapisan — ujian memihak peresapan mengikut binaan. FUZE tidak meresap, mengikut reka bentuk. Temui kami pada ujian yang betul.",
+    jabFootnote:
+      "(Atribusi pesaing: amaran ujian-berlapis terpakai kepada kemasan berasaskan ion logam dan ammonium kuaterner — bukan kepada FUZE.)",
     documentsTitle: "Dokumen",
     pressKitLink: "Kit akhbar",
   },
@@ -7685,10 +8116,12 @@ const ms: Translations = {
     backLink: "← Kembali ke Asas FUZE",
     kicker: "Pematuhan & Pensijilan",
     heroTitle: "Setiap susunan pensijilan yang diminta oleh jenama",
-    heroBody: "Satu tangkapan skrin untuk soal selidik vendor anda. EPA persekutuan + California, OEKO-TEX Standard 100 Class I, bluesign® diluluskan, PFAS-free, bebas formaldehid, sejajar ZDHC. Data ujian antibakteria / antivirus / antifungus merentas empat tier — laporan tersedia atas permintaan.",
+    heroBody:
+      "Satu tangkapan skrin untuk soal selidik vendor anda. EPA persekutuan + California, OEKO-TEX Standard 100 Class I, bluesign® diluluskan, PFAS-free, bebas formaldehid, sejajar ZDHC. Data ujian antibakteria / antivirus / antifungus merentas empat tier — laporan tersedia atas permintaan.",
     activeBadge: "Aktif ✓",
     docCopiesTitle: "Perlukan salinan dokumen sebenar?",
-    docCopiesBody: "Pusat Dokumen menyimpan salinan PDF langsung setiap pensijilan, SDS, TDS, dan COA. Pasukan pematuhan boleh memuat turunnya secara langsung untuk soal selidik vendor.",
+    docCopiesBody:
+      "Pusat Dokumen menyimpan salinan PDF langsung setiap pensijilan, SDS, TDS, dan COA. Pasukan pematuhan boleh memuat turunnya secara langsung untuk soal selidik vendor.",
     docCenterCta: "Buka Pusat Dokumen →",
     backBasicsBtn: "Kembali ke Asas FUZE",
     whatYouCanClaimBtn: "Apa yang anda boleh tuntut →",
@@ -7704,7 +8137,8 @@ const ms: Translations = {
     lastPassedLabel: "Lulus terakhir",
     aboutSummaryTitle: "Tentang teknologi FUZE",
     verifyCtaTitle: "Sahkan produk tertentu",
-    verifyCtaBody: "Setiap produk disahkan membawa kod QR unik yang dipautkan ke kelompok pengeluaran dan sejarah ujiannya.",
+    verifyCtaBody:
+      "Setiap produk disahkan membawa kod QR unik yang dipautkan ke kelompok pengeluaran dan sejarah ujiannya.",
     verifyCtaBtn: "Cari produk →",
     footerCertifiedBy: "Disahkan oleh FUZE Atlas",
     brandSiteLink: "Tapak jenama →",
@@ -7724,7 +8158,8 @@ const ms: Translations = {
     batchPlaceholder: "kod kelompok",
     mintBtn: "Cipta",
     mintingBusy: "Mencipta…",
-    mintFootnote: "Maks 500 per cipta. Cetak token yang dihasilkan sebagai kod QR pada hangtag menggunakan penjana QR pilihan anda (setiap URL adalah tepat URL halaman pengesahan).",
+    mintFootnote:
+      "Maks 500 per cipta. Cetak token yang dihasilkan sebagai kod QR pada hangtag menggunakan penjana QR pilihan anda (setiap URL adalah tepat URL halaman pengesahan).",
     mintFailedError: "Penciptaan gagal",
     tokenSingular: "token",
     tokenPlural: "token",
@@ -7740,7 +8175,8 @@ const ms: Translations = {
 
   bookMeetingPage: {
     heading: "Jadualkan Mesyuarat",
-    subtitle: "Pilih tarikh dan masa yang tersedia untuk menempah mesyuarat anda dengan pasukan kami.",
+    subtitle:
+      "Pilih tarikh dan masa yang tersedia untuk menempah mesyuarat anda dengan pasukan kami.",
     selectDateTitle: "Pilih Tarikh",
     availableTimesPrefix: "Masa Tersedia pada",
     loadingSlots: "Memuatkan slot...",
@@ -7768,7 +8204,8 @@ const ms: Translations = {
     adminCrumb: "Pentadbir",
     crumb: "Log audit",
     heading: "Log audit",
-    subtitle: "Jejak audit penuh merentas setiap entiti. Tapis mengikut tindakan, entiti, atau tarikh. Pengekalan 90-hari.",
+    subtitle:
+      "Jejak audit penuh merentas setiap entiti. Tapis mengikut tindakan, entiti, atau tarikh. Pengekalan 90-hari.",
     errorContext: "Muatkan log audit",
     couldntLoadPrefix: "Tidak dapat memuatkan log audit",
     networkError: "Ralat rangkaian semasa memuatkan log audit.",
@@ -7791,17 +8228,21 @@ const ms: Translations = {
     loadingLabel: "Memuatkan pentadbir",
     crumb: "Pentadbir",
     heading: "Pentadbir",
-    subtitle: "Permukaan kawalan FUZE-Ops. Pilih modul untuk meneruskan, atau gunakan bar sisi untuk navigasi penuh.",
+    subtitle:
+      "Permukaan kawalan FUZE-Ops. Pilih modul untuk meneruskan, atau gunakan bar sisi untuk navigasi penuh.",
     openPrefix: "Buka",
     fastPathLabel: "Laluan pantas",
     dataEntryHubTitle: "Hab kemasukan data",
-    dataEntryHubBody: "Tetapkan spesifikasi jenama, tier harga, pautan rantaian bekalan, harga makmal — semua dalam satu halaman.",
+    dataEntryHubBody:
+      "Tetapkan spesifikasi jenama, tier harga, pautan rantaian bekalan, harga makmal — semua dalam satu halaman.",
     liveStateLabel: "Keadaan langsung",
     commandCenterTitle: "Command Center",
-    commandCenterBody: "Enam jubin metrik, matriks irama jenama × kilang, aktiviti terkini, baris menunggu.",
+    commandCenterBody:
+      "Enam jubin metrik, matriks irama jenama × kilang, aktiviti terkini, baris menunggu.",
     weeklyLabel: "Mingguan",
     mondayReviewTitle: "Baris semakan Isnin",
-    mondayReviewBody: "Larian ujian + penolakan jenama yang ditanda AI. E-mel Ahad 22:00 UTC menyemai agenda.",
+    mondayReviewBody:
+      "Larian ujian + penolakan jenama yang ditanda AI. E-mel Ahad 22:00 UTC menyemai agenda.",
   },
 
   brandEngagement: {
@@ -7835,7 +8276,8 @@ const ms: Translations = {
     sendFailedError: "Penghantaran gagal",
     sentSuccessPrefix: "✓ Laporan dihantar kepada",
     directUrlLabel: "URL muat turun langsung:",
-    sentSuccessBody: "Pelanggan juga boleh mengakses ini di bawah Laporan Saya selepas log masuk ke FUZE Atlas.",
+    sentSuccessBody:
+      "Pelanggan juga boleh mengakses ini di bawah Laporan Saya selepas log masuk ke FUZE Atlas.",
     recipientEmailLabel: "E-mel penerima",
     recipientNameLabel: "Nama penerima",
     optionalSuffix: "(pilihan)",
@@ -7877,7 +8319,8 @@ const ms: Translations = {
 
   recipeSearch: {
     heading: "Carian Resipi",
-    subtitle: "Perpustakaan resipi FUZE seluruh rangkaian. Cari merentas setiap fabrik yang disahkan dalam Atlas — padankan apa yang anda sedang usahakan dengan resipi terbukti, walaupun fabrik itu bukan milik anda. Baris di luar skop tanpa nama tetapi fizik resipi boleh dilihat.",
+    subtitle:
+      "Perpustakaan resipi FUZE seluruh rangkaian. Cari merentas setiap fabrik yang disahkan dalam Atlas — padankan apa yang anda sedang usahakan dengan resipi terbukti, walaupun fabrik itu bukan milik anda. Baris di luar skop tanpa nama tetapi fizik resipi boleh dilihat.",
     keywordPlaceholder: "Kata kunci (kapas, jersey, twill...)",
     anyCategory: "Sebarang kategori",
     knit: "Kait",
@@ -7891,12 +8334,14 @@ const ms: Translations = {
     searchingBtn: "Mencari...",
     searchBtn: "Cari",
     emptyTitle: "Belum ada resipi sepadan.",
-    emptyBody: "Cuba luaskan penapis — atau buang penapis \"ujian bench disahkan\" jika anda mahu melihat fabrik yang masih dalam pertengahan pembangunan.",
+    emptyBody:
+      'Cuba luaskan penapis — atau buang penapis "ujian bench disahkan" jika anda mahu melihat fabrik yang masih dalam pertengahan pembangunan.',
   },
 
   importBrands: {
     title: "Import pukal — Jenama",
-    subtitle: "Tampal atau muat naik CSV calon jenama daripada pameran perdagangan, senarai, atau dump penyelidikan. Kami akan memetakan lajur, pratonton pengesahan, dan menulis idempoten melalui pembantu seed-brand yang sama yang digunakan CLI.",
+    subtitle:
+      "Tampal atau muat naik CSV calon jenama daripada pameran perdagangan, senarai, atau dump penyelidikan. Kami akan memetakan lajur, pratonton pengesahan, dan menulis idempoten melalui pembantu seed-brand yang sama yang digunakan CLI.",
     backLabel: "Saluran Paip Jenama",
     brandNameLabel: "Nama jenama",
     brandNameHint: "(kunci semula jadi — upsert berkunci di sini)",
@@ -7914,7 +8359,8 @@ const ms: Translations = {
 
   importContacts: {
     title: "Import pukal — Kenalan",
-    subtitle: "Tampal atau muat naik CSV kenalan. E-mel ialah kunci semula jadi — kami upsert mengikut e-mel apabila ada. Baris tanpa e-mel tetapi mempunyai URL LinkedIn diimport sebagai 'e-mel hilang' supaya kerja pengayaan Apollo sedia ada boleh mengejar mereka. Baris tanpa kedua-duanya ditolak.",
+    subtitle:
+      "Tampal atau muat naik CSV kenalan. E-mel ialah kunci semula jadi — kami upsert mengikut e-mel apabila ada. Baris tanpa e-mel tetapi mempunyai URL LinkedIn diimport sebagai 'e-mel hilang' supaya kerja pengayaan Apollo sedia ada boleh mengejar mereka. Baris tanpa kedua-duanya ditolak.",
     backLabel: "Pengurusan Lead",
     firstNameLabel: "Nama pertama",
     lastNameLabel: "Nama akhir",
@@ -7923,7 +8369,8 @@ const ms: Translations = {
     linkedinLabel: "URL LinkedIn",
     linkedinHint: "pengenal pasti sandaran apabila e-mel hilang",
     brandNameLabel: "Nama jenama",
-    brandNameHint: "padanan tidak sensitif huruf besar pada Brand.name; tidak dipautkan jika tidak dijumpai",
+    brandNameHint:
+      "padanan tidak sensitif huruf besar pada Brand.name; tidak dipautkan jika tidak dijumpai",
     jobTitleLabel: "Jawatan",
     phoneLabel: "Telefon",
     titleLabel: "Gelaran (kehormat)",
@@ -7932,13 +8379,15 @@ const ms: Translations = {
 
   importFactories: {
     title: "Import pukal — Kilang",
-    subtitle: "Tampal atau muat naik CSV kilang. Kami akan upsert mengikut nama (kunci semula jadi), memautkan ke pengedar jika anda memberikan satu, dan mencap baris SupplyChainLink untuk setiap jenama yang sudah wujud dalam Atlas. Jenama yang belum wujud dilaporkan sebagai 'hilang' supaya anda boleh menjalankan import jenama dahulu.",
+    subtitle:
+      "Tampal atau muat naik CSV kilang. Kami akan upsert mengikut nama (kunci semula jadi), memautkan ke pengedar jika anda memberikan satu, dan mencap baris SupplyChainLink untuk setiap jenama yang sudah wujud dalam Atlas. Jenama yang belum wujud dilaporkan sebagai 'hilang' supaya anda boleh menjalankan import jenama dahulu.",
     backLabel: "Kilang",
     factoryNameLabel: "Nama kilang",
     factoryNameHint: "(kunci semula jadi — upsert berkunci di sini)",
     countryLabel: "Negara",
     distributorLabel: "Pengedar",
-    distributorHint: "padanan tidak sensitif huruf besar pada Distributor.name; dilangkau jika tidak dijumpai",
+    distributorHint:
+      "padanan tidak sensitif huruf besar pada Distributor.name; dilangkau jika tidak dijumpai",
     brandsLabel: "Jenama",
     brandsHint: "dipisahkan koma; setiap nama mesti wujud sebagai Brand",
     cityLabel: "Bandar",
@@ -7991,7 +8440,8 @@ const ms: Translations = {
   bdSequencesList: {
     kicker: "BD Wizard",
     heading: "Urutan",
-    subtitlePrefix: "Outbound corong panjang. Cron memajukan langkah setiap jam. Langkah sedia berhenti pada",
+    subtitlePrefix:
+      "Outbound corong panjang. Cron memajukan langkah setiap jam. Langkah sedia berhenti pada",
     subtitleSuffix: "untuk semakan anda — tiada auto-hantar.",
     openWizardBtn: "Buka BD Wizard →",
     stepAwaitingSingular: "langkah menunggu semakan anda",
@@ -8033,10 +8483,13 @@ const ms: Translations = {
     afterWashesPrefix: "selepas",
     afterWashesSuffix: "basuh",
     whatDoesThisMean: "Apa maknanya?",
-    explainerP1: "FUZE ialah rawatan tekstil antimikrob proprietari. FUZE metamaterial berikat secara kekal kepada permukaan gentian semasa kemasan tekstil standard — tiada peresapan, tiada PFAS, tiada perubahan kimia kepada tangan atau kebolehbernafasan fabrik.",
-    explainerP2: "Pengurangan bakteria berlaku melalui kontak langsung dengan metamaterial terikat — itulah sebabnya FUZE memimpin dengan ASTM E2149 (ujian pembunuhan-kontak yang direka untuk antimikrob bukan-meresap), bersama AATCC 100 untuk pengesahan geometri berlapis.",
+    explainerP1:
+      "FUZE ialah rawatan tekstil antimikrob proprietari. FUZE metamaterial berikat secara kekal kepada permukaan gentian semasa kemasan tekstil standard — tiada peresapan, tiada PFAS, tiada perubahan kimia kepada tangan atau kebolehbernafasan fabrik.",
+    explainerP2:
+      "Pengurangan bakteria berlaku melalui kontak langsung dengan metamaterial terikat — itulah sebabnya FUZE memimpin dengan ASTM E2149 (ujian pembunuhan-kontak yang direka untuk antimikrob bukan-meresap), bersama AATCC 100 untuk pengesahan geometri berlapis.",
     certificationsLabel: "Pensijilan:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® diluluskan, EPA berdaftar, California EPA diluluskan (Q1 2026), PFAS-free.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® diluluskan, EPA berdaftar, California EPA diluluskan (Q1 2026), PFAS-free.",
     sustainabilityTitle: "Kemampanan",
     sustainabilityBody: "FUZE yang digunakan merentas fabrik ini setakat ini.",
     seeMorePrefix: "Lihat lebih banyak",
@@ -8053,7 +8506,8 @@ const ms: Translations = {
     backArrowPrefix: "←",
     headingSuffix: "— Impak ESG",
     heroSubtitle: "Snapshot suku tahunan fabrik disahkan FUZE dan hasil ujian antimikrob.",
-    emptyBody: "Belum ada snapshot diterbitkan. Laporan suku tahunan diterbitkan pada permulaan suku berikutnya.",
+    emptyBody:
+      "Belum ada snapshot diterbitkan. Laporan suku tahunan diterbitkan pada permulaan suku berikutnya.",
     statFabricsCertified: "Fabrik disahkan",
     statTestsPassed: "Ujian lulus",
     statFuzeLiters: "Liter FUZE",
@@ -8066,7 +8520,8 @@ const ms: Translations = {
   forgotPassword: {
     brandSubtitle: "Set semula kata laluan anda",
     cardTitle: "Lupa Kata Laluan Anda?",
-    cardBody: "Masukkan alamat e-mel anda dan kami akan menghantar pautan untuk menetapkan semula kata laluan anda.",
+    cardBody:
+      "Masukkan alamat e-mel anda dan kami akan menghantar pautan untuk menetapkan semula kata laluan anda.",
     emailLabel: "Alamat E-mel",
     emailPlaceholder: "anda@801inc.com",
     sendBtn: "Hantar Pautan Set Semula",
@@ -8076,7 +8531,8 @@ const ms: Translations = {
     failedFallback: "Gagal memproses permintaan",
     networkError: "Ralat rangkaian",
     checkEmailTitle: "Semak E-mel Anda",
-    checkEmailBody: "Jika akaun wujud dengan e-mel itu, anda akan menerima pautan set semula kata laluan tidak lama lagi.",
+    checkEmailBody:
+      "Jika akaun wujud dengan e-mel itu, anda akan menerima pautan set semula kata laluan tidak lama lagi.",
     backToSignIn: "Kembali ke Log Masuk",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -8088,8 +8544,10 @@ const ms: Translations = {
     chipLabel: "Jemputan FUZE Atlas",
     headingMiddle: "menjemput",
     headingSuffix: "ke rantaian bekalan FUZE mereka",
-    heroSubtitleFallbackPrefix: "menggunakan FUZE Atlas untuk menyelaraskan program tekstil antimikrob merentas rantaian bekalan mereka.",
-    heroSubtitleFallbackSuffix: "Menyertai membenarkan kilang menyerahkan fabrik untuk ujian, membuat pesanan FUZE, dan menjejak keputusan ICP — semua terikat secara langsung kepada jenama.",
+    heroSubtitleFallbackPrefix:
+      "menggunakan FUZE Atlas untuk menyelaraskan program tekstil antimikrob merentas rantaian bekalan mereka.",
+    heroSubtitleFallbackSuffix:
+      "Menyertai membenarkan kilang menyerahkan fabrik untuk ujian, membuat pesanan FUZE, dan menjejak keputusan ICP — semua terikat secara langsung kepada jenama.",
     notePrefix: "Nota daripada",
     closedPrefix: "Jemputan ini sudah",
     closedReachOutPrefix: "Hubungi",
@@ -8109,7 +8567,8 @@ const ms: Translations = {
     bdCrumb: "BD",
     crumb: "Playbook",
     heading: "Playbook BD",
-    subtitle: "Panduan jangkauan ditanda kategori. Sukai yang anda gunakan; jenama menunjukkan playbook yang dicadangkan berdasarkan Brand.textileCategory.",
+    subtitle:
+      "Panduan jangkauan ditanda kategori. Sukai yang anda gunakan; jenama menunjukkan playbook yang dicadangkan berdasarkan Brand.textileCategory.",
     failedFallback: "Gagal",
     emptyBody: "Belum ada playbook untuk kategori ini.",
     emptySeedHint: "Cetuskan",
@@ -8122,12 +8581,14 @@ const ms: Translations = {
     adminCrumb: "Pentadbir",
     crumb: "Korelasi ICP",
     heading: "Korelasi ICP × AB",
-    subtitle: "Carta yang Joseph (KUIU) tanyakan. Sisa FUZE pada fabrik (diukur ICP) diplotkan terhadap kadar pembunuhan antibakteria merentas setiap larian ujian yang boleh dilihat jenama dalam Atlas. Garis padanan terbaik + R² ditindih.",
+    subtitle:
+      "Carta yang Joseph (KUIU) tanyakan. Sisa FUZE pada fabrik (diukur ICP) diplotkan terhadap kadar pembunuhan antibakteria merentas setiap larian ujian yang boleh dilihat jenama dalam Atlas. Garis padanan terbaik + R² ditindih.",
     errorContext: "Muatkan korelasi ICP",
     couldntLoadPrefix: "Tidak dapat memuatkan data korelasi",
     networkError: "Ralat rangkaian.",
     loadingState: "Memuatkan data korelasi…",
-    footnote: "Salinan menghadap pelanggan menggunakan \"sisa FUZE\" — ukuran metamaterial daripada laporan ICP makmal. Sentiasa dilabelkan FUZE / metamaterial dalam penghantaran pelanggan (peraturan suara jenama CLAUDE.md).",
+    footnote:
+      'Salinan menghadap pelanggan menggunakan "sisa FUZE" — ukuran metamaterial daripada laporan ICP makmal. Sentiasa dilabelkan FUZE / metamaterial dalam penghantaran pelanggan (peraturan suara jenama CLAUDE.md).',
   },
 
   engagementDebug: {
@@ -8149,7 +8610,6 @@ const ms: Translations = {
     loading: "Memuatkan…",
     failedToLoad: "Gagal memuatkan",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -8232,9 +8692,11 @@ const ms: Translations = {
     summaryAmRows: "Rekod antimikrob",
     summaryAliases: "Alias kilang dipelajari",
     unknownHeaderTitle: "Lajur tidak dipetakan",
-    unknownHeaderBlurb: "Lajur ini tidak dikenali. Nilai disimpan sebagai nota pada setiap baris fabrik.",
+    unknownHeaderBlurb:
+      "Lajur ini tidak dikenali. Nilai disimpan sebagai nota pada setiap baris fabrik.",
     aliasesUnresolvedTitle: "Petakan setiap kilang ke kilang sedia ada",
-    aliasesUnresolvedBlurb: "Kami tidak dapat memadankan nama kilang ini. Pilih kilang sedia ada atau cipta yang baharu sebelum mengimport.",
+    aliasesUnresolvedBlurb:
+      "Kami tidak dapat memadankan nama kilang ini. Pilih kilang sedia ada atau cipta yang baharu sebelum mengimport.",
     aliasMillLabel: "Nama kilang dalam CSV",
     aliasFactoryPlaceholder: "Pilih kilang…",
     aliasFactorySearch: "Cari kilang",

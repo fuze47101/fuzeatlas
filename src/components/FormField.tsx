@@ -8,7 +8,7 @@
  * Usage:
  *   <FormField
  *     label="Required FUZE tier"
- *     helperText="F1 = 100 washes; F4 = 25 washes."
+ *     helperText="F1 = 1.0 mg/kg; F4 = 0.25 mg/kg."
  *     error={errors.tier}
  *     required
  *   >
@@ -54,9 +54,7 @@ export default function FormField({
       >
         <span>{label}</span>
         {required && <span className="ml-1 text-red-600">*</span>}
-        {(tooltipTerm || tooltipText) && (
-          <HelpTooltip term={tooltipTerm} text={tooltipText} />
-        )}
+        {(tooltipTerm || tooltipText) && <HelpTooltip term={tooltipTerm} text={tooltipText} />}
       </label>
       {children}
       {error ? (

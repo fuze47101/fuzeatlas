@@ -26,7 +26,7 @@ The Texas Attorney General's PFAS investigation into Lululemon (April 2026) plus
 "Texas AG is currently investigating Lululemon for PFAS in activewear. Every brand in performance apparel is one news cycle away from being the next one named. FUZE F1 is the only EPA-registered, OEKO-TEX Class I, PFAS-free antimicrobial textile treatment your engineering team can certify against today — without changing dye, hand, or breathability."
 
 ## The pitch
-- F1 Full Spectrum (1.0 mg/kg) — 100-wash third-party validated
+- F1 Full Spectrum (1.0 mg/kg) — permanently attached, third-party validated
 - ASTM E2149 + AATCC 100 (we test on the right test for non-leaching)
 - Bluesign approved, OEKO-TEX Standard 100 Class I, California EPA approved Q1 2026
 
@@ -47,10 +47,10 @@ A single 19L carboy ($X delivered) to validate on their current high-volume fabr
 NY Hospitality Market is FUZE's most-active vertical. Hotel linens, bedding, F&B uniforms, hotel guest robes. Brand decisions made at corporate; hotel-level GMs influence but don't sign.
 
 ## Opening hook (warm intro via Barth)
-"FUZE F3 is the antimicrobial treatment several SF/NYC luxury hotel groups are evaluating right now. 50 washes guaranteed, zero PFAS, no chemistry change. The interesting part for a property owner: it eliminates odor complaints on guest bathrobes and sheets without any change to laundry SOP."
+"FUZE F3 is the antimicrobial treatment several SF/NYC luxury hotel groups are evaluating right now. Permanently attached to the fiber, zero PFAS, no chemistry change. The interesting part for a property owner: it eliminates odor complaints on guest bathrobes and sheets without any change to laundry SOP."
 
 ## The pitch
-- F3 Core Performance (0.5 mg/kg) — 50-wash third-party validated
+- F3 Core Performance (0.5 mg/kg) — permanently attached, third-party validated
 - ASTM E2149 primary test (right for non-leaching contact-kill)
 - Standard linen-house finishing equipment (exhaust / pad-dry-cure)
 - QR-coded hangtag for guest-facing brand story
@@ -76,7 +76,7 @@ KUIU is the canonical anchor brand for this vertical — Joseph Zack's call to A
 3. Brand authenticity (no greenwashing claims)
 
 ## Opening hook (cold via LinkedIn)
-"FUZE is the antimicrobial textile treatment now used by KUIU on their performance hunting line. It eliminates bacterial odor on multi-day-wear merino + synthetic blends without leaching chemistry into wash water. F1 = 100 washes third-party validated, PFAS-free."
+"FUZE is the antimicrobial textile treatment now used by KUIU on their performance hunting line. It eliminates bacterial odor on multi-day-wear merino + synthetic blends without leaching chemistry into wash water. Permanently attached to the fiber, third-party validated, PFAS-free."
 
 ## The pitch
 - F1 Full Spectrum (1.0 mg/kg) on merino, F2 on poly blends

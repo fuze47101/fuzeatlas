@@ -32,7 +32,8 @@ const ja: Translations = {
     groupLabPortal: "ラボ ポータル",
     allModules: "すべてのモジュール(ホーム)",
     module: "モジュール",
-    pickModuleHint: "右側のカードからモジュールを選択してください。サイドバーがそのモジュールのツールに絞り込まれます。「ホーム」でいつでも切り替えできます。",
+    pickModuleHint:
+      "右側のカードからモジュールを選択してください。サイドバーがそのモジュールのツールに絞り込まれます。「ホーム」でいつでも切り替えできます。",
     viewAs: "別ユーザーで表示...",
     exitViewAs: "表示を終了",
     viewAsSwitching: "切替中...",
@@ -151,7 +152,8 @@ const ja: Translations = {
     noBrands: "ブランドなし",
     deleteBrand: "ブランド削除",
     deleteConfirm: "{name}を削除しますか？",
-    deleteHasRecords: "このブランドには{details}があります。リンクされたレコードがある場合、削除に失敗する可能性があります。",
+    deleteHasRecords:
+      "このブランドには{details}があります。リンクされたレコードがある場合、削除に失敗する可能性があります。",
     deleteSafe: "このブランドにはリンクされたレコードがなく、安全に削除できます。",
     adminCode: "管理者コード",
     adminCodePlaceholder: "確認のため管理者コードを入力",
@@ -517,7 +519,8 @@ const ja: Translations = {
     saveContacts: "連絡先をブランドに保存",
     dualAiResearching: "Dual-AIが{name}を調査中...",
     readyToResearch: "{name}の調査準備完了",
-    readyDescription: "「調査を実行」をクリックして、AIがこのブランドを分析し、主要な連絡先、機会、営業ポイントを見つけます。",
+    readyDescription:
+      "「調査を実行」をクリックして、AIがこのブランドを分析し、主要な連絡先、機会、営業ポイントを見つけます。",
     companyOverview: "会社概要",
     keyDecisionMakers: "主要意思決定者",
     opportunityAnalysis: "機会分析",
@@ -560,7 +563,8 @@ const ja: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "CSVインジェスト",
-    subtitle: "CSVエクスポートをアップロードしてください。生地の作成/更新、FUZE #が存在する場合の提出作成、トレーサビリティのためにすべての行をSourceRecordに保存します。",
+    subtitle:
+      "CSVエクスポートをアップロードしてください。生地の作成/更新、FUZE #が存在する場合の提出作成、トレーサビリティのためにすべての行をSourceRecordに保存します。",
     sourceLabel: "ソーステーブルラベル",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "CSVファイル",
@@ -618,10 +622,12 @@ const ja: Translations = {
     signInBtn: "サインイン",
     setupHelp: "最初の管理者アカウントを作成します。後で設定からユーザーを追加できます。",
     brandAccessTitle: "ブランドパートナーアクセス",
-    brandAccessDesc: "抗菌テキスタイルソリューションをお探しのブランドですか？生地、テスト結果の確認、FUZEプログラムの管理のためにアクセスをリクエストしてください。",
+    brandAccessDesc:
+      "抗菌テキスタイルソリューションをお探しのブランドですか？生地、テスト結果の確認、FUZEプログラムの管理のためにアクセスをリクエストしてください。",
     requestBrandAccess: "ブランドアクセスをリクエスト",
     factoryAccessTitle: "工場 / 織物工場アクセス",
-    factoryAccessDesc: "テキスタイル工場またはファクトリーパートナーですか？生地の提出、FUZEテストのリクエスト、結果の追跡、生産管理のために登録してください。",
+    factoryAccessDesc:
+      "テキスタイル工場またはファクトリーパートナーですか？生地の提出、FUZEテストのリクエスト、結果の追跡、生産管理のために登録してください。",
     requestFactoryAccess: "工場アクセスをリクエスト",
     faqTitle: "FUZE FAQ & ナレッジベース",
     faqDesc: "FUZE抗菌技術について質問がありますか？ナレッジベースで検索してください。",
@@ -1048,7 +1054,8 @@ const ja: Translations = {
     testReportsPage: {
       crumbCurrent: "検査レポート",
       pageTitle: "検査レポート",
-      pageSubtitle: "ご担当のブランドと工場のラボレポート。ブランド可視印が押された後に更新されます。",
+      pageSubtitle:
+        "ご担当のブランドと工場のラボレポート。ブランド可視印が押された後に更新されます。",
     },
     uploadReportPage: {
       crumbCurrent: "レポート アップロード",
@@ -1116,7 +1123,8 @@ const ja: Translations = {
   // ─── 生産バッチ ────────────────────────────
   batches: {
     title: "生産バッチ",
-    subtitle: "各バッチには QR ステッカーを設計し、同じバッチの 19L カーボイすべてに同一に貼付します。",
+    subtitle:
+      "各バッチには QR ステッカーを設計し、同じバッチの 19L カーボイすべてに同一に貼付します。",
     newBatch: "+ 新規バッチ",
     logNew: "新規生産バッチを記録",
     productionDate: "生産日",
@@ -1261,7 +1269,8 @@ const ja: Translations = {
       colLab: "ラボ · 日付",
       colAction: "操作",
       statusPending: "⏳ レビュー待ち",
-      statusPendingTitle: "保存は完了しましたが、解析器が検査データを自動抽出できませんでした。管理者がレビューして関連付けます。",
+      statusPendingTitle:
+        "保存は完了しましたが、解析器が検査データを自動抽出できませんでした。管理者がレビューして関連付けます。",
       statusConfirmed: "✓ 確認済み",
       unlinked: "未関連付け",
       washes: "{count} 回洗濯",
@@ -1274,7 +1283,8 @@ const ja: Translations = {
     network: {
       crumbCurrent: "ブランドネットワーク",
       pageTitle: "ブランドネットワーク",
-      pageSubtitle: "Atlas 上で貴社が供給しているブランドと保留中の招待。招待を承諾するとブランドのサプライチェーンに参加できます。",
+      pageSubtitle:
+        "Atlas 上で貴社が供給しているブランドと保留中の招待。招待を承諾するとブランドのサプライチェーンに参加できます。",
       loading: "ネットワークを読み込み中…",
       statBrands: "ブランド",
       statPending: "保留中",
@@ -1296,9 +1306,11 @@ const ja: Translations = {
     specs: {
       crumbCurrent: "ブランド仕様",
       pageTitle: "ブランド仕様",
-      pageSubtitle: "貴工場から生地を仕入れる各ブランドの FUZE 階層と ICP 頻度要件。各ブランドの期待値の早見表としてご利用ください。",
+      pageSubtitle:
+        "貴工場から生地を仕入れる各ブランドの FUZE 階層と ICP 頻度要件。各ブランドの期待値の早見表としてご利用ください。",
       loading: "仕様を読み込み中…",
-      noBrands: "ブランド仕様がまだありません——現在、この工場に関連付けられているブランドはありません。",
+      noBrands:
+        "ブランド仕様がまだありません——現在、この工場に関連付けられているブランドはありません。",
       tierLabel: "必要階層:",
       cadenceHeader: "ICP 頻度",
       cadenceEveryOrders: "{n} 注文ごと",
@@ -1311,7 +1323,8 @@ const ja: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE 在庫",
       pageTitle: "FUZE 在庫",
-      pageSubtitle: "貴工場の FUZE 在庫と過去 30 日の消費速度、予想残日数。現在量 = 受領済み注文 − 記録済み消費。",
+      pageSubtitle:
+        "貴工場の FUZE 在庫と過去 30 日の消費速度、予想残日数。現在量 = 受領済み注文 − 記録済み消費。",
       loading: "在庫を読み込み中…",
       onHandLabel: "現在量(L)",
       orderedLabel: "累計受領(L)",
@@ -1329,7 +1342,8 @@ const ja: Translations = {
     },
     recipeRequests: {
       pageTitle: "レシピ申請",
-      pageSubtitle: "ブランドが貴社の生地に対してレシピを申請します。受領を確認すると着手中になり、開発完了後に FUZE Ops が検証済みレシピを添付します。",
+      pageSubtitle:
+        "ブランドが貴社の生地に対してレシピを申請します。受領を確認すると着手中になり、開発完了後に FUZE Ops が検証済みレシピを添付します。",
       loading: "申請を読み込み中…",
       empty: "レシピ申請はまだありません。",
       emptyBlurb: "ブランドが貴社の生地に対してレシピを依頼するとここに表示されます。",
@@ -1474,7 +1488,8 @@ const ja: Translations = {
       acceptQuote: "見積を受諾して提出",
       acceptingQuote: "受諾中…",
       reviewLater: "後で確認",
-      acceptInfoBlurb: "受諾するとこの注文は FUZE 担当アカウントマネージャーに送られ、承認と履行が進みます。",
+      acceptInfoBlurb:
+        "受諾するとこの注文は FUZE 担当アカウントマネージャーに送られ、承認と履行が進みます。",
       orderTypePrompt: "何を注文しますか?",
       calcToggle: "生地仕様から計算",
       calcRecommended: "(推奨)",
@@ -1541,12 +1556,14 @@ const ja: Translations = {
       brandsAttributionLabel: "この注文が対象とするブランド",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ ブランドを追加",
-      brandsAttributionBlurb: "すべての注文は少なくとも 1 つのブランドに紐付けが必要です。アカウント管理、コミッション、ブランドリベートの計算に使用されます。",
+      brandsAttributionBlurb:
+        "すべての注文は少なくとも 1 つのブランドに紐付けが必要です。アカウント管理、コミッション、ブランドリベートの計算に使用されます。",
       brandsAttributionSplit: " 数量比率をブランド間で配分してください。",
       brandSelectPlaceholder: "ブランドを選択…",
       brandNotListed: "ブランドが見つかりませんか?追加を申請",
       requestNewBrand: "新規ブランドを申請",
-      requestNewBrandBlurb: "申請を提出すると、FUZE がブランドに連絡しシステムに追加します。ブランド承認後に注文を続けられます。",
+      requestNewBrandBlurb:
+        "申請を提出すると、FUZE がブランドに連絡しシステムに追加します。ブランド承認後に注文を続けられます。",
       requestBrandNamePlaceholder: "ブランド名 *",
       requestBrandWebsitePlaceholder: "ウェブサイト(任意)",
       requestBrandContactPlaceholder: "貴社の連絡先(任意)",
@@ -1554,7 +1571,8 @@ const ja: Translations = {
       requestBrandSubmitting: "送信中…",
       requestBrandSuccess: "ブランド「{name}」の申請を送信しました!FUZE が確認後に連絡します。",
       requestBrandFailed: "ブランド申請の送信に失敗しました",
-      atLeastOneBrand: "少なくとも 1 つのブランドを選択してください。一覧にない場合は「新規ブランドを申請」をご利用ください。",
+      atLeastOneBrand:
+        "少なくとも 1 つのブランドを選択してください。一覧にない場合は「新規ブランドを申請」をご利用ください。",
       allocationsTotalError: "ブランド配分の合計は 100% である必要があります。現在:{pct}%",
       fabricLabelOptional: "生地(任意)",
       fabricSelectPlaceholder: "生地を選択…",
@@ -1570,7 +1588,8 @@ const ja: Translations = {
       additionalNotesLabel: "追加備考",
       additionalNotesPlaceholder: "本注文に関する特別な指示があれば…",
       sampleSubsidyTitle: "FUZE サンプルサポート",
-      sampleSubsidyBlurb: "FUZE はサンプル注文の 50% を補助し、新規顧客開発や新規生地の試験を支援します。見積に自動で反映されます。",
+      sampleSubsidyBlurb:
+        "FUZE はサンプル注文の 50% を補助し、新規顧客開発や新規生地の試験を支援します。見積に自動で反映されます。",
       getQuote: "見積を取得",
       generatingQuote: "見積生成中…",
       cancel: "キャンセル",
@@ -1633,7 +1652,8 @@ const ja: Translations = {
     requestTestPage: {
       crumbCurrent: "FUZE 検査を申請",
       pageTitle: "FUZE 検査を申請",
-      pageSubtitle: "生地と必要な FUZE 検査項目を選択してください。当社ラボがサンプル準備、検査、報告を担当します。",
+      pageSubtitle:
+        "生地と必要な FUZE 検査項目を選択してください。当社ラボがサンプル準備、検査、報告を担当します。",
       sectionFabric: "生地を選択",
       sectionLab: "ラボを選択",
       sectionTests: "検査を選択",
@@ -1643,7 +1663,8 @@ const ja: Translations = {
       submitButton: "検査申請を送信",
       submittingButton: "送信中…",
       successTitle: "検査申請を送信しました",
-      successBody: "FUZE 検査申請を受け付けました。下記の発送指示に従って生地サンプルをご準備ください。",
+      successBody:
+        "FUZE 検査申請を受け付けました。下記の発送指示に従って生地サンプルをご準備ください。",
       submitAnother: "もう一件申請する",
       noFabricsHint: "生地が見つかりません。先に生地を提出してください。",
       labOptionalHint: "(任意——空欄なら FUZE が振り分けます)",
@@ -1679,7 +1700,8 @@ const ja: Translations = {
     testsList: {
       crumbCurrent: "検査結果",
       pageTitle: "検査結果",
-      pageSubtitle: "貴工場が提出した各生地のラボ検証結果。ラボがブランド可視印を押すたびに更新されます。",
+      pageSubtitle:
+        "貴工場が提出した各生地のラボ検証結果。ラボがブランド可視印を押すたびに更新されます。",
       emptyTitle: "検査結果はまだありません",
       emptyBody: "生地を提出し、検査を申請すると結果がここに表示されます。",
       colDate: "日付",
@@ -1722,16 +1744,19 @@ const ja: Translations = {
     documentsPage: {
       crumbCurrent: "ドキュメント",
       pageTitle: "ドキュメント",
-      pageSubtitle: "FUZE コンプライアンス資料、ブランドのプロトコル、貴工場の検査レポート、ディストリビューターの価格階層。",
+      pageSubtitle:
+        "FUZE コンプライアンス資料、ブランドのプロトコル、貴工場の検査レポート、ディストリビューターの価格階層。",
     },
     ordersNew: {
       crumbCurrent: "新規注文",
       pageTitle: "新規 FUZE 注文",
-      pageSubtitle: "生産用に FUZE を発注。生地仕様から数量を自動計算し、ディストリビューター階層で価格付けします。",
+      pageSubtitle:
+        "生産用に FUZE を発注。生地仕様から数量を自動計算し、ディストリビューター階層で価格付けします。",
       section1Title: "1. 生地と処理",
       section2Title: "2. 見積",
       section3Title: "3. ブランド配分",
-      section3Subtitle: "この注文を 1 つ以上のブランドに配分します。合計 100% である必要があります。",
+      section3Subtitle:
+        "この注文を 1 つ以上のブランドに配分します。合計 100% である必要があります。",
       section4Title: "4. 発注書と発送",
       fabricLabel: "生地",
       fabricSelectPlaceholder: "— 生地を選択 —",
@@ -1744,7 +1769,8 @@ const ja: Translations = {
       fuzeVolumeLabel: "FUZE 数量",
       distributorTierLabel: "ディストリビューター階層",
       quotedPriceLabel: "見積金額",
-      noPriceWarning: "階層価格と一致しません——ディストリビューターが承認前に価格を確認する必要があります。",
+      noPriceWarning:
+        "階層価格と一致しません——ディストリビューターが承認前に価格を確認する必要があります。",
       warningsHeader: "警告",
       addBrandButton: "+ ブランドを追加",
       pickBrandPlaceholder: "— ブランドを選択 —",
@@ -1792,7 +1818,8 @@ const ja: Translations = {
     brandSpec: {
       crumbCurrent: "ブランド仕様",
       pageTitleFallback: "ブランド要件",
-      pageSubtitle: "生産前にブランドが指定する FUZE 階層、ICP 頻度、プロトコル文書を確認してください。",
+      pageSubtitle:
+        "生産前にブランドが指定する FUZE 階層、ICP 頻度、プロトコル文書を確認してください。",
       requiredTierLabel: "必要 FUZE 階層",
       icpCadenceLabel: "ICP 頻度",
       cadenceEveryNBatches: "{n} 注文ごと",
@@ -1811,7 +1838,8 @@ const ja: Translations = {
     voiceIntake: {
       crumbCurrent: "音声受付",
       pageTitle: "音声受付",
-      pageSubtitle: "マイクに生地詳細を口述してください。文字起こし・解析し、保存前に修正できるフィールドにします。",
+      pageSubtitle:
+        "マイクに生地詳細を口述してください。文字起こし・解析し、保存前に修正できるフィールドにします。",
       startRecordingButton: "🎙 録音開始",
       stopRecordingButton: "⏹ 録音停止",
       uploadingLabel: "録音をアップロード中…",
@@ -1850,7 +1878,8 @@ const ja: Translations = {
       catTestRequest: "検査申請",
       catTestRequestDesc: "検査申請の状態が変わったとき",
       catTestResultBrandVisible: "ブランド可視の検査結果",
-      catTestResultBrandVisibleDesc: "検査結果にブランド可視印が押されたとき(重要——コンプライアンスのためオン推奨)",
+      catTestResultBrandVisibleDesc:
+        "検査結果にブランド可視印が押されたとき(重要——コンプライアンスのためオン推奨)",
       catIcpValidated: "ICP 検証",
       catIcpValidatedDesc: "ICP が許容範囲内で返ってきたとき",
       catIcpOverdue: "ICP 頻度の遅延",
@@ -1871,8 +1900,10 @@ const ja: Translations = {
       catWeeklyDigestDesc: "月曜午前のサマリーメール",
       catMonthlyDigest: "月次ダイジェスト",
       catMonthlyDigestDesc: "月末のサマリーメール",
-      criticalWarning: "これは重要カテゴリーです。オフにすると重要なコンプライアンスシグナルを見逃す可能性があります。続行しますか?",
-      adminInfo: "管理者のため、これらの設定に関係なくすべての通知を受け取ります。設定は同僚にのみ適用されます。",
+      criticalWarning:
+        "これは重要カテゴリーです。オフにすると重要なコンプライアンスシグナルを見逃す可能性があります。続行しますか?",
+      adminInfo:
+        "管理者のため、これらの設定に関係なくすべての通知を受け取ります。設定は同僚にのみ適用されます。",
     },
   },
 
@@ -1907,7 +1938,8 @@ const ja: Translations = {
   library: {
     crumbCurrent: "ライブラリ",
     pageTitle: "ドキュメントライブラリ",
-    pageSubtitle: "FUZE の参考文書——TDS、SDS、応用ガイド、サステナビリティデータなど。ロールに合わせて表示。",
+    pageSubtitle:
+      "FUZE の参考文書——TDS、SDS、応用ガイド、サステナビリティデータなど。ロールに合わせて表示。",
     loading: "ライブラリを読み込み中…",
     catAll: "すべて",
     catTdsSds: "TDS / SDS",
@@ -1988,7 +2020,8 @@ const ja: Translations = {
       edit: "編集",
       del: "削除",
       emptyTitle: "テンプレートはまだありません",
-      emptyBlurb: "最初のテンプレート(例 ICP 受付フォーム)を作成すると、このラボ選択時に ICP サンプル準備ウィザードが自動で利用します。",
+      emptyBlurb:
+        "最初のテンプレート(例 ICP 受付フォーム)を作成すると、このラボ選択時に ICP サンプル準備ウィザードが自動で利用します。",
       save: "保存",
       saving: "保存中…",
       cancel: "キャンセル",
@@ -1997,7 +2030,8 @@ const ja: Translations = {
     },
     inventory: {
       pageTitle: "FUZE 本社在庫",
-      pageSubtitle: "ソルトレイクシティの FUZE 本社中央在庫。予約 L は出荷で変動、現在量は手動棚卸で更新します。",
+      pageSubtitle:
+        "ソルトレイクシティの FUZE 本社中央在庫。予約 L は出荷で変動、現在量は手動棚卸で更新します。",
       loading: "在庫を読み込み中…",
       addSku: "+ SKU を追加",
       colSku: "SKU",
@@ -2009,7 +2043,8 @@ const ja: Translations = {
       colLastCount: "直近棚卸",
       colActions: "操作",
       emptyTitle: "SKU はまだありません",
-      emptyBlurb: "在庫 SKU を追加して現在量と予約量の追跡を開始してください。SKU 例:FUZE-30MGL-19L-CARBOY。",
+      emptyBlurb:
+        "在庫 SKU を追加して現在量と予約量の追跡を開始してください。SKU 例:FUZE-30MGL-19L-CARBOY。",
       addModalTitle: "新規在庫 SKU",
       skuPlaceholder: "例 FUZE-30MGL-19L-CARBOY",
       descriptionPlaceholder: "例 FUZE メタマテリアル · 19 L カーボイ · 30 mg/L",
@@ -2053,20 +2088,24 @@ const ja: Translations = {
       quickSubmissionsTitle: "提出とワークフロー",
       quickSubmissionsBlurb: "生地を FUZE 処理パイプラインで追跡",
       quickSupplyChainTitle: "サプライチェーン",
-      quickSupplyChainBlurb: "貴社向けに FUZE 処理生地を生産しているすべての工場——提出、検査、消費。",
+      quickSupplyChainBlurb:
+        "貴社向けに FUZE 処理生地を生産しているすべての工場——提出、検査、消費。",
       quickPricingTitle: "価格と数量",
       quickPricingBlurb: "サプライチェーン全体での FUZE 累計消費量と、現在の割引。",
       quickFaqTitle: "FUZE FAQ",
       quickFaqBlurb: "FUZE 処理や検査について質問する",
       learnLabel: "FUZE を学ぶ",
       learnTitle: "FUZE の基本——用量、メカニズム、検査",
-      learnBlurb: "FUZE と各種競合化学体系の比較。5 つの検査と、FUZE のメカニズムに最も適した検査。",
+      learnBlurb:
+        "FUZE と各種競合化学体系の比較。5 つの検査と、FUZE のメカニズムに最も適した検査。",
       learnAction: "読む",
       gettingStartedTitle: "はじめに",
       gettingStarted1Title: "生地を追加",
-      gettingStarted1Body: "「生地」へ進み「+ 生地を追加」をクリックして、組成、目付、構造を登録します。",
+      gettingStarted1Body:
+        "「生地」へ進み「+ 生地を追加」をクリックして、組成、目付、構造を登録します。",
       gettingStarted2Title: "検査を申請",
-      gettingStarted2Body: "任意の生地で「検査を申請」をクリックし、検査項目を選んで FUZE またはパートナーラボに提出します。",
+      gettingStarted2Body:
+        "任意の生地で「検査を申請」をクリックし、検査項目を選んで FUZE またはパートナーラボに提出します。",
       gettingStarted3Title: "進捗を追跡",
       gettingStarted3Body: "「提出」ページでパイプラインの進捗を監視します。",
       yourFabricsHeader: "貴社の生地",
@@ -2117,12 +2156,14 @@ const ja: Translations = {
       statusNoTests: "検査なし",
       statusPassRateOk: "✓ 合格率 {pct}%",
       statusPassRate: "合格率 {pct}%",
-      footerNote: "工場ごとの検査頻度設定や新規提出の承認が必要ですか?コントロールはまもなく追加予定です——現時点では工場詳細から元データを確認できます。",
+      footerNote:
+        "工場ごとの検査頻度設定や新規提出の承認が必要ですか?コントロールはまもなく追加予定です——現時点では工場詳細から元データを確認できます。",
     },
     approvals: {
       crumbCurrent: "承認",
       pageTitle: "承認",
-      pageSubtitle: "貴社の判断を待つ案件:生地提出、検査結果、生産注文。承認で進める/拒否で理由付きで差し戻します。",
+      pageSubtitle:
+        "貴社の判断を待つ案件:生地提出、検査結果、生産注文。承認で進める/拒否で理由付きで差し戻します。",
       loading: "キューを読み込み中…",
       statSubmissions: "提出",
       statTests: "検査結果",
@@ -2161,7 +2202,8 @@ const ja: Translations = {
     network: {
       crumbCurrent: "工場ネットワーク",
       pageTitle: "工場ネットワーク",
-      pageSubtitle: "現在 Atlas で貴社に供給しているすべての工場と保留中の招待。名前で既存工場を追加するか、Atlas に未登録の工場を招待します。",
+      pageSubtitle:
+        "現在 Atlas で貴社に供給しているすべての工場と保留中の招待。名前で既存工場を追加するか、Atlas に未登録の工場を招待します。",
       loading: "ネットワークを読み込み中…",
       statFactories: "工場",
       statPending: "保留中の招待",
@@ -2175,7 +2217,8 @@ const ja: Translations = {
       adding: "追加中…",
       alreadyLinked: "既にネットワークにあります",
       inviteTitle: "Atlas に未登録の工場を招待",
-      inviteHint: "招待を送信すると、工場は新規登録または既存 Atlas アカウントの連携を選択できるリンクを受け取ります。",
+      inviteHint:
+        "招待を送信すると、工場は新規登録または既存 Atlas アカウントの連携を選択できるリンクを受け取ります。",
       inviteFactoryName: "工場名",
       inviteContactName: "担当者名(任意)",
       inviteContactEmail: "担当者メール",
@@ -2204,7 +2247,8 @@ const ja: Translations = {
     team: {
       crumbCurrent: "チーム",
       pageTitle: "チーム",
-      pageSubtitle: "本ブランドのチームメンバーと保留中の招待。ブランドマネージャーは招待でき、ブランドユーザーは閲覧のみです。",
+      pageSubtitle:
+        "本ブランドのチームメンバーと保留中の招待。ブランドマネージャーは招待でき、ブランドユーザーは閲覧のみです。",
       loading: "チームを読み込み中…",
       statTeammates: "メンバー",
       statPending: "保留中の招待",
@@ -2250,7 +2294,8 @@ const ja: Translations = {
     labPipeline: {
       crumbCurrent: "ラボパイプライン",
       pageTitle: "ラボパイプライン",
-      pageSubtitle: "サプライチェーン中の生地に関する、すべてのラボ・工場の検査申請とブランド可視結果。",
+      pageSubtitle:
+        "サプライチェーン中の生地に関する、すべてのラボ・工場の検査申請とブランド可視結果。",
       loading: "パイプラインを読み込み中…",
       tabPending: "保留中({n})",
       tabResults: "結果({n})",
@@ -2317,7 +2362,8 @@ const ja: Translations = {
       crumbCurrent: "ブランド仕様",
       pageTitle: "ブランド仕様",
       pageTitleWithBrand: "ブランド仕様 — {brand}",
-      pageSubtitle: "貴社が定める FUZE 仕様。注文検証の許容差とサプライチェーン全体の ICP 頻度チェックに反映されます。",
+      pageSubtitle:
+        "貴社が定める FUZE 仕様。注文検証の許容差とサプライチェーン全体の ICP 頻度チェックに反映されます。",
       lastUpdated: "直近更新 {date}",
       loading: "仕様を読み込み中…",
       loadFailed: "仕様の読み込みに失敗しました",
@@ -2325,14 +2371,16 @@ const ja: Translations = {
       unableToLoad: "ブランド仕様を読み込めません",
       savedAt: "{time} に保存しました。",
       tierLabel: "必要 FUZE 階層",
-      tierBlurb: "サプライチェーン中の工場が発注する際はこの階層を必ず使用します。階層外注文は要審査としてフラグ付けされ、チームに通知されます。",
+      tierBlurb:
+        "サプライチェーン中の工場が発注する際はこの階層を必ず使用します。階層外注文は要審査としてフラグ付けされ、チームに通知されます。",
       tierPlaceholder: "— 階層要件なし —",
       tierF1: "F1 Full Spectrum(1.0 mg/kg)",
       tierF2: "F2 Advanced Performance(0.75 mg/kg)",
       tierF3: "F3 Core Performance(0.5 mg/kg)",
       tierF4: "F4 Essential Protection(0.25 mg/kg)",
       cadenceHeader: "ICP 頻度",
-      cadenceBlurb: "1 つまたは両方を設定可。日次頻度ジョブが、いずれかの閾値を直近検査から超えた工場を ICP 遅延としてフラグ付けします。",
+      cadenceBlurb:
+        "1 つまたは両方を設定可。日次頻度ジョブが、いずれかの閾値を直近検査から超えた工場を ICP 遅延としてフラグ付けします。",
       cadenceNBatchesLabel: "N 生産注文ごと",
       cadenceNBatchesPlaceholder: "例 5",
       cadenceNBatchesHint: "直近の合格 ICP 以来、N 件の FuzeOrder ごとに ICP 1 回。",
@@ -2340,7 +2388,8 @@ const ja: Translations = {
       cadenceLitersPlaceholder: "例 200",
       cadenceLitersHint: "直近の合格 ICP 以来、X L の FuzeConsumption ごとに ICP 1 回。",
       protocolUrlLabel: "プロトコル文書 URL",
-      protocolUrlBlurb: "貴社規定のプロトコル PDF への公開リンク(または Atlas ホスト文書 URL)。サプライチェーンダッシュボードに表示され、各工場が参照できます。",
+      protocolUrlBlurb:
+        "貴社規定のプロトコル PDF への公開リンク(または Atlas ホスト文書 URL)。サプライチェーンダッシュボードに表示され、各工場が参照できます。",
       protocolUrlPlaceholder: "https://…/protocol.pdf",
       protocolPreview: "文書をプレビュー →",
       save: "仕様を保存",
@@ -2353,7 +2402,8 @@ const ja: Translations = {
       newChat: "新しい会話",
       onlineLabel: "オンライン",
       greetingTitle: "こんにちは!FUZE AI です",
-      greetingBlurb: "FUZE の全製品ドキュメントで学習しています。抗菌階層、検査標準、価格、安全性認証、応用方法などをお尋ねください。",
+      greetingBlurb:
+        "FUZE の全製品ドキュメントで学習しています。抗菌階層、検査標準、価格、安全性認証、応用方法などをお尋ねください。",
       qTiers: "FUZE の階層には何がありますか?",
       qBaby: "FUZE はベビー製品に安全ですか?",
       qCost: "メートル当たりの処理コストはいくらですか?",
@@ -2366,7 +2416,8 @@ const ja: Translations = {
       errorOffline: "接続できません。ネットワークをご確認ください。",
       inputPlaceholder: "FUZE 製品に関するご質問を入力…",
       sendButton: "送信",
-      footerNote: "FUZE AI は製品ドキュメントを基盤としています。具体的な契約や注文のお問い合わせは営業担当までご連絡ください。",
+      footerNote:
+        "FUZE AI は製品ドキュメントを基盤としています。具体的な契約や注文のお問い合わせは営業担当までご連絡ください。",
       youLabel: "あなた",
     },
     recipeRequest: {
@@ -2481,7 +2532,8 @@ const ja: Translations = {
       youAreHere: "現在位置",
       thresholdSubtitle: "累計消費 {liters}",
       standardTitle: "標準価格",
-      standardBlurb: "契約条件が設定されると数量割引がここに表示されます。価格について担当アカウントマネージャーへお問い合わせください。",
+      standardBlurb:
+        "契約条件が設定されると数量割引がここに表示されます。価格について担当アカウントマネージャーへお問い合わせください。",
       factoryHeader: "工場別消費",
       factoryHint: "{total} の内訳。寄与の大きい順。",
       colFactory: "工場",
@@ -2503,7 +2555,8 @@ const ja: Translations = {
     storefrontPage: {
       crumbCurrent: "ストアフロント",
       pageTitle: "ブランドストアフロント",
-      pageSubtitle: "貴社の QR コードをスキャンした消費者が見る、対外的なストアフロントページを設定。",
+      pageSubtitle:
+        "貴社の QR コードをスキャンした消費者が見る、対外的なストアフロントページを設定。",
     },
     testsList: {
       crumbCurrent: "検査",
@@ -2528,7 +2581,8 @@ const ja: Translations = {
     testRequestNew: {
       crumbCurrent: "新規検査申請",
       pageTitle: "新規検査申請",
-      pageSubtitle: "サプライチェーン中の生地に対する検査を申請。ラボ割当、階層検証、通知は自動配信されます。",
+      pageSubtitle:
+        "サプライチェーン中の生地に対する検査を申請。ラボ割当、階層検証、通知は自動配信されます。",
     },
     supplyChainMap: {
       crumbCurrent: "サプライチェーンマップ",
@@ -2538,7 +2592,8 @@ const ja: Translations = {
     icpCorrelation: {
       crumbCurrent: "ICP × 抗菌相関",
       pageTitle: "ICP × 抗菌相関",
-      pageSubtitle: "生地 ICP 量と測定された抗菌低減の散布図。サプライチェーン全体で用量-反応関係が成立していることを確認します。",
+      pageSubtitle:
+        "生地 ICP 量と測定された抗菌低減の散布図。サプライチェーン全体で用量-反応関係が成立していることを確認します。",
     },
   },
 
@@ -2548,7 +2603,8 @@ const ja: Translations = {
     queue: {
       crumbCurrent: "キュー",
       pageTitle: "検査キュー",
-      pageSubtitle: "受信した検査申請 + ご担当工場の最近の提出。未対応申請を優先し、その後に近期提出のコンテキストを確認できます。",
+      pageSubtitle:
+        "受信した検査申請 + ご担当工場の最近の提出。未対応申請を優先し、その後に近期提出のコンテキストを確認できます。",
       loading: "キューを読み込み中…",
       statPending: "保留中の申請",
       statSubmissions: "近期提出",
@@ -2570,9 +2626,11 @@ const ja: Translations = {
     specs: {
       crumbCurrent: "ブランド仕様",
       pageTitle: "ブランド仕様",
-      pageSubtitle: "検査対象生地が属する各ブランドの仕様。階層と頻度に対する結果評価に使用します。",
+      pageSubtitle:
+        "検査対象生地が属する各ブランドの仕様。階層と頻度に対する結果評価に使用します。",
       loading: "仕様を読み込み中…",
-      noBrands: "ブランド仕様がまだありません——ご担当工場で、規定仕様を持つブランドに関連付けられたものは現在ありません。",
+      noBrands:
+        "ブランド仕様がまだありません——ご担当工場で、規定仕様を持つブランドに関連付けられたものは現在ありません。",
       tierLabel: "必要階層:",
       cadenceHeader: "ICP 頻度",
       cadenceEveryOrders: "{n} 注文ごと",
@@ -2645,7 +2703,8 @@ const ja: Translations = {
     uploadPage: {
       crumbCurrent: "アップロード",
       pageTitle: "検査レポートをアップロード",
-      pageSubtitle: "ラボ PDF をドラッグ&ドロップ。結果フィールドを解析し対応する生地に紐付けます。",
+      pageSubtitle:
+        "ラボ PDF をドラッグ&ドロップ。結果フィールドを解析し対応する生地に紐付けます。",
     },
     requestsPage: {
       crumbCurrent: "申請",
@@ -2692,7 +2751,8 @@ const ja: Translations = {
   // ─── 製品文書 ──────────────────────────────
   productDocs: {
     title: "製品文書",
-    subtitle: "製品共通文書(TDS、SDS、応用ガイド)。静的でバッチに依らず全バッチに適用されます。バッチ固有 COA は「生産バッチ」でバッチ単位でアップロードします。",
+    subtitle:
+      "製品共通文書(TDS、SDS、応用ガイド)。静的でバッチに依らず全バッチに適用されます。バッチ固有 COA は「生産バッチ」でバッチ単位でアップロードします。",
     upload: "アップロード",
     update: "更新",
     cancel: "キャンセル",
@@ -2877,8 +2937,7 @@ const ja: Translations = {
   verifyBatch: {
     authRequired: "Atlas ログインが必要です",
     authBatchPrefix: "バッチ",
-    authBlurb:
-      "の詳細 (COA、TDS、SDS を含む) は Atlas ユーザー限定でご覧いただけます。",
+    authBlurb: "の詳細 (COA、TDS、SDS を含む) は Atlas ユーザー限定でご覧いただけます。",
     loginCta: "Atlas にログイン →",
     noAccountQuestion: "アカウントをお持ちでないですか? お問い合わせ先:",
     notFoundTitle: "バッチが見つかりません",
@@ -2902,7 +2961,8 @@ const ja: Translations = {
     coaPending: "COA 準備中",
     coaPendingBlurb: "このバッチの分析証明書はまだアップロードされていません。",
     view: "表示 →",
-    docsEmpty: "TDS / SDS はまだアップロードされていません。管理者は Product Documents から追加できます。",
+    docsEmpty:
+      "TDS / SDS はまだアップロードされていません。管理者は Product Documents から追加できます。",
     footerAddress: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "ご質問は?",
     footerReturnAtlas: "Atlas に戻る",
@@ -2960,7 +3020,8 @@ const ja: Translations = {
     sampleConditionPlaceholder: "良好、損傷あり等",
     saveChanges: "変更を保存",
     advanceTo: "{status} に進めますか?",
-    advanceMessage: "発送ステータスを更新し、管理連鎖イベントを記録します。この操作は管理者により取り消すことができます。",
+    advanceMessage:
+      "発送ステータスを更新し、管理連鎖イベントを記録します。この操作は管理者により取り消すことができます。",
     updateTo: "{status} に更新",
     statusUpdated: "発送ステータスを {status} に更新しました",
     failedUpdateStatus: "発送ステータスの更新に失敗しました",
@@ -3043,7 +3104,8 @@ const ja: Translations = {
     activity: "アクティビティ",
     itemSingular: "件",
     itemPlural: "件",
-    noActivity: "アクティビティはまだありません。メールを送るか通話を記録してタイムラインを開始してください。",
+    noActivity:
+      "アクティビティはまだありません。メールを送るか通話を記録してタイムラインを開始してください。",
     logCallTitle: "通話を記録",
     logCallPlaceholder: "どのような内容でしたか? 結果、懸念点、次のステップなど...",
     addNoteTitle: "メモを追加",
@@ -3073,7 +3135,8 @@ const ja: Translations = {
     subject: "件名",
     message: "メッセージ",
     attachments: "添付ファイル",
-    attachmentsHint: "ファイルをここにドロップするかクリックして添付 (PDF、DOCX、画像等 — 合計 25 MB)",
+    attachmentsHint:
+      "ファイルをここにドロップするかクリックして添付 (PDF、DOCX、画像等 — 合計 25 MB)",
     attachmentsExceed: "添付ファイルの合計が 25 MB を超えています — Resend では送信できません。",
     removeFile: "{name} を削除",
     sending: "送信中…",
@@ -3194,14 +3257,16 @@ const ja: Translations = {
   educationMain: {
     kicker: "FUZE の基礎",
     pageTitle: "FUZE の実際の仕組みと、なぜ他と違うのか",
-    pageIntro: "FUZE が生地に何を与えるか、どのように細菌を死滅させるか、どの試験でそれを正しく測定できるか、そしてブランドが当社と silver-ion / 亜鉛 / QAC 系競合の間で選ぶ際に何を意味するかを 4 セクションで解説します。",
+    pageIntro:
+      "FUZE が生地に何を与えるか、どのように細菌を死滅させるか、どの試験でそれを正しく測定できるか、そしてブランドが当社と silver-ion / 亜鉛 / QAC 系競合の間で選ぶ際に何を意味するかを 4 セクションで解説します。",
     forBrands: "ブランド向け",
     forFactories: "工場向け",
     forDistributors: "ディストリビューター向け",
     forSalesReps: "営業担当向け",
     segmentKicker: "セグメント別ピッチ",
     segmentTitle: "業界別 FUZE",
-    segmentIntro: "上記の科学は普遍的です。各セグメントには推奨される FUZE ティアラダー、試験スタック、規制対応チェックマーク、対象者に合わせたアウトリーチフックが用意されています。",
+    segmentIntro:
+      "上記の科学は普遍的です。各セグメントには推奨される FUZE ティアラダー、試験スタック、規制対応チェックマーク、対象者に合わせたアウトリーチフックが用意されています。",
     openSegment: "セグメントページを開く →",
     dosageKicker: "セクション 1 — 使用量",
     mechanismKicker: "セクション 2 — メカニズム",
@@ -3209,7 +3274,8 @@ const ja: Translations = {
     performanceKicker: "セクション 3 — パフォーマンススタック (F1 → F4)",
     performanceTitle: "すべてのティアは永続的です。各ステップで FUZE の層がさらに追加されます。",
     testsKicker: "セクション 4 — 5 つの試験",
-    testsTitle: "市場には 5 つの試験があり、FUZE のメカニズムに合わせて設計されているのはそのうち 1 つだけです",
+    testsTitle:
+      "市場には 5 つの試験があり、FUZE のメカニズムに合わせて設計されているのはそのうち 1 つだけです",
     synthesisKicker: "セクション 5 — これがブランドにとって意味すること",
     synthesisTitle: "サプライチェーンミーティングに持ち込むべき 3 つのポイント",
     ctaPricing: "特定の競合とのコスト比較を見る",
@@ -3218,7 +3284,8 @@ const ja: Translations = {
 
   meetingsAdmin: {
     pageTitle: "ミーティングとカレンダー",
-    pageSubtitle: "ミーティングのスケジュール、パイプラインのマイルストーン追跡、Teams およびカレンダー連携",
+    pageSubtitle:
+      "ミーティングのスケジュール、パイプラインのマイルストーン追跡、Teams およびカレンダー連携",
     newMeeting: "+ 新規ミーティング",
     loadMeetingsContext: "ミーティングを読み込む",
     networkLoadError: "ミーティング読み込み中にネットワークエラーが発生しました。",
@@ -3273,7 +3340,8 @@ const ja: Translations = {
     deleteMeetingMsg: "このミーティングを完全に削除します。この操作は取り消せません。",
     deleteMeetingConfirm: "ミーティングを削除",
     cancelMeetingTitle: "ミーティングをキャンセルしますか?",
-    cancelMeetingMsg: "ミーティングをキャンセル済みとしてマークします。キャンセル済みフィルターで引き続き表示できます。",
+    cancelMeetingMsg:
+      "ミーティングをキャンセル済みとしてマークします。キャンセル済みフィルターで引き続き表示できます。",
     cancelMeetingConfirm: "ミーティングをキャンセル",
     scheduleFromTpl: "スケジュール: {tpl}",
     newMeetingTitle: "新規ミーティング",
@@ -3568,7 +3636,8 @@ const ja: Translations = {
     saveChanges: "変更を保存",
     cancel: "キャンセル",
     deleteDocConfirmTitle: "ドキュメントを削除しますか?",
-    deleteDocConfirmMsg: "このコンプライアンスドキュメントをライブラリから完全に削除します。この操作は取り消せません。",
+    deleteDocConfirmMsg:
+      "このコンプライアンスドキュメントをライブラリから完全に削除します。この操作は取り消せません。",
     deleteDocConfirmBtn: "ドキュメントを削除",
     manageHeaderTemplate: "管理: {icon} {label}",
     inCategoryCount: "このカテゴリーには {count} {label} あります",
@@ -3619,20 +3688,25 @@ const ja: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE 認証試験プロトコル",
-    metaDescription: "FUZE 処理生地に求められる必須試験プロトコル。ICP 優先検証、UV のみによる滅菌、低硫黄培地、主検査として ASTM E2149。",
+    metaDescription:
+      "FUZE 処理生地に求められる必須試験プロトコル。ICP 優先検証、UV のみによる滅菌、低硫黄培地、主検査として ASTM E2149。",
     breadcrumbEducation: "教育",
     breadcrumbCurrent: "認証試験プロトコル",
     requiredReadingBadge: "必読",
     pageTitle: "FUZE 認証試験プロトコル",
-    heroBlurb: "本書は FUZE Technologies が対応する唯一の試験プロトコルです。滅菌方法、培地、接触時間の変更、または ICP 検証の省略といった逸脱はすべて結果を無効にし、関係者全員の時間とコストを浪費します。試験依頼、Atlas アクセス申請、いずれかの試験所へのサンプル発送前に本ページを必ず通読してください。",
+    heroBlurb:
+      "本書は FUZE Technologies が対応する唯一の試験プロトコルです。滅菌方法、培地、接触時間の変更、または ICP 検証の省略といった逸脱はすべて結果を無効にし、関係者全員の時間とコストを浪費します。試験依頼、Atlas アクセス申請、いずれかの試験所へのサンプル発送前に本ページを必ず通読してください。",
     sevenRulesLabel: "7 つのルール",
     rule1: "ICP 優先。 mg/kg での生地ローディングを ICP で確認しない限り、抗菌試験は開始しません。",
-    rule2: "滅菌は UV のみ。 120°C のオートクレーブはナイロン、ポリエステル、合成混紡を開いてしまい、試験が破綻します。",
+    rule2:
+      "滅菌は UV のみ。 120°C のオートクレーブはナイロン、ポリエステル、合成混紡を開いてしまい、試験が破綻します。",
     rule3: "培地は低硫黄。 Mueller Hinton Broth を推奨します。",
     rule4: "ASTM E2149 の接触時間は最低 24 時間。試験菌は E. coli を使用してください。",
     rule5: "ASTM E2149 はすべての FUZE ティアにおける主推奨試験です。",
-    rule6: "AATCC 100、ISO 20743、JIS L 1902 は ICP ≥ 1.0 mg/kg (F1 Full Spectrum) かつ UV 滅菌の場合に限り対応します。",
-    rule7: "方法ごとに適切な試験菌を使用してください (§4b の表参照)。防臭 / アクティブウェア向けの主張には Moraxella osloensis を使用してください。",
+    rule6:
+      "AATCC 100、ISO 20743、JIS L 1902 は ICP ≥ 1.0 mg/kg (F1 Full Spectrum) かつ UV 滅菌の場合に限り対応します。",
+    rule7:
+      "方法ごとに適切な試験菌を使用してください (§4b の表参照)。防臭 / アクティブウェア向けの主張には Moraxella osloensis を使用してください。",
     section1Title: "ICP 優先 — 例外なし",
     section2Title: "滅菌 — UV のみ",
     section3Title: "培地 — 低硫黄",
@@ -3657,20 +3731,24 @@ const ja: Translations = {
     antiOdorBadge: "防臭ポジショニング — なぜ Moraxella が重要か",
     runItLabel: "実施方法:",
     questionsCardTitle: "プロトコルについてのご質問は?",
-    questionsCardBlurb: "FUZE AI FAQ チャットでお尋ねください — このプロトコルが索引化されており、ICP の閾値、試験所選択、サンプル準備、試験の順序、または試験所に正しい条件を依頼する方法について具体的にお答えできます。",
+    questionsCardBlurb:
+      "FUZE AI FAQ チャットでお尋ねください — このプロトコルが索引化されており、ICP の閾値、試験所選択、サンプル準備、試験の順序、または試験所に正しい条件を依頼する方法について具体的にお答えできます。",
     openFaqBtn: "FUZE AI FAQ を開く →",
-    versionFooter: "プロトコル v1.0 · 2026-05-20 公開 · BV 香港検証バッテリー (2026 年 5 月) および CAI-Textile 不具合調査に基づきます。更新は四半期ごとに公開されます。",
+    versionFooter:
+      "プロトコル v1.0 · 2026-05-20 公開 · BV 香港検証バッテリー (2026 年 5 月) および CAI-Textile 不具合調査に基づきます。更新は四半期ごとに公開されます。",
   },
 
   educationLifecycle: {
     metaTitle: "FUZE ライフサイクル分析",
-    metaDescription: "FUZE 抗菌繊維処理のクレードル・トゥ・グレイブ LCA — 製造、流通、適用、使用フェーズ、廃棄。",
+    metaDescription:
+      "FUZE 抗菌繊維処理のクレードル・トゥ・グレイブ LCA — 製造、流通、適用、使用フェーズ、廃棄。",
     backLink: "← FUZE の基礎へ戻る",
     heroEyebrow: "ライフサイクル分析",
     heroTitle: "FUZE — クレードル・トゥ・グレイブ",
     heroBlurbPrefix: "FUZE 抗菌処理の構造化された 5 段階の環境プロファイル。準拠規格:",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA フレームワーク。機能単位: F1 処理ニット生地 1 平方メートル (200 g/m²、産業洗濯 100 回)。システム境界: クレードル・トゥ・グレイブ、除外なし。",
+    heroBlurbSuffix:
+      " LCA フレームワーク。機能単位: F1 処理ニット生地 1 平方メートル (200 g/m²、産業洗濯 100 回)。システム境界: クレードル・トゥ・グレイブ、除外なし。",
     badgeBrandTeams: "ブランド サステナビリティチーム向け",
     badgeFramework: "ISO 14040 / 14044 フレームワーク",
     badgeCradle: "クレードル・トゥ・グレイブ",
@@ -3679,19 +3757,22 @@ const ja: Translations = {
     stageOfTemplate: "ステージ {n}/5 — {label}",
     compareEyebrow: "比較分析",
     compareTitle: "FUZE vs 既存抗菌化学薬品",
-    compareBlurb: "アパレルおよびホームテキスタイル仕上げで最も一般的に使用される 3 種の既存化学薬品との比較。",
+    compareBlurb:
+      "アパレルおよびホームテキスタイル仕上げで最も一般的に使用される 3 種の既存化学薬品との比較。",
     compareColAttribute: "属性",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "最も重大な相違は生地への活性成分ローディングです。FUZE は既存の溶出型化学薬品と比較して 50~500 倍少ない活性ローディングで同等以上の抗菌性能を実現 — これが下流のすべてのライフサイクル段階における FUZE の環境プロファイル優位性の根本要因です。",
+    compareFooter:
+      "最も重大な相違は生地への活性成分ローディングです。FUZE は既存の溶出型化学薬品と比較して 50~500 倍少ない活性ローディングで同等以上の抗菌性能を実現 — これが下流のすべてのライフサイクル段階における FUZE の環境プロファイル優位性の根本要因です。",
     headlineEyebrow: "ヘッドライン",
     headlineNumber: "50~500 倍",
     headlineMid: " 少ない生地への活性ローディングで ",
     headlineEquivalent: "同等以上",
     headlineSuffix: " の抗菌性能を実現",
-    headlineBlurb: "従来の silver-ion、silver-chloride、第四級アンモニウム仕上げと比較した結果。活性が少ない = 原料消費が少ない、洗濯排水負荷が少ない、排水処理負荷が少ない、下流のすべてのライフサイクル段階での環境放出が少ない。",
+    headlineBlurb:
+      "従来の silver-ion、silver-chloride、第四級アンモニウム仕上げと比較した結果。活性が少ない = 原料消費が少ない、洗濯排水負荷が少ない、排水処理負荷が少ない、下流のすべてのライフサイクル段階での環境放出が少ない。",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® approved",
     badgeEPA: "EPA 連邦登録済み",
@@ -3700,22 +3781,29 @@ const ja: Translations = {
     esgBullet1Title: "循環型原料の主張",
     esgBullet1Text: " — FUZE は廃棄電子機器から製造され、サーキュラーエコノミー目標を支えます。",
     esgBullet2Title: "ネットゼロ対応の製造",
-    esgBullet2Text: " — 製造セルは太陽光発電対応であり、サプライチェーン上流の再生可能エネルギー目標を支援します。",
+    esgBullet2Text:
+      " — 製造セルは太陽光発電対応であり、サプライチェーン上流の再生可能エネルギー目標を支援します。",
     esgBullet3Title: "洗濯排水への金属放出ゼロ",
-    esgBullet3Text: " — FUZE は設計上非溶出型です。本仕上げによる下流の都市排水処理負荷への貢献はゼロです。",
+    esgBullet3Text:
+      " — FUZE は設計上非溶出型です。本仕上げによる下流の都市排水処理負荷への貢献はゼロです。",
     esgBullet4Title: "PFAS フリー、ホルムアルデヒドフリー、バインダーフリー",
     esgBullet4Text: " — 既存品が必要とする石油化学投入物を FUZE はすべて排除します。",
     esgBullet5Title: "機械的および化学的リサイクル適合",
-    esgBullet5Text: " — 処理済み製品は回収繊維フローを汚染することなく循環プログラムへ再投入できます。",
+    esgBullet5Text:
+      " — 処理済み製品は回収繊維フローを汚染することなく循環プログラムへ再投入できます。",
     esgBullet6Title: "ZDHC MRSL 適合",
     esgBullet6Text: " — フラグ物質なし。ZDHC Conformance Level 3 と適合。",
     methodologyEyebrow: "方法論ノート",
     methodologyTitle: "なぜ ASTM E2149 が FUZE の主効力試験か",
-    methodologyPara1: "ブランドのサステナビリティチームから、FUZE の F3 と F4 における主効力試験が AATCC 100 ではなく ASTM E2149 で報告される理由について質問を受けることがあります。簡潔に言えば、ASTM E2149 は非溶出型接触殺菌化学に合わせて設計された動的接触試験だからです。本試験は細菌細胞とメタマテリアル結合繊維表面の直接物理接触を評価対象とします — これはまさに FUZE のメカニズムそのものです。",
-    methodologyPara2Lead: "AATCC 100 は接種クーポンの周囲に生地層を積層し、生存コロニー形成単位を計測します。これは ",
+    methodologyPara1:
+      "ブランドのサステナビリティチームから、FUZE の F3 と F4 における主効力試験が AATCC 100 ではなく ASTM E2149 で報告される理由について質問を受けることがあります。簡潔に言えば、ASTM E2149 は非溶出型接触殺菌化学に合わせて設計された動的接触試験だからです。本試験は細菌細胞とメタマテリアル結合繊維表面の直接物理接触を評価対象とします — これはまさに FUZE のメカニズムそのものです。",
+    methodologyPara2Lead:
+      "AATCC 100 は接種クーポンの周囲に生地層を積層し、生存コロニー形成単位を計測します。これは ",
     methodologyPara2Em: "溶出",
-    methodologyPara2Suffix: " 型抗菌剤、すなわち周囲の湿気にイオンを放出してそのイオン場で細菌を殺す化学薬品向けに設計されました。層状形状は溶出型化学に有利で、放出されたイオンが層間空間を飽和させます。",
-    methodologyPara3: "FUZE は上位ティア (F1 および F2) では試験形状を克服するに十分なメタマテリアル密度があるため AATCC 100 に合格します。F3 と F4 には ASTM E2149 が適切な主効力試験となります。ブランド監査では 4 ティアすべてに対し ASTM E2149 を、F1 および F2 では補助的に AATCC 100 を併せて提出します。",
+    methodologyPara2Suffix:
+      " 型抗菌剤、すなわち周囲の湿気にイオンを放出してそのイオン場で細菌を殺す化学薬品向けに設計されました。層状形状は溶出型化学に有利で、放出されたイオンが層間空間を飽和させます。",
+    methodologyPara3:
+      "FUZE は上位ティア (F1 および F2) では試験形状を克服するに十分なメタマテリアル密度があるため AATCC 100 に合格します。F3 と F4 には ASTM E2149 が適切な主効力試験となります。ブランド監査では 4 ティアすべてに対し ASTM E2149 を、F1 および F2 では補助的に AATCC 100 を併せて提出します。",
     ctaBack: "← FUZE の基礎へ戻る",
     ctaStory: "FUZE のストーリー →",
     ctaApplication: "適用方法 →",
@@ -3804,12 +3892,14 @@ const ja: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "申請を受け付けました",
-    submittedBlurb: "FUZE パートナー工場へのご関心をありがとうございます。当社チームが申請を確認し、2~3 営業日以内にご連絡いたします。",
+    submittedBlurb:
+      "FUZE パートナー工場へのご関心をありがとうございます。当社チームが申請を確認し、2~3 営業日以内にご連絡いたします。",
     alreadyHaveAccount: "すでにアカウントをお持ちですか?",
     signIn: "サインイン",
     pageEyebrow: "工場ポータルアクセス申請",
     cardTitle: "ポータルアクセスを申請",
-    cardBlurb: "以下のフォームに必要事項をご記入のうえ、FUZE 工場ポータルへのアクセスを申請してください。生地提出の管理、FUZE 処理の追跡、ブランドとの協業が可能になります。",
+    cardBlurb:
+      "以下のフォームに必要事項をご記入のうえ、FUZE 工場ポータルへのアクセスを申請してください。生地提出の管理、FUZE 処理の追跡、ブランドとの協業が可能になります。",
     section1Title: "ご担当者情報",
     section2Title: "工場詳細",
     section3Title: "工場能力",
@@ -3936,7 +4026,8 @@ const ja: Translations = {
     modalRoleSalesManager: "Sales Manager",
     modalRoleEmployee: "Employee",
     modalRoleAdmin: "Admin",
-    modalInternalNote: "✓ 社内ユーザー — ブランド / 工場 / 試験所 / ディストリビューターを作成またはリンクしません。",
+    modalInternalNote:
+      "✓ 社内ユーザー — ブランド / 工場 / 試験所 / ディストリビューターを作成またはリンクしません。",
     modalLinkExisting: "既存の {entity} へリンク:",
     modalSearchPlaceholder: "{entities} を検索...",
     modalNoMatching: "該当する {entities} が見つかりません",
@@ -3965,7 +4056,8 @@ const ja: Translations = {
     cancelBtn: "キャンセル",
     addUserBtn: "+ ユーザー追加",
     unassignedHeaderTemplate: "{count} 件のアクティブな {label} がエンティティ未割当です",
-    unassignedBlurb: "これらのユーザーはブランド / 工場 / ディストリビューター / 試験所のリンクが必要なロールですが、未設定です。サインインはできますが、割当てが完了するまでポータルは空になります。",
+    unassignedBlurb:
+      "これらのユーザーはブランド / 工場 / ディストリビューター / 試験所のリンクが必要なロールですが、未設定です。サインインはできますが、割当てが完了するまでポータルは空になります。",
     missingLabel: " — {entity} 未設定",
     fixBtn: "修正 →",
     addFormTitle: "新規ユーザー追加",
@@ -3983,7 +4075,8 @@ const ja: Translations = {
     selectDistributor: "— ディストリビューターを選択 —",
     assignLab: "試験所に割当",
     selectLab: "— 試験所を選択 —",
-    labHint: "試験所ユーザーは試験報告書をアップロードし、自身の試験所に割当てられた試験を閲覧できます",
+    labHint:
+      "試験所ユーザーは試験報告書をアップロードし、自身の試験所に割当てられた試験を閲覧できます",
     creating: "作成中...",
     createUser: "ユーザーを作成",
     youBadge: "あなた",
@@ -4035,7 +4128,8 @@ const ja: Translations = {
     deleteConfirmPre: "これにより ",
     deleteConfirmEm: "完全削除",
     deleteConfirmFromSystem: " されます。",
-    deleteIrreversible: "この操作は取り消せません。関連データ (通知、監査ログ、メモ等) もすべて削除されます。",
+    deleteIrreversible:
+      "この操作は取り消せません。関連データ (通知、監査ログ、メモ等) もすべて削除されます。",
     failedCreate: "ユーザーの作成に失敗しました",
     failedUpdate: "ユーザーの更新に失敗しました",
     networkError: "ネットワークエラー",
@@ -4060,10 +4154,12 @@ const ja: Translations = {
     statusLabel: "ステータス",
     timezoneLabel: "タイムゾーン (IANA、例: Asia/Tokyo、America/Denver)",
     timezonePlaceholder: "Asia/Tokyo",
-    timezoneHint: "現地時間 22:00~07:00 の緊急性の低い通知は翌朝 08:00 に延期されます。エラーや承認が必要なシグナルは時間帯に関わらず即時送信されます。",
+    timezoneHint:
+      "現地時間 22:00~07:00 の緊急性の低い通知は翌朝 08:00 に延期されます。エラーや承認が必要なシグナルは時間帯に関わらず即時送信されます。",
     outboundHeader: "アウトバウンドメール アイデンティティ",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "BD Wizard からアウトバウンドメールを送信すると、このアドレスが差出人として表示されます。返信は通常通り受信トレイへ届きます。送信内容を把握できるよう、送信ごとに BCC のサマリーも受け取れます。",
+    outboundBlurb:
+      "BD Wizard からアウトバウンドメールを送信すると、このアドレスが差出人として表示されます。返信は通常通り受信トレイへ届きます。送信内容を把握できるよう、送信ごとに BCC のサマリーも受け取れます。",
     fromEmailLabel: "差出人: メール",
     allowedDomainsLabel: "許可ドメイン: ",
     fromDisplayNameLabel: "差出人: 表示名",
@@ -4071,12 +4167,14 @@ const ja: Translations = {
     previewLabel: "プレビュー",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (デフォルト)",
     signatureHeader: "メール署名",
-    signatureBlurb: "BD Wizard から送信されるアウトバウンドメールに追加されます。プレーンテキストで構いません — 短くまとめてください。空欄の場合、署名は追加されません。",
+    signatureBlurb:
+      "BD Wizard から送信されるアウトバウンドメールに追加されます。プレーンテキストで構いません — 短くまとめてください。空欄の場合、署名は追加されません。",
     signaturePlaceholder: "山田 太郎\nFUZE Industries\n+81-3-1234-5678",
     charCountTemplate: "{count} / 4000 文字",
     calendarHeader: "カレンダー購読",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "カレンダーアプリで Atlas のミーティングおよびオープン CRM タスクの読み取り専用オーバーレイを購読します。更新は自動で反映され、IT 部門の承認は不要です。URL にはプライベートトークンが含まれるため、共有しないでください。",
+    calendarBlurb:
+      "カレンダーアプリで Atlas のミーティングおよびオープン CRM タスクの読み取り専用オーバーレイを購読します。更新は自動で反映され、IT 部門の承認は不要です。URL にはプライベートトークンが含まれるため、共有しないでください。",
     copyUrl: "URL をコピー",
     copiedCheck: "コピー済 ✓",
     subscribeBtn: "購読 →",
@@ -4146,9 +4244,11 @@ const ja: Translations = {
     noteHeader: "備考:",
     noteBody: " 自動生成データは ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) マーカーが付与され、顧客向け報告書で使用する前にレビューが必要です。エンリッチメントは取り消し可能 — メモで「[FI]」をフィルターすると自動入力レコードをすべて表示できます。",
+    noteAfterCode:
+      " (FUZE Input) マーカーが付与され、顧客向け報告書で使用する前にレビューが必要です。エンリッチメントは取り消し可能 — メモで「[FI]」をフィルターすると自動入力レコードをすべて表示できます。",
     confirmEnrichApply: "FI 推定データで生地レコードを更新します。続行しますか?",
-    confirmIcpApply: "ICP データのない生地に FI 推定 ICP 試験プロファイルを作成します。続行しますか?",
+    confirmIcpApply:
+      "ICP データのない生地に FI 推定 ICP 試験プロファイルを作成します。続行しますか?",
   },
 
   pricingPage: {
@@ -4192,7 +4292,8 @@ const ja: Translations = {
 
     comparisonTitle: "競合製品代替分析",
     editCompetitorPricing: "競合価格を編集 →",
-    comparisonSubtitle: "顧客が現在使用している抗菌剤を選択して、環境とコストの削減効果を確認します。",
+    comparisonSubtitle:
+      "顧客が現在使用している抗菌剤を選択して、環境とコストの削減効果を確認します。",
     realIntelTemplate: "({n} 件に実データあり)",
     competitorProductLabel: "現使用中の競合製品",
     competitorSelectPlaceholder: "競合を選択...",
@@ -4203,10 +4304,12 @@ const ja: Translations = {
     tierLadderSubtitle: "各ステップで抗菌ベースラインに FUZE 性能の層を追加します",
     validatedByLabel: "検証機関",
     selectedBadge: "選択中",
-    tierLadderFooter: "ティアをクリックすると、下の比較で有効になります。1 メートルあたりのコストは選択したティアの洗濯寿命全体で一定 — FUZE には洗濯回数やサイクルごとの価格設定はありません。",
+    tierLadderFooter:
+      "ティアをクリックすると、下の比較で有効になります。1 メートルあたりのコストは選択したティアの洗濯寿命全体で一定 — FUZE には洗濯回数やサイクルごとの価格設定はありません。",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
-    millAppliedNote: "両製品とも工場での適用です。顧客に出荷された後の衣料品に再適用することはできません。両者を分けるのは",
+    millAppliedNote:
+      "両製品とも工場での適用です。顧客に出荷された後の衣料品に再適用することはできません。両者を分けるのは",
     millAppliedNoteEmphasis: "洗濯主張が第三者検証されているかどうか",
     costPerMeterLabel: "1 メートルあたりのコスト",
     washClaimLabel: "洗濯主張",
@@ -4283,7 +4386,8 @@ const ja: Translations = {
     competitorAppsTemplate: "{product} — {n} 回の適用{s}が必要",
     appLabel: "適用",
     lifetimeProtection: "EPA 終身保護 — 1 回の適用",
-    retreatmentNote: "各再処理ではストリッピング、化学薬品 + バインダーの再適用、再硬化が必要 — 工場コスト、廃棄物、環境排出量が増加します",
+    retreatmentNote:
+      "各再処理ではストリッピング、化学薬品 + バインダーの再適用、再硬化が必要 — 工場コスト、廃棄物、環境排出量が増加します",
 
     saveTemplate: "{amount}/m 節約",
     trueCostWinner: "真のコスト勝者",
@@ -4292,7 +4396,8 @@ const ja: Translations = {
     lifetimeApprovalLabel: "唯一の終身承認",
 
     epaComparisonTitle: "EPA 登録比較",
-    epaComparisonSubtitle: "多くの競合製品は数十年前に、現在よりはるかに緩い効力および毒性基準で登録されました。",
+    epaComparisonSubtitle:
+      "多くの競合製品は数十年前に、現在よりはるかに緩い効力および毒性基準で登録されました。",
     epaRegNumLabel: "EPA Reg #:",
     epaFirstRegLabel: "初回登録:",
     epaYearsAgoTemplate: "({n} 年前)",
@@ -4309,7 +4414,8 @@ const ja: Translations = {
     curingRequiredLabel: "硬化要件:",
     heavyMetalLeachLabel: "重金属溶出:",
     zeroValue: "ゼロ",
-    fuzeEpaNote: "FUZE は EPA 検証済の終身耐久性を備えた唯一の抗菌繊維処理剤です。1 回適用、バインダー不要、硬化不要、環境排出ゼロ。",
+    fuzeEpaNote:
+      "FUZE は EPA 検証済の終身耐久性を備えた唯一の抗菌繊維処理剤です。1 回適用、バインダー不要、硬化不要、環境排出ゼロ。",
     regContextHeader: "規制コンテキスト",
 
     fullCompetitorTitle: "完全競合 EPA 登録一覧",
@@ -4328,7 +4434,8 @@ const ja: Translations = {
 
   sustainabilityPage: {
     heroTitle: "FUZE サステナビリティ影響計算機",
-    heroSubtitle: "FUZE への切替による環境効果を定量化 — ESG 報告書、ブランドマーケティング、ハングタグ表示用。",
+    heroSubtitle:
+      "FUZE への切替による環境効果を定量化 — ESG 報告書、ブランドマーケティング、ハングタグ表示用。",
 
     configTitle: "比較設定",
     currentAntimicrobial: "現使用中の抗菌剤",
@@ -4339,7 +4446,8 @@ const ja: Translations = {
     annualProduction: "年間生産量 (m)",
 
     exportTitle: "サステナビリティ + 競合インテリジェンスレポートをエクスポート",
-    exportSubtitle: "完全な競合分析、EPA データ、環境影響分析を含む、ブランド対応の PDF 用レポートを生成します。",
+    exportSubtitle:
+      "完全な競合分析、EPA データ、環境影響分析を含む、ブランド対応の PDF 用レポートを生成します。",
     generating: "生成中...",
     exportSingleTemplate: "{product} vs FUZE をエクスポート",
     exportAll: "全競合をエクスポート",
@@ -4357,7 +4465,8 @@ const ja: Translations = {
     sustainabilityScore: "サステナビリティスコア",
     versusTemplate: "vs {product}",
     co2SavedLabel: "1 メートルあたり CO₂ 削減量",
-    co2BreakdownTemplate: "バインダー製造削減 ({binder}g)、硬化エネルギー ({curing}g)、化学品 ({chem}g) から",
+    co2BreakdownTemplate:
+      "バインダー製造削減 ({binder}g)、硬化エネルギー ({curing}g)、化学品 ({chem}g) から",
     waterSavedLabel: "1 メートルあたり節水量",
     waterSavedNote: "発生しない汚染廃水 — FUZE の製造と適用は排水ゼロ",
     energySavedLabel: "1 メートルあたり工場エネルギー削減量",
@@ -4378,7 +4487,8 @@ const ja: Translations = {
     recyclableLabel: "リサイクル可能",
     notRecyclableLabel: "リサイクル不可",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "繊維製品の生産者に回収・リサイクルプログラムの資金提供と実施を義務付けます。クリーンな繊維回収を妨げる化学バインダーや硬化剤はコンプライアンスリスクと生産者責任費用の増加を招きます。FUZE 処理繊維は完全にリサイクル可能なまま維持されます。",
+    sb707Body:
+      "繊維製品の生産者に回収・リサイクルプログラムの資金提供と実施を義務付けます。クリーンな繊維回収を妨げる化学バインダーや硬化剤はコンプライアンスリスクと生産者責任費用の増加を招きます。FUZE 処理繊維は完全にリサイクル可能なまま維持されます。",
 
     stage1Nav: "化学プラント",
     stage2Nav: "工場適用",
@@ -4400,7 +4510,8 @@ const ja: Translations = {
     synthesisLabel: "kg CO₂ — 合成",
     synthesisNote: "製品配合、混合",
     fuzeMfgHeader: "FUZE 製造プロファイル",
-    fuzeMfgBody: "1m² テーブル上の 30 アンペア液体レーザーアブレーション。リサイクル電子機器を原料とし、太陽光発電対応です。",
+    fuzeMfgBody:
+      "1m² テーブル上の 30 アンペア液体レーザーアブレーション。リサイクル電子機器を原料とし、太陽光発電対応です。",
     fuzeMfgEmph: "化学薬品ゼロ。廃棄物ゼロ。VOC ゼロ。プロセス水ゼロ。",
 
     stage2Title: "ステージ 2: 繊維工場での適用",
@@ -4418,7 +4529,8 @@ const ja: Translations = {
     offGassingRequired: "ガス放出あり",
     zeroOffGassing: "ガス放出ゼロ",
     fuzeAppHeader: "FUZE 適用プロファイル",
-    fuzeAppBody: "既存の染色浴、エキゾースト、スプレー設備に統合可能。追加ステップなし。常温で結合します。",
+    fuzeAppBody:
+      "既存の染色浴、エキゾースト、スプレー設備に統合可能。追加ステップなし。常温で結合します。",
     noBinder: "バインダーなし。",
     noCuring: "硬化なし。",
     noEnergy: "追加エネルギーなし。",
@@ -4435,9 +4547,11 @@ const ja: Translations = {
     treatmentEnergyNote: "ポンプ、リアクター、ろ過",
     whatThisCovers: "対象範囲:",
     aboutWashTemplate: "{n} 回洗濯という数値について:",
-    epaRegistersBody: "EPA は活性成分を農薬として登録します。EPA は洗濯回数を検証または認定しません。{product} の {n} 回洗濯主張は {company} の自己申告であり —",
+    epaRegistersBody:
+      "EPA は活性成分を農薬として登録します。EPA は洗濯回数を検証または認定しません。{product} の {n} 回洗濯主張は {company} の自己申告であり —",
     noEpaRegHeader: "EPA 登録なし。",
-    noEpaRegBody: "は連邦の抗菌剤として登録されていません。マーケティングでこの製品を「抗菌」と表記するブランドは FIFRA リスクにさらされます。",
+    noEpaRegBody:
+      "は連邦の抗菌剤として登録されていません。マーケティングでこの製品を「抗菌」と表記するブランドは FIFRA リスクにさらされます。",
     competitorTrueCost: "{product} 真のコスト/メートル",
     antimicrobialLine: "抗菌剤:",
     wastewaterLine: "+ 排水処理:",
@@ -4464,7 +4578,8 @@ const ja: Translations = {
     zeroLeaching: "溶出ゼロ。",
     zeroMicroplastic: "マイクロプラスチックゼロ。",
     zeroMunicipalBurden: "自治体負担ゼロ。",
-    fuzeConsumerBody: "FUZE メタマテリアルは家庭の洗濯水に溶出しません。バインダーなし = ポリマー脱落なし。自治体排水処理コストへの負担はゼロです。",
+    fuzeConsumerBody:
+      "FUZE メタマテリアルは家庭の洗濯水に溶出しません。バインダーなし = ポリマー脱落なし。自治体排水処理コストへの負担はゼロです。",
 
     per10kHeaderTemplate: "衣料品 10,000 着あたり — {product} から FUZE への切替",
     kgCo2: "kg CO₂",
@@ -4479,22 +4594,28 @@ const ja: Translations = {
     totalTrueCostSavings: "真の総コスト削減",
 
     annualImpactTemplate: "年間 {n} メートルでのブランド年間影響",
-    annualImpactSubtitle: "ブランドが ESG 報告書、サステナビリティ声明、マーケティング素材で使用できる数値。",
+    annualImpactSubtitle:
+      "ブランドが ESG 報告書、サステナビリティ声明、マーケティング素材で使用できる数値。",
 
     productionProfileTitle: "FUZE 製造サステナビリティプロファイル",
     productionProfileSubtitle: "FUZE がどう作られるか — それがブランドにとってなぜ重要か。",
     recycledMetalSource: "リサイクル金属原料",
-    recycledMetalNote: "電子廃棄物ストリームから回収した金属から合成された高密度アロトロープ。新規採掘不要。",
+    recycledMetalNote:
+      "電子廃棄物ストリームから回収した金属から合成された高密度アロトロープ。新規採掘不要。",
     laserSynthesis: "レーザー合成",
-    laserSynthesisNote: "30 アンペアのレーザーがメタマテリアル生産の唯一のエネルギー源。熱も圧力も化学反応もなし。純粋に物理学のみ。",
+    laserSynthesisNote:
+      "30 アンペアのレーザーがメタマテリアル生産の唯一のエネルギー源。熱も圧力も化学反応もなし。純粋に物理学のみ。",
     pureWater: "99.98% 純水",
-    pureWaterNote: "製品は 99.98% の脱イオン水と FUZE メタマテリアル懸濁液で構成。バインダー、界面活性剤、安定剤、その他の添加物はありません。",
+    pureWaterNote:
+      "製品は 99.98% の脱イオン水と FUZE メタマテリアル懸濁液で構成。バインダー、界面活性剤、安定剤、その他の添加物はありません。",
     closedLoopPackaging: "クローズドループ包装",
-    closedLoopNote: "再利用のために返却される PET-1 リサイクルボトル。製造廃棄物は定期的な DI 水フィルター交換 (非有害) のみ。",
+    closedLoopNote:
+      "再利用のために返却される PET-1 リサイクルボトル。製造廃棄物は定期的な DI 水フィルター交換 (非有害) のみ。",
     producesZeroHeader: "FUZE が排出しないもの:",
 
     appFlexTitle: "工場適用の柔軟性",
-    appFlexSubtitle: "FUZE は既存のプロセスに統合 — 設備改造なし、追加ステップなし、追加エネルギーなし。",
+    appFlexSubtitle:
+      "FUZE は既存のプロセスに統合 — 設備改造なし、追加ステップなし、追加エネルギーなし。",
 
     pricingLink: "価格と環境比較ツール →",
     exportReportTemplate: "{product} vs FUZE レポートをエクスポート",
@@ -4504,7 +4625,8 @@ const ja: Translations = {
     backLink: "← FUZE の基礎へ戻る",
     eyebrow: "主張できる内容",
     pageTitle: "FUZE 処理生地に対し正当に主張できるブランドクレーム",
-    pageIntro: "コンプライアンスチーム、ブランドマーケティング、ハングタグコピー向けのリファレンスです。3 カテゴリー: 製品クレーム、サステナビリティクレーム、認証クレーム。各行は以下に分類されます:",
+    pageIntro:
+      "コンプライアンスチーム、ブランドマーケティング、ハングタグコピー向けのリファレンスです。3 カテゴリー: 製品クレーム、サステナビリティクレーム、認証クレーム。各行は以下に分類されます:",
     introCiteFreely: "自由に引用可",
     introWithData: "ティア固有データと併せ引用",
     introAvoid: "避ける",
@@ -4516,7 +4638,8 @@ const ja: Translations = {
     badgeWithData: "データと併せ",
     badgeAvoid: "避ける",
     fifraTitle: "FIFRA に関する注記",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) は米国における抗菌クレームを規制します。処理品免除により「抗菌処理済」のような記述的クレームは個別の製品レベル EPA 登録なしで認められますが、具体的な病原体クレーム (「大腸菌を 99.9% 死滅」等) には活性成分の登録に紐付く試験データの裏付けが必要です。本ページはガイダンスであり法的助言ではありません — 提案されたマーケティング文言の公開前に社内コンプライアンスチームの確認を必ず受けてください。",
+    fifraBody:
+      "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) は米国における抗菌クレームを規制します。処理品免除により「抗菌処理済」のような記述的クレームは個別の製品レベル EPA 登録なしで認められますが、具体的な病原体クレーム (「大腸菌を 99.9% 死滅」等) には活性成分の登録に紐付く試験データの裏付けが必要です。本ページはガイダンスであり法的助言ではありません — 提案されたマーケティング文言の公開前に社内コンプライアンスチームの確認を必ず受けてください。",
     backToBasics: "FUZE の基礎へ戻る",
     seeCerts: "認証スタックを見る",
   },
@@ -4525,12 +4648,14 @@ const ja: Translations = {
     backToFabric: "← 生地に戻る",
     emailToCustomer: "顧客にメール送信",
     notSafeExternal: "⚠ 外部送信不可",
-    notSafeBody: "本レポートには顧客が提出物を識別するために必要な情報が不足しています。メール送信前に生地レコードで以下を入力してください:",
+    notSafeBody:
+      "本レポートには顧客が提出物を識別するために必要な情報が不足しています。メール送信前に生地レコードで以下を入力してください:",
     editFabricRecord: "→ 生地レコードを編集",
 
     coverEyebrow: "FUZE Biotech · 適用および検証レポート",
     coverTitle: "FUZE 処理レシピと検証",
-    issuedTemplate: "発行: {date} · 本書は推奨バスレシピ、社内パッド/乾燥検証、独立試験所による ICP 検証を扱います。",
+    issuedTemplate:
+      "発行: {date} · 本書は推奨バスレシピ、社内パッド/乾燥検証、独立試験所による ICP 検証を扱います。",
 
     preparedForHeader: "宛先",
     brandLabel: "ブランド",
@@ -4549,19 +4674,25 @@ const ja: Translations = {
     executiveSummaryHeader: "エグゼクティブサマリー",
     summaryValidatedPrefix: "FUZE Biotech は",
     summaryFuzeTier: "の FUZE",
-    summaryTreatmentSuffix: "ティア処理との適合性を、独自のメタマテリアル抗菌仕上げシステムを用いて検証しました。以下のレシピはベンチテストでの実測液取り",
+    summaryTreatmentSuffix:
+      "ティア処理との適合性を、独自のメタマテリアル抗菌仕上げシステムを用いて検証しました。以下のレシピはベンチテストでの実測液取り",
     summaryOnBenchTest: "に基づき導出",
-    summaryApplicationDetails: "され、標準的な繊維仕上げ設備 (pad-dry-cure) で常温適用 — 補助剤、バインダー、すすぎ工程は不要です。",
+    summaryApplicationDetails:
+      "され、標準的な繊維仕上げ設備 (pad-dry-cure) で常温適用 — 補助剤、バインダー、すすぎ工程は不要です。",
     summaryBenchDepositPrefix: "社内ベンチ検証で堆積量は",
     summaryBenchExpectedPrefix: "期待目標値:",
-    summaryBenchAffinityTemplate: "生地上で (親和性 {n}%) — レシピが標準動作許容範囲内でティアに着地することを確認しました。",
-    summaryThirdPartyLab: "第三者試験所が処理サンプル上の FUZE 堆積量を独立して計測し、レシピが量産対応であることを検証しました (セクション 5 参照)。",
-    summaryComplianceLine: "FUZE は OEKO-TEX Standard 100 Class I、bluesign® approved、EPA 登録済、PFAS フリーです。FUZE メタマテリアルは標準的な繊維仕上げ工程で繊維に元素レベルで結合します。",
+    summaryBenchAffinityTemplate:
+      "生地上で (親和性 {n}%) — レシピが標準動作許容範囲内でティアに着地することを確認しました。",
+    summaryThirdPartyLab:
+      "第三者試験所が処理サンプル上の FUZE 堆積量を独立して計測し、レシピが量産対応であることを検証しました (セクション 5 参照)。",
+    summaryComplianceLine:
+      "FUZE は OEKO-TEX Standard 100 Class I、bluesign® approved、EPA 登録済、PFAS フリーです。FUZE メタマテリアルは標準的な繊維仕上げ工程で繊維に元素レベルで結合します。",
 
     recommendedRecipeHeader: "推奨レシピ",
     recipeFor100L: "バス",
     recipeMixIn: "ごとに、混合:",
-    recipeOfFuzeStockTemplate: "FUZE ストック ({stock} mg/L) と DI 水を全量まで。これにより、バス濃度は次となります:",
+    recipeOfFuzeStockTemplate:
+      "FUZE ストック ({stock} mg/L) と DI 水を全量まで。これにより、バス濃度は次となります:",
     recipeYieldTemplate: "堆積量:",
     recipeOnFabricTemplate: "生地上 — ティア",
     methodLabel: "方法:",
@@ -4577,18 +4708,23 @@ const ja: Translations = {
     derivedFromBenchTemplate: "検証済ベンチテストから導出",
     derivedPickupTemplate: "ピックアップ",
     noBenchTestHeader: "本生地に対する検証済ベンチテストがありません。",
-    noBenchTestBody: "本セクション入力前に Recipe Calculator を実行して実測ピックアップ % を取得してください。",
+    noBenchTestBody:
+      "本セクション入力前に Recipe Calculator を実行して実測ピックアップ % を取得してください。",
 
     productionScaleHeader: "必要 FUZE 量 (量産バスサイズ別)",
-    productionScaleNoteTemplate: "FUZE ストック {stock} mg/L。数値は実測ピックアップ {pickup}% に対し正確です — ライン条件の変化でピックアップが ±2 ポイント超変動する場合は再計算してください。",
+    productionScaleNoteTemplate:
+      "FUZE ストック {stock} mg/L。数値は実測ピックアップ {pickup}% に対し正確です — ライン条件の変化でピックアップが ±2 ポイント超変動する場合は再計算してください。",
     colBathSize: "バスサイズ",
     fuzeStockLabel: "FUZE ストック",
     bathPpmLabel: "バス:",
     fabricPpmLabel: "生地:",
-    bathTopupNote: "バスサイズ列のヘッダーに達するまで DI 水でバスを補充。例: F1 で 200 L バスの場合、記載 mL の FUZE ストックを DI 水と混合し総量 200 L になるまで補充。",
+    bathTopupNote:
+      "バスサイズ列のヘッダーに達するまで DI 水でバスを補充。例: F1 で 200 L バスの場合、記載 mL の FUZE ストックを DI 水と混合し総量 200 L になるまで補充。",
     unitReference: "単位参考:",
-    unitReferenceBody: "バス ppm = バス水 1 L あたりの FUZE メタマテリアル mg。生地 ppm = 乾燥生地 1 kg あたりの mg (OWF、生地重量比)。1 ppm = 1 mg/kg = 0.0001%。",
-    matrixUnavailable: "必要 FUZE 量マトリックスは利用不可 — 検証済ベンチテストからの実測ピックアップ % が必要です。",
+    unitReferenceBody:
+      "バス ppm = バス水 1 L あたりの FUZE メタマテリアル mg。生地 ppm = 乾燥生地 1 kg あたりの mg (OWF、生地重量比)。1 ppm = 1 mg/kg = 0.0001%。",
+    matrixUnavailable:
+      "必要 FUZE 量マトリックスは利用不可 — 検証済ベンチテストからの実測ピックアップ % が必要です。",
 
     inHouseValidationHeader: "社内検証",
     benchTestLabel: "ベンチテスト",
@@ -4612,8 +4748,10 @@ const ja: Translations = {
     colFuzeOnFabric: "生地上 FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "方法",
-    icpExplainer: "ICP-OES 結果は元素 FUZE メタマテリアルとして表示。固形生地では ppm と mg/kg は数値的に等価 (1 ppm = 生地 1 kg あたり 1 mg)。",
-    noLabResults: "本生地に対する第三者試験所 ICP 結果はまだファイルされていません。ベンチ検証 (セクション 5) が現時点でのレシピ証跡となります。",
+    icpExplainer:
+      "ICP-OES 結果は元素 FUZE メタマテリアルとして表示。固形生地では ppm と mg/kg は数値的に等価 (1 ppm = 生地 1 kg あたり 1 mg)。",
+    noLabResults:
+      "本生地に対する第三者試験所 ICP 結果はまだファイルされていません。ベンチ検証 (セクション 5) が現時点でのレシピ証跡となります。",
     antibacterialHeader: "抗菌効力 (第三者)",
     reductionLabel: "減少",
     activityLabel: "A =",
@@ -4630,18 +4768,24 @@ const ja: Translations = {
     portalStep2c: "ワンタイムリンクをメールでお送りします。",
     portalStep3: "サイドバーで開く:",
     portalStep3Tail: "— レポートは新しい順に並び、顧客参照、品番、FUZE 番号で検索可能。",
-    portalStep4: "本レポートをお届けしたメール内のダウンロードリンクは 90 日間有効です。期間後はサインインし、新試験結果を含む最新版を取得してください。",
-    troubleLoggingIn: "ログインにお困りですか? 本レポートが届いたメールに返信してください — FUZE アカウントマネージャーへ転送されます。",
+    portalStep4:
+      "本レポートをお届けしたメール内のダウンロードリンクは 90 日間有効です。期間後はサインインし、新試験結果を含む最新版を取得してください。",
+    troubleLoggingIn:
+      "ログインにお困りですか? 本レポートが届いたメールに返信してください — FUZE アカウントマネージャーへ転送されます。",
 
     appendixHeader: "付録",
     fuzeCompliance: "FUZE コンプライアンス",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® approved · EPA 登録済 (連邦) · California EPA 承認済 (2026 Q1) · PFAS フリー。",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® approved · EPA 登録済 (連邦) · California EPA 承認済 (2026 Q1) · PFAS フリー。",
     testStandards: "試験規格",
-    testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES (試験所方法に準拠)。",
+    testStandardsBody:
+      "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES (試験所方法に準拠)。",
     issuedBy: "発行者",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "ドキュメントバージョン",
-    documentVersionTemplate: "ライブレポート — ダウンロードごとに Atlas データベースから再生成。ベンチテスト {testNum} · ピックアップ {pickup}%。",
+    documentVersionTemplate:
+      "ライブレポート — ダウンロードごとに Atlas データベースから再生成。ベンチテスト {testNum} · ピックアップ {pickup}%。",
     footerTemplate: "FUZE Atlas · 適用レポート ·",
     printedTemplate: "印刷日 {date}",
   },
@@ -4668,7 +4812,8 @@ const ja: Translations = {
     step8Title: "確認・保存 → ICP",
     step8Desc: "レシピ確認、保存、袋詰め、ICP用タグ付け",
 
-    step1Intro: "このベンチテストを、すでにAtlasに登録されている生地に紐付けてください。該当する生地がなければ、フリーテキストでラベルを入力してください。",
+    step1Intro:
+      "このベンチテストを、すでにAtlasに登録されている生地に紐付けてください。該当する生地がなければ、フリーテキストでラベルを入力してください。",
     linkedFabricLabel: "紐付け生地",
     freeTextLabel: "またはフリーテキストラベル *",
     freeTextPlaceholder: "例: 180 gsm フレンチテリー · コットン",
@@ -4692,14 +4837,16 @@ const ja: Translations = {
     liquorRatioLabel: "浴比",
 
     pickupHeader: "💧 乾燥→湿潤ピックアップ — 3回繰り返し実施",
-    pickupRunHelp: "* 1回目は必須。2回目・3回目を強く推奨 — 平均から10%以上外れた回はサンプルにフラグが立ちます。",
+    pickupRunHelp:
+      "* 1回目は必須。2回目・3回目を強く推奨 — 平均から10%以上外れた回はサンプルにフラグが立ちます。",
     meanPickupTemplate: "平均ピックアップ（{n}回{s}）",
     meanPickupNote: "すべての浴レシピ計算に使用されます",
     maxDeviationLabel: "最大偏差",
 
     bathPrepHeader: "🧪 ベンチテスト用浴を調製",
     bathReservoirNote: "標準的なベンチテストでは",
-    bathReservoirNoteAfter: "をリザーバーに使用します。サンプル材料が限られている場合は、0.5 Lの小バッチでも問題ありません。",
+    bathReservoirNoteAfter:
+      "をリザーバーに使用します。サンプル材料が限られている場合は、0.5 Lの小バッチでも問題ありません。",
     targetTierLabel: "目標ティア",
     bathVolumeLabel: "浴容量（リザーバー）",
     recipeMeasureLabel: "レシピ — 正確に計量してください",
@@ -4750,7 +4897,8 @@ const ja: Translations = {
     skipBrand: "このブランドをスキップ →",
 
     setFromAddressHeader: "送信前に差出人メールアドレスを設定してください",
-    setFromAddressBody: "設定しない場合、汎用のFUZE Atlas通知アドレスから送信され、返信が受信トレイに届きません。",
+    setFromAddressBody:
+      "設定しない場合、汎用のFUZE Atlas通知アドレスから送信され、返信が受信トレイに届きません。",
     currentlyLabel: "現在:",
     openProfile: "プロフィールを開く",
   },
@@ -5012,7 +5160,8 @@ const ja: Translations = {
     linkNone: "— なし —",
 
     step2Heading: "2. 装置セットアップのスナップショット",
-    step2Help: "これらの測定値はテストと共に記録され、再現性確認や装置間比較に使用されます。デフォルトは標準Solarisベンチの値です。",
+    step2Help:
+      "これらの測定値はテストと共に記録され、再現性確認や装置間比較に使用されます。デフォルトは標準Solarisベンチの値です。",
     deviceNameLabel: "装置名",
     bulbWattsLabel: "電球ワット数 (W)",
     bulbTypeLabel: "電球タイプ",
@@ -5029,9 +5178,11 @@ const ja: Translations = {
     sampleIntervalLabel: "サンプリング間隔 (ms)",
 
     step3Heading: "3. ベースライン測定（未処理コントロール）",
-    step3Help: "同じ構造・色の未処理生地、または生地なしで装置を稼働させます。これが比較基準となります。",
+    step3Help:
+      "同じ構造・色の未処理生地、または生地なしで装置を稼働させます。これが比較基準となります。",
     step4Heading: "4. 処理測定（FUZE適用）",
-    step4Help: "選択したティアでFUZE処理した生地を装置で稼働させます。シリーズフォーマットはベースラインと一致させます。",
+    step4Help:
+      "選択したティアでFUZE処理した生地を装置で稼働させます。シリーズフォーマットはベースラインと一致させます。",
     csvFormatLine: "PiからCSVを貼り付けるか、手動で入力します。フォーマット:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "ヘッダー行は任意。Piは1 Hzで10分間サンプリング = 600行。",
@@ -5066,7 +5217,8 @@ const ja: Translations = {
     crumbDashboard: "ダッシュボード",
     crumbHere: "ディストリビューター書類",
     pageTitle: "ディストリビューター書類管理",
-    pageSubtitle: "ディストリビューター向けのC of A、BOL、税関、物流書類を作成、アップロード、管理します",
+    pageSubtitle:
+      "ディストリビューター向けのC of A、BOL、税関、物流書類を作成、アップロード、管理します",
 
     btnNewDocument: "+ 新規書類",
     btnCancel: "キャンセル",
@@ -5078,7 +5230,8 @@ const ja: Translations = {
     errorFailedCreate: "書類の作成に失敗しました",
 
     formHeading: "書類エントリーを作成",
-    formHelp: "書類の詳細を直接入力してください。これによりディストリビューターが閲覧できるデータベースレコードが作成されます。アップロード済みファイルのURLを添付するか、空欄のままにして印刷/メール送信用の詳細を入力できます。",
+    formHelp:
+      "書類の詳細を直接入力してください。これによりディストリビューターが閲覧できるデータベースレコードが作成されます。アップロード済みファイルのURLを添付するか、空欄のままにして印刷/メール送信用の詳細を入力できます。",
     labelDistributor: "ディストリビューター *",
     placeholderDistributor: "ディストリビューターを選択...",
     labelDocType: "書類タイプ *",
@@ -5306,7 +5459,8 @@ const ja: Translations = {
     crumbWizard: "BDウィザード",
     crumbHere: "ブランド発見",
     pageTitle: "🌎 世界規模のブランド発見",
-    pageSubtitle: "マルチAIエンジン — Anthropic、OpenAI、Grok を横断してテキスタイルブランドを発見・検証し、新規ブランドにApolloコンタクトを自動付与します。BDウィザードからすぐに使用可能です。",
+    pageSubtitle:
+      "マルチAIエンジン — Anthropic、OpenAI、Grok を横断してテキスタイルブランドを発見・検証し、新規ブランドにApolloコンタクトを自動付与します。BDウィザードからすぐに使用可能です。",
 
     statTotalLabel: "DB内総ブランド数",
     backToWizard: "← ウィザードに戻る",
@@ -5317,7 +5471,8 @@ const ja: Translations = {
     statsNetworkError: "発見統計の読み込み中にネットワークエラーが発生しました。",
 
     autoEnrichTitle: "自動エンリッチメントが有効です",
-    autoEnrichBody: "ここで作成された新規ブランドには、ドメインによるApollo people-search 経由でシニアコンタクト（創業者 / Cレベル / VP / 部門責任者 / ディレクター）が最大8件付与されます。BDウィザードのフィルターはこれらのブランドを即座に通過させ、個別のエンリッチメントは不要です。",
+    autoEnrichBody:
+      "ここで作成された新規ブランドには、ドメインによるApollo people-search 経由でシニアコンタクト（創業者 / Cレベル / VP / 部門責任者 / ディレクター）が最大8件付与されます。BDウィザードのフィルターはこれらのブランドを即座に通過させ、個別のエンリッチメントは不要です。",
 
     settingsHeading: "発見設定",
     labelCategory: "カテゴリ",
@@ -5328,7 +5483,8 @@ const ja: Translations = {
     btnRunning: "実行中...",
     btnAllCategories: "🌍 全カテゴリ",
 
-    runningBanner: "⏳ Anthropic + OpenAI + Grok を横断してマルチAI発見を実行中... カテゴリごとに30〜60秒かかります。",
+    runningBanner:
+      "⏳ Anthropic + OpenAI + Grok を横断してマルチAI発見を実行中... カテゴリごとに30〜60秒かかります。",
     errorPrefix: "❌",
     errorDefault: "発見に失敗しました",
 
@@ -5381,7 +5537,8 @@ const ja: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "依頼テスト",
-    requestedTestsBody: "処理済み生地上のAgのICP-MS定量分析。マイクロ波支援王水分解。1回の分解あたり0.5 g。各生地提出番号ごとに、生地重量基準のAg含有量を mg/kg (ppm) で報告してください。",
+    requestedTestsBody:
+      "処理済み生地上のAgのICP-MS定量分析。マイクロ波支援王水分解。1回の分解あたり0.5 g。各生地提出番号ごとに、生地重量基準のAg含有量を mg/kg (ppm) で報告してください。",
     billingLabel: "請求:",
     billingBody: "上記Atlas PO項目との照合のため、生地提出番号ごとに請求書を発行してください。",
 
@@ -5443,7 +5600,8 @@ const ja: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "世界在庫",
-    pageSubtitle: "グローバルなFUZE在庫レベル、消費トレンド、ハングタグ在庫、出荷追跡 — CFO/ダッシュボード視点。",
+    pageSubtitle:
+      "グローバルなFUZE在庫レベル、消費トレンド、ハングタグ在庫、出荷追跡 — CFO/ダッシュボード視点。",
     sidelineLead: "在庫切れ間近の拠点を確認したいですか？",
     sidelineLink: "消費レート / 残日数ビューを開く →",
     updatedPrefix: "更新日時:",
@@ -5811,7 +5969,8 @@ const ja: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · 品質・ラボ",
     headerTitle: "ICPサンプル準備",
-    headerSubtitle: "FUZE処理済み生地サンプルを1点以上含むCTLA提出パケットを作成します。1つのPOでバッチ全体をカバーし、CTLAは生地提出番号ごとに請求します。",
+    headerSubtitle:
+      "FUZE処理済み生地サンプルを1点以上含むCTLA提出パケットを作成します。1つのPOでバッチ全体をカバーし、CTLAは生地提出番号ごとに請求します。",
     btnHowTo: "📋 ハウツー (SOP)",
 
     stepPick: "生地を選択",
@@ -5829,7 +5988,8 @@ const ja: Translations = {
     btnContinue: "続ける →",
 
     step2Heading: "2. ライブラリから取得した生地詳細を確認してください",
-    step2Sub: "これらはAtlas生地レコードから直接取得されています — 再入力は不要です。実際に袋に入っていない行は削除するか、戻って追加してください。",
+    step2Sub:
+      "これらはAtlas生地レコードから直接取得されています — 再入力は不要です。実際に袋に入っていない行は削除するか、戻って追加してください。",
     colFuze: "FUZE番号",
     colCustomerCode: "顧客コード",
     colFactoryCode: "工場コード",
@@ -5841,10 +6001,12 @@ const ja: Translations = {
     btnBack: "← 戻る",
 
     step3Heading: "3. FUZEを適用 — 浴を作成、パディング、乾燥",
-    step3Sub: "この生地の最新のレシピベンチテストからレシピを取得します。FUZEティアと浴容量を選択すると、30 ppm FUZEストックとDI水のmL量を自動算出します。保存済み設定で垂直マイクロパッダーを通し、チャンバーで乾燥させ、「パディング+乾燥完了」を押してSampleApplicationを記録してください。",
+    step3Sub:
+      "この生地の最新のレシピベンチテストからレシピを取得します。FUZEティアと浴容量を選択すると、30 ppm FUZEストックとDI水のmL量を自動算出します。保存済み設定で垂直マイクロパッダーを通し、チャンバーで乾燥させ、「パディング+乾燥完了」を押してSampleApplicationを記録してください。",
     sampleFallback: "サンプル",
     noRecipeTitle: "この生地に紐付くレシピベンチテストがありません。",
-    noRecipeBody: "まずレシピ計算機を実行する必要があります — そこでピックアップ%を測定し、ティア別の希釈を保存します。これがないと浴を作成できません。",
+    noRecipeBody:
+      "まずレシピ計算機を実行する必要があります — そこでピックアップ%を測定し、ティア別の希釈を保存します。これがないと浴を作成できません。",
     openRecipeCalc: "レシピ計算機を開く →",
     labelRecipeBench: "レシピベンチテスト",
     pickupPrefix: "ピックアップ:",
@@ -5874,11 +6036,13 @@ const ja: Translations = {
     btnPadDryComplete: "パディング+乾燥完了 →",
     recordedCount: "件記録済み",
 
-    errorNoBench: "この生地に紐付くレシピベンチテストがありません。まずレシピ計算機を実行してください。",
+    errorNoBench:
+      "この生地に紐付くレシピベンチテストがありません。まずレシピ計算機を実行してください。",
     errorBathVolume: "浴容量は 0 L より大きい必要があります。",
 
     step4Heading: "4. 各サンプルを計量・ティアを確認",
-    step4SubTpl: "{wheel} cm² ホイールで裁断し、約5 mmの断片にして袋全体を計量してください。生地ごとに {ship} g 以上必要です — CTLAは一度に {digest} g を分解します。",
+    step4SubTpl:
+      "{wheel} cm² ホイールで裁断し、約5 mmの断片にして袋全体を計量してください。生地ごとに {ship} g 以上必要です — CTLAは一度に {digest} g を分解します。",
     labelSampleMass: "サンプル質量 (g)",
     massBelow: "⚠ {ship} g の発送最低量を下回っています — もう少し裁断してください。",
     labelTierLocked: "FUZEティア（ステップ3でロック済み）",
@@ -5890,7 +6054,8 @@ const ja: Translations = {
     underSummary: "未満",
 
     step5Heading: "5. 確認してCTLAに提出",
-    step5Sub: "提出するとFUZE POが作成され、生地ごとに明細が自動追加されます（CTLAが提出番号ごとに請求できるように）。出荷バッグに同梱する印刷可能なパケットが開きます。",
+    step5Sub:
+      "提出するとFUZE POが作成され、生地ごとに明細が自動追加されます（CTLAが提出番号ごとに請求できるように）。出荷バッグに同梱する印刷可能なパケットが開きます。",
     labelPriority: "優先度",
     priorityNormal: "通常",
     priorityHigh: "高",
@@ -5905,7 +6070,8 @@ const ja: Translations = {
     colConstructionColor: "構造 / 色",
     totalRow: "合計",
     warningShort: "件のサンプルが",
-    warningShortTail: "g 未満です。CTLAは分解1回あたり最低 {digest} g を必要とします — 必要に応じて再実行できるよう余分に発送してください。",
+    warningShortTail:
+      "g 未満です。CTLAは分解1回あたり最低 {digest} g を必要とします — 必要に応じて再実行できるよう余分に発送してください。",
     btnSubmitting: "提出中…",
     btnCreatePo: "POを作成して印刷可能パケットを開く →",
   },
@@ -5914,7 +6080,8 @@ const ja: Translations = {
     crumbAdmin: "管理",
     crumbHere: "コンタクト衛生",
     pageTitle: "コンタクト衛生",
-    pageSubtitle: "プレースホルダー、役割メールアドレス、不正なコンタクトにフラグを立て、無駄なアウトリーチを防ぎます。可逆 — 非表示を解除してウィザードに戻すことができます。",
+    pageSubtitle:
+      "プレースホルダー、役割メールアドレス、不正なコンタクトにフラグを立て、無駄なアウトリーチを防ぎます。可逆 — 非表示を解除してウィザードに戻すことができます。",
 
     btnPreviewScan: "🔍 プレビュースキャン",
     btnAutoHide: "🙈 スキャン + 自動非表示",
@@ -5922,7 +6089,8 @@ const ja: Translations = {
     btnHiding: "非表示中…",
     titlePreviewScan: "可視性を変更せずに、すべてのコンタクトで衛生スナップショットを再実行",
     titleAutoHide: "プレースホルダーコンタクトをスキャンしてBDウィザードから自動非表示",
-    confirmAutoHide: "自動非表示は、スキャンがプレースホルダーまたは無効なメールとして分類したすべてのコンタクトの hiddenFromWizard を true に変更します。これは可逆ですが（このページから解除可能）、すべてのレップのBDウィザードに即座に影響します。続行しますか？",
+    confirmAutoHide:
+      "自動非表示は、スキャンがプレースホルダーまたは無効なメールとして分類したすべてのコンタクトの hiddenFromWizard を true に変更します。これは可逆ですが（このページから解除可能）、すべてのレップのBDウィザードに即座に影響します。続行しますか？",
     promptHide: "このコンタクトをBDウィザードから非表示にしますか？理由（任意）:",
     promptUnhide: "このコンタクトの非表示を解除しますか？理由（任意、メモに記録）:",
     failedPrefix: "失敗:",
@@ -5958,7 +6126,8 @@ const ja: Translations = {
     searchPlaceholder: "名前またはメールを検索…",
 
     emptyTitle: "現在のフィルターに一致するコンタクトはありません。",
-    emptyUnscannedTpl: "{n} 件のコンタクトが未スキャンです — 「プレビュースキャン」を実行して登録してください。",
+    emptyUnscannedTpl:
+      "{n} 件のコンタクトが未スキャンです — 「プレビュースキャン」を実行して登録してください。",
 
     colContact: "コンタクト",
     colBrandFactory: "ブランド / 工場",
@@ -5977,7 +6146,8 @@ const ja: Translations = {
     actionHide: "非表示",
     actionUnhide: "解除",
 
-    helpFooter: "スキャンはすべてのコンタクトを走査し、判定とフラグを各行にスナップショットします。プレビューは判定のみ記録します。スキャン+自動非表示は、プレースホルダーや無効なメールのコンタクトの hiddenFromWizard も切り替えます。どちらも可逆 — 「解除」をクリックするとコンタクトが復元され、データが修正された場合に備えてスナップショットも再実行されます。",
+    helpFooter:
+      "スキャンはすべてのコンタクトを走査し、判定とフラグを各行にスナップショットします。プレビューは判定のみ記録します。スキャン+自動非表示は、プレースホルダーや無効なメールのコンタクトの hiddenFromWizard も切り替えます。どちらも可逆 — 「解除」をクリックするとコンタクトが復元され、データが修正された場合に備えてスナップショットも再実行されます。",
 
     verdictReal: "実在",
     verdictSuspect: "疑わしい",
@@ -5989,7 +6159,8 @@ const ja: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← 設定",
     pageTitle: "メールテンプレート",
-    pageSubtitle: "アウトリーチ用の再利用可能なメールひな型。{firstName}、{company} 等を使用して動的にパーソナライズできます。",
+    pageSubtitle:
+      "アウトリーチ用の再利用可能なメールひな型。{firstName}、{company} 等を使用して動的にパーソナライズできます。",
     btnNew: "+ 新規テンプレート",
     errorRequired: "タイトル、件名、本文は必須です。",
     errorLoadUser: "ユーザー情報の読み込みに失敗しました",
@@ -6020,7 +6191,8 @@ const ja: Translations = {
     previewBodyLabel: "本文",
 
     slotsHeading: "BDウィザード クイックピックスロット",
-    slotsHelp: "最大10件のテンプレートを番号スロットにピン留めできます。ウィザードのドラフトステップで、件名と本文をワンクリックで入力できる1〜10のボタンバーが表示されます。",
+    slotsHelp:
+      "最大10件のテンプレートを番号スロットにピン留めできます。ウィザードのドラフトステップで、件名と本文をワンクリックで入力できる1〜10のボタンバーが表示されます。",
     openBdWizard: "BDウィザードを開く →",
     slotEmptyTitle: "空のスロット — 下から割り当ててください。",
     slotEmpty: "空",
@@ -6035,7 +6207,8 @@ const ja: Translations = {
     edit: "編集",
     archive: "アーカイブ",
 
-    emptyTpl: "テンプレートはまだありません。+ 新規テンプレート をクリックして最初のテンプレートを作成してください。",
+    emptyTpl:
+      "テンプレートはまだありません。+ 新規テンプレート をクリックして最初のテンプレートを作成してください。",
   },
 
   pipelineUserPage: {
@@ -6084,7 +6257,8 @@ const ja: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE生地ライブラリ",
-    pageSubtitle: "グローバルネットワーク全体でFUZE処理済み生地と検証済みテスト結果を閲覧できます。すべてのデータは匿名化されており、工場とブランドの身元は機密扱いです。",
+    pageSubtitle:
+      "グローバルネットワーク全体でFUZE処理済み生地と検証済みテスト結果を閲覧できます。すべてのデータは匿名化されており、工場とブランドの身元は機密扱いです。",
 
     statFabrics: "テスト済み生地",
     statTests: "総テスト数",
@@ -6207,25 +6381,35 @@ const ja: Translations = {
     backLink: "← FUZE基礎に戻る",
     kicker: "塗布方法",
     heroTitle: "FUZEは既存の仕上げ加工ラインで使用できます",
-    heroBody: "FUZEを使用するために、新しいタンクや乾燥炉、専用の設備を導入する必要はありません。今日稼働しているあらゆる繊維生産設備を3つの塗布方法でカバーします。F4 Essential Protectionは、多くの基材で硬化炉を一切必要としません。",
+    heroBody:
+      "FUZEを使用するために、新しいタンクや乾燥炉、専用の設備を導入する必要はありません。今日稼働しているあらゆる繊維生産設備を3つの塗布方法でカバーします。F4 Essential Protectionは、多くの基材で硬化炉を一切必要としません。",
     methodExhaustName: "吸尽法 (染浴)",
-    methodExhaustDesc: "染浴にFUZEを添加します。既存の染料吸尽工程中にメタマテリアルが結合します。新しいタンクや容器、ラインの追加は不要です。",
+    methodExhaustDesc:
+      "染浴にFUZEを添加します。既存の染料吸尽工程中にメタマテリアルが結合します。新しいタンクや容器、ラインの追加は不要です。",
     methodExhaustWhen: "大量連続染色に最適です。メタマテリアルが染料固着工程と一体化します。",
     methodPdcName: "パッドドライキュア法",
-    methodPdcDesc: "希釈したFUZE浴を入れた標準的なパダーに生地を通します。通常通り絞り、乾燥、硬化を行ってください。硬化温度は150〜170℃です。",
-    methodPdcWhen: "最も一般的な塗布方法です。今日稼働しているすべての繊維仕上げラインと互換性があります。",
+    methodPdcDesc:
+      "希釈したFUZE浴を入れた標準的なパダーに生地を通します。通常通り絞り、乾燥、硬化を行ってください。硬化温度は150〜170℃です。",
+    methodPdcWhen:
+      "最も一般的な塗布方法です。今日稼働しているすべての繊維仕上げラインと互換性があります。",
     methodSprayName: "スプレー法 (ヘッド間隔調整)",
-    methodSprayDesc: "ヘッド間隔6インチ、ライン速度15 m/分。希釈したFUZEを生地表面に噴霧した後、乾燥・硬化させます。縫製済みの衣料品や不織布基材に最適です。",
+    methodSprayDesc:
+      "ヘッド間隔6インチ、ライン速度15 m/分。希釈したFUZEを生地表面に噴霧した後、乾燥・硬化させます。縫製済みの衣料品や不織布基材に最適です。",
     methodSprayWhen: "既に裁断・縫製された衣料品、または吸尽法やPDC法が適さない特殊基材に。",
     whenToUseLabel: "適用場面",
     operatorTitle: "工場オペレーターにとっての利点",
     operatorBullet1: "✓ 新規設備投資は不要。FUZEは既存のパッド/染色/スプレーラインに組み込めます。",
-    operatorBullet2: "✓ バインダー、架橋剤、ホルムアルデヒドは不使用。在庫管理が簡素化され、発がん性物質の取扱いプロトコルも不要です。",
-    operatorBullet3: "✓ F4では硬化炉が不要。低ティア塗布は風乾が可能で、F1〜F3は標準的なPDC仕上げと同じ150〜170℃を使用します。",
-    operatorBullet4: "✓ 保管中のFUZEには使用期限がありません。ドラムやカーボイは仕上げ室に無期限に保管しても劣化しません。",
-    operatorBullet5: "✓ 標準19Lカーボイが最小発注単位です。正確な使用量に合わせて、カスタム容量 (47L、285L、1300L) でも発注可能です。",
+    operatorBullet2:
+      "✓ バインダー、架橋剤、ホルムアルデヒドは不使用。在庫管理が簡素化され、発がん性物質の取扱いプロトコルも不要です。",
+    operatorBullet3:
+      "✓ F4では硬化炉が不要。低ティア塗布は風乾が可能で、F1〜F3は標準的なPDC仕上げと同じ150〜170℃を使用します。",
+    operatorBullet4:
+      "✓ 保管中のFUZEには使用期限がありません。ドラムやカーボイは仕上げ室に無期限に保管しても劣化しません。",
+    operatorBullet5:
+      "✓ 標準19Lカーボイが最小発注単位です。正確な使用量に合わせて、カスタム容量 (47L、285L、1300L) でも発注可能です。",
     runNumbersTitle: "数値を試算する",
-    runNumbersBody: "塗布計算機では、選択したティアでの生地1平方メートルあたりに必要なFUZE量を正確に算出します。生地重量 (gsm)、幅、目標ティアを入力すると、FUZE浴のリットル数、原液のmL数、メートルあたりの単価が表示されます。",
+    runNumbersBody:
+      "塗布計算機では、選択したティアでの生地1平方メートルあたりに必要なFUZE量を正確に算出します。生地重量 (gsm)、幅、目標ティアを入力すると、FUZE浴のリットル数、原液のmL数、メートルあたりの単価が表示されます。",
     runNumbersCta: "塗布計算機を開く →",
     backBasicsBtn: "FUZE基礎に戻る",
     seePricingBtn: "価格とティアを見る",
@@ -6236,7 +6420,8 @@ const ja: Translations = {
     crumbDistributors: "ディストリビューター",
     crumbInventory: "在庫",
     title: "ディストリビューター在庫と消費ペース",
-    subtitle: "手持ち在庫、90日間の消費ペース、予測在庫切れ時期 — アクティブなディストリビューター全社を横断するスポットチェック用ソート可能ビューです。",
+    subtitle:
+      "手持ち在庫、90日間の消費ペース、予測在庫切れ時期 — アクティブなディストリビューター全社を横断するスポットチェック用ソート可能ビューです。",
     worldwideHintPrefix: "ハングタグ在庫、週次消費チャート、輸送中の出荷追跡をお探しですか? ",
     worldwideHintLink: "ワールドワイドダッシュボードビューを開く →",
     sumDistributors: "ディストリビューター数",
@@ -6262,7 +6447,8 @@ const ja: Translations = {
     healthyBadge: "✓ 正常",
     neverLabel: "なし",
     burnSuffix: "L/日",
-    footerNote: "ソート順: 在庫僅少を最優先、次に休眠、その後は残日数の昇順。「日次消費」=工場への出荷リットル数の90日間移動平均。「残日数」=現在の在庫÷日次消費。「休眠」=過去90日間に工場からの注文なし。「価格未設定」はFUZE卸売価格が未設定であることを意味し、ディストリビューターは再発注ができません。各ディストリビューターのページで編集してください。",
+    footerNote:
+      "ソート順: 在庫僅少を最優先、次に休眠、その後は残日数の昇順。「日次消費」=工場への出荷リットル数の90日間移動平均。「残日数」=現在の在庫÷日次消費。「休眠」=過去90日間に工場からの注文なし。「価格未設定」はFUZE卸売価格が未設定であることを意味し、ディストリビューターは再発注ができません。各ディストリビューターのページで編集してください。",
   },
 
   conversionTracking: {
@@ -6292,7 +6478,8 @@ const ja: Translations = {
 
   testCatalogAdmin: {
     title: "テストカタログと価格",
-    subtitle: "テストタイプ、価格、所要時間、サンプル要件を管理します。変更は工場のテスト依頼フォームに即座に反映されます。",
+    subtitle:
+      "テストタイプ、価格、所要時間、サンプル要件を管理します。変更は工場のテスト依頼フォームに即座に反映されます。",
     sourcePrefix: "ソース:",
     sourceDb: "データベース (管理者管理)",
     sourceStatic: "静的デフォルト",
@@ -6433,7 +6620,8 @@ const ja: Translations = {
     failLabel: "不合格",
     emptyEmoji: "🔎",
     emptyTitle: "これらのフィルターに一致するテストはありません",
-    emptyBody: "日付範囲を広げる、ティア/合格フィルターをクリアする、テストタイプの制約を解除するなどをお試しください。",
+    emptyBody:
+      "日付範囲を広げる、ティア/合格フィルターをクリアする、テストタイプの制約を解除するなどをお試しください。",
     compareHeader: "比較",
     rowTestType: "テストタイプ",
     rowDate: "日付",
@@ -6457,7 +6645,8 @@ const ja: Translations = {
 
   batchesAdmin: {
     title: "生産バッチ",
-    subtitle: "各バッチに専用QRステッカーをデザインし、そのバッチの19Lカーボイすべてに同一のステッカーを貼付します。",
+    subtitle:
+      "各バッチに専用QRステッカーをデザインし、そのバッチの19Lカーボイすべてに同一のステッカーを貼付します。",
     newBatchBtn: "+ 新規バッチ",
     formTitle: "新規生産バッチを記録",
     fProductionDate: "生産日",
@@ -6535,7 +6724,8 @@ const ja: Translations = {
     crumbAdmin: "管理",
     crumbCurrent: "データ入力",
     title: "データ入力ハブ",
-    subtitle: "よくあるセットアップ作業のためのクイック入力フォーム。それぞれが高速ルートで、より詳細な編集は各エンティティのページで行えます。",
+    subtitle:
+      "よくあるセットアップ作業のためのクイック入力フォーム。それぞれが高速ルートで、より詳細な編集は各エンティティのページで行えます。",
     toastSpecSavedTpl: "{name}のスペックを保存しました",
     toastPricingSavedTpl: "価格ティア「{label}」を保存しました",
     toastLinkedTpl: "{brand} → {factory}を紐付けました",
@@ -6545,7 +6735,8 @@ const ja: Translations = {
     fallbackFactory: "工場",
     errSave: "保存に失敗しました",
     secSpecTitle: "ブランドスペックを設定",
-    secSpecHint: "ティア + ICP頻度 + プロトコル文書。頻度cron + サプライチェーンダッシュボードをトリガーします。",
+    secSpecHint:
+      "ティア + ICP頻度 + プロトコル文書。頻度cron + サプライチェーンダッシュボードをトリガーします。",
     secSpecDeepLinkPrefix: "詳細編集は: ",
     pickBrand: "— ブランドを選択 —",
     cadenceBatchesPlaceholder: "頻度 (バッチ数)",
@@ -6558,7 +6749,8 @@ const ja: Translations = {
     discountPlaceholder: "割引 %",
     pricingLabelPlaceholder: "ラベル (Bronze / Steel / Gold)",
     secLinkTitle: "ブランドと工場を紐付ける",
-    secLinkHint: "SupplyChainLinkを追加 — ブランドのサプライチェーンダッシュボードにこの工場が表示されます。",
+    secLinkHint:
+      "SupplyChainLinkを追加 — ブランドのサプライチェーンダッシュボードにこの工場が表示されます。",
     pickBrandShort: "— ブランド —",
     pickFactory: "— 工場 —",
     linkBtn: "紐付け",
@@ -6595,8 +6787,10 @@ const ja: Translations = {
     sentAtTpl: "{when}に送信",
     noPriorSent: "このシーケンスで以前に送信されたメールはありません。",
     summaryLabel: "相手の返信内容は? (返信の要約)",
-    summaryPlaceholder: "興味は示しているが、FUZE F1が既存処理と比べてどうかを知りたい。サンプルランのMOQも質問してきた。",
-    summaryHint: "これがドラフト生成の入力になります — ドラフトはFUZEではなく、相手の返信に対する応答から始まります。会話調で1〜3文に収めてください。",
+    summaryPlaceholder:
+      "興味は示しているが、FUZE F1が既存処理と比べてどうかを知りたい。サンプルランのMOQも質問してきた。",
+    summaryHint:
+      "これがドラフト生成の入力になります — ドラフトはFUZEではなく、相手の返信に対する応答から始まります。会話調で1〜3文に収めてください。",
     draftingBtn: "ドラフト作成中…",
     regenerateBtn: "ドラフトを再生成",
     generateBtn: "ドラフトを生成",
@@ -6604,7 +6798,8 @@ const ja: Translations = {
     reviewTitle: "確認して送信",
     subjectFieldLabel: "件名",
     bodyFieldLabel: "本文",
-    scrubberFlagTpl: "アンチAIスクラバーが検出: {list}。本文を確認し、定型的に感じられる表現を書き直してください。",
+    scrubberFlagTpl:
+      "アンチAIスクラバーが検出: {list}。本文を確認し、定型的に感じられる表現を書き直してください。",
     sendingBtn: "送信中…",
     sendBtnTpl: "{recipient}に送信",
     clearDraft: "ドラフトをクリア",
@@ -6614,7 +6809,8 @@ const ja: Translations = {
 
   productDocumentsAdmin: {
     title: "製品ドキュメント",
-    introPrefix: "製品全体のドキュメント（TDS、SDS、アプリケーションガイド）です。これらは静的で、すべてのバッチに適用されます。バッチ固有のCOAは、",
+    introPrefix:
+      "製品全体のドキュメント（TDS、SDS、アプリケーションガイド）です。これらは静的で、すべてのバッチに適用されます。バッチ固有のCOAは、",
     introLink: "生産バッチ",
     introSuffix: "でバッチごとにアップロードされます。",
     docTypeTDSLabel: "技術データシート（TDS）",
@@ -6687,7 +6883,8 @@ const ja: Translations = {
     colPipeline: "パイプライン $",
     colRefs: "参照",
     colWon: "成約 (90日)",
-    footerTpl: "期間は{date}から始まります。5分ごとに更新されます。「メール」=担当者が送信したすべての送信メール（ウィザード+ブランドページ+連絡先ページ）。「シーケンス」は複数ステップのケイデンスで実行されたサブセットです。「連絡先」は担当者がメールまたはLinkedInで対応した個別の人数です。「コンバージョン」=期間内にPRESENTATIONステージを超えたブランド。ACMハンドオフでは、ソーシングした担当者がアカウントマネージャーとして残ります — コミッション帰属は保持されます。",
+    footerTpl:
+      "期間は{date}から始まります。5分ごとに更新されます。「メール」=担当者が送信したすべての送信メール（ウィザード+ブランドページ+連絡先ページ）。「シーケンス」は複数ステップのケイデンスで実行されたサブセットです。「連絡先」は担当者がメールまたはLinkedInで対応した個別の人数です。「コンバージョン」=期間内にPRESENTATIONステージを超えたブランド。ACMハンドオフでは、ソーシングした担当者がアカウントマネージャーとして残ります — コミッション帰属は保持されます。",
   },
 
   brandPricingTiers: {
@@ -6697,9 +6894,11 @@ const ja: Translations = {
     backToBrandTpl: "← {name}に戻る",
     titlePrefix: "ボリューム価格",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "累積消費量のしきい値と、各レベルを超えるとブランドが適用される割引です。ブランドの",
+    introPrefix:
+      "累積消費量のしきい値と、各レベルを超えるとブランドが適用される割引です。ブランドの",
     introLink: "/brand-portal/pricing",
-    introSuffix: "ダッシュボードに表示されます。価格変更は契約上のものです — ADMIN / EMPLOYEE / SALES_MANAGERのみが編集できます。",
+    introSuffix:
+      "ダッシュボードに表示されます。価格変更は契約上のものです — ADMIN / EMPLOYEE / SALES_MANAGERのみが編集できます。",
     formAddTitle: "新しい価格レベルを追加",
     formEditTitle: "価格レベルを編集",
     fieldThresholdLabel: "しきい値リットル",
@@ -6726,14 +6925,16 @@ const ja: Translations = {
     errDelete: "削除に失敗しました",
     errUpdate: "更新に失敗しました",
     errLoad: "ティアの読み込みに失敗しました",
-    confirmDeleteTpl: "{threshold}での{pct}%割引価格レベルを削除しますか？この操作は元に戻せません。",
+    confirmDeleteTpl:
+      "{threshold}での{pct}%割引価格レベルを削除しますか？この操作は元に戻せません。",
     configuredTitle: "構成済み価格",
     configuredHintPrefix: "しきい値の昇順でソートされています。行を上のフォームにロードするには",
     configuredHintEdit: "編集",
     configuredHintSuffix: "をクリックします。",
     emptyEmoji: "📊",
     emptyTitle: "ボリューム価格はまだ構成されていません",
-    emptyBody: "上で最初のレベルを追加してください。アクティブな価格のないブランドには、価格ページに標準価格の案内メッセージが表示されます。",
+    emptyBody:
+      "上で最初のレベルを追加してください。アクティブな価格のないブランドには、価格ページに標準価格の案内メッセージが表示されます。",
     colThreshold: "しきい値",
     colDiscount: "割引",
     colLabel: "ラベル",
@@ -6755,7 +6956,8 @@ const ja: Translations = {
     backShort: "← 戻る",
     printButton: "🖨 印刷 / PDFとして保存",
     unsafeBadge: "⚠ 外部共有には安全ではありません",
-    unsafeIntro: "このレポートには受信者が識別するために必要な顧客コンテキストが不足しています。送信前にファブリックレコードに以下を入力してください：",
+    unsafeIntro:
+      "このレポートには受信者が識別するために必要な顧客コンテキストが不足しています。送信前にファブリックレコードに以下を入力してください：",
     unsafeEditPrefix: "ファブリックを編集 → ",
     unsafeOpenLink: "ファブリックページを開く",
     missingBrand: "ブランド",
@@ -6805,7 +7007,8 @@ const ja: Translations = {
     forKgPrefixTpl: "{kg} kg分",
     targetProdTpl: "目標生産量：ファブリック{kg} kg · 総浴量：{volume} L",
     quickBathTitle: "クイック浴リファレンス — 浴あたりのFUZEストック",
-    quickBathFootTpl: "ピックアップ{pickup}% · ストック{stock} mg/L · 浴量に達するまで水を補充してください。",
+    quickBathFootTpl:
+      "ピックアップ{pickup}% · ストック{stock} mg/L · 浴量に達するまで水を補充してください。",
     notesTitle: "メモ",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "印刷日：{when}",
@@ -6816,11 +7019,13 @@ const ja: Translations = {
     crumbAdmin: "管理者",
     crumbCurrent: "HubSpotインポート",
     title: "HubSpot → Atlas移行",
-    intro: "1日目 — HubSpotアカウントからすべての企業と連絡先をAtlasに取り込みます。べき等性：再実行すると中断したところから再開し、複製ではなく既存の行を更新します。2日目にメモとエンゲージメントを追加します。",
+    intro:
+      "1日目 — HubSpotアカウントからすべての企業と連絡先をAtlasに取り込みます。べき等性：再実行すると中断したところから再開し、複製ではなく既存の行を更新します。2日目にメモとエンゲージメントを追加します。",
     authChecking: "HubSpot接続を確認中…",
     authReady: "✓ HubSpotキーが動作しています。インポートの準備が整いました。",
     authFailed: "HubSpot接続に失敗しました：",
-    authHint: "Vercel Settings → Environment Variables（本番スコープ）でHUBSPOT_API_KEYを設定してください。トークンはプライベートアプリのアクセストークン（HubSpotのSettings → Integrations → Private Apps）です。追加後、再デプロイまたはハードリフレッシュしてください。",
+    authHint:
+      "Vercel Settings → Environment Variables（本番スコープ）でHUBSPOT_API_KEYを設定してください。トークンはプライベートアプリのアクセストークン（HubSpotのSettings → Integrations → Private Apps）です。追加後、再デプロイまたはハードリフレッシュしてください。",
     previewTitle: "ソースプレビュー",
     previewRefresh: "↻ 更新",
     previewRefreshing: "更新中…",
@@ -6832,13 +7037,17 @@ const ja: Translations = {
     previewNoCompanies: "企業なし",
     previewMostRecent: "最新5件",
     previewNoName: "（名前なし）",
-    previewFooter: "これらは以下の両フェーズを実行した後にAtlasに取り込まれる予定の合計値です。サンプル行は最近変更された5件です — フィールドのドリフト（メール欠落、ジャンクドメイン、古いフォーム送信連絡先）を発見するのに役立ちます。",
+    previewFooter:
+      "これらは以下の両フェーズを実行した後にAtlasに取り込まれる予定の合計値です。サンプル行は最近変更された5件です — フィールドのドリフト（メール欠落、ジャンクドメイン、古いフォーム送信連絡先）を発見するのに役立ちます。",
     apiPathLabel: "APIパス（レガシー — 動作するHubSpotトークンが必要）",
-    apiPathHint: "HUBSPOT_API_KEYにプライベートアプリのアクセストークンがある場合にこれを使用します。認証に失敗した場合は上のCSVパスにフォールスルーします。",
+    apiPathHint:
+      "HUBSPOT_API_KEYにプライベートアプリのアクセストークンがある場合にこれを使用します。認証に失敗した場合は上のCSVパスにフォールスルーします。",
     step1Title: "1. 企業を取得 → ブランドへ",
-    step1Description: "最初に実行します。HubSpot企業はAtlas BrandのLEADステージ行になります。hubspotId → ウェブサイトドメイン → 名前でマッチングされます。後続の連絡先はこのマッチを介してブランドにリンクされます。",
+    step1Description:
+      "最初に実行します。HubSpot企業はAtlas BrandのLEADステージ行になります。hubspotId → ウェブサイトドメイン → 名前でマッチングされます。後続の連絡先はこのマッチを介してブランドにリンクされます。",
     step2Title: "2. 連絡先を取得",
-    step2Description: "企業の後に実行することで、各連絡先がHubSpotの企業関連付けを介してブランドにリンクできます。hubspotId → メールでマッチングされます。企業がインポートされていない連絡先はリンクされずに残ります — 企業を再実行してから連絡先を実行して修正してください。",
+    step2Description:
+      "企業の後に実行することで、各連絡先がHubSpotの企業関連付けを介してブランドにリンクできます。hubspotId → メールでマッチングされます。企業がインポートされていない連絡先はリンクされずに残ります — 企業を再実行してから連絡先を実行して修正してください。",
     pullNext50: "次の50件を取得",
     pullUntilDone: "完了まで取得",
     pullingState: "⏳ 取得中…",
@@ -6847,7 +7056,8 @@ const ja: Translations = {
     allPulled: "✓ すべてのHubSpot行を取得しました",
     resumeNote: "再開カーソルを保存しました — 次のクリックで中断したところから続行します。",
     requireCompaniesFirst: "連絡先がブランドにリンクできるよう、最初に企業を取得してください。",
-    day2Note: "2日目（次回出荷予定）：メモとエンゲージメント（コール、メール、ミーティング）→ 元の作成者とタイムスタンプを保持して、正しいbrandIdのAtlas Note行になります。",
+    day2Note:
+      "2日目（次回出荷予定）：メモとエンゲージメント（コール、メール、ミーティング）→ 元の作成者とタイムスタンプを保持して、正しいbrandIdのAtlas Note行になります。",
     statPulled: "取得済み",
     statBatches: "バッチ",
     statBrandsCreated: "作成されたブランド",
@@ -6885,7 +7095,8 @@ const ja: Translations = {
     triageNotesLabel: "トリアージメモ（内部用）",
     triageNotesPlaceholder: "内部用のみ — 有効な理由 / 対応内容 / 担当者",
     resolutionLabel: "解決内容（通知メールでユーザーに表示されます）",
-    resolutionPlaceholder: '例：「ファクトリードロップダウンに承認済みのすべてのファクトリーが表示されるようになりました。同じページで再度お試しください。」',
+    resolutionPlaceholder:
+      "例：「ファクトリードロップダウンに承認済みのすべてのファクトリーが表示されるようになりました。同じページで再度お試しください。」",
     changeStatusLabel: "ステータスを変更 →",
     fixPromptMessage: "1行の解決メモを追加してください（メールでユーザーに表示されます）：",
     catBroken: "故障",
@@ -6943,11 +7154,16 @@ const ja: Translations = {
     deleteIrrelevantTpl: "無関係（{count}件）",
     deleteUnknownTpl: "不明（{count}件）",
     deleteNote: "アクティビティが0件のブランドのみ削除されます",
-    confirmDeleteDead: "アクティビティのないすべての停止/存在しないブランドを削除しますか？この操作は元に戻せません。",
-    confirmDeleteIrrelevant: "アクティビティのないすべての無関係ブランドを削除しますか？この操作は元に戻せません。",
-    confirmDeleteUnknown: "アクティビティのないすべての不明ブランドを削除しますか？この操作は元に戻せません。",
-    confirmArchiveIrrelevant: "すべての無関係LEADブランドをアーカイブしますか？Archiveステージに移動されます。",
-    confirmArchiveUnknown: "すべての不明LEADブランドをアーカイブしますか？Archiveステージに移動されます。",
+    confirmDeleteDead:
+      "アクティビティのないすべての停止/存在しないブランドを削除しますか？この操作は元に戻せません。",
+    confirmDeleteIrrelevant:
+      "アクティビティのないすべての無関係ブランドを削除しますか？この操作は元に戻せません。",
+    confirmDeleteUnknown:
+      "アクティビティのないすべての不明ブランドを削除しますか？この操作は元に戻せません。",
+    confirmArchiveIrrelevant:
+      "すべての無関係LEADブランドをアーカイブしますか？Archiveステージに移動されます。",
+    confirmArchiveUnknown:
+      "すべての不明LEADブランドをアーカイブしますか？Archiveステージに移動されます。",
     confirmGeneric: "クリーンアップアクションを実行しますか：{action}？",
     validationLogTitle: "検証ログ",
     validationLogClear: "クリア",
@@ -6972,13 +7188,15 @@ const ja: Translations = {
     colReason: "理由",
     colStage: "ステージ",
     statusPending: "保留中",
-    truncatedNotice: "{total}件のブランドのうち最初の100件を表示しています。フィルターを使用して絞り込んでください。",
+    truncatedNotice:
+      "{total}件のブランドのうち最初の100件を表示しています。フィルターを使用して絞り込んでください。",
   },
 
   shipmentTrackerPage: {
     notFoundTitle: "出荷が見つかりません",
     notFoundBodyTpl: "注文{order}が見つかりませんでした。",
-    notFoundFooter: "FUZE出荷でこのQRコードを受け取った場合は、andrew@fuze47.comまでご連絡ください。",
+    notFoundFooter:
+      "FUZE出荷でこのQRコードを受け取った場合は、andrew@fuze47.comまでご連絡ください。",
 
     headerBadge: "FUZE Biotech · Salt Lake City",
     headerSubtitle: "出荷の検証",
@@ -7007,7 +7225,8 @@ const ja: Translations = {
 
     sectionTimeline: "ライフサイクルタイムライン",
     viewDocument: "ドキュメントを表示 →",
-    timelineEmpty: "ライフサイクルイベントはまだ記録されていません。出荷が進むにつれてタイムラインが表示されます。",
+    timelineEmpty:
+      "ライフサイクルイベントはまだ記録されていません。出荷が進むにつれてタイムラインが表示されます。",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "ご質問は？",
@@ -7045,7 +7264,8 @@ const ja: Translations = {
     crumbInterLabVariance: "ラボ間ばらつき",
     title: "ラボ間ばらつき",
     subtitleBefore: "過去",
-    subtitleAfter: "日間に同じファブリックが2つ以上のラボでテストされた場合。範囲（最大−最小）の降順でソート。",
+    subtitleAfter:
+      "日間に同じファブリックが2つ以上のラボでテストされた場合。範囲（最大−最小）の降順でソート。",
     colFabric: "ファブリック",
     colMethod: "方法",
     colRange: "範囲",
@@ -7053,9 +7273,11 @@ const ja: Translations = {
     colPerLab: "ラボごとの結果",
     emptyTitle: "複数ラボのファブリックはまだありません",
     emptyBodyBefore: "ラボ間ばらつきは、過去",
-    emptyBodyAfter: "日間に2つ以上のラボでテストされたファブリックを比較します。同じファブリックがパートナーラボとFUZE USA（または任意の2ラボペア）でテストされると、ここに表示されます。",
+    emptyBodyAfter:
+      "日間に2つ以上のラボでテストされたファブリックを比較します。同じファブリックがパートナーラボとFUZE USA（または任意の2ラボペア）でテストされると、ここに表示されます。",
     biasTitle: "ラボごとの校正バイアス",
-    biasHint: "共有された各ファブリックにおける（このラボの結果 − グループ平均）の平均値。プラス=ピアラボより高い結果；マイナス=より低い結果。",
+    biasHint:
+      "共有された各ファブリックにおける（このラボの結果 − グループ平均）の平均値。プラス=ピアラボより高い結果；マイナス=より低い結果。",
     emptyBias: "バイアスデータはまだありません。",
   },
 
@@ -7084,7 +7306,8 @@ const ja: Translations = {
     crumbSalesPipeline: "営業 & パイプライン",
     crumbBdFunnel: "BDファネル",
     title: "パイプラインファネル",
-    subtitle: "過去30/60/90日間の流入/流出、およびステージ間のコンバージョン率。すべてのBrand.pipelineStageの変更時に書き込まれるBrandStageTransition行から取得されます。",
+    subtitle:
+      "過去30/60/90日間の流入/流出、およびステージ間のコンバージョン率。すべてのBrand.pipelineStageの変更時に書き込まれるBrandStageTransition行から取得されます。",
     colStage: "ステージ",
     colCurrent: "現在",
     colIn30: "流入 30日",
@@ -7095,7 +7318,8 @@ const ja: Translations = {
     colOut90: "流出 90日",
     colAvgDwell: "平均滞在",
     colToNext: "→ 次へ",
-    footerHint: "コンバージョン=正規の次のステージに到達した退出/過去90日間に観察された総退出数。期間内に退出がないステージはn=0と表示されます — 遅いか安定しているのであって、悪いわけではありません。",
+    footerHint:
+      "コンバージョン=正規の次のステージに到達した退出/過去90日間に観察された総退出数。期間内に退出がないステージはn=0と表示されます — 遅いか安定しているのであって、悪いわけではありません。",
     errLoadFailed: "ファネルの読み込みに失敗しました",
   },
 
@@ -7135,7 +7359,8 @@ const ja: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "注文",
     scanToVerifyTitle: "スキャンして検証",
-    scanToVerifyBody: "携帯電話のカメラでこのラベルを開くと、出荷ステータス、ライフサイクル、SDS、COAが読み込まれます。",
+    scanToVerifyBody:
+      "携帯電話のカメラでこのラベルを開くと、出荷ステータス、ライフサイクル、SDS、COAが読み込まれます。",
     tierLabel: "ティア",
     volumeLabel: "容量",
     bottlesSuffix: "本",
@@ -7152,7 +7377,8 @@ const ja: Translations = {
 
   pressKitAdmin: {
     title: "プレスキット",
-    subtitle: "公開の/pressページに表示される内容を管理します。アクティブを切り替えると、削除せずに行を非表示にします。",
+    subtitle:
+      "公開の/pressページに表示される内容を管理します。アクティブを切り替えると、削除せずに行を非表示にします。",
     addItemTitle: "アイテムを追加",
     urlPlaceholder: "URL",
     captionPlaceholder: "キャプション",
@@ -7175,7 +7401,8 @@ const ja: Translations = {
 
   accountsAdmin: {
     title: "アカウント",
-    subtitleBefore: "Leadステージを過ぎたブランド — プレゼンテーション受領、テスト中、生産中、または既に顧客のもの。新規見込み客は、",
+    subtitleBefore:
+      "Leadステージを過ぎたブランド — プレゼンテーション受領、テスト中、生産中、または既に顧客のもの。新規見込み客は、",
     brandPipelineLink: "ブランドパイプライン",
     allFilter: "すべて",
     stagePresentation: "プレゼンテーション",
@@ -7200,8 +7427,10 @@ const ja: Translations = {
     loading: "グローブを読み込み中…",
     title: "サプライチェーングローブ",
     emptyTitle: "ジオコード化されたエンティティはまだありません",
-    emptyHint: "各エンティティの市と国から緯度/経度を入力するには、ジオコーダーを実行してください：",
-    emptyFooter: "Nominatimには1秒あたり1リクエストのレート制限があります — 完全なパスには数分かかります。再実行では座標が既にある行はスキップされます。",
+    emptyHint:
+      "各エンティティの市と国から緯度/経度を入力するには、ジオコーダーを実行してください：",
+    emptyFooter:
+      "Nominatimには1秒あたり1リクエストのレート制限があります — 完全なパスには数分かかります。再実行では座標が既にある行はスキップされます。",
     factoriesLabel: "ファクトリー",
     brandsLabel: "ブランド",
     labsLabel: "ラボ",
@@ -7229,14 +7458,16 @@ const ja: Translations = {
     crumbDistributors: "ディストリビューター",
     crumbTiers: "ティア",
     headerPrefix: "価格ティア —",
-    subtitle: "このディストリビューターに最大5つの価格ティアを設定します。ティアは名前で一般的（ティア1…ティア5）；各ティアの意味はディストリビューターが決定します — 地理、配送/関税の範囲、最終用途のマージン、チェーン内の位置。このディストリビューターに割り当てられたファクトリーは、以下のティアに配置されます。",
+    subtitle:
+      "このディストリビューターに最大5つの価格ティアを設定します。ティアは名前で一般的（ティア1…ティア5）；各ティアの意味はディストリビューターが決定します — 地理、配送/関税の範囲、最終用途のマージン、チェーン内の位置。このディストリビューターに割り当てられたファクトリーは、以下のティアに配置されます。",
     subDistNoteBefore: "注：このディストリビューターは",
     subDistNoteAfter: "のサブです。彼らの補充注文はマスターからであり、FUZEからではありません。",
     distributorNotFound: "ディストリビューターが見つかりません。",
     savedMsg: "保存しました。",
     saveBtn: "💾 ティアテーブルを保存",
     savingBtn: "保存中...",
-    saveHint: "$/Lを空にすると、そのティアがクリアされます。クリアされたティアに割り当てられたファクトリーは、デフォルト価格行にフォールバックします。",
+    saveHint:
+      "$/Lを空にすると、そのティアがクリアされます。クリアされたティアに割り当てられたファクトリーは、デフォルト価格行にフォールバックします。",
     colTier: "ティア",
     colName: "名前",
     colPricePerL: "$/L",
@@ -7248,7 +7479,8 @@ const ja: Translations = {
     colFactories: "ファクトリー",
     optionalPlaceholder: "オプション",
     assignTitle: "ファクトリーをティアに割り当て",
-    noFactoriesLinked: "このディストリビューターにはまだファクトリーがリンクされていません — ファクトリーの編集ページで割り当ててください。",
+    noFactoriesLinked:
+      "このディストリビューターにはまだファクトリーがリンクされていません — ファクトリーの編集ページで割り当ててください。",
     factorySingularPart: "ファクトリーが",
     factoryPluralPart: "ファクトリーが",
     linkedToPrefix: "リンク先：",
@@ -7268,7 +7500,8 @@ const ja: Translations = {
     crumbAdmin: "管理者",
     crumbSampleRequests: "サンプルリクエスト",
     title: "ファクトリーサンプルリクエスト",
-    subtitle: "ファクトリーからの受信FUZEサンプル / トライアルリクエスト。アクション必要な行（SUBMITTED、UNDER_REVIEW、ICP_PENDING）が上位に表示され、見落とされないようにします。",
+    subtitle:
+      "ファクトリーからの受信FUZEサンプル / トライアルリクエスト。アクション必要な行（SUBMITTED、UNDER_REVIEW、ICP_PENDING）が上位に表示され、見落とされないようにします。",
     tileTotal: "合計",
     tileSubmitted: "提出済み",
     tileUnderReview: "レビュー中",
@@ -7306,7 +7539,8 @@ const ja: Translations = {
     crumbSOWs: "SOW",
     crumbDashboard: "ダッシュボード",
     title: "SOWダッシュボード",
-    subtitle: "顧客ポートフォリオ全体のすべてのアクティブなSOW。停滞している、または署名されたが進捗のないエンゲージメントが上位に表示され、見落としを防ぎます。アクションするにはブランドをクリックしてください。",
+    subtitle:
+      "顧客ポートフォリオ全体のすべてのアクティブなSOW。停滞している、または署名されたが進捗のないエンゲージメントが上位に表示され、見落としを防ぎます。アクションするにはブランドをクリックしてください。",
     cardTotal: "SOW合計",
     cardStale: "14日以上停滞",
     cardSignedNoProgress: "署名済み、進捗なし",
@@ -7332,7 +7566,8 @@ const ja: Translations = {
     duePrefix: "期限",
     daysAgoSuffix: "日前",
     healthyLabel: "✓ 健全",
-    footerHint: "停滞=DRAFT/SENT/SIGNED/ACTIVE中で14日以上アクティビティなし。署名済み進捗なし=SIGNEDまたはACTIVEで30日以上、マイルストーンが定義されているが完了していない。最終アクティビティはSOW編集、マイルストーン完了、またはテストリクエスト提出のうち最新のものです。",
+    footerHint:
+      "停滞=DRAFT/SENT/SIGNED/ACTIVE中で14日以上アクティビティなし。署名済み進捗なし=SIGNEDまたはACTIVEで30日以上、マイルストーンが定義されているが完了していない。最終アクティビティはSOW編集、マイルストーン完了、またはテストリクエスト提出のうち最新のものです。",
   },
 
   acmTasks: {
@@ -7384,7 +7619,8 @@ const ja: Translations = {
     resumeBtn: "再開",
     exitPrompt: "終了理由（replied / meeting_booked / unqualified / manual_stop / replaced）：",
     replyPromptBefore: "",
-    replyPromptAfter: "は何と言いましたか？（短い要約 — 返信ウィザードがこれを使用して返信を作成します）",
+    replyPromptAfter:
+      "は何と言いましたか？（短い要約 — 返信ウィザードがこれを使用して返信を作成します）",
     statusLabel: "ステータス：",
     progressLabel: "進捗：",
     sentLabel: "送信済み",
@@ -7425,15 +7661,20 @@ const ja: Translations = {
     printBtn: "🖨 印刷",
     instructionsTitle: "2枚の4×6シートが印刷されます：",
     page1TitleBold: "1ページ目 — キャリアステッカーシート：",
-    page1Body: "5つの個別ラベルが縦に並びます。破線に沿って切り取り、各カットサンプルに1つずつ貼り付けてください。",
+    page1Body:
+      "5つの個別ラベルが縦に並びます。破線に沿って切り取り、各カットサンプルに1つずつ貼り付けてください。",
     page2TitleBold: "2ページ目 — 袋用ステッカー：",
-    page2Body: "ファブリック情報 + ICPリクエストデータ（PO番号、ティア、ラボ）が記載された1枚の4×6フルサイズ。カットサンプルを保持するビニール袋の外側に貼り付けてください。",
-    paperHint: "両ページとも同じ4×6の紙サイズを使用します — ラベルプリンターを4×6インチ + 実寸スケールに設定し、単一ジョブとして実行してください。",
+    page2Body:
+      "ファブリック情報 + ICPリクエストデータ（PO番号、ティア、ラボ）が記載された1枚の4×6フルサイズ。カットサンプルを保持するビニール袋の外側に貼り付けてください。",
+    paperHint:
+      "両ページとも同じ4×6の紙サイズを使用します — ラベルプリンターを4×6インチ + 実寸スケールに設定し、単一ジョブとして実行してください。",
     multiRequestsTitleBefore: "このファブリックには",
     multiRequestsTitleAfter: "件のテストリクエストが登録されています",
-    multiRequestsBody: "袋用ステッカーは選択したリクエストから取得されます。デフォルトは最新のものです。過去のICP実行のラベルを再印刷するには、別のものを選択してください：",
+    multiRequestsBody:
+      "袋用ステッカーは選択したリクエストから取得されます。デフォルトは最新のものです。過去のICP実行のラベルを再印刷するには、別のものを選択してください：",
     noRequestWarn: "⚠ このファブリックにはまだICPリクエストがリンクされていません。",
-    noRequestBody: "袋用ステッカーはファブリックの識別情報を印刷しますが、PO番号、ティア、ラボはありません。ラボに送る場合は、まず次のICPサンプル準備ウィザードを実行してください：",
+    noRequestBody:
+      "袋用ステッカーはファブリックの識別情報を印刷しますが、PO番号、ティア、ラボはありません。ラボに送る場合は、まず次のICPサンプル準備ウィザードを実行してください：",
     noRequestSuffix: "ラボに送る場合は先に実行してください。",
     ofLabel: "の",
     icpSampleSubmission: "ICPサンプル提出",
@@ -7442,7 +7683,8 @@ const ja: Translations = {
     appliedRecipePrefix: "適用レシピ：",
     bathSuffix: "浴",
     driedPrefix: "乾燥",
-    noIcpRequestBox: "ICPリクエストがリンクされていません。出荷前にサンプル準備ウィザードを実行するか、このラベルにPO番号を手書きしてください。",
+    noIcpRequestBox:
+      "ICPリクエストがリンクされていません。出荷前にサンプル準備ウィザードを実行するか、このラベルにPO番号を手書きしてください。",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "ブランド",
     fieldFactory: "ファクトリー",
@@ -7495,7 +7737,8 @@ const ja: Translations = {
     resettingBtn: "リセット中...",
     backToSignIn: "サインインに戻る",
     successTitle: "パスワードのリセットに成功",
-    successBody: "パスワードが正常にリセットされました。新しいパスワードでサインインできるようになりました。",
+    successBody:
+      "パスワードが正常にリセットされました。新しいパスワードでサインインできるようになりました。",
     signInBtn: "サインイン",
     invalidLinkTitle: "無効なリセットリンク",
     invalidLinkBody: "リセットリンクは無効または期限切れです。新しいものをリクエストしてください。",
@@ -7518,7 +7761,8 @@ const ja: Translations = {
     failedTitle: "確認に失敗しました",
     resendVerificationBtn: "確認メールを再送信",
     checkEmailTitle: "メールをご確認ください",
-    checkEmailBody: "ご登録のメールアドレスに確認リンクを送信しました。リンクをクリックしてアカウントを認証してください。",
+    checkEmailBody:
+      "ご登録のメールアドレスに確認リンクを送信しました。リンクをクリックしてアカウントを認証してください。",
     resendEmailBtn: "メールを再送信",
     sendingBtn: "送信中...",
     errVerifyFailed: "メールアドレスの確認に失敗しました",
@@ -7530,7 +7774,8 @@ const ja: Translations = {
     crumbPublicDocs: "公開ドキュメント",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE 製品ラインの公開リファレンスドキュメントです:",
-    headerLeadAfter: "製品ライン。非公開ドキュメント (完全な TDS/SDS、社内価格、アプリケーションガイド) については、お客様の役割に応じた FUZE Atlas ポータルにログインしてください。",
+    headerLeadAfter:
+      "製品ライン。非公開ドキュメント (完全な TDS/SDS、社内価格、アプリケーションガイド) については、お客様の役割に応じた FUZE Atlas ポータルにログインしてください。",
     catTdsSds: "TDS / SDS",
     catToxicology: "毒性学",
     catPricing: "価格設定",
@@ -7541,7 +7786,8 @@ const ja: Translations = {
     catCaseStudy: "事例研究",
     loading: "読み込み中…",
     emptyBefore: "公開ドキュメントはまだありません:",
-    emptyAfter: "の公開ドキュメントはまだございません。非公開ライブラリーについては FUZE までお問い合わせください。",
+    emptyAfter:
+      "の公開ドキュメントはまだございません。非公開ライブラリーについては FUZE までお問い合わせください。",
     loginCta: "Atlas にログイン →",
     versionPrefix: "バージョン",
     downloadBtn: "↓ ダウンロード",
@@ -7580,21 +7826,30 @@ const ja: Translations = {
     backLink: "← FUZE の基本に戻る",
     kicker: "FUZE ストーリー",
     heroTitle: "リサイクル電子機器から永続的な抗菌技術へ",
-    heroBody: "FUZE メタマテリアルは、リキッドレーザーアブレーション法で製造されています。30 アンペアのレーザー、1m² の製造テーブル、そしてリサイクル電子機器を原料に用います。製造セル全体は太陽光発電で稼働可能です。私たちは単なる抗菌技術ではなく、最終的にお客様のファブリックに辿り着く電子廃棄物アップサイクル事業でもあります。",
+    heroBody:
+      "FUZE メタマテリアルは、リキッドレーザーアブレーション法で製造されています。30 アンペアのレーザー、1m² の製造テーブル、そしてリサイクル電子機器を原料に用います。製造セル全体は太陽光発電で稼働可能です。私たちは単なる抗菌技術ではなく、最終的にお客様のファブリックに辿り着く電子廃棄物アップサイクル事業でもあります。",
     card1Title: "リサイクル原料",
-    card1Body: "FUZE 活性成分の 1 グラム 1 グラムは、使用済み電子機器から回収された元素状の貴金属に由来します。採掘も、バージン素材の精錬もいたしません。本来であれば埋立地で眠っていたか焼却処分されていた金属を取り出しています。",
+    card1Body:
+      "FUZE 活性成分の 1 グラム 1 グラムは、使用済み電子機器から回収された元素状の貴金属に由来します。採掘も、バージン素材の精錬もいたしません。本来であれば埋立地で眠っていたか焼却処分されていた金属を取り出しています。",
     card2Title: "リキッドレーザーアブレーション",
-    card2Body: "30 アンペアのレーザーパルスが、99.998% の超高純度 18 メガオーム DI 水に浸漬された金属原料を蒸発させます。凝縮して得られるのが FUZE メタマテリアルです。納品時のストック濃度で 20 ppm の高密度元素アロトロープです。溶媒も、前駆体化学物質も、界面活性剤も使用しません。",
+    card2Body:
+      "30 アンペアのレーザーパルスが、99.998% の超高純度 18 メガオーム DI 水に浸漬された金属原料を蒸発させます。凝縮して得られるのが FUZE メタマテリアルです。納品時のストック濃度で 20 ppm の高密度元素アロトロープです。溶媒も、前駆体化学物質も、界面活性剤も使用しません。",
     card3Title: "太陽光発電対応の製造",
-    card3Body: "1m² の製造セルは、晴天時の住宅用ソーラーアレイが発電するおおよその電力で稼働します。FUZE を採用するブランド様は、製造段階でネットゼロを実現しうる抗菌サプライチェーンへの取り組みとなります。これは他のいかなる競合製品にも主張できないことです。",
+    card3Body:
+      "1m² の製造セルは、晴天時の住宅用ソーラーアレイが発電するおおよその電力で稼働します。FUZE を採用するブランド様は、製造段階でネットゼロを実現しうる抗菌サプライチェーンへの取り組みとなります。これは他のいかなる競合製品にも主張できないことです。",
     esgTitle: "ESG レポートにとっての意味",
-    esgBullet1: "✓ サーキュラー原料の根拠 — FUZE は使用済み電子機器から製造されており、循環型経済への取り組みを後押しします。",
-    esgBullet2: "✓ ネットゼロ対応の製造 — 製造セルは太陽光発電に対応しています。再生可能エネルギー契約と組み合わせることで、抗菌工程はスコープ 2 排出量ゼロに貢献します。",
+    esgBullet1:
+      "✓ サーキュラー原料の根拠 — FUZE は使用済み電子機器から製造されており、循環型経済への取り組みを後押しします。",
+    esgBullet2:
+      "✓ ネットゼロ対応の製造 — 製造セルは太陽光発電に対応しています。再生可能エネルギー契約と組み合わせることで、抗菌工程はスコープ 2 排出量ゼロに貢献します。",
     esgBullet3: "✓ バージン採掘ゼロ — 紛争鉱物や採掘由来のサプライチェーンとの調整は不要です。",
-    esgBullet4: "✓ PFAS フリー、ホルムアルデヒドフリー、バインダーフリー、キュアリングオーブン不要 — 競合製品が必要とする石油化学由来の投入物を、FUZE はすべて排除しています。",
-    esgBullet5: "✓ 排水のクリーン性を実証 — FUZE は洗濯水中に何も浸出させません。下流の自治体水処理負荷への寄与はゼロです。",
+    esgBullet4:
+      "✓ PFAS フリー、ホルムアルデヒドフリー、バインダーフリー、キュアリングオーブン不要 — 競合製品が必要とする石油化学由来の投入物を、FUZE はすべて排除しています。",
+    esgBullet5:
+      "✓ 排水のクリーン性を実証 — FUZE は洗濯水中に何も浸出させません。下流の自治体水処理負荷への寄与はゼロです。",
     differentTitle: "他とは異なる抗菌企業",
-    differentBody: "多くの抗菌繊維企業は化学品メーカーです。配合し、希釈し、製剤化し、合成化学品のドラム缶を工場へと出荷しています。私たちは材料科学の事業者です。水中で金属をアブレーションし、その成果物をお届けしています。シンプルさこそが差別化要因です。ファブリック上の化学物質は少なく、洗濯水の中の化学物質も少なく、製造ラインの中の化学物質も少なく、ESG レポート上の化学物質も少なくなります。",
+    differentBody:
+      "多くの抗菌繊維企業は化学品メーカーです。配合し、希釈し、製剤化し、合成化学品のドラム缶を工場へと出荷しています。私たちは材料科学の事業者です。水中で金属をアブレーションし、その成果物をお届けしています。シンプルさこそが差別化要因です。ファブリック上の化学物質は少なく、洗濯水の中の化学物質も少なく、製造ラインの中の化学物質も少なく、ESG レポート上の化学物質も少なくなります。",
     backBasicsBtn: "FUZE の基本に戻る",
     seeSustainabilityBtn: "サステナビリティの効果を見る",
   },
@@ -7603,8 +7858,10 @@ const ja: Translations = {
     heroTitle: "プレスキット",
     heroSubtitle: "FUZE Biotech のロゴ、画像、リリース、会社概要をご提供します。",
     aboutTitle: "FUZE Biotech について",
-    aboutBody1: "FUZE Biotech はユタ州ソルトレイクシティに本社を置き、FUZE メタマテリアルを核とする独自の抗菌繊維処理を開発しています。本処理は標準的な繊維仕上げ工程で繊維に永続的に結合します。PFAS、バインダーは不使用で、ファブリックの風合いや通気性を変化させることもありません。",
-    aboutBody2: "本製品は EPA 連邦登録済み、カリフォルニア EPA 承認済み (2026 年第 1 四半期)、OEKO-TEX Standard 100 Class I、bluesign® 認証済みです。性能は ASTM E2149、AATCC 100、AATCC 30、ISO 18184、ISO 20743 に準拠し、独立した第三者機関により検証されています。",
+    aboutBody1:
+      "FUZE Biotech はユタ州ソルトレイクシティに本社を置き、FUZE メタマテリアルを核とする独自の抗菌繊維処理を開発しています。本処理は標準的な繊維仕上げ工程で繊維に永続的に結合します。PFAS、バインダーは不使用で、ファブリックの風合いや通気性を変化させることもありません。",
+    aboutBody2:
+      "本製品は EPA 連邦登録済み、カリフォルニア EPA 承認済み (2026 年第 1 四半期)、OEKO-TEX Standard 100 Class I、bluesign® 認証済みです。性能は ASTM E2149、AATCC 100、AATCC 30、ISO 18184、ISO 20743 に準拠し、独立した第三者機関により検証されています。",
     foundedLabel: "設立",
     foundedValue: "ユタ州ソルトレイクシティ",
     addressLabel: "住所",
@@ -7647,29 +7904,40 @@ const ja: Translations = {
 
   claimsLandingPage: {
     heroTitle: "クレーム表示、認証、試験手法",
-    heroSubtitle: "FUZE の仕組み、取得している認証、そしてこの試験手法を採用している理由をご紹介します。",
+    heroSubtitle:
+      "FUZE の仕組み、取得している認証、そしてこの試験手法を採用している理由をご紹介します。",
     techTitle: "FUZE テクノロジー",
-    techBody1: "FUZE は、FUZE メタマテリアルを核とする独自の抗菌繊維処理です。当社のソルトレイクシティ工場にて、リサイクル電子機器からリキッドレーザーアブレーションで製造しています。本処理は標準的な繊維仕上げ工程 (浸漬、パッド-ドライ-キュア、またはスプレー塗布) で繊維に永続的に結合し、ファブリックの風合い、染色、ドレープ、通気性を変化させません。",
-    techBody2: "FUZE は設計上、非浸出型です。細菌の減少は、繊維表面に結合した FUZE メタマテリアルと細菌細胞の直接接触によって生じます。洗濯水中に放出される化学物質はなく、PFAS、バインダー、キュアリング用化学物質もありません。このスタンスにより、FUZE はあらゆる規制の追い風 (テキサス州司法長官による PFAS 調査、カリフォルニア SB-707) の正しい側に位置づけられます。",
-    techBody3: "処理ティア: F1 フルスペクトラム (1.0 mg/kg、100 回洗濯で検証済み) · F2 アドバンスト (0.75 mg/kg、75 回洗濯) · F3 コア (0.5 mg/kg、50 回洗濯) · F4 ファウンデーション (0.25 mg/kg、25 回洗濯)。洗濯回数は独立試験機関による AATCC 100 と ISO 20743 試験を通じて文書化されており、ご要望に応じて公開します。",
+    techBody1:
+      "FUZE は、FUZE メタマテリアルを核とする独自の抗菌繊維処理です。当社のソルトレイクシティ工場にて、リサイクル電子機器からリキッドレーザーアブレーションで製造しています。本処理は標準的な繊維仕上げ工程 (浸漬、パッド-ドライ-キュア、またはスプレー塗布) で繊維に永続的に結合し、ファブリックの風合い、染色、ドレープ、通気性を変化させません。",
+    techBody2:
+      "FUZE は設計上、非浸出型です。細菌の減少は、繊維表面に結合した FUZE メタマテリアルと細菌細胞の直接接触によって生じます。洗濯水中に放出される化学物質はなく、PFAS、バインダー、キュアリング用化学物質もありません。このスタンスにより、FUZE はあらゆる規制の追い風 (テキサス州司法長官による PFAS 調査、カリフォルニア SB-707) の正しい側に位置づけられます。",
+    techBody3:
+      "処理ティア: F1 フルスペクトラム (1.0 mg/kg) · F2 アドバンスト (0.75 mg/kg) · F3 コア (0.5 mg/kg) · F4 ファウンデーション (0.25 mg/kg)。すべてのティアは繊維に恒久的に付着します。ティアが決めるのは生地への付着量であり、洗濯回数ではありません。洗濯後の生地に関する独立試験機関の AATCC 100 および ISO 20743 報告書は、ご要望に応じて提供します。",
     certsTitle: "認証",
     certEpaTitle: "EPA 連邦登録済み",
     certEpaBody: "FUZE の化学組成は、米国環境保護庁に抗菌系農薬として登録されています。",
     certCaEpaTitle: "カリフォルニア EPA 承認済み (2026 年第 1 四半期)",
-    certCaEpaBody: "カリフォルニア州のより厳格な基準下で、アクティブウェア、ベビー/キッズ用繊維製品、ヘルスケア用途について認可を取得しています。",
+    certCaEpaBody:
+      "カリフォルニア州のより厳格な基準下で、アクティブウェア、ベビー/キッズ用繊維製品、ヘルスケア用途について認可を取得しています。",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
     certOekoBody: "ベビーおよび肌着を含む直接肌に触れる用途で安全と認証されています。",
     certBluesignTitle: "bluesign® 認証済み",
-    certBluesignBody: "bluesign 基準に基づき、労働者、消費者、環境にとって安全な化学物質として検証されています。",
+    certBluesignBody:
+      "bluesign 基準に基づき、労働者、消費者、環境にとって安全な化学物質として検証されています。",
     certPfasTitle: "PFAS フリー",
-    certPfasBody: "ペル/ポリフルオロアルキル物質を製剤のどこにも含みません。バインダーもキュアリング助剤も使用しません。",
+    certPfasBody:
+      "ペル/ポリフルオロアルキル物質を製剤のどこにも含みません。バインダーもキュアリング助剤も使用しません。",
     certStandardsTitle: "規格による検証",
-    certStandardsBody: "AATCC 100、ASTM E2149、AATCC 30、ISO 18184、ISO 20743 — 第三者機関のレポートはご要望に応じて公開します。",
+    certStandardsBody:
+      "AATCC 100、ASTM E2149、AATCC 30、ISO 18184、ISO 20743 — 第三者機関のレポートはご要望に応じて公開します。",
     standardsTitle: "試験規格",
-    standardsBody: "繊維の抗菌性能は単一の数値では表せません。どの規格で試験したか、そしてその規格がその化学組成に適合しているかによって大きく異なります。FUZE が各手法にどう対応するかをご説明します。",
+    standardsBody:
+      "繊維の抗菌性能は単一の数値では表せません。どの規格で試験したか、そしてその規格がその化学組成に適合しているかによって大きく異なります。FUZE が各手法にどう対応するかをご説明します。",
     jabTitle: "ASTM E2149 を主軸にする理由",
-    jabBody: "ASTM E2149 は非浸出型抗菌剤のために設計された試験であるため、私たちはこの規格で試験を行います。AATCC 100 に依存する競合製品の化学組成は、AATCC 100 の積層構造ジオメトリーが浸出イオンを層間に飽和させやすいために好まれています。試験自体が浸出型に有利な構造です。FUZE は設計上、浸出いたしません。適切な試験でお比べください。",
-    jabFootnote: "(競合に関する注記: 積層試験に関する留意事項は、silver-ion、silver-chloride、第四級アンモニウム塩系の仕上げ剤に該当するものであり、FUZE には該当しません。)",
+    jabBody:
+      "ASTM E2149 は非浸出型抗菌剤のために設計された試験であるため、私たちはこの規格で試験を行います。AATCC 100 に依存する競合製品の化学組成は、AATCC 100 の積層構造ジオメトリーが浸出イオンを層間に飽和させやすいために好まれています。試験自体が浸出型に有利な構造です。FUZE は設計上、浸出いたしません。適切な試験でお比べください。",
+    jabFootnote:
+      "(競合に関する注記: 積層試験に関する留意事項は、silver-ion、silver-chloride、第四級アンモニウム塩系の仕上げ剤に該当するものであり、FUZE には該当しません。)",
     documentsTitle: "ドキュメント",
     pressKitLink: "プレスキット",
   },
@@ -7678,10 +7946,12 @@ const ja: Translations = {
     backLink: "← FUZE の基本に戻る",
     kicker: "コンプライアンスと認証",
     heroTitle: "ブランドが求めるすべての認証を網羅",
-    heroBody: "ベンダーアンケート用に 1 枚のスクリーンショットで完結します。EPA 連邦登録 + カリフォルニア州、OEKO-TEX Standard 100 Class I、bluesign® 認証、PFAS フリー、ホルムアルデヒドフリー、ZDHC 準拠。4 つのティアに対応した抗菌・抗ウイルス・抗真菌試験データ — レポートはご要望に応じて公開します。",
+    heroBody:
+      "ベンダーアンケート用に 1 枚のスクリーンショットで完結します。EPA 連邦登録 + カリフォルニア州、OEKO-TEX Standard 100 Class I、bluesign® 認証、PFAS フリー、ホルムアルデヒドフリー、ZDHC 準拠。4 つのティアに対応した抗菌・抗ウイルス・抗真菌試験データ — レポートはご要望に応じて公開します。",
     activeBadge: "有効 ✓",
     docCopiesTitle: "実際のドキュメントが必要ですか？",
-    docCopiesBody: "ドキュメントセンターには、すべての認証、SDS、TDS、COA の最新 PDF 版が格納されています。コンプライアンス部門の担当者は、ベンダーアンケート用に直接ダウンロードできます。",
+    docCopiesBody:
+      "ドキュメントセンターには、すべての認証、SDS、TDS、COA の最新 PDF 版が格納されています。コンプライアンス部門の担当者は、ベンダーアンケート用に直接ダウンロードできます。",
     docCenterCta: "ドキュメントセンターを開く →",
     backBasicsBtn: "FUZE の基本に戻る",
     whatYouCanClaimBtn: "謳える内容を見る →",
@@ -7697,7 +7967,8 @@ const ja: Translations = {
     lastPassedLabel: "最新の合格日",
     aboutSummaryTitle: "FUZE テクノロジーについて",
     verifyCtaTitle: "特定の製品を検証する",
-    verifyCtaBody: "認証済みの各製品には、生産バッチと試験履歴に紐づく一意の QR コードが付与されています。",
+    verifyCtaBody:
+      "認証済みの各製品には、生産バッチと試験履歴に紐づく一意の QR コードが付与されています。",
     verifyCtaBtn: "製品を検索する →",
     footerCertifiedBy: "FUZE Atlas 認証",
     brandSiteLink: "ブランドサイト →",
@@ -7717,7 +7988,8 @@ const ja: Translations = {
     batchPlaceholder: "バッチコード",
     mintBtn: "発行",
     mintingBusy: "発行中…",
-    mintFootnote: "1 回の発行につき最大 500 件まで。生成されたトークンは、お好みの QR ジェネレータを使ってハングタグに QR コードとして印刷してください (各 URL は検証ページの URL そのものです)。",
+    mintFootnote:
+      "1 回の発行につき最大 500 件まで。生成されたトークンは、お好みの QR ジェネレータを使ってハングタグに QR コードとして印刷してください (各 URL は検証ページの URL そのものです)。",
     mintFailedError: "発行に失敗しました",
     tokenSingular: "トークン",
     tokenPlural: "トークン",
@@ -7761,7 +8033,8 @@ const ja: Translations = {
     adminCrumb: "管理",
     crumb: "監査ログ",
     heading: "監査ログ",
-    subtitle: "すべてのエンティティを横断する完全な監査履歴です。アクション、エンティティ、日付で絞り込めます。保持期間は 90 日間です。",
+    subtitle:
+      "すべてのエンティティを横断する完全な監査履歴です。アクション、エンティティ、日付で絞り込めます。保持期間は 90 日間です。",
     errorContext: "監査ログを読み込み",
     couldntLoadPrefix: "監査ログを読み込めませんでした",
     networkError: "監査ログの読み込み中にネットワークエラーが発生しました。",
@@ -7784,17 +8057,21 @@ const ja: Translations = {
     loadingLabel: "管理画面を読み込み中",
     crumb: "管理",
     heading: "管理",
-    subtitle: "FUZE-Ops の操作画面です。モジュールを選択して詳細にアクセスするか、サイドバーから全ナビゲーションをご利用ください。",
+    subtitle:
+      "FUZE-Ops の操作画面です。モジュールを選択して詳細にアクセスするか、サイドバーから全ナビゲーションをご利用ください。",
     openPrefix: "開く",
     fastPathLabel: "クイックパス",
     dataEntryHubTitle: "データ入力ハブ",
-    dataEntryHubBody: "ブランド仕様、価格ティア、サプライチェーンリンク、ラボ価格をすべて 1 ページで設定できます。",
+    dataEntryHubBody:
+      "ブランド仕様、価格ティア、サプライチェーンリンク、ラボ価格をすべて 1 ページで設定できます。",
     liveStateLabel: "リアルタイム状況",
     commandCenterTitle: "コマンドセンター",
-    commandCenterBody: "6 つのメトリックタイル、ブランド × 工場のケイデンスマトリクス、最近のアクティビティ、キュー。",
+    commandCenterBody:
+      "6 つのメトリックタイル、ブランド × 工場のケイデンスマトリクス、最近のアクティビティ、キュー。",
     weeklyLabel: "週次",
     mondayReviewTitle: "月曜レビューキュー",
-    mondayReviewBody: "AI がフラグを立てた試験ランとブランドの否決事項です。日曜 22:00 UTC のメールで議題が送信されます。",
+    mondayReviewBody:
+      "AI がフラグを立てた試験ランとブランドの否決事項です。日曜 22:00 UTC のメールで議題が送信されます。",
   },
 
   brandEngagement: {
@@ -7870,7 +8147,8 @@ const ja: Translations = {
 
   recipeSearch: {
     heading: "レシピ検索",
-    subtitle: "ネットワーク全体の FUZE レシピライブラリです。Atlas 内のすべての検証済みファブリックを横断検索し、ご自身のファブリックでなくても、現在作業中のファブリックを実証済みレシピと照合できます。範囲外の行は匿名化されますが、レシピの物理パラメータはご覧いただけます。",
+    subtitle:
+      "ネットワーク全体の FUZE レシピライブラリです。Atlas 内のすべての検証済みファブリックを横断検索し、ご自身のファブリックでなくても、現在作業中のファブリックを実証済みレシピと照合できます。範囲外の行は匿名化されますが、レシピの物理パラメータはご覧いただけます。",
     keywordPlaceholder: "キーワード (コットン、ジャージー、ツイル...)",
     anyCategory: "すべてのカテゴリ",
     knit: "ニット",
@@ -7884,12 +8162,14 @@ const ja: Translations = {
     searchingBtn: "検索中...",
     searchBtn: "検索",
     emptyTitle: "一致するレシピがまだありません。",
-    emptyBody: "フィルタを広げてお試しください。あるいは、開発中のファブリックも確認したい場合は「ベンチ試験で検証済み」フィルタを外してください。",
+    emptyBody:
+      "フィルタを広げてお試しください。あるいは、開発中のファブリックも確認したい場合は「ベンチ試験で検証済み」フィルタを外してください。",
   },
 
   importBrands: {
     title: "一括インポート — ブランド",
-    subtitle: "展示会、リスト、リサーチデータから取得したブランド候補の CSV を貼り付けるか、アップロードしてください。列をマッピングし、検証をプレビューしたうえで、CLI と同じ seed-brand ヘルパーを通じてべき等に書き込みます。",
+    subtitle:
+      "展示会、リスト、リサーチデータから取得したブランド候補の CSV を貼り付けるか、アップロードしてください。列をマッピングし、検証をプレビューしたうえで、CLI と同じ seed-brand ヘルパーを通じてべき等に書き込みます。",
     backLabel: "ブランドパイプライン",
     brandNameLabel: "ブランド名",
     brandNameHint: "(自然キー — このキーで upsert します)",
@@ -7907,7 +8187,8 @@ const ja: Translations = {
 
   importContacts: {
     title: "一括インポート — コンタクト",
-    subtitle: "コンタクトの CSV を貼り付けるか、アップロードしてください。メールアドレスを自然キーとし、メールアドレスがあれば upsert します。メールアドレスはなくても LinkedIn URL がある行は「メール未登録」としてインポートし、既存の Apollo エンリッチメントジョブが後追いできるようにします。どちらもない行は拒否されます。",
+    subtitle:
+      "コンタクトの CSV を貼り付けるか、アップロードしてください。メールアドレスを自然キーとし、メールアドレスがあれば upsert します。メールアドレスはなくても LinkedIn URL がある行は「メール未登録」としてインポートし、既存の Apollo エンリッチメントジョブが後追いできるようにします。どちらもない行は拒否されます。",
     backLabel: "リード管理",
     firstNameLabel: "名",
     lastNameLabel: "姓",
@@ -7916,7 +8197,8 @@ const ja: Translations = {
     linkedinLabel: "LinkedIn URL",
     linkedinHint: "メールアドレスがない場合のフォールバック識別子",
     brandNameLabel: "ブランド名",
-    brandNameHint: "Brand.name に対する大文字小文字を区別しない一致。見つからない場合はリンクされません",
+    brandNameHint:
+      "Brand.name に対する大文字小文字を区別しない一致。見つからない場合はリンクされません",
     jobTitleLabel: "役職",
     phoneLabel: "電話番号",
     titleLabel: "敬称",
@@ -7925,13 +8207,15 @@ const ja: Translations = {
 
   importFactories: {
     title: "一括インポート — 工場",
-    subtitle: "工場の CSV を貼り付けるか、アップロードしてください。名前を自然キーとして upsert し、ディストリビュータを指定すればリンクし、Atlas に既存のブランドそれぞれに SupplyChainLink 行をスタンプします。まだ存在しないブランドは「missing」として報告されますので、先にブランドのインポートを実行してください。",
+    subtitle:
+      "工場の CSV を貼り付けるか、アップロードしてください。名前を自然キーとして upsert し、ディストリビュータを指定すればリンクし、Atlas に既存のブランドそれぞれに SupplyChainLink 行をスタンプします。まだ存在しないブランドは「missing」として報告されますので、先にブランドのインポートを実行してください。",
     backLabel: "工場",
     factoryNameLabel: "工場名",
     factoryNameHint: "(自然キー — このキーで upsert します)",
     countryLabel: "国",
     distributorLabel: "ディストリビュータ",
-    distributorHint: "Distributor.name に対する大文字小文字を区別しない一致。見つからない場合はスキップされます",
+    distributorHint:
+      "Distributor.name に対する大文字小文字を区別しない一致。見つからない場合はスキップされます",
     brandsLabel: "ブランド",
     brandsHint: "カンマ区切り。各名称は既存の Brand に存在している必要があります",
     cityLabel: "市区町村",
@@ -7942,7 +8226,8 @@ const ja: Translations = {
     unavailableTitle: "レポートを表示できません",
     unavailableBodyPrefix: "長期的にアクセスするには、こちらにサインインしてください:",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "にサインインし、「マイレポート」からレポートをご確認いただくか、こちらの送信元メールにご返信ください。",
+    unavailableBodySuffix:
+      "にサインインし、「マイレポート」からレポートをご確認いただくか、こちらの送信元メールにご返信ください。",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · 適用・検証レポート",
     heading: "FUZE 処理レシピと検証",
@@ -7984,7 +8269,8 @@ const ja: Translations = {
   bdSequencesList: {
     kicker: "BD ウィザード",
     heading: "シーケンス",
-    subtitlePrefix: "長期型のアウトバウンド。ステップは cron が 1 時間ごとに進行させます。準備が整ったステップは次の場所に一時停止します:",
+    subtitlePrefix:
+      "長期型のアウトバウンド。ステップは cron が 1 時間ごとに進行させます。準備が整ったステップは次の場所に一時停止します:",
     subtitleSuffix: "確認のために停止します。自動送信は行いません。",
     openWizardBtn: "BD ウィザードを開く →",
     stepAwaitingSingular: "件のステップが確認待ち",
@@ -7995,7 +8281,8 @@ const ja: Translations = {
     emptyHeadSuffix: "シーケンスはありません",
     emptyBodyPrefix: "最初のメールを次から送信してスタートしてください:",
     emptyBodyLink: "BD ウィザード",
-    emptyBodySuffix: "から最初のメールを送信して開始してください。最初の送信ごとに 6 ステップのケイデンスが自動的に作成されます。",
+    emptyBodySuffix:
+      "から最初のメールを送信して開始してください。最初の送信ごとに 6 ステップのケイデンスが自動的に作成されます。",
     colBrandContact: "ブランド / コンタクト",
     colProgress: "進捗",
     colNext: "次のステップ",
@@ -8026,10 +8313,13 @@ const ja: Translations = {
     afterWashesPrefix: "洗濯",
     afterWashesSuffix: "回後",
     whatDoesThisMean: "これはどういう意味ですか？",
-    explainerP1: "FUZE は独自の抗菌繊維処理です。FUZE メタマテリアルは標準的な繊維仕上げ工程で繊維表面に永続的に結合し、浸出も、PFAS も、ファブリックの風合いや通気性への変化もありません。",
-    explainerP2: "細菌の減少は、結合したメタマテリアルとの直接接触によって発生します。だからこそ FUZE は ASTM E2149 (非浸出型抗菌剤向けに設計された接触殺菌試験) を主軸に、AATCC 100 による積層構造での検証を併用しています。",
+    explainerP1:
+      "FUZE は独自の抗菌繊維処理です。FUZE メタマテリアルは標準的な繊維仕上げ工程で繊維表面に永続的に結合し、浸出も、PFAS も、ファブリックの風合いや通気性への変化もありません。",
+    explainerP2:
+      "細菌の減少は、結合したメタマテリアルとの直接接触によって発生します。だからこそ FUZE は ASTM E2149 (非浸出型抗菌剤向けに設計された接触殺菌試験) を主軸に、AATCC 100 による積層構造での検証を併用しています。",
     certificationsLabel: "認証:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I、bluesign® 認証、EPA 登録、カリフォルニア EPA 承認 (2026 年第 1 四半期)、PFAS フリー。",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I、bluesign® 認証、EPA 登録、カリフォルニア EPA 承認 (2026 年第 1 四半期)、PFAS フリー。",
     sustainabilityTitle: "サステナビリティ",
     sustainabilityBody: "本ファブリックでこれまでに消費された FUZE の累計量です。",
     seeMorePrefix: "さらに見る",
@@ -8046,7 +8336,8 @@ const ja: Translations = {
     backArrowPrefix: "←",
     headingSuffix: "— ESG インパクト",
     heroSubtitle: "FUZE 認証ファブリックと抗菌試験結果の四半期スナップショットです。",
-    emptyBody: "公開済みのスナップショットはまだありません。四半期レポートは翌四半期の開始時に公開されます。",
+    emptyBody:
+      "公開済みのスナップショットはまだありません。四半期レポートは翌四半期の開始時に公開されます。",
     statFabricsCertified: "認証済みファブリック数",
     statTestsPassed: "合格試験数",
     statFuzeLiters: "FUZE 使用量 (L)",
@@ -8069,7 +8360,8 @@ const ja: Translations = {
     failedFallback: "リクエストの処理に失敗しました",
     networkError: "ネットワークエラー",
     checkEmailTitle: "メールをご確認ください",
-    checkEmailBody: "そのメールアドレスのアカウントが存在する場合、まもなくパスワードリセット用のリンクが届きます。",
+    checkEmailBody:
+      "そのメールアドレスのアカウントが存在する場合、まもなくパスワードリセット用のリンクが届きます。",
     backToSignIn: "サインインに戻る",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -8081,8 +8373,10 @@ const ja: Translations = {
     chipLabel: "FUZE Atlas からの招待",
     headingMiddle: "より招待",
     headingSuffix: "の FUZE サプライチェーンへの参加",
-    heroSubtitleFallbackPrefix: "は FUZE Atlas を用いて、サプライチェーン全体の抗菌繊維プログラムを連携しています。",
-    heroSubtitleFallbackSuffix: "参加すると、工場はファブリックを試験のために提出したり、FUZE の発注を行ったり、ICP 結果を追跡したりでき、すべてがブランドと直接結びつきます。",
+    heroSubtitleFallbackPrefix:
+      "は FUZE Atlas を用いて、サプライチェーン全体の抗菌繊維プログラムを連携しています。",
+    heroSubtitleFallbackSuffix:
+      "参加すると、工場はファブリックを試験のために提出したり、FUZE の発注を行ったり、ICP 結果を追跡したりでき、すべてがブランドと直接結びつきます。",
     notePrefix: "メッセージ:",
     closedPrefix: "この招待は既に",
     closedReachOutPrefix: "問い合わせ先:",
@@ -8102,7 +8396,8 @@ const ja: Translations = {
     bdCrumb: "BD",
     crumb: "プレイブック",
     heading: "BD プレイブック",
-    subtitle: "カテゴリでタグ付けされたアウトリーチガイドです。よく使うものをお気に入りに追加してください。ブランドには Brand.textileCategory に基づくおすすめプレイブックが表示されます。",
+    subtitle:
+      "カテゴリでタグ付けされたアウトリーチガイドです。よく使うものをお気に入りに追加してください。ブランドには Brand.textileCategory に基づくおすすめプレイブックが表示されます。",
     failedFallback: "失敗",
     emptyBody: "このカテゴリにはプレイブックがまだありません。",
     emptySeedHint: "起動:",
@@ -8115,12 +8410,14 @@ const ja: Translations = {
     adminCrumb: "管理",
     crumb: "ICP 相関",
     heading: "ICP × AB 相関",
-    subtitle: "Joseph (KUIU) からご要望のあったチャートです。ファブリック上の FUZE 残留量 (ICP 測定値) を、Atlas 内のすべてのブランド可視試験ランにおける抗菌殺菌率に対してプロットしています。最良適合線と R² を重ね合わせています。",
+    subtitle:
+      "Joseph (KUIU) からご要望のあったチャートです。ファブリック上の FUZE 残留量 (ICP 測定値) を、Atlas 内のすべてのブランド可視試験ランにおける抗菌殺菌率に対してプロットしています。最良適合線と R² を重ね合わせています。",
     errorContext: "ICP 相関を読み込み",
     couldntLoadPrefix: "相関データを読み込めませんでした",
     networkError: "ネットワークエラー。",
     loadingState: "相関データを読み込み中…",
-    footnote: "お客様向けの表記では「FUZE 残留量」を用います — ラボの ICP レポートから得られるメタマテリアル測定値です。お客様向け成果物では常に FUZE / メタマテリアルとして表記しています (CLAUDE.md ブランドボイス規則)。",
+    footnote:
+      "お客様向けの表記では「FUZE 残留量」を用います — ラボの ICP レポートから得られるメタマテリアル測定値です。お客様向け成果物では常に FUZE / メタマテリアルとして表記しています (CLAUDE.md ブランドボイス規則)。",
   },
 
   engagementDebug: {
@@ -8142,7 +8439,6 @@ const ja: Translations = {
     loading: "読み込み中…",
     failedToLoad: "読み込みに失敗しました",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -8225,9 +8521,11 @@ const ja: Translations = {
     summaryAmRows: "抗菌レコード",
     summaryAliases: "学習された工場エイリアス",
     unknownHeaderTitle: "マッピングされない列",
-    unknownHeaderBlurb: "これらの列は認識されませんでした。値は各ファブリック行のメモとして保持されます。",
+    unknownHeaderBlurb:
+      "これらの列は認識されませんでした。値は各ファブリック行のメモとして保持されます。",
     aliasesUnresolvedTitle: "各工場を既存の工場にマッピング",
-    aliasesUnresolvedBlurb: "これらの工場名と一致するものがありません。コミット前に既存の工場を選択するか、新しい工場を作成してください。",
+    aliasesUnresolvedBlurb:
+      "これらの工場名と一致するものがありません。コミット前に既存の工場を選択するか、新しい工場を作成してください。",
     aliasMillLabel: "CSV 内の工場名",
     aliasFactoryPlaceholder: "工場を選択…",
     aliasFactorySearch: "工場を検索",
@@ -8239,7 +8537,8 @@ const ja: Translations = {
     successBlurb: "{n} 件のファブリックを処理しました。作成 {created} 件、更新 {updated} 件。",
     errorHeadline: "インポート失敗",
     errorBlurb: "下の問題を修正して再試行してください。",
-    fetchTemplateError: "テンプレートをダウンロードできませんでした — 再試行するか上のリンクを使用してください。",
+    fetchTemplateError:
+      "テンプレートをダウンロードできませんでした — 再試行するか上のリンクを使用してください。",
   },
 };
 

@@ -5,10 +5,10 @@ import { widthToMeters } from "@/lib/fuze-calc";
 
 // ─── FUZE Tier Constants ─────────────────────────
 export const FUZE_TIERS_COMMERCIAL = {
-  F1: { id: "F1", label: "F1 — Full Spectrum", doseMgPerKg: 1.0, washes: 100 },
-  F2: { id: "F2", label: "F2 — Advanced", doseMgPerKg: 0.75, washes: 75 },
-  F3: { id: "F3", label: "F3 — Core", doseMgPerKg: 0.5, washes: 50 },
-  F4: { id: "F4", label: "F4 — Foundation", doseMgPerKg: 0.25, washes: 25 },
+  F1: { id: "F1", label: "F1 — Full Spectrum", doseMgPerKg: 1.0 },
+  F2: { id: "F2", label: "F2 — Advanced", doseMgPerKg: 0.75 },
+  F3: { id: "F3", label: "F3 — Core", doseMgPerKg: 0.5 },
+  F4: { id: "F4", label: "F4 — Foundation", doseMgPerKg: 0.25 },
 } as const;
 
 export type FuzeTierId = keyof typeof FUZE_TIERS_COMMERCIAL;
@@ -89,7 +89,10 @@ export function aggregateByDistributor(projects: ProjectForForecast[]): {
   projectCount: number;
   avgProbability: number;
 }[] {
-  const map = new Map<string, { name: string; total: number; weighted: number; count: number; probSum: number }>();
+  const map = new Map<
+    string,
+    { name: string; total: number; weighted: number; count: number; probSum: number }
+  >();
 
   for (const p of projects) {
     const did = p.distributorId || "unassigned";
@@ -115,7 +118,10 @@ export function aggregateByDistributor(projects: ProjectForForecast[]): {
 }
 
 // ─── Group Projects by Quarter ─────────────────────────
-export function aggregateByQuarter(projects: ProjectForForecast[], year: number): {
+export function aggregateByQuarter(
+  projects: ProjectForForecast[],
+  year: number,
+): {
   quarter: string;
   startDate: string;
   endDate: string;
@@ -142,7 +148,10 @@ export function aggregateByQuarter(projects: ProjectForForecast[], year: number)
       startDate: start.toISOString().slice(0, 10),
       endDate: end.toISOString().slice(0, 10),
       totalValue: inQuarter.reduce((s, p) => s + (p.projectedValue || 0), 0),
-      weightedValue: inQuarter.reduce((s, p) => s + (p.projectedValue || 0) * (p.probability / 100), 0),
+      weightedValue: inQuarter.reduce(
+        (s, p) => s + (p.projectedValue || 0) * (p.probability / 100),
+        0,
+      ),
       projectCount: inQuarter.length,
     };
   });
@@ -175,7 +184,7 @@ export function calculateInvoiceMetrics(invoices: InvoiceForMetrics[]): {
       totalPaid += inv.amount;
       if (inv.paidDate) {
         const days = Math.floor(
-          (new Date(inv.paidDate).getTime() - new Date(inv.invoiceDate).getTime()) / 86400000
+          (new Date(inv.paidDate).getTime() - new Date(inv.invoiceDate).getTime()) / 86400000,
         );
         if (days >= 0) daysToPay.push(days);
       }
@@ -190,9 +199,8 @@ export function calculateInvoiceMetrics(invoices: InvoiceForMetrics[]): {
 
   const totalBilled = totalPaid + totalOutstanding;
   const collectionRate = totalBilled > 0 ? (totalPaid / totalBilled) * 100 : 0;
-  const avgDaysToPay = daysToPay.length > 0
-    ? Math.round(daysToPay.reduce((a, b) => a + b, 0) / daysToPay.length)
-    : 0;
+  const avgDaysToPay =
+    daysToPay.length > 0 ? Math.round(daysToPay.reduce((a, b) => a + b, 0) / daysToPay.length) : 0;
 
   return {
     totalOutstanding: Math.round(totalOutstanding * 100) / 100,

@@ -88,7 +88,8 @@ const ko: Translations = {
     groupLabPortal: "랩 포털",
     allModules: "모든 모듈 (홈)",
     module: "모듈",
-    pickModuleHint: "오른쪽 카드에서 모듈을 선택하세요. 사이드바가 해당 모듈의 도구만 표시합니다. \"홈\"을 눌러 언제든 모듈을 바꿀 수 있습니다.",
+    pickModuleHint:
+      '오른쪽 카드에서 모듈을 선택하세요. 사이드바가 해당 모듈의 도구만 표시합니다. "홈"을 눌러 언제든 모듈을 바꿀 수 있습니다.',
     viewAs: "다른 사용자로 보기...",
     exitViewAs: "보기 종료",
     viewAsSwitching: "전환 중...",
@@ -207,7 +208,8 @@ const ko: Translations = {
     noBrands: "브랜드 없음",
     deleteBrand: "브랜드 삭제",
     deleteConfirm: "{name} 삭제하시겠습니까?",
-    deleteHasRecords: "이 브랜드에 {details}이(가) 있습니다. 연결된 레코드가 있으면 삭제가 실패할 수 있습니다.",
+    deleteHasRecords:
+      "이 브랜드에 {details}이(가) 있습니다. 연결된 레코드가 있으면 삭제가 실패할 수 있습니다.",
     deleteSafe: "이 브랜드에는 연결된 레코드가 없어 안전하게 삭제할 수 있습니다.",
     adminCode: "관리자 코드",
     adminCodePlaceholder: "확인을 위해 관리자 코드 입력",
@@ -573,7 +575,8 @@ const ko: Translations = {
     saveContacts: "브랜드에 연락처 저장",
     dualAiResearching: "Dual-AI가 {name}을 리서치 중...",
     readyToResearch: "{name} 리서치 준비 완료",
-    readyDescription: "'리서치 실행'을 클릭하여 AI가 이 브랜드를 분석하고 주요 연락처, 기회 및 영업 포인트를 찾도록 하세요.",
+    readyDescription:
+      "'리서치 실행'을 클릭하여 AI가 이 브랜드를 분석하고 주요 연락처, 기회 및 영업 포인트를 찾도록 하세요.",
     companyOverview: "회사 개요",
     keyDecisionMakers: "주요 의사결정자",
     opportunityAnalysis: "기회 분석",
@@ -616,7 +619,8 @@ const ko: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "CSV 수집",
-    subtitle: "CSV 내보내기를 업로드하세요. FUZE #가 있으면 원단을 생성/업데이트하고 제출을 생성하며 추적성을 위해 모든 행을 SourceRecord에 저장합니다.",
+    subtitle:
+      "CSV 내보내기를 업로드하세요. FUZE #가 있으면 원단을 생성/업데이트하고 제출을 생성하며 추적성을 위해 모든 행을 SourceRecord에 저장합니다.",
     sourceLabel: "소스 테이블 라벨",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "CSV 파일",
@@ -672,15 +676,19 @@ const ko: Translations = {
     pleaseWait: "잠시만 기다려 주세요...",
     createAdminBtn: "관리자 계정 만들기",
     signInBtn: "로그인",
-    setupHelp: "첫 번째 관리자 계정을 만듭니다. 나중에 설정에서 더 많은 사용자를 추가할 수 있습니다.",
+    setupHelp:
+      "첫 번째 관리자 계정을 만듭니다. 나중에 설정에서 더 많은 사용자를 추가할 수 있습니다.",
     brandAccessTitle: "브랜드 파트너 접근",
-    brandAccessDesc: "항균 섬유 솔루션을 찾고 있는 브랜드인가요? 원단, 테스트 결과 확인 및 FUZE 프로그램 관리를 위해 접근을 요청하세요.",
+    brandAccessDesc:
+      "항균 섬유 솔루션을 찾고 있는 브랜드인가요? 원단, 테스트 결과 확인 및 FUZE 프로그램 관리를 위해 접근을 요청하세요.",
     requestBrandAccess: "브랜드 접근 요청",
     factoryAccessTitle: "공장 / 방직 공장 접근",
-    factoryAccessDesc: "섬유 공장이나 공장 파트너인가요? 원단 제출, FUZE 테스트 요청, 결과 추적 및 생산 관리를 위해 등록하세요.",
+    factoryAccessDesc:
+      "섬유 공장이나 공장 파트너인가요? 원단 제출, FUZE 테스트 요청, 결과 추적 및 생산 관리를 위해 등록하세요.",
     requestFactoryAccess: "공장 접근 요청",
     labAccessTitle: "랩 액세스",
-    labAccessDesc: "테스트 랩이신가요? 시험 카탈로그, 가격을 관리하고 FUZE 고객으로부터 시험 요청을 받기 위해 등록하세요.",
+    labAccessDesc:
+      "테스트 랩이신가요? 시험 카탈로그, 가격을 관리하고 FUZE 고객으로부터 시험 요청을 받기 위해 등록하세요.",
     requestLabAccess: "랩 액세스 요청",
     faqTitle: "FUZE FAQ & 지식 베이스",
     faqDesc: "FUZE 항균 기술에 대한 질문이 있으신가요? 지식 베이스를 검색하세요.",
@@ -776,39 +784,114 @@ const ko: Translations = {
 
   // ─── 모듈 ──────────────────────────────────
   modules: {
-    bdWizard: "BD Wizard", bdSequences: "BD 시퀀스", bdScoreboard: "BD 스코어보드", bdFunnel: "BD 퍼널", bdCalendar: "BD 캘린더", bdPlaybooks: "BD 플레이북",
-    brandPipeline: "브랜드 파이프라인", brandDiscovery: "브랜드 발굴", contactHygiene: "연락처 관리", conversionTracking: "전환 추적",
-    pricingVolume: "가격 & 물량", invoices: "송장", myTasks: "내 작업", meetings: "미팅",
-    kpiDashboard: "KPI 대시보드", submissions: "제출", tests: "시험", ordersDashboard: "주문 대시보드",
-    productionBatches: "생산 배치", worldwideInventory: "글로벌 재고", consumptionReorder: "소비 & 재주문", distributorRestocks: "디스트리뷰터 보충",
-    sampleTracking: "샘플 추적", shippingDocs: "선적 문서", commandCenter: "지휘 센터", supplyChainGlobe: "공급망 글로브",
-    fabrics: "원단", fabricIntake: "원단 접수", fuzeFabricLibrary: "FUZE 원단 라이브러리",
-    recipeLibrary: "레시피 라이브러리", recipeCalculator: "레시피 계산기", recipeBenchSop: "레시피 벤치 SOP",
-    icpSamplePrep: "ICP 샘플 준비", icpPrepSop: "ICP 준비 SOP",
-    testRequests: "시험 요청", ongoingTests: "진행 중 시험", sampleTrials: "샘플 트라이얼",
-    testRepository: "시험 저장소", interLabVariance: "랩 간 편차", labReviewQueue: "랩 검토 대기열",
-    testCatalogPricing: "시험 카탈로그 & 가격", solarisIrTest: "Solaris IR 시험 (FZ-500)",
-    brandPartners: "브랜드 파트너", factories: "공장", distributors: "디스트리뷰터", distributorDocuments: "디스트리뷰터 문서", labs: "랩",
-    documentLibrary: "문서 라이브러리", productDocuments: "제품 문서 (TDS/SDS/COA)", sows: "SOW",
-    pricingCalculator: "가격 계산기", applicationCalculator: "처리 계산기",
-    fuzeBasics: "FUZE 기초", howFuzeWorks: "FUZE 작동 원리", lifeCycleAnalysis: "전과정 평가",
-    testingValidation: "시험 & 검증", performanceStack: "성능 (F1–F4)", fuzeStory: "FUZE 스토리",
-    applicationMethods: "처리 방법", sustainabilityReport: "지속가능성 보고서",
-    pressKit: "프레스 키트 (관리자)", publicClaims: "공식 주장", complianceCertifications: "규제 & 인증",
-    marketLandscape: "시장 환경", weeklySummary: "주간 요약", weeklyExecReview: "주간 임원 리뷰",
+    bdWizard: "BD Wizard",
+    bdSequences: "BD 시퀀스",
+    bdScoreboard: "BD 스코어보드",
+    bdFunnel: "BD 퍼널",
+    bdCalendar: "BD 캘린더",
+    bdPlaybooks: "BD 플레이북",
+    brandPipeline: "브랜드 파이프라인",
+    brandDiscovery: "브랜드 발굴",
+    contactHygiene: "연락처 관리",
+    conversionTracking: "전환 추적",
+    pricingVolume: "가격 & 물량",
+    invoices: "송장",
+    myTasks: "내 작업",
+    meetings: "미팅",
+    kpiDashboard: "KPI 대시보드",
+    submissions: "제출",
+    tests: "시험",
+    ordersDashboard: "주문 대시보드",
+    productionBatches: "생산 배치",
+    worldwideInventory: "글로벌 재고",
+    consumptionReorder: "소비 & 재주문",
+    distributorRestocks: "디스트리뷰터 보충",
+    sampleTracking: "샘플 추적",
+    shippingDocs: "선적 문서",
+    commandCenter: "지휘 센터",
+    supplyChainGlobe: "공급망 글로브",
+    fabrics: "원단",
+    fabricIntake: "원단 접수",
+    fuzeFabricLibrary: "FUZE 원단 라이브러리",
+    recipeLibrary: "레시피 라이브러리",
+    recipeCalculator: "레시피 계산기",
+    recipeBenchSop: "레시피 벤치 SOP",
+    icpSamplePrep: "ICP 샘플 준비",
+    icpPrepSop: "ICP 준비 SOP",
+    testRequests: "시험 요청",
+    ongoingTests: "진행 중 시험",
+    sampleTrials: "샘플 트라이얼",
+    testRepository: "시험 저장소",
+    interLabVariance: "랩 간 편차",
+    labReviewQueue: "랩 검토 대기열",
+    testCatalogPricing: "시험 카탈로그 & 가격",
+    solarisIrTest: "Solaris IR 시험 (FZ-500)",
+    brandPartners: "브랜드 파트너",
+    factories: "공장",
+    distributors: "디스트리뷰터",
+    distributorDocuments: "디스트리뷰터 문서",
+    labs: "랩",
+    documentLibrary: "문서 라이브러리",
+    productDocuments: "제품 문서 (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "가격 계산기",
+    applicationCalculator: "처리 계산기",
+    fuzeBasics: "FUZE 기초",
+    howFuzeWorks: "FUZE 작동 원리",
+    lifeCycleAnalysis: "전과정 평가",
+    testingValidation: "시험 & 검증",
+    performanceStack: "성능 (F1–F4)",
+    fuzeStory: "FUZE 스토리",
+    applicationMethods: "처리 방법",
+    sustainabilityReport: "지속가능성 보고서",
+    pressKit: "프레스 키트 (관리자)",
+    publicClaims: "공식 주장",
+    complianceCertifications: "규제 & 인증",
+    marketLandscape: "시장 환경",
+    weeklySummary: "주간 요약",
+    weeklyExecReview: "주간 임원 리뷰",
     fuzeAiFaq: "FUZE AI FAQ",
-    myProfile: "내 프로필", notifications: "알림", userManagement: "사용자 관리", accessRequests: "접근 요청",
-    availabilitySettings: "가용성 설정", exchangeRates: "환율", emailTemplates: "이메일 템플릿", auditLog: "감사 로그",
-    orders: "주문", pipeline: "파이프라인", documents: "문서", education: "교육",
-    testResults: "시험 결과", contacts: "연락처", documentCenter: "문서 센터", bookMeeting: "미팅 예약",
-    factorySearch: "공장 검색", pricingEnvironment: "가격 & 환경", sustainability: "지속가능성", esgImpactReport: "ESG 임팩트 보고서",
-    submitFabric: "원단 제출", fabricsAndSubmissions: "원단 & 제출", uploadTestReport: "시험 보고서 업로드",
-    requestTest: "시험 요청", myRequests: "내 요청", orderFuze: "FUZE 주문", pricing: "가격",
-    restockFromFuze: "FUZE에서 보충", factoryOrders: "공장 주문", subDistributorOrders: "서브 디스트리뷰터 주문",
-    inventoryPricing: "재고 & 가격", fabricPortfolio: "원단 포트폴리오", applyForTest: "시험 신청",
-    testReports: "시험 보고서", brandPipelineLeads: "브랜드 파이프라인 (리드)", recipeSearch: "레시피 검색",
-    testCatalog: "시험 카탈로그", uploadReports: "보고서 업로드", uploadHistory: "업로드 기록",
-    formsAndDocuments: "양식 & 문서", labProfile: "랩 프로필",
+    myProfile: "내 프로필",
+    notifications: "알림",
+    userManagement: "사용자 관리",
+    accessRequests: "접근 요청",
+    availabilitySettings: "가용성 설정",
+    exchangeRates: "환율",
+    emailTemplates: "이메일 템플릿",
+    auditLog: "감사 로그",
+    orders: "주문",
+    pipeline: "파이프라인",
+    documents: "문서",
+    education: "교육",
+    testResults: "시험 결과",
+    contacts: "연락처",
+    documentCenter: "문서 센터",
+    bookMeeting: "미팅 예약",
+    factorySearch: "공장 검색",
+    pricingEnvironment: "가격 & 환경",
+    sustainability: "지속가능성",
+    esgImpactReport: "ESG 임팩트 보고서",
+    submitFabric: "원단 제출",
+    fabricsAndSubmissions: "원단 & 제출",
+    uploadTestReport: "시험 보고서 업로드",
+    requestTest: "시험 요청",
+    myRequests: "내 요청",
+    orderFuze: "FUZE 주문",
+    pricing: "가격",
+    restockFromFuze: "FUZE에서 보충",
+    factoryOrders: "공장 주문",
+    subDistributorOrders: "서브 디스트리뷰터 주문",
+    inventoryPricing: "재고 & 가격",
+    fabricPortfolio: "원단 포트폴리오",
+    applyForTest: "시험 신청",
+    testReports: "시험 보고서",
+    brandPipelineLeads: "브랜드 파이프라인 (리드)",
+    recipeSearch: "레시피 검색",
+    testCatalog: "시험 카탈로그",
+    uploadReports: "보고서 업로드",
+    uploadHistory: "업로드 기록",
+    formsAndDocuments: "양식 & 문서",
+    labProfile: "랩 프로필",
   },
 
   // ─── 계정 ──────────────────────────────────
@@ -854,8 +937,14 @@ const ko: Translations = {
     attention: "주의가 필요한 주문",
     restockInFlight: "운송 중 보충",
     recentEvents: "최근 라이프사이클 이벤트",
-    statusDraft: "초안", statusQuoted: "견적", statusPendingApproval: "승인 대기", statusApproved: "승인",
-    statusProcessing: "처리 중", statusShipped: "출하", statusDelivered: "배송 완료", statusCancelled: "취소",
+    statusDraft: "초안",
+    statusQuoted: "견적",
+    statusPendingApproval: "승인 대기",
+    statusApproved: "승인",
+    statusProcessing: "처리 중",
+    statusShipped: "출하",
+    statusDelivered: "배송 완료",
+    statusCancelled: "취소",
     noFactoryOrders: "최근 90일 동안 공장 주문이 없습니다.",
     noBrandAllocations: "최근 90일 동안 브랜드 배정이 없습니다.",
     noActionable: "처리할 주문이 없습니다. 🎉",
@@ -863,9 +952,16 @@ const ko: Translations = {
     noRestockInFlight: "오픈 보충 주문이 없습니다.",
     noRecentEvents: "최근 이벤트가 없습니다.",
     ordersWord: "건",
-    colOrder: "주문", colFactory: "공장", colBrand: "브랜드", colVolume: "수량",
-    colValue: "금액", colDistributor: "디스트리뷰터", colStatus: "상태",
-    tagsSuffix: "태그", directUSA: "미국 직배송", reorderAtPrefix: "재주문 지점",
+    colOrder: "주문",
+    colFactory: "공장",
+    colBrand: "브랜드",
+    colVolume: "수량",
+    colValue: "금액",
+    colDistributor: "디스트리뷰터",
+    colStatus: "상태",
+    tagsSuffix: "태그",
+    directUSA: "미국 직배송",
+    reorderAtPrefix: "재주문 지점",
     loadContext: "주문 대시보드 로드",
     loadFailed: "주문 대시보드를 로드할 수 없습니다",
     networkError: "주문 대시보드 로드 중 네트워크 오류.",
@@ -884,13 +980,17 @@ const ko: Translations = {
     fuzePricing: "FUZE 가격",
     stockOnHand: "보유 재고",
     openOrdersHeader: "오픈 주문",
-    edit: "편집", cancel: "취소", save: "저장",
+    edit: "편집",
+    cancel: "취소",
+    save: "저장",
     pricePerL: "L당 가격",
     pricingNotesPlaceholder: "가격 메모 (선택)",
     savePricing: "가격 저장",
     noPricingSet: "⚠ 가격 미설정",
     perLiter: "/L",
-    litersPh: "리터", bottlesPh: "병", reorderAtPh: "재주문 지점",
+    litersPh: "리터",
+    bottlesPh: "병",
+    reorderAtPh: "재주문 지점",
     saveInventory: "재고 저장",
     bottlesSuffix: "병",
     reorderAtPrefix: "재주문 지점",
@@ -992,8 +1092,7 @@ const ko: Translations = {
     restock: {
       crumbCurrent: "재주문",
       pageTitle: "FUZE에서 재주문",
-      pageSubtitle:
-        "Salt Lake City의 FUZE Direct에서 카보이, 게일로드 또는 컨테이너를 주문하세요.",
+      pageSubtitle: "Salt Lake City의 FUZE Direct에서 카보이, 게일로드 또는 컨테이너를 주문하세요.",
     },
     restockNew: {
       crumbCurrent: "신규",
@@ -1015,14 +1114,12 @@ const ko: Translations = {
     fabricsList: {
       crumbCurrent: "원단",
       pageTitle: "시험된 원단",
-      pageSubtitle:
-        "귀하의 유통 파이프라인을 거친 모든 원단 — 제출, 처리, 시험.",
+      pageSubtitle: "귀하의 유통 파이프라인을 거친 모든 원단 — 제출, 처리, 시험.",
     },
     inventoryView: {
       crumbCurrent: "재고",
       pageTitle: "재고 및 가격",
-      pageSubtitle:
-        "FUZE 보유 재고, 재주문 시점 및 공장에 제공하는 가격 사다리.",
+      pageSubtitle: "FUZE 보유 재고, 재주문 시점 및 공장에 제공하는 가격 사다리.",
     },
     invoicesPage: {
       crumbCurrent: "송장",
@@ -1032,14 +1129,12 @@ const ko: Translations = {
     documentsPage: {
       crumbCurrent: "문서",
       pageTitle: "문서",
-      pageSubtitle:
-        "규정 준수 팩, C of A, BOL, 통관 및 수출입 문서.",
+      pageSubtitle: "규정 준수 팩, C of A, BOL, 통관 및 수출입 문서.",
     },
     testRequestPage: {
       crumbCurrent: "시험 신청",
       pageTitle: "시험 신청",
-      pageSubtitle:
-        "서비스 중인 브랜드 및 공장에 대해 ICP, 항균 또는 기타 시험을 제출합니다.",
+      pageSubtitle: "서비스 중인 브랜드 및 공장에 대해 ICP, 항균 또는 기타 시험을 제출합니다.",
     },
     testReportsPage: {
       crumbCurrent: "시험 보고서",
@@ -1050,8 +1145,7 @@ const ko: Translations = {
     uploadReportPage: {
       crumbCurrent: "보고서 업로드",
       pageTitle: "시험 보고서 업로드",
-      pageSubtitle:
-        "시험 PDF를 끌어다 놓으세요. 파싱하여 올바른 원단에 연결합니다.",
+      pageSubtitle: "시험 PDF를 끌어다 놓으세요. 파싱하여 올바른 원단에 연결합니다.",
     },
     ordersPage: {
       crumbCurrent: "주문",
@@ -1076,8 +1170,7 @@ const ko: Translations = {
     teamPage: {
       crumbCurrent: "팀",
       pageTitle: "팀",
-      pageSubtitle:
-        "팀원 초대, 역할 관리 및 이탈한 멤버의 액세스 해제.",
+      pageSubtitle: "팀원 초대, 역할 관리 및 이탈한 멤버의 액세스 해제.",
     },
   },
 
@@ -1115,7 +1208,8 @@ const ko: Translations = {
   // ─── 생산 배치 ─────────────────────────────
   batches: {
     title: "생산 배치",
-    subtitle: "각 배치에는 QR 스티커 디자인이 인쇄되어 해당 배치의 모든 19 L 통에 동일하게 부착됩니다.",
+    subtitle:
+      "각 배치에는 QR 스티커 디자인이 인쇄되어 해당 배치의 모든 19 L 통에 동일하게 부착됩니다.",
     newBatch: "+ 신규 배치",
     logNew: "신규 생산 배치 기록",
     productionDate: "생산일",
@@ -1237,13 +1331,14 @@ const ko: Translations = {
       uploadFailed: "업로드 실패. 다시 시도해 주세요.",
       savedBanner: "✓ 파일 업로드 및 저장됨",
       savedBlurb:
-        "파일이 시스템에 있습니다. 파서 신뢰도는 자동으로 추출한 데이터 양을 보여줍니다 — 0%에서도 PDF가 저장되며 관리자가 검토합니다. ⏳ \"검토 대기\" 라벨로 표에 표시됩니다.",
+        '파일이 시스템에 있습니다. 파서 신뢰도는 자동으로 추출한 데이터 양을 보여줍니다 — 0%에서도 PDF가 저장되며 관리자가 검토합니다. ⏳ "검토 대기" 라벨로 표에 표시됩니다.',
       parsedReport: "분석된 보고서",
       aiVisionBadge: "🧠 AI 비전",
       aiVisionBlurb:
         "PDF에 텍스트 레이어가 거의 없거나 없었습니다(이미지 스캔). Claude AI 비전이 문서를 직접 읽고 다음 필드를 추출했습니다. 신중히 검토하세요 — 저품질 스캔에서는 추출이 숫자를 놓치거나 잘못 해석할 수 있습니다.",
       confidence: "{count}% 신뢰도",
-      lowConfidence: "낮은 신뢰도 분석. 형식이 아직 지원되지 않을 수 있습니다. 관리자가 업로드된 파일을 검토합니다.",
+      lowConfidence:
+        "낮은 신뢰도 분석. 형식이 아직 지원되지 않을 수 있습니다. 관리자가 업로드된 파일을 검토합니다.",
       fieldTestType: "시험 종류",
       fieldReportNumber: "보고서 #",
       fieldLab: "랩",
@@ -1260,19 +1355,22 @@ const ko: Translations = {
       colLab: "랩 · 일자",
       colAction: "작업",
       statusPending: "⏳ 검토 대기",
-      statusPendingTitle: "성공적으로 저장되었으나 파서가 데이터를 추출할 수 없었습니다. 관리자가 검토하고 연결합니다.",
+      statusPendingTitle:
+        "성공적으로 저장되었으나 파서가 데이터를 추출할 수 없었습니다. 관리자가 검토하고 연결합니다.",
       statusConfirmed: "✓ 확인됨",
       unlinked: "연결되지 않음",
       washes: "{count}회 세탁",
       factoryLabel: "공장: {code}",
       download: "↓ 다운로드",
       awaitingReview: "관리자 검토 대기",
-      footerNote: "보고서는 파서가 자동 연결할 때까지 \"연결되지 않음\"으로 표시됩니다. 24시간 이상 대기 중이면 {email}에 작성해 주세요. 수동으로 연결해 드립니다.",
+      footerNote:
+        '보고서는 파서가 자동 연결할 때까지 "연결되지 않음"으로 표시됩니다. 24시간 이상 대기 중이면 {email}에 작성해 주세요. 수동으로 연결해 드립니다.',
     },
     network: {
       crumbCurrent: "브랜드 네트워크",
       pageTitle: "브랜드 네트워크",
-      pageSubtitle: "Atlas를 통해 공급하는 브랜드와 대기 중인 초대. 초대를 수락하여 브랜드 공급망에 참여합니다.",
+      pageSubtitle:
+        "Atlas를 통해 공급하는 브랜드와 대기 중인 초대. 초대를 수락하여 브랜드 공급망에 참여합니다.",
       loading: "네트워크 로드 중...",
       statBrands: "브랜드",
       statPending: "대기",
@@ -1294,7 +1392,8 @@ const ko: Translations = {
     specs: {
       crumbCurrent: "브랜드 사양",
       pageTitle: "브랜드 사양",
-      pageSubtitle: "공장에서 원단을 구매하는 모든 브랜드의 FUZE 등급 및 ICP 케이던스 요구사항. 각 브랜드가 기대하는 바를 위한 참조 시트로 사용하세요.",
+      pageSubtitle:
+        "공장에서 원단을 구매하는 모든 브랜드의 FUZE 등급 및 ICP 케이던스 요구사항. 각 브랜드가 기대하는 바를 위한 참조 시트로 사용하세요.",
       loading: "사양 로드 중...",
       noBrands: "아직 사양 없음 — 현재 이 공장에 연결된 브랜드가 없습니다.",
       tierLabel: "필요 등급:",
@@ -1309,7 +1408,8 @@ const ko: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE 재고",
       pageTitle: "FUZE 재고",
-      pageSubtitle: "이 공장의 보유 FUZE 및 30일 소비율과 예상 잔여 일수. 보유 = 수령한 주문 − 기록된 소비.",
+      pageSubtitle:
+        "이 공장의 보유 FUZE 및 30일 소비율과 예상 잔여 일수. 보유 = 수령한 주문 − 기록된 소비.",
       loading: "재고 로드 중...",
       onHandLabel: "보유 (L)",
       orderedLabel: "총 주문 (L)",
@@ -1327,7 +1427,8 @@ const ko: Translations = {
     },
     recipeRequests: {
       pageTitle: "레시피 요청",
-      pageSubtitle: "브랜드는 공장의 원단에 대한 FUZE 레시피 요청을 제출합니다. 작업 시작을 위해 확인하세요; 개발 완료 시 FUZE Ops가 검증된 레시피를 첨부합니다.",
+      pageSubtitle:
+        "브랜드는 공장의 원단에 대한 FUZE 레시피 요청을 제출합니다. 작업 시작을 위해 확인하세요; 개발 완료 시 FUZE Ops가 검증된 레시피를 첨부합니다.",
       loading: "요청 로드 중...",
       empty: "아직 레시피 요청이 없습니다.",
       emptyBlurb: "브랜드가 원단 중 하나에 대한 레시피를 요청하면 여기에 표시됩니다.",
@@ -1476,14 +1577,15 @@ const ko: Translations = {
       orderTypePrompt: "무엇을 주문하시겠습니까?",
       calcToggle: "원단 사양에서 계산",
       calcRecommended: "(권장)",
-      calcIntro: "원단 사양을 입력하시면 필요한 정확한 FUZE 용량을 계산해 드립니다 — 손실 버퍼 포함.",
+      calcIntro:
+        "원단 사양을 입력하시면 필요한 정확한 FUZE 용량을 계산해 드립니다 — 손실 버퍼 포함.",
       calcMethodLabel: "처리 방법",
       methodExhaustLabel: "흡진 (염욕)",
       methodExhaustDesc: "욕조 흡진 방법",
       methodPadDryCureLabel: "패드-건조-경화",
       methodPadDryCureDesc: "풀라드 + 건조 + 경화",
       methodSprayLabel: "스프레이",
-      methodSprayDesc: "헤드 간격 6\", 15 m/분",
+      methodSprayDesc: '헤드 간격 6", 15 m/분',
       calcMassLabel: "총 원단 질량 (kg)",
       calcMassPlaceholder: "총 질량을 이미 알고 있는 경우 여기에 입력",
       calcOrCompute: "또는 치수에서 계산",
@@ -1539,20 +1641,23 @@ const ko: Translations = {
       brandsAttributionLabel: "이 주문 대상 브랜드",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ 다른 브랜드 추가",
-      brandsAttributionBlurb: "모든 주문은 최소 하나의 브랜드와 연결되어야 합니다. 이는 계정 관리, 커미션 및 브랜드 환불을 위한 사용량을 추적합니다.",
+      brandsAttributionBlurb:
+        "모든 주문은 최소 하나의 브랜드와 연결되어야 합니다. 이는 계정 관리, 커미션 및 브랜드 환불을 위한 사용량을 추적합니다.",
       brandsAttributionSplit: " 브랜드 간 용량 비율 분할.",
       brandSelectPlaceholder: "브랜드 선택...",
       brandNotListed: "브랜드가 목록에 없습니까? 추가 요청",
       requestNewBrand: "신규 브랜드 요청",
-      requestNewBrandBlurb: "요청을 제출하면 FUZE가 브랜드에 연락하여 시스템에 추가합니다. 브랜드가 승인되면 주문을 계속할 수 있습니다.",
+      requestNewBrandBlurb:
+        "요청을 제출하면 FUZE가 브랜드에 연락하여 시스템에 추가합니다. 브랜드가 승인되면 주문을 계속할 수 있습니다.",
       requestBrandNamePlaceholder: "브랜드 이름 *",
       requestBrandWebsitePlaceholder: "웹사이트 (선택)",
       requestBrandContactPlaceholder: "현지 담당자 (선택)",
       requestBrandSubmit: "브랜드 요청 제출",
       requestBrandSubmitting: "제출 중...",
-      requestBrandSuccess: "브랜드 \"{name}\" 요청이 제출되었습니다! FUZE가 검토하고 연락드립니다.",
+      requestBrandSuccess: '브랜드 "{name}" 요청이 제출되었습니다! FUZE가 검토하고 연락드립니다.',
       requestBrandFailed: "브랜드 요청 제출 실패",
-      atLeastOneBrand: "이 주문 대상 브랜드를 최소 하나 선택하세요. 브랜드가 목록에 없으면 '신규 브랜드 요청'을 사용해 추가하세요.",
+      atLeastOneBrand:
+        "이 주문 대상 브랜드를 최소 하나 선택하세요. 브랜드가 목록에 없으면 '신규 브랜드 요청'을 사용해 추가하세요.",
       allocationsTotalError: "브랜드 용량 할당은 총 100%여야 합니다. 현재: {pct}%",
       fabricLabelOptional: "원단 (선택)",
       fabricSelectPlaceholder: "원단 선택...",
@@ -1568,7 +1673,8 @@ const ko: Translations = {
       additionalNotesLabel: "추가 메모",
       additionalNotesPlaceholder: "이 주문에 대한 특별 지시...",
       sampleSubsidyTitle: "FUZE 샘플 지원",
-      sampleSubsidyBlurb: "FUZE는 신규 계정 개발과 신규 원단 시험을 돕기 위해 샘플 주문 비용의 50%를 보조합니다. 견적에 보조금이 자동으로 반영됩니다.",
+      sampleSubsidyBlurb:
+        "FUZE는 신규 계정 개발과 신규 원단 시험을 돕기 위해 샘플 주문 비용의 50%를 보조합니다. 견적에 보조금이 자동으로 반영됩니다.",
       getQuote: "견적 받기",
       generatingQuote: "견적 생성 중...",
       cancel: "취소",
@@ -1697,8 +1803,7 @@ const ko: Translations = {
     sampleTrial: {
       crumbCurrent: "FUZE 샘플 요청",
       pageTitle: "FUZE 샘플 요청",
-      pageSubtitle:
-        "원단 처리 트라이얼용 제품 샘플 요청. 준비, 배송, 후속 조치합니다.",
+      pageSubtitle: "원단 처리 트라이얼용 제품 샘플 요청. 준비, 배송, 후속 조치합니다.",
       submitButton: "샘플 요청",
       submittingButton: "요청 중…",
       successTitle: "샘플 요청 제출됨",
@@ -1750,8 +1855,7 @@ const ko: Translations = {
       fuzeVolumeLabel: "FUZE 용량",
       distributorTierLabel: "디스트리뷰터 등급",
       quotedPriceLabel: "견적 가격",
-      noPriceWarning:
-        "일치하는 등급 가격 없음 — 승인 전에 디스트리뷰터가 가격을 확인해야 합니다.",
+      noPriceWarning: "일치하는 등급 가격 없음 — 승인 전에 디스트리뷰터가 가격을 확인해야 합니다.",
       warningsHeader: "경고",
       addBrandButton: "+ 브랜드 추가",
       pickBrandPlaceholder: "— 브랜드 선택 —",
@@ -1832,8 +1936,7 @@ const ko: Translations = {
       savingButton: "저장 중…",
       tryAgainButton: "다시 시도",
       micErrorTitle: "마이크 오류",
-      micErrorBody:
-        "마이크에 접근할 수 없었습니다. 브라우저 권한을 확인하고 다시 시도하세요.",
+      micErrorBody: "마이크에 접근할 수 없었습니다. 브라우저 권한을 확인하고 다시 시도하세요.",
     },
   },
 
@@ -1865,8 +1968,7 @@ const ko: Translations = {
       catIcpValidated: "ICP 검증",
       catIcpValidatedDesc: "ICP가 범위 내로 돌아올 때",
       catIcpOverdue: "ICP 주기 연체",
-      catIcpOverdueDesc:
-        "공장이 ICP를 연체할 때 (중요 — 사양 준수를 위해 켜두세요)",
+      catIcpOverdueDesc: "공장이 ICP를 연체할 때 (중요 — 사양 준수를 위해 켜두세요)",
       catOrderPlaced: "주문 접수",
       catOrderPlacedDesc: "새 FUZE 주문이 생성될 때",
       catOrderStatus: "주문 상태 변경",
@@ -1899,8 +2001,12 @@ const ko: Translations = {
     loading: "타임라인 로드 중…",
     notFound: "원단을 찾을 수 없습니다.",
     forbidden: "이 원단의 타임라인에 접근할 권한이 없습니다.",
-    filterAll: "전체", filterSubmissions: "제출", filterTests: "시험", filterRecipes: "레시피",
-    filterOrders: "주문", filterConsumption: "소비",
+    filterAll: "전체",
+    filterSubmissions: "제출",
+    filterTests: "시험",
+    filterRecipes: "레시피",
+    filterOrders: "주문",
+    filterConsumption: "소비",
     empty: "필터와 일치하는 이벤트가 없습니다.",
     print: "인쇄",
   },
@@ -1918,13 +2024,24 @@ const ko: Translations = {
   library: {
     crumbCurrent: "라이브러리",
     pageTitle: "문서 라이브러리",
-    pageSubtitle: "FUZE 참고 문서 — TDS, SDS, 적용 가이드, 지속가능성 데이터 및 기타. 역할에 따라 필터링.",
+    pageSubtitle:
+      "FUZE 참고 문서 — TDS, SDS, 적용 가이드, 지속가능성 데이터 및 기타. 역할에 따라 필터링.",
     loading: "라이브러리 로드 중…",
-    catAll: "전체", catTdsSds: "TDS / SDS", catToxicology: "독성학", catPricing: "가격",
-    catSustainability: "지속가능성", catEducation: "교육", catClaimsCompliance: "주장 & 규제",
-    catApplicationGuide: "적용 가이드", catCaseStudy: "사례 연구",
-    colTitle: "제목", colDescription: "설명", colCategory: "카테고리", colVersion: "버전",
-    colEffective: "시행", colDownload: "다운로드",
+    catAll: "전체",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "독성학",
+    catPricing: "가격",
+    catSustainability: "지속가능성",
+    catEducation: "교육",
+    catClaimsCompliance: "주장 & 규제",
+    catApplicationGuide: "적용 가이드",
+    catCaseStudy: "사례 연구",
+    colTitle: "제목",
+    colDescription: "설명",
+    colCategory: "카테고리",
+    colVersion: "버전",
+    colEffective: "시행",
+    colDownload: "다운로드",
     noDocs: "역할에 대한 문서가 아직 없습니다.",
     download: "↓ 다운로드",
   },
@@ -1933,8 +2050,7 @@ const ko: Translations = {
   admin: {
     commandCenter: {
       pageTitle: "커맨드 센터",
-      pageSubtitle:
-        "FUZE 네트워크 전반에서 진행 중인 모든 것. 30초마다 자동 새로 고침됩니다.",
+      pageSubtitle: "FUZE 네트워크 전반에서 진행 중인 모든 것. 30초마다 자동 새로 고침됩니다.",
       loading: "로딩 중…",
       mActiveBrands: "활성 브랜드 (30일)",
       mShippingFactories: "출하 중인 공장 (30일)",
@@ -1995,7 +2111,7 @@ const ko: Translations = {
       save: "저장",
       saving: "저장 중…",
       cancel: "취소",
-      delConfirm: "템플릿 \"{name}\"을(를) 삭제하시겠습니까?",
+      delConfirm: '템플릿 "{name}"을(를) 삭제하시겠습니까?',
       saveFailed: "저장 실패",
     },
     inventory: {
@@ -2061,8 +2177,7 @@ const ko: Translations = {
       quickSupplyChainBlurb:
         "귀하의 계정용 FUZE 처리 원단을 생산하는 모든 공장 — 제출, 시험 및 소비.",
       quickPricingTitle: "가격 & 물량",
-      quickPricingBlurb:
-        "공급망 전반의 누적 FUZE 소비 — 그리고 현재 할인.",
+      quickPricingBlurb: "공급망 전반의 누적 FUZE 소비 — 그리고 현재 할인.",
       quickFaqTitle: "FUZE FAQ",
       quickFaqBlurb: "FUZE 처리, 시험 등에 대해 질문하세요",
       learnLabel: "FUZE 배우기",
@@ -2073,13 +2188,12 @@ const ko: Translations = {
       gettingStartedTitle: "시작하기",
       gettingStarted1Title: "원단 추가",
       gettingStarted1Body:
-        "원단으로 가서 \"+ 원단 추가\"를 클릭하여 구성, 무게, 조직 세부정보와 함께 원단을 등록하세요.",
+        '원단으로 가서 "+ 원단 추가"를 클릭하여 구성, 무게, 조직 세부정보와 함께 원단을 등록하세요.',
       gettingStarted2Title: "시험 요청",
       gettingStarted2Body:
-        "원단에서 \"시험 요청\"을 클릭하여 시험을 선택하고 FUZE 또는 파트너 랩에 시험 요청을 제출하세요.",
+        '원단에서 "시험 요청"을 클릭하여 시험을 선택하고 FUZE 또는 파트너 랩에 시험 요청을 제출하세요.',
       gettingStarted3Title: "진행 추적",
-      gettingStarted3Body:
-        "제출 페이지에서 파이프라인을 통해 제출을 모니터링하세요.",
+      gettingStarted3Body: "제출 페이지에서 파이프라인을 통해 제출을 모니터링하세요.",
       yourFabricsHeader: "귀하의 원단",
       viewAll: "모두 보기 →",
       colFuzeNumber: "FUZE #",
@@ -2164,8 +2278,7 @@ const ko: Translations = {
       approveFailed: "승인 실패",
       rejectFailed: "거부 실패",
       rejectTitle: "거부 — 사유 필요",
-      rejectHint:
-        "공장(및 FUZE Ops)에 거부 이유를 알려주세요. 그대로 보게 됩니다.",
+      rejectHint: "공장(및 FUZE Ops)에 거부 이유를 알려주세요. 그대로 보게 됩니다.",
       reasonPlaceholder: "간단히 설명 — 무엇이 잘못되었는지, 무엇이 필요한지 등.",
       submitReject: "거부",
       cancel: "취소",
@@ -2495,8 +2608,7 @@ const ko: Translations = {
       unableToLoad: "가격을 로드할 수 없음",
       yourPricing: "귀하의 가격",
       discountPct: "{pct}% 할인",
-      noDiscountFallback:
-        "표준 가격 — 누적 물량이 증가하면 추가 할인이 열립니다.",
+      noDiscountFallback: "표준 가격 — 누적 물량이 증가하면 추가 할인이 열립니다.",
       qualifiedAt: "{liters} 소비 시 자격 획득",
       lifetimeConsumed: "평생 FUZE 소비",
       factoryCountSingular: "{n}개 공장에 걸쳐 · {orders}개 주문{ordersPlural}",
@@ -2533,14 +2645,12 @@ const ko: Translations = {
     storefrontPage: {
       crumbCurrent: "스토어프론트",
       pageTitle: "브랜드 스토어프론트",
-      pageSubtitle:
-        "QR 코드를 스캔할 때 고객이 보는 공개 스토어프론트 페이지를 구성하세요.",
+      pageSubtitle: "QR 코드를 스캔할 때 고객이 보는 공개 스토어프론트 페이지를 구성하세요.",
     },
     testsList: {
       crumbCurrent: "시험",
       pageTitle: "시험 결과",
-      pageSubtitle:
-        "공급망의 원단에 대한 랩 검증 결과.",
+      pageSubtitle: "공급망의 원단에 대한 랩 검증 결과.",
     },
     libraryPage: {
       crumbCurrent: "라이브러리",
@@ -2555,8 +2665,7 @@ const ko: Translations = {
     documentsPage: {
       crumbCurrent: "문서",
       pageTitle: "문서",
-      pageSubtitle:
-        "준수 팩, ESG 스냅샷, 공장과 공유한 프로토콜 문서.",
+      pageSubtitle: "준수 팩, ESG 스냅샷, 공장과 공유한 프로토콜 문서.",
     },
     testRequestNew: {
       crumbCurrent: "새 시험 요청",
@@ -2610,7 +2719,8 @@ const ko: Translations = {
       pageSubtitle:
         "귀하가 원단을 시험하는 모든 브랜드의 사양. 올바른 등급과 주기에 따라 결과를 평가하는 데 사용하세요.",
       loading: "사양 로딩 중…",
-      noBrands: "아직 브랜드 사양이 없습니다 — 귀하가 다루는 공장들 중 현재 규정된 사양을 가진 브랜드에 연결된 공장이 없습니다.",
+      noBrands:
+        "아직 브랜드 사양이 없습니다 — 귀하가 다루는 공장들 중 현재 규정된 사양을 가진 브랜드에 연결된 공장이 없습니다.",
       tierLabel: "필수 등급:",
       cadenceHeader: "ICP 주기",
       cadenceEveryOrders: "{n} 주문마다",
@@ -2663,14 +2773,12 @@ const ko: Translations = {
     formsPage: {
       crumbCurrent: "양식",
       pageTitle: "랩 양식",
-      pageSubtitle:
-        "각 시험 실행과 함께 팀이 작성하는 랩 양식 템플릿.",
+      pageSubtitle: "각 시험 실행과 함께 팀이 작성하는 랩 양식 템플릿.",
     },
     catalogPage: {
       crumbCurrent: "시험 카탈로그",
       pageTitle: "시험 카탈로그",
-      pageSubtitle:
-        "이 랩이 제공하는 시험, 처리 일수, 가격 및 방법론 노트.",
+      pageSubtitle: "이 랩이 제공하는 시험, 처리 일수, 가격 및 방법론 노트.",
     },
     labTestsPage: {
       crumbCurrent: "랩 시험",
@@ -2680,20 +2788,17 @@ const ko: Translations = {
     uploadsPage: {
       crumbCurrent: "업로드",
       pageTitle: "업로드된 보고서",
-      pageSubtitle:
-        "귀하의 랩 팀이 업로드한 시험 보고서, 파싱 상태 포함.",
+      pageSubtitle: "귀하의 랩 팀이 업로드한 시험 보고서, 파싱 상태 포함.",
     },
     uploadPage: {
       crumbCurrent: "업로드",
       pageTitle: "시험 보고서 업로드",
-      pageSubtitle:
-        "랩 PDF를 끌어다 놓으세요. 결과 필드를 파싱하여 올바른 원단에 연결합니다.",
+      pageSubtitle: "랩 PDF를 끌어다 놓으세요. 결과 필드를 파싱하여 올바른 원단에 연결합니다.",
     },
     requestsPage: {
       crumbCurrent: "요청",
       pageTitle: "시험 요청",
-      pageSubtitle:
-        "귀하의 랩에 할당된 활성 요청. 수락하여 가져오거나, 거부하여 반송하세요.",
+      pageSubtitle: "귀하의 랩에 할당된 활성 요청. 수락하여 가져오거나, 거부하여 반송하세요.",
     },
     libraryPage: {
       crumbCurrent: "라이브러리",
@@ -2708,14 +2813,12 @@ const ko: Translations = {
     profilePage: {
       crumbCurrent: "프로필",
       pageTitle: "랩 프로필",
-      pageSubtitle:
-        "랩의 연락처 정보, 역량 및 처리 시간을 업데이트하세요.",
+      pageSubtitle: "랩의 연락처 정보, 역량 및 처리 시간을 업데이트하세요.",
     },
     teamPage: {
       crumbCurrent: "팀",
       pageTitle: "팀",
-      pageSubtitle:
-        "팀원 초대, 역할 관리 및 이탈한 멤버의 액세스 해제.",
+      pageSubtitle: "팀원 초대, 역할 관리 및 이탈한 멤버의 액세스 해제.",
     },
     documentsPage: {
       crumbCurrent: "문서",
@@ -2725,22 +2828,24 @@ const ko: Translations = {
     creditsPage: {
       crumbCurrent: "크레딧",
       pageTitle: "랩 크레딧",
-      pageSubtitle:
-        "귀하의 계정에 남아있는 선불 시험 크레딧, 소비 기록 포함.",
+      pageSubtitle: "귀하의 계정에 남아있는 선불 시험 크레딧, 소비 기록 포함.",
     },
     wizardPage: {
       crumbCurrent: "마법사",
       pageTitle: "시험 마법사",
-      pageSubtitle:
-        "이 시험 유형에 대한 단계별 랩 양식. 진행하면서 저장하세요.",
+      pageSubtitle: "이 시험 유형에 대한 단계별 랩 양식. 진행하면서 저장하세요.",
     },
   },
 
   // ─── 제품 문서 ─────────────────────────────
   productDocs: {
     title: "제품 문서",
-    subtitle: "전 제품 공통 문서 (TDS, SDS, 적용 가이드). 정적이며 모든 배치에 적용됩니다. 배치별 COA는 생산 배치에서 업로드됩니다.",
-    upload: "업로드", update: "업데이트", cancel: "취소", save: "저장",
+    subtitle:
+      "전 제품 공통 문서 (TDS, SDS, 적용 가이드). 정적이며 모든 배치에 적용됩니다. 배치별 COA는 생산 배치에서 업로드됩니다.",
+    upload: "업로드",
+    update: "업데이트",
+    cancel: "취소",
+    save: "저장",
     noDoc: "문서가 아직 업로드되지 않았습니다.",
     uploadedBy: "업로더",
     viewFile: "파일 보기 →",
@@ -2785,8 +2890,7 @@ const ko: Translations = {
     cookbookNote1:
       "농도는 욕조 크기에 따라 변하지 않습니다 — 각 단계 카드의 g/L 수치를 참조하십시오. 위 표는",
     cookbookNote2: "FUZE 스톡의 총 질량",
-    cookbookNote3:
-      "을 보여줍니다. 그런 다음 DI 물로 욕조 부피까지 채우십시오.",
+    cookbookNote3: "을 보여줍니다. 그런 다음 DI 물로 욕조 부피까지 채우십시오.",
     pickupShort: "픽업",
     stockShort: "스톡 FUZE",
     adjustmentTitle: "젖은 투입 원단을 위한 생산 조정 — 욕조 1L당 FUZE g",
@@ -2803,7 +2907,7 @@ const ko: Translations = {
     effectivePickup: "유효 픽업",
     tooWet: "너무 젖음",
     adjustmentFooter:
-      "\"너무 젖음\"은 투입 수분이 패더의 평형 픽업 이상이라는 의미입니다 — 원단이 해당 단계 목표에서 추가 FUZE 욕조를 받을 수 없습니다. 처리 전에 원단을 더 건조시키거나, 더 진한 욕조를 사용하십시오(낮은 단계 → 높은 mg/kg 기준 레시피).",
+      '"너무 젖음"은 투입 수분이 패더의 평형 픽업 이상이라는 의미입니다 — 원단이 해당 단계 목표에서 추가 FUZE 욕조를 받을 수 없습니다. 처리 전에 원단을 더 건조시키거나, 더 진한 욕조를 사용하십시오(낮은 단계 → 높은 mg/kg 기준 레시피).',
     measurements: "측정",
     triplicateRuns: "3회 샘플 실행",
     run: "회",
@@ -2924,8 +3028,7 @@ const ko: Translations = {
   verifyBatch: {
     authRequired: "Atlas 로그인 필요",
     authBatchPrefix: "배치",
-    authBlurb:
-      "세부 정보 — COA, TDS, SDS 포함 — 는 Atlas 사용자에게만 제공됩니다.",
+    authBlurb: "세부 정보 — COA, TDS, SDS 포함 — 는 Atlas 사용자에게만 제공됩니다.",
     loginCta: "Atlas 로그인 →",
     noAccountQuestion: "계정이 없으신가요? 문의처:",
     notFoundTitle: "배치를 찾을 수 없습니다",
@@ -3007,7 +3110,8 @@ const ko: Translations = {
     sampleConditionPlaceholder: "양호, 손상 등",
     saveChanges: "변경사항 저장",
     advanceTo: "{status}(으)로 진행하시겠습니까?",
-    advanceMessage: "배송 상태가 업데이트되고 보관 체인 이벤트가 기록됩니다. 이 작업은 관리자가 되돌릴 수 있습니다.",
+    advanceMessage:
+      "배송 상태가 업데이트되고 보관 체인 이벤트가 기록됩니다. 이 작업은 관리자가 되돌릴 수 있습니다.",
     updateTo: "{status}(으)로 업데이트",
     statusUpdated: "배송 상태가 {status}(으)로 업데이트되었습니다",
     failedUpdateStatus: "배송 상태 업데이트 실패",
@@ -3098,7 +3202,8 @@ const ko: Translations = {
     moveBrandHint: "이 연락처를 다른 브랜드로 이동합니다 (이직, M&A 등)",
     moveBrandBtn: "↪ 다른 브랜드로 이동",
     moveContactTitle: "연락처를 다른 브랜드로 이동",
-    moveContactDesc: "감사 추적을 유지하기 위해 기존 브랜드와 새 브랜드의 타임라인 모두에 노트가 기록됩니다.",
+    moveContactDesc:
+      "감사 추적을 유지하기 위해 기존 브랜드와 새 브랜드의 타임라인 모두에 노트가 기록됩니다.",
     searchBrands: "브랜드 검색...",
     noMatches: "일치 항목 없음.",
     current: "(현재)",
@@ -3120,7 +3225,8 @@ const ko: Translations = {
     subject: "제목",
     message: "메시지",
     attachments: "첨부 파일",
-    attachmentsHint: "파일을 여기에 끌어다 놓거나 클릭하여 첨부하십시오 (PDF, DOCX, 이미지 등 — 총 25 MB)",
+    attachmentsHint:
+      "파일을 여기에 끌어다 놓거나 클릭하여 첨부하십시오 (PDF, DOCX, 이미지 등 — 총 25 MB)",
     attachmentsExceed: "첨부 파일이 총 25 MB를 초과합니다 — Resend가 거부합니다.",
     removeFile: "{name} 제거",
     sending: "전송 중…",
@@ -3228,7 +3334,7 @@ const ko: Translations = {
     days: "일수",
     rush: "긴급",
     preferredLabel: "우선 선택",
-    deletePrompt: "\"{name}\"을(를) 삭제하시겠습니까?",
+    deletePrompt: '"{name}"을(를) 삭제하시겠습니까?',
     uploadedToast: "{name} 업로드 완료",
     deletedToast: "{name} 삭제 완료",
     labAdded: "랩이 성공적으로 추가되었습니다",
@@ -3241,14 +3347,16 @@ const ko: Translations = {
   educationMain: {
     kicker: "FUZE 기초",
     pageTitle: "FUZE가 실제로 작동하는 방식 — 그리고 차별점",
-    pageIntro: "FUZE가 원단에 무엇을 도포하는지, 박테리아를 어떻게 사멸시키는지, 어떤 시험이 이를 올바르게 측정하는지, 그리고 브랜드가 금속 이온 / zinc / QAC 경쟁사와 당사 사이에서 선택할 때 이것이 어떤 의미를 갖는지에 관한 4개 섹션 입문서입니다.",
+    pageIntro:
+      "FUZE가 원단에 무엇을 도포하는지, 박테리아를 어떻게 사멸시키는지, 어떤 시험이 이를 올바르게 측정하는지, 그리고 브랜드가 금속 이온 / zinc / QAC 경쟁사와 당사 사이에서 선택할 때 이것이 어떤 의미를 갖는지에 관한 4개 섹션 입문서입니다.",
     forBrands: "브랜드용",
     forFactories: "공장용",
     forDistributors: "디스트리뷰터용",
     forSalesReps: "영업 담당자용",
     segmentKicker: "세그먼트별 피치",
     segmentTitle: "귀사 산업에 맞춘 FUZE",
-    segmentIntro: "위의 과학은 보편적으로 적용됩니다. 아래 각 세그먼트에는 권장 FUZE 등급 사다리, 시험 스택, 규제 체크 항목, 그리고 해당 대상에 맞춘 아웃리치 훅이 포함되어 있습니다.",
+    segmentIntro:
+      "위의 과학은 보편적으로 적용됩니다. 아래 각 세그먼트에는 권장 FUZE 등급 사다리, 시험 스택, 규제 체크 항목, 그리고 해당 대상에 맞춘 아웃리치 훅이 포함되어 있습니다.",
     openSegment: "세그먼트 페이지 열기 →",
     dosageKicker: "섹션 1 — 풋프린트",
     mechanismKicker: "섹션 2 — 메커니즘",
@@ -3391,7 +3499,8 @@ const ko: Translations = {
     notes: "노트",
     saveChanges: "변경사항 저장",
     deleteRecipeTitle: "레시피를 삭제하시겠습니까?",
-    deleteRecipeMsg: "이 레시피가 라이브러리에서 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
+    deleteRecipeMsg:
+      "이 레시피가 라이브러리에서 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
     deleteRecipeConfirm: "레시피 삭제",
     recipeCreated: "레시피가 생성되었습니다",
     failedCreate: "레시피 생성 실패",
@@ -3399,7 +3508,7 @@ const ko: Translations = {
     failedUpdate: "레시피 업데이트 실패",
     recipeDeleted: "레시피가 삭제되었습니다",
     failedDelete: "레시피 삭제 실패",
-    recipeCloned: "레시피가 \"{name}\"(으)로 복제되었습니다",
+    recipeCloned: '레시피가 "{name}"(으)로 복제되었습니다',
     failedClone: "레시피 복제 실패",
     copySuffix: "(복사본)",
   },
@@ -3460,7 +3569,7 @@ const ko: Translations = {
     estimatedTotal: "예상 총액:",
     cancelBtn: "취소",
     createBtn: "PO 생성 및 초안 저장",
-    noRequestsWithStatus: "\"{label}\" 상태의 시험 요청이 없습니다",
+    noRequestsWithStatus: '"{label}" 상태의 시험 요청이 없습니다',
     noRequestsYet: "아직 시험 요청이 없습니다",
     createFirst: "첫 시험 요청을 생성하십시오",
     returnedForRevision: "수정을 위해 반환됨",
@@ -3577,7 +3686,7 @@ const ko: Translations = {
     manageCategoryTooltip: "카테고리 관리",
     noDocsThisCategory: "이 카테고리에 문서가 없습니다.",
     noDocsYet: "아직 업로드된 컴플라이언스 문서가 없습니다.",
-    getStartedHint: "\"문서 업로드\"를 클릭하여 시작하십시오.",
+    getStartedHint: '"문서 업로드"를 클릭하여 시작하십시오.',
     colDocument: "문서",
     colCategory: "카테고리",
     colVersion: "버전",
@@ -3615,7 +3724,8 @@ const ko: Translations = {
     saveChanges: "변경사항 저장",
     cancel: "취소",
     deleteDocConfirmTitle: "문서를 삭제하시겠습니까?",
-    deleteDocConfirmMsg: "이 컴플라이언스 문서가 라이브러리에서 영구적으로 제거됩니다. 이 작업은 되돌릴 수 없습니다.",
+    deleteDocConfirmMsg:
+      "이 컴플라이언스 문서가 라이브러리에서 영구적으로 제거됩니다. 이 작업은 되돌릴 수 없습니다.",
     deleteDocConfirmBtn: "문서 삭제",
     manageHeaderTemplate: "관리: {icon} {label}",
     inCategoryCount: "이 카테고리에 {count}개 {label}",
@@ -3666,20 +3776,26 @@ const ko: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE 인증 시험 프로토콜",
-    metaDescription: "FUZE 처리 원단을 위한 필수 시험 프로토콜. ICP 우선 검증, UV 전용 살균, 저황 성장 배지, ASTM E2149를 주 시험으로 사용.",
+    metaDescription:
+      "FUZE 처리 원단을 위한 필수 시험 프로토콜. ICP 우선 검증, UV 전용 살균, 저황 성장 배지, ASTM E2149를 주 시험으로 사용.",
     breadcrumbEducation: "교육",
     breadcrumbCurrent: "인증 시험 프로토콜",
     requiredReadingBadge: "필수 읽기",
     pageTitle: "FUZE 인증 시험 프로토콜",
-    heroBlurb: "이것은 FUZE Technologies가 지원하는 유일한 시험 프로토콜입니다. 일체의 변경 — 다른 살균 방법, 다른 성장 배지, 다른 접촉 시간, ICP 검증 생략 — 은 결과를 무효화하며 모든 사람의 시간과 비용을 낭비합니다. 시험을 요청하거나, Atlas 접근을 신청하거나, 어떤 랩에든 샘플을 발송하기 전에 이 페이지를 끝까지 읽으십시오.",
+    heroBlurb:
+      "이것은 FUZE Technologies가 지원하는 유일한 시험 프로토콜입니다. 일체의 변경 — 다른 살균 방법, 다른 성장 배지, 다른 접촉 시간, ICP 검증 생략 — 은 결과를 무효화하며 모든 사람의 시간과 비용을 낭비합니다. 시험을 요청하거나, Atlas 접근을 신청하거나, 어떤 랩에든 샘플을 발송하기 전에 이 페이지를 끝까지 읽으십시오.",
     sevenRulesLabel: "일곱 가지 규칙",
-    rule1: "ICP 우선. 어떤 항균 시험도 mg/kg 단위의 원단 로딩에 대한 ICP 확인 없이 시작되지 않습니다.",
-    rule2: "살균은 UV 전용. 120°C 오토클레이브는 나일론, 폴리에스터 및 합성 혼방을 손상시키며 — 시험을 망칩니다.",
+    rule1:
+      "ICP 우선. 어떤 항균 시험도 mg/kg 단위의 원단 로딩에 대한 ICP 확인 없이 시작되지 않습니다.",
+    rule2:
+      "살균은 UV 전용. 120°C 오토클레이브는 나일론, 폴리에스터 및 합성 혼방을 손상시키며 — 시험을 망칩니다.",
     rule3: "성장 배지는 저황. Mueller Hinton Broth가 권장됩니다.",
     rule4: "ASTM E2149 접촉 시간은 최소 24시간. 시험 균주로 E. coli를 사용합니다.",
     rule5: "ASTM E2149는 모든 FUZE 등급에 대한 주 권장 시험입니다.",
-    rule6: "AATCC 100, ISO 20743 및 JIS L 1902은 UV 살균이 적용된 ICP ≥ 1.0 mg/kg (F1 풀 스펙트럼)에서만 지원됩니다.",
-    rule7: "방법에 맞는 시험 균주를 사용하십시오 (§4b 표 참조). 항취 / 액티브웨어 클레임의 경우 Moraxella osloensis를 실행합니다.",
+    rule6:
+      "AATCC 100, ISO 20743 및 JIS L 1902은 UV 살균이 적용된 ICP ≥ 1.0 mg/kg (F1 풀 스펙트럼)에서만 지원됩니다.",
+    rule7:
+      "방법에 맞는 시험 균주를 사용하십시오 (§4b 표 참조). 항취 / 액티브웨어 클레임의 경우 Moraxella osloensis를 실행합니다.",
     section1Title: "ICP 우선 — 예외 없음",
     section2Title: "살균 — UV 전용",
     section3Title: "성장 배지 — 저황",
@@ -3704,20 +3820,24 @@ const ko: Translations = {
     antiOdorBadge: "항취 포지셔닝 — Moraxella가 중요한 이유",
     runItLabel: "실행 방법:",
     questionsCardTitle: "프로토콜에 대한 질문이 있으신가요?",
-    questionsCardBlurb: "FUZE AI FAQ 채팅에서 문의하십시오 — 이 프로토콜이 색인되어 있어 ICP 임계값, 랩 선택, 샘플 준비, 시험 시퀀싱, 또는 랩에 올바른 조건을 요청하는 방법에 대한 구체적인 질문에 답변할 수 있습니다.",
+    questionsCardBlurb:
+      "FUZE AI FAQ 채팅에서 문의하십시오 — 이 프로토콜이 색인되어 있어 ICP 임계값, 랩 선택, 샘플 준비, 시험 시퀀싱, 또는 랩에 올바른 조건을 요청하는 방법에 대한 구체적인 질문에 답변할 수 있습니다.",
     openFaqBtn: "FUZE AI FAQ 열기 →",
-    versionFooter: "프로토콜 v1.0 · 발행일 2026-05-20 · BV Hong Kong 검증 배터리 (2026년 5월) 및 CAI-Textile 실패 조사 기반. 업데이트는 분기별로 발행됩니다.",
+    versionFooter:
+      "프로토콜 v1.0 · 발행일 2026-05-20 · BV Hong Kong 검증 배터리 (2026년 5월) 및 CAI-Textile 실패 조사 기반. 업데이트는 분기별로 발행됩니다.",
   },
 
   educationLifecycle: {
     metaTitle: "FUZE 수명 주기 분석",
-    metaDescription: "FUZE 항균 텍스타일 가공의 요람부터 무덤까지 LCA — 생산, 유통, 도포, 사용 단계, 수명 종료.",
+    metaDescription:
+      "FUZE 항균 텍스타일 가공의 요람부터 무덤까지 LCA — 생산, 유통, 도포, 사용 단계, 수명 종료.",
     backLink: "← FUZE 기초로 돌아가기",
     heroEyebrow: "수명 주기 분석",
     heroTitle: "FUZE — 요람부터 무덤까지",
     heroBlurbPrefix: "FUZE 항균 가공의 구조화된 5단계 환경 프로파일,",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA 프레임워크 기반. 기능 단위: F1 처리 편직 원단 1제곱미터 (200 g/m², 100회 산업 세탁 사이클). 시스템 경계: 요람부터 무덤까지, 제외 없음.",
+    heroBlurbSuffix:
+      " LCA 프레임워크 기반. 기능 단위: F1 처리 편직 원단 1제곱미터 (200 g/m², 100회 산업 세탁 사이클). 시스템 경계: 요람부터 무덤까지, 제외 없음.",
     badgeBrandTeams: "브랜드 지속 가능성 팀용",
     badgeFramework: "ISO 14040 / 14044 프레임워크",
     badgeCradle: "요람부터 무덤까지",
@@ -3726,43 +3846,53 @@ const ko: Translations = {
     stageOfTemplate: "5단계 중 {n}단계 — {label}",
     compareEyebrow: "비교 분석",
     compareTitle: "FUZE vs. 기존 항균 화학",
-    compareBlurb: "의류 및 홈텍스타일 마감에 사용되는 가장 일반적인 세 가지 기존 화학물질과 나란히 비교.",
+    compareBlurb:
+      "의류 및 홈텍스타일 마감에 사용되는 가장 일반적인 세 가지 기존 화학물질과 나란히 비교.",
     compareColAttribute: "속성",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "가장 본질적인 차이는 원단 위의 활성 로딩입니다. FUZE는 기존의 용출 화학보다 50~500배 낮은 활성 로딩에서 동등 또는 우수한 항균 성능을 달성합니다 — 이는 모든 후속 수명 주기 단계에서 FUZE의 환경 프로파일을 견인하는 근본적인 동인입니다.",
+    compareFooter:
+      "가장 본질적인 차이는 원단 위의 활성 로딩입니다. FUZE는 기존의 용출 화학보다 50~500배 낮은 활성 로딩에서 동등 또는 우수한 항균 성능을 달성합니다 — 이는 모든 후속 수명 주기 단계에서 FUZE의 환경 프로파일을 견인하는 근본적인 동인입니다.",
     headlineEyebrow: "헤드라인",
     headlineNumber: "50~500배",
     headlineMid: " 더 낮은 활성 로딩, 그러나 ",
     headlineEquivalent: "동등 또는 우수한",
     headlineSuffix: " 항균 성능",
-    headlineBlurb: "기존 금속 이온, 금속 염화물 및 4급 암모늄 마감 대비. 활성이 적다는 것은 원료가 적고, 세탁 폐수가 적고, 폐수 처리 부하가 적으며, 모든 후속 수명 주기 단계에서 환경 배출이 적다는 의미입니다.",
+    headlineBlurb:
+      "기존 금속 이온, 금속 염화물 및 4급 암모늄 마감 대비. 활성이 적다는 것은 원료가 적고, 세탁 폐수가 적고, 폐수 처리 부하가 적으며, 모든 후속 수명 주기 단계에서 환경 배출이 적다는 의미입니다.",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® 승인",
     badgeEPA: "EPA 연방 등록",
     badgePFASfree: "PFAS-free",
     esgTitle: "이것이 귀사 ESG / 지속 가능성 보고서에서 의미하는 바",
     esgBullet1Title: "순환 원료 클레임",
-    esgBullet1Text: " — FUZE는 수명이 다한 전자제품에서 생산되어 귀사의 순환 경제 약속을 뒷받침합니다.",
+    esgBullet1Text:
+      " — FUZE는 수명이 다한 전자제품에서 생산되어 귀사의 순환 경제 약속을 뒷받침합니다.",
     esgBullet2Title: "넷제로 가능한 생산",
     esgBullet2Text: " — 생산 셀은 태양광 호환이며, 공급망 상류의 재생 에너지 약속을 뒷받침합니다.",
     esgBullet3Title: "제로 세탁 폐수 금속 배출",
-    esgBullet3Text: " — FUZE는 설계상 비용출형입니다. 이 마감으로 인한 도시 수처리 부담에 대한 후속 기여 = 0.",
+    esgBullet3Text:
+      " — FUZE는 설계상 비용출형입니다. 이 마감으로 인한 도시 수처리 부담에 대한 후속 기여 = 0.",
     esgBullet4Title: "PFAS-free, 포름알데히드 free, 바인더 free",
     esgBullet4Text: " — 기존 화학이 요구하는 모든 석유화학 투입을 FUZE는 제거합니다.",
     esgBullet5Title: "기계적 및 화학적 재활용 호환",
-    esgBullet5Text: " — 처리된 물품은 회수된 섬유 스트림을 오염시키지 않고 귀사의 순환성 프로그램에 다시 들어갈 수 있습니다.",
+    esgBullet5Text:
+      " — 처리된 물품은 회수된 섬유 스트림을 오염시키지 않고 귀사의 순환성 프로그램에 다시 들어갈 수 있습니다.",
     esgBullet6Title: "ZDHC MRSL 호환",
     esgBullet6Text: " — 플래그된 물질 없음. ZDHC 적합성 레벨 3과 호환.",
     methodologyEyebrow: "방법론 노트",
     methodologyTitle: "ASTM E2149가 FUZE의 주요 효능 시험인 이유",
-    methodologyPara1: "브랜드 지속 가능성 팀은 종종 왜 F3 및 F4에서 FUZE 주요 효능 시험이 AATCC 100이 아닌 ASTM E2149로 보고되는지 묻습니다. 간단한 답변: ASTM E2149는 비용출형 접촉 사멸 화학을 위해 설계된 동적 접촉 시험입니다. 박테리아 세포와 메타머티리얼이 결합된 섬유 표면 간의 직접적인 물리적 접촉을 보상합니다 — 이것이 정확히 FUZE의 메커니즘입니다.",
-    methodologyPara2Lead: "AATCC 100은 접종된 쿠폰 주위에 원단 층을 쌓고 살아남은 콜로니 형성 단위를 측정합니다. 이것은 ",
+    methodologyPara1:
+      "브랜드 지속 가능성 팀은 종종 왜 F3 및 F4에서 FUZE 주요 효능 시험이 AATCC 100이 아닌 ASTM E2149로 보고되는지 묻습니다. 간단한 답변: ASTM E2149는 비용출형 접촉 사멸 화학을 위해 설계된 동적 접촉 시험입니다. 박테리아 세포와 메타머티리얼이 결합된 섬유 표면 간의 직접적인 물리적 접촉을 보상합니다 — 이것이 정확히 FUZE의 메커니즘입니다.",
+    methodologyPara2Lead:
+      "AATCC 100은 접종된 쿠폰 주위에 원단 층을 쌓고 살아남은 콜로니 형성 단위를 측정합니다. 이것은 ",
     methodologyPara2Em: "용출형",
-    methodologyPara2Suffix: " 항균제용으로 설계되었습니다 — 주변 수분으로 이온을 방출하고 그 이온장을 통해 박테리아를 사멸시키는 화학물질입니다. 층상 구조는 용출형 화학에 유리합니다; 방출된 이온이 층간 공간을 포화시킵니다.",
-    methodologyPara3: "FUZE는 메타머티리얼 밀도가 시험 형상을 극복하기에 충분한 상위 등급 (F1 및 F2)에서 AATCC 100을 통과합니다. F3 및 F4의 경우 적절한 주요 효능 시험은 ASTM E2149입니다. 브랜드 감사는 4개 등급 모두에서 ASTM E2149를 받으며 F1 및 F2에서 보완적 관점으로 AATCC 100을 함께 받습니다.",
+    methodologyPara2Suffix:
+      " 항균제용으로 설계되었습니다 — 주변 수분으로 이온을 방출하고 그 이온장을 통해 박테리아를 사멸시키는 화학물질입니다. 층상 구조는 용출형 화학에 유리합니다; 방출된 이온이 층간 공간을 포화시킵니다.",
+    methodologyPara3:
+      "FUZE는 메타머티리얼 밀도가 시험 형상을 극복하기에 충분한 상위 등급 (F1 및 F2)에서 AATCC 100을 통과합니다. F3 및 F4의 경우 적절한 주요 효능 시험은 ASTM E2149입니다. 브랜드 감사는 4개 등급 모두에서 ASTM E2149를 받으며 F1 및 F2에서 보완적 관점으로 AATCC 100을 함께 받습니다.",
     ctaBack: "← FUZE 기초로 돌아가기",
     ctaStory: "FUZE 스토리 →",
     ctaApplication: "도포 방법 →",
@@ -3851,12 +3981,14 @@ const ko: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "요청이 제출되었습니다",
-    submittedBlurb: "FUZE 파트너 공장이 되는 것에 관심을 가져 주셔서 감사합니다. 저희 팀에서 신청을 검토하고 2-3 영업일 이내에 연락 드리겠습니다.",
+    submittedBlurb:
+      "FUZE 파트너 공장이 되는 것에 관심을 가져 주셔서 감사합니다. 저희 팀에서 신청을 검토하고 2-3 영업일 이내에 연락 드리겠습니다.",
     alreadyHaveAccount: "이미 계정이 있으신가요?",
     signIn: "로그인",
     pageEyebrow: "공장 포털 접근 요청",
     cardTitle: "포털 접근 요청",
-    cardBlurb: "FUZE 공장 포털 접근을 요청하려면 아래 양식을 작성하십시오. 원단 제출 관리, FUZE 처리 추적, 브랜드와 협업하십시오.",
+    cardBlurb:
+      "FUZE 공장 포털 접근을 요청하려면 아래 양식을 작성하십시오. 원단 제출 관리, FUZE 처리 추적, 브랜드와 협업하십시오.",
     section1Title: "귀하의 정보",
     section2Title: "공장 세부 정보",
     section3Title: "공장 역량",
@@ -3964,7 +4096,7 @@ const ko: Translations = {
     modalTitle: "접근 요청 승인",
     modalFromTemplate: " 으로부터: ",
     modalProvidedLabel: "제공된 회사명:",
-    modalSaveAsLabel: "다음으로 저장 (필요시 편집 — 예: 도시 추가 \"BV Xiaoxing\"):",
+    modalSaveAsLabel: '다음으로 저장 (필요시 편집 — 예: 도시 추가 "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "표준 회사명",
     modalRequestSuffix: " 요청",
     modalTypeChangedTemplate: "(원래 {type} — 변경됨)",
@@ -3983,18 +4115,20 @@ const ko: Translations = {
     modalRoleSalesManager: "영업 매니저",
     modalRoleEmployee: "직원",
     modalRoleAdmin: "관리자",
-    modalInternalNote: "✓ 내부 사용자 — 브랜드/공장/랩/디스트리뷰터를 생성하거나 연결하지 않습니다.",
+    modalInternalNote:
+      "✓ 내부 사용자 — 브랜드/공장/랩/디스트리뷰터를 생성하거나 연결하지 않습니다.",
     modalLinkExisting: "기존 {entity}에 연결:",
     modalSearchPlaceholder: "{entities} 검색...",
     modalNoMatching: "일치하는 {entities}을(를) 찾을 수 없습니다",
-    modalCrossTypeHeader: "💡 다른 엔티티 유형에서 일치 항목을 찾았습니다 — 이 중 하나를 의미하셨나요?",
+    modalCrossTypeHeader:
+      "💡 다른 엔티티 유형에서 일치 항목을 찾았습니다 — 이 중 하나를 의미하셨나요?",
     modalSwitchToTemplate: "{type}(으)로 전환",
     modalCreateNew: "+ 새 {entity} 생성:",
     modalSelectOrCreate: "기존 {entity}을(를) 선택하거나 새로 생성하십시오",
     modalCancelBtn: "취소",
     modalApproveAsTemplate: "{role}(으)로 승인",
     modalApproveLinkTemplate: "승인 및 {name}에 연결",
-    modalApproveCreateTemplate: "승인 및 \"{name}\" 생성",
+    modalApproveCreateTemplate: '승인 및 "{name}" 생성',
     modalApproveCreateFallback: "회사",
     factoriesPlural: "공장",
     entityPluralSuffix: "",
@@ -4012,7 +4146,8 @@ const ko: Translations = {
     cancelBtn: "취소",
     addUserBtn: "+ 사용자 추가",
     unassignedHeaderTemplate: "엔티티 배정이 누락된 활성 {label} {count}명",
-    unassignedBlurb: "이 사용자들은 브랜드/공장/디스트리뷰터/랩 연결이 필요한 역할이지만 설정되지 않았습니다. 로그인은 가능하지만 배정하기 전까지 포털이 비어 있습니다.",
+    unassignedBlurb:
+      "이 사용자들은 브랜드/공장/디스트리뷰터/랩 연결이 필요한 역할이지만 설정되지 않았습니다. 로그인은 가능하지만 배정하기 전까지 포털이 비어 있습니다.",
     missingLabel: " — {entity} 누락",
     fixBtn: "수정 →",
     addFormTitle: "새 사용자 추가",
@@ -4082,7 +4217,8 @@ const ko: Translations = {
     deleteConfirmPre: "다음을 ",
     deleteConfirmEm: "영구적으로 삭제",
     deleteConfirmFromSystem: "합니다.",
-    deleteIrreversible: "이 작업은 되돌릴 수 없습니다. 연관된 모든 데이터 (알림, 감사 로그, 노트)도 제거됩니다.",
+    deleteIrreversible:
+      "이 작업은 되돌릴 수 없습니다. 연관된 모든 데이터 (알림, 감사 로그, 노트)도 제거됩니다.",
     failedCreate: "사용자 생성 실패",
     failedUpdate: "사용자 업데이트 실패",
     networkError: "네트워크 오류",
@@ -4107,10 +4243,12 @@ const ko: Translations = {
     statusLabel: "상태",
     timezoneLabel: "표준시간대 (IANA, 예: Asia/Seoul, America/Denver)",
     timezonePlaceholder: "Asia/Seoul",
-    timezoneHint: "현지 시간 22:00와 07:00 사이의 비긴급 알림은 다음 날 아침 08:00로 연기됩니다. 오류 및 승인 필요 신호는 시간에 관계없이 즉시 발송됩니다.",
+    timezoneHint:
+      "현지 시간 22:00와 07:00 사이의 비긴급 알림은 다음 날 아침 08:00로 연기됩니다. 오류 및 승인 필요 신호는 시간에 관계없이 즉시 발송됩니다.",
     outboundHeader: "발신 이메일 신원",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "BD Wizard를 통해 발신을 보낼 때 이메일은 이 주소에서 보낸 것처럼 표시됩니다. 답장은 정상적으로 받은편지함으로 라우팅됩니다. 또한 모든 발송에 대한 BCC 요약을 받게 되어 정확히 무엇이 발송되었는지 확인할 수 있습니다.",
+    outboundBlurb:
+      "BD Wizard를 통해 발신을 보낼 때 이메일은 이 주소에서 보낸 것처럼 표시됩니다. 답장은 정상적으로 받은편지함으로 라우팅됩니다. 또한 모든 발송에 대한 BCC 요약을 받게 되어 정확히 무엇이 발송되었는지 확인할 수 있습니다.",
     fromEmailLabel: "발신: 이메일",
     allowedDomainsLabel: "허용된 도메인: ",
     fromDisplayNameLabel: "발신: 표시 이름",
@@ -4118,12 +4256,14 @@ const ko: Translations = {
     previewLabel: "미리보기",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (기본값)",
     signatureHeader: "이메일 서명",
-    signatureBlurb: "BD Wizard를 통해 보내는 발신 이메일에 추가됩니다. 일반 텍스트로 충분합니다 — 짧게 유지하십시오. 비워두면 서명이 추가되지 않습니다.",
+    signatureBlurb:
+      "BD Wizard를 통해 보내는 발신 이메일에 추가됩니다. 일반 텍스트로 충분합니다 — 짧게 유지하십시오. 비워두면 서명이 추가되지 않습니다.",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000자",
     calendarHeader: "캘린더 구독",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "캘린더 앱을 Atlas 미팅 및 열린 CRM 작업에 대한 읽기 전용 오버레이에 구독하십시오. 업데이트가 자동으로 흐릅니다 — IT 권한이 필요하지 않습니다. URL에는 개인 토큰이 포함되어 있으므로 공유하지 마십시오.",
+    calendarBlurb:
+      "캘린더 앱을 Atlas 미팅 및 열린 CRM 작업에 대한 읽기 전용 오버레이에 구독하십시오. 업데이트가 자동으로 흐릅니다 — IT 권한이 필요하지 않습니다. URL에는 개인 토큰이 포함되어 있으므로 공유하지 마십시오.",
     copyUrl: "URL 복사",
     copiedCheck: "복사됨 ✓",
     subscribeBtn: "구독 →",
@@ -4193,9 +4333,11 @@ const ko: Translations = {
     noteHeader: "참고:",
     noteBody: " 자동 생성된 모든 데이터는 ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE 입력) 마커로 태그가 지정되며 고객 대상 보고서에 사용하기 전 검토되어야 합니다. 보강은 되돌릴 수 있습니다 — 노트에서 \"[FI]\"로 필터링하여 자동 입력된 모든 레코드를 찾을 수 있습니다.",
+    noteAfterCode:
+      ' (FUZE 입력) 마커로 태그가 지정되며 고객 대상 보고서에 사용하기 전 검토되어야 합니다. 보강은 되돌릴 수 있습니다 — 노트에서 "[FI]"로 필터링하여 자동 입력된 모든 레코드를 찾을 수 있습니다.',
     confirmEnrichApply: "FI 추정 데이터로 원단 레코드를 업데이트합니다. 계속하시겠습니까?",
-    confirmIcpApply: "ICP 데이터가 없는 원단에 대해 FI 추정 ICP 시험 프로파일을 생성합니다. 계속하시겠습니까?",
+    confirmIcpApply:
+      "ICP 데이터가 없는 원단에 대해 FI 추정 ICP 시험 프로파일을 생성합니다. 계속하시겠습니까?",
   },
 
   pricingPage: {
@@ -4250,10 +4392,12 @@ const ko: Translations = {
     tierLadderSubtitle: "각 단계는 항균 기준선 위에 FUZE 성능의 또 다른 레이어를 추가합니다",
     validatedByLabel: "검증 기관",
     selectedBadge: "선택됨",
-    tierLadderFooter: "아래에서 활성 비교로 만들려면 등급을 클릭하십시오. 미터당 비용은 선택한 등급의 전체 세탁 수명 동안 변하지 않습니다 — FUZE에는 세탁당 또는 사이클당 가격이 없습니다.",
+    tierLadderFooter:
+      "아래에서 활성 비교로 만들려면 등급을 클릭하십시오. 미터당 비용은 선택한 등급의 전체 세탁 수명 동안 변하지 않습니다 — FUZE에는 세탁당 또는 사이클당 가격이 없습니다.",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
-    millAppliedNote: "두 제품 모두 방직 공장에서 도포됩니다. 어느 쪽도 고객에게 배송된 의류에 재도포할 수 없습니다. 차별점은",
+    millAppliedNote:
+      "두 제품 모두 방직 공장에서 도포됩니다. 어느 쪽도 고객에게 배송된 의류에 재도포할 수 없습니다. 차별점은",
     millAppliedNoteEmphasis: "세탁 클레임이 제3자 검증되었는지 여부입니다",
     costPerMeterLabel: "미터당 비용",
     washClaimLabel: "세탁 클레임",
@@ -4330,7 +4474,8 @@ const ko: Translations = {
     competitorAppsTemplate: "{product} — {n}회 도포 필요{s}",
     appLabel: "도포",
     lifetimeProtection: "평생 EPA 보호 — 1회 도포",
-    retreatmentNote: "각 재처리는 스트리핑, 화학 + 바인더 재도포, 재큐어링이 필요합니다 — 공장 비용, 폐기물 및 환경 배출 증가",
+    retreatmentNote:
+      "각 재처리는 스트리핑, 화학 + 바인더 재도포, 재큐어링이 필요합니다 — 공장 비용, 폐기물 및 환경 배출 증가",
 
     saveTemplate: "미터당 {amount} 절감",
     trueCostWinner: "실제 비용 우승자",
@@ -4339,7 +4484,8 @@ const ko: Translations = {
     lifetimeApprovalLabel: "유일한 평생 승인",
 
     epaComparisonTitle: "EPA 등록 비교",
-    epaComparisonSubtitle: "많은 경쟁사 제품이 훨씬 덜 엄격한 효능 및 독성 기준 하에 수십 년 전에 등록되었습니다.",
+    epaComparisonSubtitle:
+      "많은 경쟁사 제품이 훨씬 덜 엄격한 효능 및 독성 기준 하에 수십 년 전에 등록되었습니다.",
     epaRegNumLabel: "EPA 등록 번호:",
     epaFirstRegLabel: "최초 등록일:",
     epaYearsAgoTemplate: "({n}년 전)",
@@ -4356,7 +4502,8 @@ const ko: Translations = {
     curingRequiredLabel: "큐어링 필요:",
     heavyMetalLeachLabel: "중금속 용출:",
     zeroValue: "제로",
-    fuzeEpaNote: "FUZE는 EPA 검증된 평생 내구성을 갖춘 유일한 항균 텍스타일 가공입니다. 1회 도포, 바인더 없음, 큐어링 없음, 환경 배출 없음.",
+    fuzeEpaNote:
+      "FUZE는 EPA 검증된 평생 내구성을 갖춘 유일한 항균 텍스타일 가공입니다. 1회 도포, 바인더 없음, 큐어링 없음, 환경 배출 없음.",
     regContextHeader: "규제 컨텍스트",
 
     fullCompetitorTitle: "전체 경쟁사 EPA 등록",
@@ -4375,7 +4522,8 @@ const ko: Translations = {
 
   sustainabilityPage: {
     heroTitle: "FUZE 지속 가능성 영향 계산기",
-    heroSubtitle: "FUZE로 전환하는 환경적 이점 정량화 — ESG 보고서, 브랜드 마케팅 및 행택 클레임용.",
+    heroSubtitle:
+      "FUZE로 전환하는 환경적 이점 정량화 — ESG 보고서, 브랜드 마케팅 및 행택 클레임용.",
 
     configTitle: "비교 구성",
     currentAntimicrobial: "현재 항균제",
@@ -4386,7 +4534,8 @@ const ko: Translations = {
     annualProduction: "연간 생산량 (m)",
 
     exportTitle: "지속 가능성 + 경쟁 인텔리전스 보고서 내보내기",
-    exportSubtitle: "전체 경쟁사 분해, EPA 데이터 및 환경 영향 분석을 포함한 브랜드 PDF 준비 보고서를 생성합니다.",
+    exportSubtitle:
+      "전체 경쟁사 분해, EPA 데이터 및 환경 영향 분석을 포함한 브랜드 PDF 준비 보고서를 생성합니다.",
     generating: "생성 중...",
     exportSingleTemplate: "{product} vs FUZE 내보내기",
     exportAll: "모든 경쟁사 내보내기",
@@ -4404,7 +4553,8 @@ const ko: Translations = {
     sustainabilityScore: "지속 가능성 점수",
     versusTemplate: "vs {product}",
     co2SavedLabel: "미터당 CO₂ 절감",
-    co2BreakdownTemplate: "제거된 바인더 생산 ({binder}g), 큐어링 에너지 ({curing}g), 화학 ({chem}g)로부터",
+    co2BreakdownTemplate:
+      "제거된 바인더 생산 ({binder}g), 큐어링 에너지 ({curing}g), 화학 ({chem}g)로부터",
     waterSavedLabel: "미터당 절감된 물",
     waterSavedNote: "오염된 폐수 미생성 — FUZE 생산 및 도포는 폐수를 0으로 만듭니다",
     energySavedLabel: "미터당 절감된 공장 에너지",
@@ -4425,7 +4575,8 @@ const ko: Translations = {
     recyclableLabel: "재활용 가능",
     notRecyclableLabel: "재활용 불가능",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "텍스타일 생산자에게 수거 및 재활용 프로그램에 자금을 지원하고 실행할 것을 요구합니다. 깨끗한 섬유 회수를 방해하는 화학 바인더 및 큐어링 제는 컴플라이언스 위험과 증가된 생산자 책임 수수료를 만듭니다. FUZE 처리된 텍스타일은 완전히 재활용 가능합니다.",
+    sb707Body:
+      "텍스타일 생산자에게 수거 및 재활용 프로그램에 자금을 지원하고 실행할 것을 요구합니다. 깨끗한 섬유 회수를 방해하는 화학 바인더 및 큐어링 제는 컴플라이언스 위험과 증가된 생산자 책임 수수료를 만듭니다. FUZE 처리된 텍스타일은 완전히 재활용 가능합니다.",
 
     stage1Nav: "화학 공장",
     stage2Nav: "공장 도포",
@@ -4447,7 +4598,8 @@ const ko: Translations = {
     synthesisLabel: "kg CO₂ — 합성",
     synthesisNote: "제품 제형, 컴파운딩",
     fuzeMfgHeader: "FUZE 제조 프로파일",
-    fuzeMfgBody: "1m² 테이블 상의 30암페어 액체 레이저 어블레이션. 재활용 전자제품 원료. 태양광 호환 가능.",
+    fuzeMfgBody:
+      "1m² 테이블 상의 30암페어 액체 레이저 어블레이션. 재활용 전자제품 원료. 태양광 호환 가능.",
     fuzeMfgEmph: "화학물질 제로. 폐기물 제로. VOC 제로. 공정수 제로.",
 
     stage2Title: "2단계: 텍스타일 공장 도포",
@@ -4465,7 +4617,8 @@ const ko: Translations = {
     offGassingRequired: "가스 배출 필요",
     zeroOffGassing: "가스 배출 제로",
     fuzeAppHeader: "FUZE 도포 프로파일",
-    fuzeAppBody: "기존 염색조, 익소스트 또는 스프레이 장비에 통합됩니다. 추가 단계 제로. 상온에서 결합.",
+    fuzeAppBody:
+      "기존 염색조, 익소스트 또는 스프레이 장비에 통합됩니다. 추가 단계 제로. 상온에서 결합.",
     noBinder: "바인더 없음.",
     noCuring: "큐어링 없음.",
     noEnergy: "에너지 없음.",
@@ -4482,9 +4635,11 @@ const ko: Translations = {
     treatmentEnergyNote: "펌프, 반응기, 여과",
     whatThisCovers: "이것이 다루는 내용:",
     aboutWashTemplate: "이 {n}회 세탁 수치에 대해:",
-    epaRegistersBody: "EPA는 활성 성분을 살충제로 등록합니다. EPA는 세탁 횟수를 검증하거나 인증하지 않습니다. {product}에 대한 {n}회 세탁 클레임은 {company}이(가) 자체 발표한 것입니다 —",
+    epaRegistersBody:
+      "EPA는 활성 성분을 살충제로 등록합니다. EPA는 세탁 횟수를 검증하거나 인증하지 않습니다. {product}에 대한 {n}회 세탁 클레임은 {company}이(가) 자체 발표한 것입니다 —",
     noEpaRegHeader: "EPA 등록 없음.",
-    noEpaRegBody: "는 항균제로 연방 등록되지 않았습니다. 마케팅에서 이 제품을 \"항균\"으로 인용하는 브랜드는 FIFRA 위험에 노출됩니다.",
+    noEpaRegBody:
+      '는 항균제로 연방 등록되지 않았습니다. 마케팅에서 이 제품을 "항균"으로 인용하는 브랜드는 FIFRA 위험에 노출됩니다.',
     competitorTrueCost: "{product} 미터당 실제 비용",
     antimicrobialLine: "항균제:",
     wastewaterLine: "+ 폐수 처리:",
@@ -4511,7 +4666,8 @@ const ko: Translations = {
     zeroLeaching: "용출 제로.",
     zeroMicroplastic: "미세플라스틱 제로.",
     zeroMunicipalBurden: "도시 부담 제로.",
-    fuzeConsumerBody: "FUZE 메타머티리얼은 가정 세탁수로 용출되지 않습니다. 바인더 없음 = 폴리머 흘림 없음. 도시 수처리 시설에서 처리 비용 제로.",
+    fuzeConsumerBody:
+      "FUZE 메타머티리얼은 가정 세탁수로 용출되지 않습니다. 바인더 없음 = 폴리머 흘림 없음. 도시 수처리 시설에서 처리 비용 제로.",
 
     per10kHeaderTemplate: "10,000개 의류당 — {product}에서 FUZE로 전환",
     kgCo2: "kg CO₂",
@@ -4526,22 +4682,28 @@ const ko: Translations = {
     totalTrueCostSavings: "총 실제 비용 절감",
 
     annualImpactTemplate: "연간 {n} 미터 기준 연간 브랜드 영향",
-    annualImpactSubtitle: "귀사 브랜드가 ESG 보고서, 지속 가능성 성명서 및 마케팅 자료에 사용할 수 있는 수치.",
+    annualImpactSubtitle:
+      "귀사 브랜드가 ESG 보고서, 지속 가능성 성명서 및 마케팅 자료에 사용할 수 있는 수치.",
 
     productionProfileTitle: "FUZE 생산 지속 가능성 프로파일",
     productionProfileSubtitle: "FUZE 제조 방법 — 그리고 귀사 브랜드에 중요한 이유.",
     recycledMetalSource: "재활용 금속 출처",
-    recycledMetalNote: "전자 폐기물 스트림에서 회수한 금속으로 합성된 고밀도 동소체. 신규 채광 불필요.",
+    recycledMetalNote:
+      "전자 폐기물 스트림에서 회수한 금속으로 합성된 고밀도 동소체. 신규 채광 불필요.",
     laserSynthesis: "레이저 합성",
-    laserSynthesisNote: "30 암페어 레이저가 메타머티리얼 생산의 유일한 에너지원입니다. 열 없음, 압력 없음, 화학 반응 없음. 그저 물리학뿐.",
+    laserSynthesisNote:
+      "30 암페어 레이저가 메타머티리얼 생산의 유일한 에너지원입니다. 열 없음, 압력 없음, 화학 반응 없음. 그저 물리학뿐.",
     pureWater: "99.98% 순수한 물",
-    pureWaterNote: "제품은 99.98% 탈이온수와 FUZE 메타머티리얼 현탁액입니다. 바인더 없음, 계면활성제 없음, 안정제 없음, 일체의 첨가제 없음.",
+    pureWaterNote:
+      "제품은 99.98% 탈이온수와 FUZE 메타머티리얼 현탁액입니다. 바인더 없음, 계면활성제 없음, 안정제 없음, 일체의 첨가제 없음.",
     closedLoopPackaging: "폐쇄 루프 포장",
-    closedLoopNote: "PET-1 재활용 가능 병이 재사용을 위해 반환됩니다. 유일한 생산 폐기물: 주기적 DI 워터 필터 교체 (무해).",
+    closedLoopNote:
+      "PET-1 재활용 가능 병이 재사용을 위해 반환됩니다. 유일한 생산 폐기물: 주기적 DI 워터 필터 교체 (무해).",
     producesZeroHeader: "FUZE가 제로로 생산하는 것:",
 
     appFlexTitle: "공장 도포 유연성",
-    appFlexSubtitle: "FUZE는 귀사의 기존 공정에 통합됩니다 — 장비 수정 없음, 추가 단계 없음, 추가 에너지 없음.",
+    appFlexSubtitle:
+      "FUZE는 귀사의 기존 공정에 통합됩니다 — 장비 수정 없음, 추가 단계 없음, 추가 에너지 없음.",
 
     pricingLink: "가격 및 환경 비교 도구 →",
     exportReportTemplate: "{product} vs FUZE 보고서 내보내기",
@@ -4551,7 +4713,8 @@ const ko: Translations = {
     backLink: "← FUZE 기초로 돌아가기",
     eyebrow: "주장할 수 있는 것",
     pageTitle: "FUZE 처리 원단에 대한 방어 가능한 브랜드 클레임",
-    pageIntro: "컴플라이언스 팀, 브랜드 마케팅 및 행택 카피를 위한 참조. 세 가지 카테고리: 제품 클레임, 지속 가능성 클레임, 인증 클레임. 각 행은 다음으로 평가됩니다",
+    pageIntro:
+      "컴플라이언스 팀, 브랜드 마케팅 및 행택 카피를 위한 참조. 세 가지 카테고리: 제품 클레임, 지속 가능성 클레임, 인증 클레임. 각 행은 다음으로 평가됩니다",
     introCiteFreely: "자유롭게 인용",
     introWithData: "등급별 데이터와 함께 인용",
     introAvoid: "회피",
@@ -4563,7 +4726,8 @@ const ko: Translations = {
     badgeWithData: "데이터와 함께",
     badgeAvoid: "회피",
     fifraTitle: "FIFRA에 관한 참고 사항",
-    fifraBody: "FIFRA (연방 살충제, 살균제 및 살서제법)는 미국 내 항균 클레임을 규율합니다. 처리 물품 예외는 별도의 제품 수준 EPA 등록 없이 \"항균 처리됨\"과 같은 설명 클레임을 허용하지만, 특정 병원체 클레임 (\"E. coli의 99.9% 사멸\")은 활성 성분의 등록과 연결된 뒷받침 시험 데이터를 필요로 합니다. 이 페이지는 안내이며 법적 자문이 아닙니다 — 마케팅 카피를 출시하기 전에 사내 컴플라이언스 팀과 함께 검토하십시오.",
+    fifraBody:
+      'FIFRA (연방 살충제, 살균제 및 살서제법)는 미국 내 항균 클레임을 규율합니다. 처리 물품 예외는 별도의 제품 수준 EPA 등록 없이 "항균 처리됨"과 같은 설명 클레임을 허용하지만, 특정 병원체 클레임 ("E. coli의 99.9% 사멸")은 활성 성분의 등록과 연결된 뒷받침 시험 데이터를 필요로 합니다. 이 페이지는 안내이며 법적 자문이 아닙니다 — 마케팅 카피를 출시하기 전에 사내 컴플라이언스 팀과 함께 검토하십시오.',
     backToBasics: "FUZE 기초로 돌아가기",
     seeCerts: "인증 스택 보기",
   },
@@ -4572,12 +4736,14 @@ const ko: Translations = {
     backToFabric: "← 원단으로 돌아가기",
     emailToCustomer: "고객에게 이메일",
     notSafeExternal: "⚠ 외부 전송에 안전하지 않음",
-    notSafeBody: "이 보고서에는 고객이 제출 건을 인식하기 위해 필요한 식별 정보가 누락되어 있습니다. 이메일 발송 전 원단 레코드에서 다음을 입력하십시오:",
+    notSafeBody:
+      "이 보고서에는 고객이 제출 건을 인식하기 위해 필요한 식별 정보가 누락되어 있습니다. 이메일 발송 전 원단 레코드에서 다음을 입력하십시오:",
     editFabricRecord: "→ 원단 레코드 편집",
 
     coverEyebrow: "FUZE Biotech · 도포 및 검증 보고서",
     coverTitle: "FUZE 처리 레시피 및 검증",
-    issuedTemplate: "발행일 {date} · 본 문서는 권장 배스 레시피, 자체 패드/건조 검증 및 독립 랩 ICP 검증을 다룹니다.",
+    issuedTemplate:
+      "발행일 {date} · 본 문서는 권장 배스 레시피, 자체 패드/건조 검증 및 독립 랩 ICP 검증을 다룹니다.",
 
     preparedForHeader: "수신자",
     brandLabel: "브랜드",
@@ -4596,19 +4762,25 @@ const ko: Translations = {
     executiveSummaryHeader: "요약",
     summaryValidatedPrefix: "FUZE Biotech가 다음을 검증했습니다:",
     summaryFuzeTier: "FUZE 호환성용",
-    summaryTreatmentSuffix: "독점 메타머티리얼 항균 마감 시스템을 사용한 처리. 아래 레시피는 측정된 액 픽업으로부터 도출되었습니다",
+    summaryTreatmentSuffix:
+      "독점 메타머티리얼 항균 마감 시스템을 사용한 처리. 아래 레시피는 측정된 액 픽업으로부터 도출되었습니다",
     summaryOnBenchTest: "벤치 시험",
-    summaryApplicationDetails: "에서, 그리고 표준 텍스타일 마감 장비 (패드-건조-큐어)를 통해 상온에서 보조제, 바인더 또는 헹굼 단계 없이 도포됩니다.",
+    summaryApplicationDetails:
+      "에서, 그리고 표준 텍스타일 마감 장비 (패드-건조-큐어)를 통해 상온에서 보조제, 바인더 또는 헹굼 단계 없이 도포됩니다.",
     summaryBenchDepositPrefix: "사내 벤치 검증으로 다음이 침적되었습니다:",
     summaryBenchExpectedPrefix: "예상 목표 대비:",
-    summaryBenchAffinityTemplate: "원단에 ({n}% 친화도), 레시피가 표준 운영 허용오차 내 등급에 도달함을 확인.",
-    summaryThirdPartyLab: "제3자 실험실에서 처리 샘플의 FUZE 침적량을 독립적으로 측정하여 레시피가 생산 준비됨을 검증하였습니다 (섹션 5 참조).",
-    summaryComplianceLine: "FUZE는 OEKO-TEX Standard 100 Class I, bluesign® 승인, EPA 등록 및 PFAS-free입니다. FUZE 메타머티리얼은 표준 텍스타일 마감 중에 섬유에 원소적으로 결합합니다.",
+    summaryBenchAffinityTemplate:
+      "원단에 ({n}% 친화도), 레시피가 표준 운영 허용오차 내 등급에 도달함을 확인.",
+    summaryThirdPartyLab:
+      "제3자 실험실에서 처리 샘플의 FUZE 침적량을 독립적으로 측정하여 레시피가 생산 준비됨을 검증하였습니다 (섹션 5 참조).",
+    summaryComplianceLine:
+      "FUZE는 OEKO-TEX Standard 100 Class I, bluesign® 승인, EPA 등록 및 PFAS-free입니다. FUZE 메타머티리얼은 표준 텍스타일 마감 중에 섬유에 원소적으로 결합합니다.",
 
     recommendedRecipeHeader: "권장 레시피",
     recipeFor100L: "매",
     recipeMixIn: "배스마다, 다음을 혼합:",
-    recipeOfFuzeStockTemplate: "FUZE 스톡 ({stock} mg/L)을 DI 워터와 함께 부피까지. 이는 다음 배스 농도를 산출합니다:",
+    recipeOfFuzeStockTemplate:
+      "FUZE 스톡 ({stock} mg/L)을 DI 워터와 함께 부피까지. 이는 다음 배스 농도를 산출합니다:",
     recipeYieldTemplate: "그리고 다음이 침적됩니다:",
     recipeOnFabricTemplate: "원단에 — 등급",
     methodLabel: "방법:",
@@ -4624,18 +4796,23 @@ const ko: Translations = {
     derivedFromBenchTemplate: "검증된 벤치 시험에서 도출",
     derivedPickupTemplate: "픽업",
     noBenchTestHeader: "이 원단에 대한 검증된 벤치 시험 기록 없음.",
-    noBenchTestBody: "이 섹션을 채우려면 먼저 레시피 계산기를 실행하여 측정된 픽업 %를 생성하십시오.",
+    noBenchTestBody:
+      "이 섹션을 채우려면 먼저 레시피 계산기를 실행하여 측정된 픽업 %를 생성하십시오.",
 
     productionScaleHeader: "필요한 FUZE (생산 배스 크기)",
-    productionScaleNoteTemplate: "{stock} mg/L에서 FUZE 스톡. 수치는 측정된 픽업 {pickup}%에 대해 정확합니다 — 라인 조건이 픽업을 ±2 퍼센트 포인트 이상 변경하면 재실행하십시오.",
+    productionScaleNoteTemplate:
+      "{stock} mg/L에서 FUZE 스톡. 수치는 측정된 픽업 {pickup}%에 대해 정확합니다 — 라인 조건이 픽업을 ±2 퍼센트 포인트 이상 변경하면 재실행하십시오.",
     colBathSize: "배스 크기",
     fuzeStockLabel: "FUZE 스톡",
     bathPpmLabel: "배스:",
     fabricPpmLabel: "원단:",
-    bathTopupNote: "배스 크기 열 헤더에 도달할 때까지 DI 워터로 배스를 보충하십시오. 예: F1의 200 L 배스의 경우 표시된 mL의 FUZE 스톡을 총 부피가 200 L가 될 때까지 DI 워터와 혼합하십시오.",
+    bathTopupNote:
+      "배스 크기 열 헤더에 도달할 때까지 DI 워터로 배스를 보충하십시오. 예: F1의 200 L 배스의 경우 표시된 mL의 FUZE 스톡을 총 부피가 200 L가 될 때까지 DI 워터와 혼합하십시오.",
     unitReference: "단위 참조:",
-    unitReferenceBody: "배스 ppm = 배스수 L당 FUZE 메타머티리얼 mg. 원단 ppm = 건조 원단 kg당 mg (OWF, 원단 중량 기준). 1 ppm = 1 mg/kg = 0.0001%.",
-    matrixUnavailable: "필요한 FUZE 매트릭스 사용 불가 — 검증된 벤치 시험의 측정된 픽업 %가 필요합니다.",
+    unitReferenceBody:
+      "배스 ppm = 배스수 L당 FUZE 메타머티리얼 mg. 원단 ppm = 건조 원단 kg당 mg (OWF, 원단 중량 기준). 1 ppm = 1 mg/kg = 0.0001%.",
+    matrixUnavailable:
+      "필요한 FUZE 매트릭스 사용 불가 — 검증된 벤치 시험의 측정된 픽업 %가 필요합니다.",
 
     inHouseValidationHeader: "사내 검증",
     benchTestLabel: "벤치 시험",
@@ -4659,8 +4836,10 @@ const ko: Translations = {
     colFuzeOnFabric: "원단의 FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "방법",
-    icpExplainer: "ICP-OES 결과는 원소 FUZE 메타머티리얼로 표시됩니다. 고체 원단에서 ppm과 mg/kg은 수치적으로 동등합니다 (1 ppm = 원단 1 kg당 1 mg).",
-    noLabResults: "이 원단에 대한 제3자 랩 ICP 결과가 아직 없습니다. 벤치 검증 (섹션 5)이 현재 레시피의 증거입니다.",
+    icpExplainer:
+      "ICP-OES 결과는 원소 FUZE 메타머티리얼로 표시됩니다. 고체 원단에서 ppm과 mg/kg은 수치적으로 동등합니다 (1 ppm = 원단 1 kg당 1 mg).",
+    noLabResults:
+      "이 원단에 대한 제3자 랩 ICP 결과가 아직 없습니다. 벤치 검증 (섹션 5)이 현재 레시피의 증거입니다.",
     antibacterialHeader: "항균 효능 (제3자)",
     reductionLabel: "감소율",
     activityLabel: "A =",
@@ -4672,23 +4851,30 @@ const ko: Translations = {
     myReports: "내 보고서",
     portalStepsIntro: "다음 달 찾는 방법:",
     portalStep1: "다음을 여십시오:",
-    portalStep2a: "이 보고서가 발송된 이메일로 로그인하십시오. 비밀번호가 없으시면 다음을 클릭하십시오:",
-    portalStep2b: "\"비밀번호 분실 / 비밀번호 설정\"",
+    portalStep2a:
+      "이 보고서가 발송된 이메일로 로그인하십시오. 비밀번호가 없으시면 다음을 클릭하십시오:",
+    portalStep2b: '"비밀번호 분실 / 비밀번호 설정"',
     portalStep2c: "그러면 1회용 링크를 이메일로 보내 드립니다.",
     portalStep3: "사이드바에서 다음을 여십시오:",
-    portalStep3Tail: "— 보고서는 최신순으로 정렬되며 고객 참조, 품번 또는 FUZE 번호로 검색 가능합니다.",
-    portalStep4: "이 보고서를 전달한 이메일의 다운로드 링크는 90일간 유효합니다; 이후에는 로그인하여 새 랩 결과를 포함한 최신 사본을 받으실 수 있습니다.",
-    troubleLoggingIn: "로그인에 어려움이 있으신가요? 이 보고서가 발송된 이메일에 답장하십시오 — FUZE 계정 매니저에게 라우팅됩니다.",
+    portalStep3Tail:
+      "— 보고서는 최신순으로 정렬되며 고객 참조, 품번 또는 FUZE 번호로 검색 가능합니다.",
+    portalStep4:
+      "이 보고서를 전달한 이메일의 다운로드 링크는 90일간 유효합니다; 이후에는 로그인하여 새 랩 결과를 포함한 최신 사본을 받으실 수 있습니다.",
+    troubleLoggingIn:
+      "로그인에 어려움이 있으신가요? 이 보고서가 발송된 이메일에 답장하십시오 — FUZE 계정 매니저에게 라우팅됩니다.",
 
     appendixHeader: "부록",
     fuzeCompliance: "FUZE 컴플라이언스",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® 승인 · EPA 등록 (연방) · California EPA 승인 (2026년 1분기) · PFAS-free.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® 승인 · EPA 등록 (연방) · California EPA 승인 (2026년 1분기) · PFAS-free.",
     testStandards: "시험 표준",
     testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES 랩 방법별.",
     issuedBy: "발행자",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "문서 버전",
-    documentVersionTemplate: "라이브 보고서 — Atlas 데이터베이스에서 다운로드할 때마다 재생성됩니다. 벤치 시험 {testNum} · 픽업 {pickup}%.",
+    documentVersionTemplate:
+      "라이브 보고서 — Atlas 데이터베이스에서 다운로드할 때마다 재생성됩니다. 벤치 시험 {testNum} · 픽업 {pickup}%.",
     footerTemplate: "FUZE Atlas · 도포 보고서 ·",
     printedTemplate: "인쇄됨 {date}",
   },
@@ -4715,7 +4901,8 @@ const ko: Translations = {
     step8Title: "검토 및 저장 → ICP",
     step8Desc: "레시피 확인, 저장, ICP용 봉투 및 태그",
 
-    step1Intro: "이 벤치 시험을 Atlas에 이미 있는 원단에 연결하십시오. 없으면 자유 텍스트 라벨을 입력하십시오.",
+    step1Intro:
+      "이 벤치 시험을 Atlas에 이미 있는 원단에 연결하십시오. 없으면 자유 텍스트 라벨을 입력하십시오.",
     linkedFabricLabel: "연결된 원단",
     freeTextLabel: "또는 자유 텍스트 라벨 *",
     freeTextPlaceholder: "예: 180 gsm French Terry · 면",
@@ -4739,7 +4926,8 @@ const ko: Translations = {
     liquorRatioLabel: "액비",
 
     pickupHeader: "💧 건습 픽업 — 3회 반복 실행",
-    pickupRunHelp: "* 런 1 필수. 런 2 및 3 강력 권장 — 평균에서 10% 이상 차이 나는 런은 샘플에 플래그됩니다.",
+    pickupRunHelp:
+      "* 런 1 필수. 런 2 및 3 강력 권장 — 평균에서 10% 이상 차이 나는 런은 샘플에 플래그됩니다.",
     meanPickupTemplate: "평균 픽업 ({n}회 런{s})",
     meanPickupNote: "모든 배스 레시피 계산에 사용",
     maxDeviationLabel: "최대 런 편차",
@@ -4797,7 +4985,8 @@ const ko: Translations = {
     skipBrand: "이 브랜드 건너뛰기 →",
 
     setFromAddressHeader: "발송 전에 발신: 주소를 설정하십시오",
-    setFromAddressBody: "이 설정 없이는 아웃바운드가 일반 FUZE Atlas 알림 주소에서 발송되며 답장이 받은편지함에 도달하지 않습니다.",
+    setFromAddressBody:
+      "이 설정 없이는 아웃바운드가 일반 FUZE Atlas 알림 주소에서 발송되며 답장이 받은편지함에 도달하지 않습니다.",
     currentlyLabel: "현재:",
     openProfile: "프로필 열기",
   },
@@ -5059,7 +5248,8 @@ const ko: Translations = {
     linkNone: "— 없음 —",
 
     step2Heading: "2. 장치 설정 스냅샷",
-    step2Help: "이 측정값은 시험과 함께 캡처되어 다른 장치에서 재현하거나 비교할 수 있습니다. 기본값은 표준 Solaris 벤치 기준입니다.",
+    step2Help:
+      "이 측정값은 시험과 함께 캡처되어 다른 장치에서 재현하거나 비교할 수 있습니다. 기본값은 표준 Solaris 벤치 기준입니다.",
     deviceNameLabel: "장치 이름",
     bulbWattsLabel: "전구 와트 (W)",
     bulbTypeLabel: "전구 유형",
@@ -5076,9 +5266,11 @@ const ko: Translations = {
     sampleIntervalLabel: "샘플 간격 (ms)",
 
     step3Heading: "3. 기준선 런 (미처리 대조군)",
-    step3Help: "동일한 구성/색상의 미처리 원단이나 원단 없이 장치를 실행하십시오. 이것이 비교선입니다.",
+    step3Help:
+      "동일한 구성/색상의 미처리 원단이나 원단 없이 장치를 실행하십시오. 이것이 비교선입니다.",
     step4Heading: "4. 처리 런 (FUZE 도포)",
-    step4Help: "선택된 등급에서 FUZE 처리된 원단으로 장치를 실행하십시오. 시리즈 형식은 기준선과 일치합니다.",
+    step4Help:
+      "선택된 등급에서 FUZE 처리된 원단으로 장치를 실행하십시오. 시리즈 형식은 기준선과 일치합니다.",
     csvFormatLine: "Pi에서 CSV를 붙여넣거나 수동 입력하십시오. 형식:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "헤더 행은 선택. 10분간 1 Hz 샘플링하는 Pi = 600행.",
@@ -5125,7 +5317,8 @@ const ko: Translations = {
     errorFailedCreate: "문서 생성 실패",
 
     formHeading: "문서 항목 생성",
-    formHelp: "문서 세부 정보를 직접 입력하십시오. 이것은 디스트리뷰터가 볼 수 있는 데이터베이스 레코드를 생성합니다. 업로드된 파일에 URL을 첨부하거나, 인쇄/이메일을 위해 세부 정보를 입력할 수 있도록 비워 두십시오.",
+    formHelp:
+      "문서 세부 정보를 직접 입력하십시오. 이것은 디스트리뷰터가 볼 수 있는 데이터베이스 레코드를 생성합니다. 업로드된 파일에 URL을 첨부하거나, 인쇄/이메일을 위해 세부 정보를 입력할 수 있도록 비워 두십시오.",
     labelDistributor: "디스트리뷰터 *",
     placeholderDistributor: "디스트리뷰터 선택...",
     labelDocType: "문서 유형 *",
@@ -5353,7 +5546,8 @@ const ko: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "브랜드 발견",
     pageTitle: "🌎 전 세계 브랜드 발견",
-    pageSubtitle: "멀티 AI 엔진 — Anthropic, OpenAI 및 Grok에서 텍스타일 브랜드를 발견 및 검증한 후, BD Wizard가 즉시 사용할 수 있도록 모든 새 브랜드에 Apollo 연락처를 자동으로 연결합니다.",
+    pageSubtitle:
+      "멀티 AI 엔진 — Anthropic, OpenAI 및 Grok에서 텍스타일 브랜드를 발견 및 검증한 후, BD Wizard가 즉시 사용할 수 있도록 모든 새 브랜드에 Apollo 연락처를 자동으로 연결합니다.",
 
     statTotalLabel: "DB 내 총 브랜드",
     backToWizard: "← 마법사로 돌아가기",
@@ -5364,7 +5558,8 @@ const ko: Translations = {
     statsNetworkError: "발견 통계 로드 중 네트워크 오류 발생.",
 
     autoEnrichTitle: "자동 보강이 켜져 있습니다",
-    autoEnrichBody: "여기서 생성된 모든 새 브랜드는 도메인별로 Apollo 인물 검색을 통해 최대 8명의 시니어 연락처 (창업자 / C-suite / VP / 헤드 / 디렉터)가 연결됩니다. BD Wizard의 필터는 이 브랜드들을 즉시 통과시킵니다 — 별도의 보강 패스가 필요하지 않습니다.",
+    autoEnrichBody:
+      "여기서 생성된 모든 새 브랜드는 도메인별로 Apollo 인물 검색을 통해 최대 8명의 시니어 연락처 (창업자 / C-suite / VP / 헤드 / 디렉터)가 연결됩니다. BD Wizard의 필터는 이 브랜드들을 즉시 통과시킵니다 — 별도의 보강 패스가 필요하지 않습니다.",
 
     settingsHeading: "발견 설정",
     labelCategory: "카테고리",
@@ -5375,7 +5570,8 @@ const ko: Translations = {
     btnRunning: "실행 중...",
     btnAllCategories: "🌍 모든 카테고리",
 
-    runningBanner: "⏳ Anthropic + OpenAI + Grok에서 멀티 AI 발견을 실행 중입니다... 카테고리당 30-60초 소요됩니다.",
+    runningBanner:
+      "⏳ Anthropic + OpenAI + Grok에서 멀티 AI 발견을 실행 중입니다... 카테고리당 30-60초 소요됩니다.",
     errorPrefix: "❌",
     errorDefault: "발견 실패",
 
@@ -5428,7 +5624,8 @@ const ko: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "요청된 시험",
-    requestedTestsBody: "처리된 원단에 대한 ICP-MS 정량 Ag 측정. 마이크로파 보조 아쿠아 레지아 분해. 분해 런당 0.5 g. 원단 제출 번호별 원단 중량 기준 Ag 함량을 mg/kg (ppm)로 보고합니다.",
+    requestedTestsBody:
+      "처리된 원단에 대한 ICP-MS 정량 Ag 측정. 마이크로파 보조 아쿠아 레지아 분해. 분해 런당 0.5 g. 원단 제출 번호별 원단 중량 기준 Ag 함량을 mg/kg (ppm)로 보고합니다.",
     billingLabel: "청구:",
     billingBody: "위의 Atlas PO 항목과 대조할 수 있도록 원단 제출 번호별로 송장을 발행해 주십시오.",
 
@@ -5858,7 +6055,8 @@ const ko: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · 품질 및 랩",
     headerTitle: "ICP 샘플 준비",
-    headerSubtitle: "하나 이상의 FUZE 처리 원단 샘플로 CTLA 제출 패킷을 구성합니다. 하나의 PO가 전체 배치를 다룹니다; CTLA는 원단 제출 번호별로 청구합니다.",
+    headerSubtitle:
+      "하나 이상의 FUZE 처리 원단 샘플로 CTLA 제출 패킷을 구성합니다. 하나의 PO가 전체 배치를 다룹니다; CTLA는 원단 제출 번호별로 청구합니다.",
     btnHowTo: "📋 사용법 (SOP)",
 
     stepPick: "원단 선택",
@@ -5876,7 +6074,8 @@ const ko: Translations = {
     btnContinue: "계속 →",
 
     step2Heading: "2. 라이브러리에서 가져온 원단 세부 정보 확인",
-    step2Sub: "이 정보는 Atlas 원단 레코드에서 직접 가져옵니다 — 다시 입력할 필요 없음. 봉투에 실제로 없는 행은 제거하거나, 뒤로 돌아가 더 추가하십시오.",
+    step2Sub:
+      "이 정보는 Atlas 원단 레코드에서 직접 가져옵니다 — 다시 입력할 필요 없음. 봉투에 실제로 없는 행은 제거하거나, 뒤로 돌아가 더 추가하십시오.",
     colFuze: "FUZE 번호",
     colCustomerCode: "고객 코드",
     colFactoryCode: "공장 코드",
@@ -5888,10 +6087,12 @@ const ko: Translations = {
     btnBack: "← 뒤로",
 
     step3Heading: "3. FUZE 도포 — 배스 준비, 패딩 및 건조",
-    step3Sub: "이 원단의 최신 레시피 벤치 시험에서 레시피를 직접 가져오십시오. FUZE 등급과 배스 부피를 선택하면 — 30 ppm FUZE 스톡 mL + DI 워터 mL을 즉시 계산합니다. 저장된 설정으로 수직 마이크로 패더를 통해 패딩하고, 챔버에서 건조한 후, 패드 + 건조 완료를 눌러 SampleApplication을 기록하십시오.",
+    step3Sub:
+      "이 원단의 최신 레시피 벤치 시험에서 레시피를 직접 가져오십시오. FUZE 등급과 배스 부피를 선택하면 — 30 ppm FUZE 스톡 mL + DI 워터 mL을 즉시 계산합니다. 저장된 설정으로 수직 마이크로 패더를 통해 패딩하고, 챔버에서 건조한 후, 패드 + 건조 완료를 눌러 SampleApplication을 기록하십시오.",
     sampleFallback: "샘플",
     noRecipeTitle: "이 원단에 연결된 레시피 벤치 시험이 없습니다.",
-    noRecipeBody: "먼저 레시피 계산기를 실행해야 합니다 — 거기서 픽업 %를 측정하고 등급별 희석을 저장합니다. 그것 없이는 배스를 구성할 수 없습니다.",
+    noRecipeBody:
+      "먼저 레시피 계산기를 실행해야 합니다 — 거기서 픽업 %를 측정하고 등급별 희석을 저장합니다. 그것 없이는 배스를 구성할 수 없습니다.",
     openRecipeCalc: "레시피 계산기 열기 →",
     labelRecipeBench: "레시피 벤치 시험",
     pickupPrefix: "픽업:",
@@ -5921,11 +6122,13 @@ const ko: Translations = {
     btnPadDryComplete: "패드 + 건조 완료 →",
     recordedCount: "기록됨",
 
-    errorNoBench: "이 원단에 연결된 레시피 벤치 시험이 없습니다. 먼저 레시피 계산기를 실행하십시오.",
+    errorNoBench:
+      "이 원단에 연결된 레시피 벤치 시험이 없습니다. 먼저 레시피 계산기를 실행하십시오.",
     errorBathVolume: "배스 부피는 0 L보다 커야 합니다.",
 
     step4Heading: "4. 각 샘플 중량 측정 + 등급 확인",
-    step4SubTpl: "{wheel} cm² 휠로 절단하고 ~5 mm 조각으로 단편화하여 전체 봉투의 무게를 재십시오. 원단당 {ship} g 이상 필요 — CTLA는 한 번에 {digest} g를 분해합니다.",
+    step4SubTpl:
+      "{wheel} cm² 휠로 절단하고 ~5 mm 조각으로 단편화하여 전체 봉투의 무게를 재십시오. 원단당 {ship} g 이상 필요 — CTLA는 한 번에 {digest} g를 분해합니다.",
     labelSampleMass: "샘플 질량 (g)",
     massBelow: "⚠ 발송 최소 {ship} g 미만 — 더 많이 절단하십시오.",
     labelTierLocked: "FUZE 등급 (3단계에서 잠김)",
@@ -5937,7 +6140,8 @@ const ko: Translations = {
     underSummary: "미만",
 
     step5Heading: "5. CTLA에 검토 및 제출",
-    step5Sub: "제출하면 FUZE PO가 생성되고, 원단당 자동으로 라인이 추가되며 (CTLA가 제출 번호별로 청구할 수 있도록), 배송 봉투에 넣을 인쇄 가능한 패킷이 열립니다.",
+    step5Sub:
+      "제출하면 FUZE PO가 생성되고, 원단당 자동으로 라인이 추가되며 (CTLA가 제출 번호별로 청구할 수 있도록), 배송 봉투에 넣을 인쇄 가능한 패킷이 열립니다.",
     labelPriority: "우선순위",
     priorityNormal: "보통",
     priorityHigh: "높음",
@@ -5952,7 +6156,8 @@ const ko: Translations = {
     colConstructionColor: "구성 / 색상",
     totalRow: "합계",
     warningShort: "샘플이 다음 미만:",
-    warningShortTail: "g. CTLA는 분해 런당 최소 {digest} g가 필요합니다 — 재실행이 필요한 경우를 대비해 여분을 발송하십시오.",
+    warningShortTail:
+      "g. CTLA는 분해 런당 최소 {digest} g가 필요합니다 — 재실행이 필요한 경우를 대비해 여분을 발송하십시오.",
     btnSubmitting: "제출 중…",
     btnCreatePo: "PO 생성 및 인쇄 가능한 패킷 열기 →",
   },
@@ -5961,7 +6166,8 @@ const ko: Translations = {
     crumbAdmin: "관리자",
     crumbHere: "연락처 정리",
     pageTitle: "연락처 정리",
-    pageSubtitle: "플레이스홀더, 역할 메일박스 및 형식 오류 연락처를 플래그하여 담당자가 Jane Doe에게 아웃리치를 낭비하지 않도록 합니다. 되돌릴 수 있습니다 — 숨김 해제로 연락처를 마법사에 다시 가져옵니다.",
+    pageSubtitle:
+      "플레이스홀더, 역할 메일박스 및 형식 오류 연락처를 플래그하여 담당자가 Jane Doe에게 아웃리치를 낭비하지 않도록 합니다. 되돌릴 수 있습니다 — 숨김 해제로 연락처를 마법사에 다시 가져옵니다.",
 
     btnPreviewScan: "🔍 스캔 미리보기",
     btnAutoHide: "🙈 스캔 + 자동 숨김",
@@ -5969,7 +6175,8 @@ const ko: Translations = {
     btnHiding: "숨기는 중…",
     titlePreviewScan: "가시성을 변경하지 않고 모든 연락처에 대해 위생 스냅샷을 다시 실행합니다",
     titleAutoHide: "BD Wizard에서 플레이스홀더 연락처 스캔 + 자동 숨김",
-    confirmAutoHide: "자동 숨김은 스캔이 플레이스홀더 또는 잘못된 이메일로 플래그한 모든 연락처에 대해 hiddenFromWizard = true로 전환합니다. 되돌릴 수 있지만 (이 페이지에서 숨김 해제 가능) 모든 담당자의 BD Wizard에 즉시 영향을 미칩니다. 계속하시겠습니까?",
+    confirmAutoHide:
+      "자동 숨김은 스캔이 플레이스홀더 또는 잘못된 이메일로 플래그한 모든 연락처에 대해 hiddenFromWizard = true로 전환합니다. 되돌릴 수 있지만 (이 페이지에서 숨김 해제 가능) 모든 담당자의 BD Wizard에 즉시 영향을 미칩니다. 계속하시겠습니까?",
     promptHide: "이 연락처를 BD Wizard에서 숨기시겠습니까? 사유 (선택):",
     promptUnhide: "이 연락처를 숨김 해제하시겠습니까? 사유 (선택, 노트에 기록됨):",
     failedPrefix: "실패:",
@@ -6005,7 +6212,7 @@ const ko: Translations = {
     searchPlaceholder: "이름 또는 이메일 검색…",
 
     emptyTitle: "현재 필터와 일치하는 연락처가 없습니다.",
-    emptyUnscannedTpl: "{n}개의 연락처가 스캔된 적이 없습니다 — \"스캔 미리보기\"를 눌러 채우십시오.",
+    emptyUnscannedTpl: '{n}개의 연락처가 스캔된 적이 없습니다 — "스캔 미리보기"를 눌러 채우십시오.',
 
     colContact: "연락처",
     colBrandFactory: "브랜드 / 공장",
@@ -6024,7 +6231,8 @@ const ko: Translations = {
     actionHide: "숨김",
     actionUnhide: "숨김 해제",
 
-    helpFooter: "스캔은 모든 연락처를 순회하며 판정 + 플래그를 행에 스냅샷합니다. 미리보기는 판정만 기록합니다; 스캔 + 자동 숨김은 플레이스홀더 및 잘못된 이메일 연락처에 대해서도 hiddenFromWizard를 전환합니다. 둘 다 되돌릴 수 있습니다 — \"숨김 해제\"를 클릭하여 연락처를 복원하면 데이터가 수정된 경우를 대비해 스냅샷도 다시 실행됩니다.",
+    helpFooter:
+      '스캔은 모든 연락처를 순회하며 판정 + 플래그를 행에 스냅샷합니다. 미리보기는 판정만 기록합니다; 스캔 + 자동 숨김은 플레이스홀더 및 잘못된 이메일 연락처에 대해서도 hiddenFromWizard를 전환합니다. 둘 다 되돌릴 수 있습니다 — "숨김 해제"를 클릭하여 연락처를 복원하면 데이터가 수정된 경우를 대비해 스냅샷도 다시 실행됩니다.',
 
     verdictReal: "실제",
     verdictSuspect: "의심",
@@ -6036,12 +6244,13 @@ const ko: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← 설정",
     pageTitle: "이메일 템플릿",
-    pageSubtitle: "아웃리치용 재사용 가능한 이메일 스캐폴드. {firstName}, {company} 등을 사용하여 즉시 개인화하십시오.",
+    pageSubtitle:
+      "아웃리치용 재사용 가능한 이메일 스캐폴드. {firstName}, {company} 등을 사용하여 즉시 개인화하십시오.",
     btnNew: "+ 새 템플릿",
     errorRequired: "제목, 주제 및 본문이 필요합니다.",
     errorLoadUser: "사용자 로드 실패",
     errorLoadTemplates: "템플릿 로드 실패",
-    confirmArchive: "\"{title}\"을(를) 보관하시겠습니까? 더 이상 선택기에 표시되지 않습니다.",
+    confirmArchive: '"{title}"을(를) 보관하시겠습니까? 더 이상 선택기에 표시되지 않습니다.',
 
     formHeadingEdit: "템플릿 편집",
     formHeadingNew: "새 템플릿",
@@ -6067,7 +6276,8 @@ const ko: Translations = {
     previewBodyLabel: "본문",
 
     slotsHeading: "BD Wizard 빠른 선택 슬롯",
-    slotsHelp: "최대 10개의 템플릿을 번호 슬롯에 고정하십시오. 마법사 드래프트 단계에서 한 번 클릭으로 주제와 본문을 채우는 1~10 버튼 스트립을 볼 수 있습니다.",
+    slotsHelp:
+      "최대 10개의 템플릿을 번호 슬롯에 고정하십시오. 마법사 드래프트 단계에서 한 번 클릭으로 주제와 본문을 채우는 1~10 버튼 스트립을 볼 수 있습니다.",
     openBdWizard: "BD Wizard 열기 →",
     slotEmptyTitle: "빈 슬롯 — 아래에서 할당하십시오.",
     slotEmpty: "비어 있음",
@@ -6131,7 +6341,8 @@ const ko: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE 원단 라이브러리",
-    pageSubtitle: "FUZE 처리 원단과 글로벌 네트워크에 걸친 검증된 시험 결과를 탐색하십시오. 모든 데이터는 익명화됩니다 — 공장 및 브랜드 신원은 기밀입니다.",
+    pageSubtitle:
+      "FUZE 처리 원단과 글로벌 네트워크에 걸친 검증된 시험 결과를 탐색하십시오. 모든 데이터는 익명화됩니다 — 공장 및 브랜드 신원은 기밀입니다.",
 
     statFabrics: "시험된 원단",
     statTests: "총 시험",
@@ -6193,7 +6404,8 @@ const ko: Translations = {
     businessHoursTitle: "영업 시간",
     startHourLabel: "시작 시간",
     endHourLabel: "종료 시간",
-    hoursHintTpl: "시간은 24시간 형식입니다 (0-23). 사용 가능한 슬롯은 {start}:00부터 {end}:00까지입니다.",
+    hoursHintTpl:
+      "시간은 24시간 형식입니다 (0-23). 사용 가능한 슬롯은 {start}:00부터 {end}:00까지입니다.",
     slotDurationLabel: "시간 슬롯 지속 시간",
     minSuffix: "분",
     timezoneLabel: "표준시간대",
@@ -6254,25 +6466,35 @@ const ko: Translations = {
     backLink: "← FUZE 기초로 돌아가기",
     kicker: "도포 방법",
     heroTitle: "FUZE는 귀사의 기존 마감 라인에서 작동합니다",
-    heroBody: "FUZE를 도포하기 위해 새 탱크, 새 오븐, 새 장비가 필요하지 않습니다. 세 가지 도포 경로가 오늘날 가동 중인 모든 텍스타일 생산 설정을 다룹니다. F4 필수 보호는 많은 기재에서 큐어링 오븐이 전혀 필요하지 않습니다.",
+    heroBody:
+      "FUZE를 도포하기 위해 새 탱크, 새 오븐, 새 장비가 필요하지 않습니다. 세 가지 도포 경로가 오늘날 가동 중인 모든 텍스타일 생산 설정을 다룹니다. F4 필수 보호는 많은 기재에서 큐어링 오븐이 전혀 필요하지 않습니다.",
     methodExhaustName: "익소스트 (염색조)",
-    methodExhaustDesc: "FUZE를 염색조에 추가하십시오. 메타머티리얼이 기존 염색 익소스트 공정 중 결합합니다. 새 탱크, 새 용기, 새 라인이 필요하지 않습니다.",
+    methodExhaustDesc:
+      "FUZE를 염색조에 추가하십시오. 메타머티리얼이 기존 염색 익소스트 공정 중 결합합니다. 새 탱크, 새 용기, 새 라인이 필요하지 않습니다.",
     methodExhaustWhen: "대량 연속 염색에 가장 적합. 메타머티리얼이 염색 고정 단계와 통합됩니다.",
     methodPdcName: "패드-건조-큐어",
-    methodPdcDesc: "희석된 FUZE 배스를 채운 표준 패더를 통해 원단을 통과시키십시오. 평소처럼 압착, 건조, 큐어링하십시오. 큐어링 온도 150-170°C.",
+    methodPdcDesc:
+      "희석된 FUZE 배스를 채운 표준 패더를 통해 원단을 통과시키십시오. 평소처럼 압착, 건조, 큐어링하십시오. 큐어링 온도 150-170°C.",
     methodPdcWhen: "가장 일반적인 도포 경로. 오늘날 가동 중인 모든 텍스타일 마감 라인과 호환.",
     methodSprayName: "스프레이 (헤드 간격)",
-    methodSprayDesc: "6인치 헤드 간격, 15 m/분 라인 속도. 희석된 FUZE를 원단 표면에 분무한 후 건조/큐어링. 완성된 의류 또는 부직포 기재에 이상적.",
+    methodSprayDesc:
+      "6인치 헤드 간격, 15 m/분 라인 속도. 희석된 FUZE를 원단 표면에 분무한 후 건조/큐어링. 완성된 의류 또는 부직포 기재에 이상적.",
     methodSprayWhen: "이미 절단/봉제된 의류, 또는 익소스트/PDC가 적용되지 않는 특수 기재.",
     whenToUseLabel: "사용 시기",
     operatorTitle: "이것이 공장 운영자에게 중요한 이유",
-    operatorBullet1: "✓ 새 자본 장비 필요 없음. FUZE는 귀사의 기존 패드/염색/스프레이 라인에 통합됩니다.",
-    operatorBullet2: "✓ 바인더, 가교제, 포름알데히드 없음. 관리할 재고 감소, 발암 물질 취급 프로토콜 없음.",
-    operatorBullet3: "✓ F4에서 큐어링 오븐 종속성 없음. 하위 등급 도포는 공기 건조 가능; F1-F3은 표준 PDC 마감과 동일한 150-170°C 범위 사용.",
-    operatorBullet4: "✓ 저장된 FUZE의 유통기한 없음. 드럼과 카보이는 마감실에 무기한 보관 가능하며 열화되지 않습니다.",
-    operatorBullet5: "✓ 표준 19L 카보이가 최소 주문 단위. 정확한 매치가 필요할 때 사용자 지정 부피 (47L, 285L, 1300L) 주문 가능.",
+    operatorBullet1:
+      "✓ 새 자본 장비 필요 없음. FUZE는 귀사의 기존 패드/염색/스프레이 라인에 통합됩니다.",
+    operatorBullet2:
+      "✓ 바인더, 가교제, 포름알데히드 없음. 관리할 재고 감소, 발암 물질 취급 프로토콜 없음.",
+    operatorBullet3:
+      "✓ F4에서 큐어링 오븐 종속성 없음. 하위 등급 도포는 공기 건조 가능; F1-F3은 표준 PDC 마감과 동일한 150-170°C 범위 사용.",
+    operatorBullet4:
+      "✓ 저장된 FUZE의 유통기한 없음. 드럼과 카보이는 마감실에 무기한 보관 가능하며 열화되지 않습니다.",
+    operatorBullet5:
+      "✓ 표준 19L 카보이가 최소 주문 단위. 정확한 매치가 필요할 때 사용자 지정 부피 (47L, 285L, 1300L) 주문 가능.",
     runNumbersTitle: "수치 계산하기",
-    runNumbersBody: "도포 계산기는 선택한 등급에서 원단 제곱미터당 필요한 정확한 FUZE 부피를 계산합니다. 원단 중량 (gsm), 폭, 목표 등급을 입력하면 — FUZE 배스 리터, 스톡 농축액 mL, 리니어미터당 달러를 받습니다.",
+    runNumbersBody:
+      "도포 계산기는 선택한 등급에서 원단 제곱미터당 필요한 정확한 FUZE 부피를 계산합니다. 원단 중량 (gsm), 폭, 목표 등급을 입력하면 — FUZE 배스 리터, 스톡 농축액 mL, 리니어미터당 달러를 받습니다.",
     runNumbersCta: "도포 계산기 열기 →",
     backBasicsBtn: "FUZE 기초로 돌아가기",
     seePricingBtn: "가격 및 등급 보기",
@@ -6283,7 +6505,8 @@ const ko: Translations = {
     crumbDistributors: "디스트리뷰터",
     crumbInventory: "재고",
     title: "디스트리뷰터 재고 및 소진율",
-    subtitle: "보유 재고, 90일 소진율, 예상 소진 — 모든 활성 디스트리뷰터에 걸친 정렬 가능한 점검 뷰.",
+    subtitle:
+      "보유 재고, 90일 소진율, 예상 소진 — 모든 활성 디스트리뷰터에 걸친 정렬 가능한 점검 뷰.",
     worldwideHintPrefix: "행택 재고, 주간 소비 차트 또는 운송 중 배송 추적을 찾으시나요? ",
     worldwideHintLink: "전 세계 대시보드 뷰 열기 →",
     sumDistributors: "디스트리뷰터",
@@ -6309,7 +6532,8 @@ const ko: Translations = {
     healthyBadge: "✓ 정상",
     neverLabel: "없음",
     burnSuffix: "L/일",
-    footerNote: "정렬: 저재고 먼저, 그 다음 유휴, 그 다음 남은 재고 일수 오름차순. \"일일 소진\" = 공장으로 발송된 리터의 90일 롤링 평균. \"남은 일수\" = 현재 재고 ÷ 일일 소진. \"유휴\" = 지난 90일간 공장 주문 없음. \"가격 없음\"은 FUZE 도매가가 설정되지 않았다는 의미입니다; 디스트리뷰터는 재고 보충 주문을 할 수 없습니다. 디스트리뷰터별 페이지에서 편집하십시오.",
+    footerNote:
+      '정렬: 저재고 먼저, 그 다음 유휴, 그 다음 남은 재고 일수 오름차순. "일일 소진" = 공장으로 발송된 리터의 90일 롤링 평균. "남은 일수" = 현재 재고 ÷ 일일 소진. "유휴" = 지난 90일간 공장 주문 없음. "가격 없음"은 FUZE 도매가가 설정되지 않았다는 의미입니다; 디스트리뷰터는 재고 보충 주문을 할 수 없습니다. 디스트리뷰터별 페이지에서 편집하십시오.',
   },
 
   conversionTracking: {
@@ -6339,7 +6563,8 @@ const ko: Translations = {
 
   testCatalogAdmin: {
     title: "시험 카탈로그 및 가격",
-    subtitle: "시험 유형, 가격, 처리 시간 및 샘플 요구사항을 관리하십시오. 변경사항은 공장 시험 요청 양식에 즉시 반영됩니다.",
+    subtitle:
+      "시험 유형, 가격, 처리 시간 및 샘플 요구사항을 관리하십시오. 변경사항은 공장 시험 요청 양식에 즉시 반영됩니다.",
     sourcePrefix: "출처:",
     sourceDb: "데이터베이스 (관리자 관리)",
     sourceStatic: "정적 기본값",
@@ -6504,7 +6729,8 @@ const ko: Translations = {
 
   batchesAdmin: {
     title: "생산 배치",
-    subtitle: "각 배치는 QR 스티커 디자인이 인쇄되어 해당 배치의 모든 19L 카보이에 동일하게 적용됩니다.",
+    subtitle:
+      "각 배치는 QR 스티커 디자인이 인쇄되어 해당 배치의 모든 19L 카보이에 동일하게 적용됩니다.",
     newBatchBtn: "+ 새 배치",
     formTitle: "새 생산 배치 기록",
     fProductionDate: "생산 날짜",
@@ -6582,9 +6808,10 @@ const ko: Translations = {
     crumbAdmin: "관리자",
     crumbCurrent: "데이터 입력",
     title: "데이터 입력 허브",
-    subtitle: "일반 설정 작업을 위한 빠른 미니 양식. 각각은 빠른 경로입니다; 더 풍부한 편집은 엔티티별 페이지에 있습니다.",
+    subtitle:
+      "일반 설정 작업을 위한 빠른 미니 양식. 각각은 빠른 경로입니다; 더 풍부한 편집은 엔티티별 페이지에 있습니다.",
     toastSpecSavedTpl: "{name}에 대한 사양이 저장되었습니다",
-    toastPricingSavedTpl: "가격 등급 \"{label}\"이(가) 저장되었습니다",
+    toastPricingSavedTpl: '가격 등급 "{label}"이(가) 저장되었습니다',
     toastLinkedTpl: "{brand} → {factory} 연결됨",
     toastCatalogSavedTpl: "{test}에 대한 카탈로그 행이 저장되었습니다",
     cliHeader: "또는 대량 시딩을 위해 CLI를 사용하십시오:",
@@ -6628,22 +6855,25 @@ const ko: Translations = {
     errDraftFailed: "초안 작성 실패",
     errSendFailed: "발송 실패",
     sentTitle: "답장 발송됨",
-    sentBodyTpl: "{brand}의 {contact}님에게 보낸 답장이 발송되었으며 연락처 타임라인에 기록되었습니다.",
+    sentBodyTpl:
+      "{brand}의 {contact}님에게 보낸 답장이 발송되었으며 연락처 타임라인에 기록되었습니다.",
     openBrandTpl: "{brand} 열기",
     allSequences: "모든 시퀀스",
     acmTasks: "ACM 작업",
     kicker: "BD Wizard — 답장",
     draftTitleTpl: "{contact}님에게 답장 초안 작성",
     exitedRepliedBadge: "✓ 시퀀스 종료 — 답장됨",
-    stillActiveBadge: "시퀀스가 아직 활성 — 첫 자동 감지 시 \"답장됨\"으로 종료됩니다.",
+    stillActiveBadge: '시퀀스가 아직 활성 — 첫 자동 감지 시 "답장됨"으로 종료됩니다.',
     originalColdLabel: "원본 콜드 이메일",
     subjectPrefix: "주제:",
     noSubject: "(주제 없음)",
     sentAtTpl: "{when}에 발송됨",
     noPriorSent: "이 시퀀스에 이전 발송된 이메일이 없습니다.",
     summaryLabel: "그들이 뭐라고 했나요? (답장 요약)",
-    summaryPlaceholder: "관심이 있지만 FUZE F1이 기존 처리와 어떻게 비교되는지 알고 싶어합니다. 또한 샘플 런을 위한 MOQ에 대해 물었습니다.",
-    summaryHint: "이는 초안 생성기에 전달됩니다 — 초안은 FUZE가 아닌 그들의 답장으로 시작합니다. 대화체로, 1-3문장으로 유지하십시오.",
+    summaryPlaceholder:
+      "관심이 있지만 FUZE F1이 기존 처리와 어떻게 비교되는지 알고 싶어합니다. 또한 샘플 런을 위한 MOQ에 대해 물었습니다.",
+    summaryHint:
+      "이는 초안 생성기에 전달됩니다 — 초안은 FUZE가 아닌 그들의 답장으로 시작합니다. 대화체로, 1-3문장으로 유지하십시오.",
     draftingBtn: "초안 작성 중…",
     regenerateBtn: "초안 재생성",
     generateBtn: "초안 생성",
@@ -6651,7 +6881,8 @@ const ko: Translations = {
     reviewTitle: "검토 및 발송",
     subjectFieldLabel: "주제",
     bodyFieldLabel: "본문",
-    scrubberFlagTpl: "안티-AI 스크러버 플래그: {list}. 본문을 스캔하고 아직도 정형화된 느낌의 문구가 있다면 다시 작성하십시오.",
+    scrubberFlagTpl:
+      "안티-AI 스크러버 플래그: {list}. 본문을 스캔하고 아직도 정형화된 느낌의 문구가 있다면 다시 작성하십시오.",
     sendingBtn: "발송 중…",
     sendBtnTpl: "{recipient}에게 발송",
     clearDraft: "초안 지우기",
@@ -6661,7 +6892,8 @@ const ko: Translations = {
 
   productDocumentsAdmin: {
     title: "제품 문서",
-    introPrefix: "제품 전반 문서 (TDS, SDS, 도포 가이드). 이들은 정적이며 모든 배치에 적용됩니다. 배치별 COA는 다음에서 배치별로 업로드됩니다: ",
+    introPrefix:
+      "제품 전반 문서 (TDS, SDS, 도포 가이드). 이들은 정적이며 모든 배치에 적용됩니다. 배치별 COA는 다음에서 배치별로 업로드됩니다: ",
     introLink: "생산 배치",
     introSuffix: ".",
     docTypeTDSLabel: "기술 데이터 시트 (TDS)",
@@ -6734,7 +6966,8 @@ const ko: Translations = {
     colPipeline: "파이프라인 $",
     colRefs: "참조",
     colWon: "수주 (90일)",
-    footerTpl: "윈도우 시작 {date}. 5분마다 새로고침. \"이메일\" = 담당자가 발송한 모든 아웃바운드 이메일 (마법사 + 브랜드 페이지 + 연락처 페이지). \"시퀀스\"는 멀티 단계 주기를 통과한 부분 집합입니다. \"연락처\"는 담당자가 이메일 또는 LinkedIn을 통해 접촉한 고유한 사람 수입니다. \"전환됨\" = 윈도우 내 PRESENTATION 단계를 넘긴 브랜드. ACM 핸드오프는 소싱 담당자를 계정 매니저로 유지합니다 — 커미션 귀속이 보존됩니다.",
+    footerTpl:
+      '윈도우 시작 {date}. 5분마다 새로고침. "이메일" = 담당자가 발송한 모든 아웃바운드 이메일 (마법사 + 브랜드 페이지 + 연락처 페이지). "시퀀스"는 멀티 단계 주기를 통과한 부분 집합입니다. "연락처"는 담당자가 이메일 또는 LinkedIn을 통해 접촉한 고유한 사람 수입니다. "전환됨" = 윈도우 내 PRESENTATION 단계를 넘긴 브랜드. ACM 핸드오프는 소싱 담당자를 계정 매니저로 유지합니다 — 커미션 귀속이 보존됩니다.',
   },
 
   brandPricingTiers: {
@@ -6744,9 +6977,11 @@ const ko: Translations = {
     backToBrandTpl: "← {name}(으)로 돌아가기",
     titlePrefix: "수량 가격",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "누적 소비 임계값과 각 수준을 넘으면 브랜드가 받을 자격이 있는 할인. 브랜드의 다음 대시보드에 표시됨: ",
+    introPrefix:
+      "누적 소비 임계값과 각 수준을 넘으면 브랜드가 받을 자격이 있는 할인. 브랜드의 다음 대시보드에 표시됨: ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " . 가격 변경은 계약상의 것입니다 — ADMIN / EMPLOYEE / SALES_MANAGER만 편집할 수 있습니다.",
+    introSuffix:
+      " . 가격 변경은 계약상의 것입니다 — ADMIN / EMPLOYEE / SALES_MANAGER만 편집할 수 있습니다.",
     formAddTitle: "새 가격 수준 추가",
     formEditTitle: "가격 수준 편집",
     fieldThresholdLabel: "임계값 리터",
@@ -6773,14 +7008,16 @@ const ko: Translations = {
     errDelete: "삭제 실패",
     errUpdate: "업데이트 실패",
     errLoad: "등급 로드 실패",
-    confirmDeleteTpl: "{threshold}에서 {pct}% 할인 가격 수준을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.",
+    confirmDeleteTpl:
+      "{threshold}에서 {pct}% 할인 가격 수준을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.",
     configuredTitle: "구성된 가격",
     configuredHintPrefix: "임계값 오름차순 정렬. 위의 양식에 행을 로드하려면 다음을 클릭하십시오: ",
     configuredHintEdit: "편집",
     configuredHintSuffix: " .",
     emptyEmoji: "📊",
     emptyTitle: "아직 수량 가격이 구성되지 않았습니다",
-    emptyBody: "위에서 첫 수준을 추가하십시오. 활성 가격이 없는 브랜드는 가격 페이지에 친근한 표준 가격 메시지를 봅니다.",
+    emptyBody:
+      "위에서 첫 수준을 추가하십시오. 활성 가격이 없는 브랜드는 가격 페이지에 친근한 표준 가격 메시지를 봅니다.",
     colThreshold: "임계값",
     colDiscount: "할인",
     colLabel: "라벨",
@@ -6802,7 +7039,8 @@ const ko: Translations = {
     backShort: "← 뒤로",
     printButton: "🖨 인쇄 / PDF로 저장",
     unsafeBadge: "⚠ 외부 공유에 안전하지 않음",
-    unsafeIntro: "이 보고서에는 수신자가 식별하기 위해 필요한 고객 컨텍스트가 누락되어 있습니다. 발송 전 원단 레코드에서 다음을 입력하십시오:",
+    unsafeIntro:
+      "이 보고서에는 수신자가 식별하기 위해 필요한 고객 컨텍스트가 누락되어 있습니다. 발송 전 원단 레코드에서 다음을 입력하십시오:",
     unsafeEditPrefix: "원단 편집 → ",
     unsafeOpenLink: "원단 페이지 열기",
     missingBrand: "브랜드",
@@ -6852,7 +7090,8 @@ const ko: Translations = {
     forKgPrefixTpl: "{kg} kg에 대해",
     targetProdTpl: "목표 생산: 원단 {kg} kg · 총 배스 부피: {volume} L",
     quickBathTitle: "빠른 배스 참조 — 배스별 FUZE 스톡",
-    quickBathFootTpl: "픽업 {pickup}% · 스톡 {stock} mg/L · 배스 부피에 도달할 때까지 물로 보충하십시오.",
+    quickBathFootTpl:
+      "픽업 {pickup}% · 스톡 {stock} mg/L · 배스 부피에 도달할 때까지 물로 보충하십시오.",
     notesTitle: "노트",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "인쇄됨 {when}",
@@ -6863,11 +7102,13 @@ const ko: Translations = {
     crumbAdmin: "관리자",
     crumbCurrent: "HubSpot 가져오기",
     title: "HubSpot → Atlas 마이그레이션",
-    intro: "1일차 — HubSpot 계정에서 모든 회사와 연락처를 Atlas로 가져옵니다. 멱등성: 재실행 시 중단된 곳부터 픽업하며 중복 대신 기존 행을 업데이트합니다. 2일차에 노트 + 인게이지먼트가 추가됩니다.",
+    intro:
+      "1일차 — HubSpot 계정에서 모든 회사와 연락처를 Atlas로 가져옵니다. 멱등성: 재실행 시 중단된 곳부터 픽업하며 중복 대신 기존 행을 업데이트합니다. 2일차에 노트 + 인게이지먼트가 추가됩니다.",
     authChecking: "HubSpot 연결 확인 중…",
     authReady: "✓ HubSpot 키가 작동합니다. 가져오기 준비됨.",
     authFailed: "HubSpot 연결 실패:",
-    authHint: "Vercel 설정 → 환경 변수 (Production 범위)에서 HUBSPOT_API_KEY를 설정하십시오. 토큰은 Private App 액세스 토큰입니다 (HubSpot의 설정 → 통합 → Private Apps). 추가 후 재배포 또는 강제 새로고침하십시오.",
+    authHint:
+      "Vercel 설정 → 환경 변수 (Production 범위)에서 HUBSPOT_API_KEY를 설정하십시오. 토큰은 Private App 액세스 토큰입니다 (HubSpot의 설정 → 통합 → Private Apps). 추가 후 재배포 또는 강제 새로고침하십시오.",
     previewTitle: "출처 미리보기",
     previewRefresh: "↻ 새로고침",
     previewRefreshing: "새로고침 중…",
@@ -6879,13 +7120,17 @@ const ko: Translations = {
     previewNoCompanies: "회사 없음",
     previewMostRecent: "가장 최근 5개",
     previewNoName: "(이름 없음)",
-    previewFooter: "이는 아래 두 단계를 실행한 후 Atlas에 도착해야 하는 총계입니다. 샘플 행은 가장 최근에 수정된 5개입니다 — 필드 드리프트 (누락된 이메일, 정크 도메인, 정체된 양식 제출 연락처)를 발견하는 데 유용합니다.",
+    previewFooter:
+      "이는 아래 두 단계를 실행한 후 Atlas에 도착해야 하는 총계입니다. 샘플 행은 가장 최근에 수정된 5개입니다 — 필드 드리프트 (누락된 이메일, 정크 도메인, 정체된 양식 제출 연락처)를 발견하는 데 유용합니다.",
     apiPathLabel: "API 경로 (레거시 — 작동하는 HubSpot 토큰 필요)",
-    apiPathHint: "HUBSPOT_API_KEY에 Private App 액세스 토큰이 있는 경우 사용하십시오. 인증 실패 시 위의 CSV 경로로 폴백합니다.",
+    apiPathHint:
+      "HUBSPOT_API_KEY에 Private App 액세스 토큰이 있는 경우 사용하십시오. 인증 실패 시 위의 CSV 경로로 폴백합니다.",
     step1Title: "1. 회사 가져오기 → 브랜드",
-    step1Description: "먼저 실행. HubSpot 회사가 LEAD 단계의 Atlas 브랜드 행이 됩니다. hubspotId → 웹사이트 도메인 → 이름으로 매칭. 후속 연락처는 이 매치를 통해 브랜드에 연결됩니다.",
+    step1Description:
+      "먼저 실행. HubSpot 회사가 LEAD 단계의 Atlas 브랜드 행이 됩니다. hubspotId → 웹사이트 도메인 → 이름으로 매칭. 후속 연락처는 이 매치를 통해 브랜드에 연결됩니다.",
     step2Title: "2. 연락처 가져오기",
-    step2Description: "각 연락처가 HubSpot 회사 연결을 통해 브랜드에 연결될 수 있도록 회사 이후에 실행됩니다. hubspotId → 이메일로 매칭. 회사가 가져오기되지 않은 연락처는 미연결로 도착합니다 — 회사 다음 연락처를 재실행하여 수정하십시오.",
+    step2Description:
+      "각 연락처가 HubSpot 회사 연결을 통해 브랜드에 연결될 수 있도록 회사 이후에 실행됩니다. hubspotId → 이메일로 매칭. 회사가 가져오기되지 않은 연락처는 미연결로 도착합니다 — 회사 다음 연락처를 재실행하여 수정하십시오.",
     pullNext50: "다음 50개 가져오기",
     pullUntilDone: "완료까지 가져오기",
     pullingState: "⏳ 가져오는 중…",
@@ -6894,7 +7139,8 @@ const ko: Translations = {
     allPulled: "✓ 모든 HubSpot 행 가져옴",
     resumeNote: "재개 커서 저장됨 — 다음 클릭 시 중단된 곳에서 계속됩니다.",
     requireCompaniesFirst: "연락처가 브랜드에 연결될 수 있도록 회사를 먼저 가져오십시오.",
-    day2Note: "2일차 (다음 출시): 노트 + 인게이지먼트 (통화, 이메일, 미팅) → 원본 작성자 + 타임스탬프가 보존된 올바른 brandId의 Atlas 노트 행이 됩니다.",
+    day2Note:
+      "2일차 (다음 출시): 노트 + 인게이지먼트 (통화, 이메일, 미팅) → 원본 작성자 + 타임스탬프가 보존된 올바른 brandId의 Atlas 노트 행이 됩니다.",
     statPulled: "가져옴",
     statBatches: "배치",
     statBrandsCreated: "생성된 브랜드",
@@ -6932,7 +7178,8 @@ const ko: Translations = {
     triageNotesLabel: "분류 노트 (내부)",
     triageNotesPlaceholder: "내부 전용 — 왜 유효한지 / 무엇을 해야 하는지 / 담당자",
     resolutionLabel: "해결 (알림 이메일에서 사용자에게 표시됨)",
-    resolutionPlaceholder: '예: \"공장 드롭다운이 이제 승인된 모든 공장을 표시합니다. 같은 페이지에서 다시 시도하십시오.\"',
+    resolutionPlaceholder:
+      '예: \"공장 드롭다운이 이제 승인된 모든 공장을 표시합니다. 같은 페이지에서 다시 시도하십시오.\"',
     changeStatusLabel: "상태 변경 →",
     fixPromptMessage: "한 줄 해결 노트를 추가하십시오 (이메일에서 사용자에게 표시됨):",
     catBroken: "고장",
@@ -6990,11 +7237,16 @@ const ko: Translations = {
     deleteIrrelevantTpl: "관련 없음 ({count})",
     deleteUnknownTpl: "알 수 없음 ({count})",
     deleteNote: "활동이 없는 브랜드만 삭제됩니다",
-    confirmDeleteDead: "활동 없는 모든 사멸/존재하지 않는 브랜드를 삭제하시겠습니까? 되돌릴 수 없습니다.",
-    confirmDeleteIrrelevant: "활동 없는 모든 관련 없는 브랜드를 삭제하시겠습니까? 되돌릴 수 없습니다.",
-    confirmDeleteUnknown: "활동 없는 모든 알 수 없는 브랜드를 삭제하시겠습니까? 되돌릴 수 없습니다.",
-    confirmArchiveIrrelevant: "모든 관련 없는 LEAD 브랜드를 보관하시겠습니까? 보관 단계로 이동됩니다.",
-    confirmArchiveUnknown: "모든 알 수 없는 LEAD 브랜드를 보관하시겠습니까? 보관 단계로 이동됩니다.",
+    confirmDeleteDead:
+      "활동 없는 모든 사멸/존재하지 않는 브랜드를 삭제하시겠습니까? 되돌릴 수 없습니다.",
+    confirmDeleteIrrelevant:
+      "활동 없는 모든 관련 없는 브랜드를 삭제하시겠습니까? 되돌릴 수 없습니다.",
+    confirmDeleteUnknown:
+      "활동 없는 모든 알 수 없는 브랜드를 삭제하시겠습니까? 되돌릴 수 없습니다.",
+    confirmArchiveIrrelevant:
+      "모든 관련 없는 LEAD 브랜드를 보관하시겠습니까? 보관 단계로 이동됩니다.",
+    confirmArchiveUnknown:
+      "모든 알 수 없는 LEAD 브랜드를 보관하시겠습니까? 보관 단계로 이동됩니다.",
     confirmGeneric: "정리 작업 실행: {action}?",
     validationLogTitle: "검증 로그",
     validationLogClear: "지우기",
@@ -7054,7 +7306,8 @@ const ko: Translations = {
 
     sectionTimeline: "수명 주기 타임라인",
     viewDocument: "문서 보기 →",
-    timelineEmpty: "아직 기록된 수명 주기 이벤트가 없습니다. 타임라인은 배송이 이동함에 따라 채워집니다.",
+    timelineEmpty:
+      "아직 기록된 수명 주기 이벤트가 없습니다. 타임라인은 배송이 이동함에 따라 채워집니다.",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "문의처:",
@@ -7100,9 +7353,11 @@ const ko: Translations = {
     colPerLab: "랩별 결과",
     emptyTitle: "아직 다중 랩 원단이 없습니다",
     emptyBodyBefore: "랩 간 분산은 최근 다음 기간 동안 2개 이상의 랩에서 시험된 원단을 비교합니다:",
-    emptyBodyAfter: "일. 동일한 원단이 파트너 랩과 FUZE USA (또는 임의의 2개 랩 쌍)에서 시험되면 여기에 표시됩니다.",
+    emptyBodyAfter:
+      "일. 동일한 원단이 파트너 랩과 FUZE USA (또는 임의의 2개 랩 쌍)에서 시험되면 여기에 표시됩니다.",
     biasTitle: "랩별 보정 편향",
-    biasHint: "모든 공유 원단에 걸친 (이 랩 결과 − 그룹 평균)의 평균. 양수 = 동료 랩보다 높게 측정; 음수 = 낮게 측정.",
+    biasHint:
+      "모든 공유 원단에 걸친 (이 랩 결과 − 그룹 평균)의 평균. 양수 = 동료 랩보다 높게 측정; 음수 = 낮게 측정.",
     emptyBias: "아직 편향 데이터가 없습니다.",
   },
 
@@ -7131,7 +7386,8 @@ const ko: Translations = {
     crumbSalesPipeline: "영업 및 파이프라인",
     crumbBdFunnel: "BD 퍼널",
     title: "파이프라인 퍼널",
-    subtitle: "최근 30 / 60 / 90일간의 유입 / 유출, 단계 간 전환율. 모든 Brand.pipelineStage 전환에서 작성된 BrandStageTransition 행에서 가져옴.",
+    subtitle:
+      "최근 30 / 60 / 90일간의 유입 / 유출, 단계 간 전환율. 모든 Brand.pipelineStage 전환에서 작성된 BrandStageTransition 행에서 가져옴.",
     colStage: "단계",
     colCurrent: "현재",
     colIn30: "30일 유입",
@@ -7142,7 +7398,8 @@ const ko: Translations = {
     colOut90: "90일 유출",
     colAvgDwell: "평균 체류",
     colToNext: "→ 다음",
-    footerHint: "전환 = 다음 정규 단계에 도달한 종료 / 최근 90일간 관찰된 총 종료. 윈도우에 종료가 없는 단계는 n=0 표시 — 느리거나 안정적입니다, 나쁜 것이 아닙니다.",
+    footerHint:
+      "전환 = 다음 정규 단계에 도달한 종료 / 최근 90일간 관찰된 총 종료. 윈도우에 종료가 없는 단계는 n=0 표시 — 느리거나 안정적입니다, 나쁜 것이 아닙니다.",
     errLoadFailed: "퍼널 로드 실패",
   },
 
@@ -7182,7 +7439,8 @@ const ko: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "주문",
     scanToVerifyTitle: "스캔하여 확인",
-    scanToVerifyBody: "이 라벨을 휴대폰 카메라로 열어 배송 상태, 수명 주기, SDS 및 COA를 로드하십시오.",
+    scanToVerifyBody:
+      "이 라벨을 휴대폰 카메라로 열어 배송 상태, 수명 주기, SDS 및 COA를 로드하십시오.",
     tierLabel: "등급",
     volumeLabel: "부피",
     bottlesSuffix: "병",
@@ -7199,7 +7457,8 @@ const ko: Translations = {
 
   pressKitAdmin: {
     title: "프레스 키트",
-    subtitle: "공개 /press 페이지에 나타나는 내용을 관리하십시오. 활성을 전환하면 행이 삭제되지 않고 숨겨집니다.",
+    subtitle:
+      "공개 /press 페이지에 나타나는 내용을 관리하십시오. 활성을 전환하면 행이 삭제되지 않고 숨겨집니다.",
     addItemTitle: "항목 추가",
     urlPlaceholder: "URL",
     captionPlaceholder: "캡션",
@@ -7222,7 +7481,8 @@ const ko: Translations = {
 
   accountsAdmin: {
     title: "계정",
-    subtitleBefore: "리드 단계를 지난 브랜드 — 프레젠테이션 받음, 시험 중, 생산 중, 또는 이미 고객. 신규 잠재 고객은 다음으로 이동하십시오:",
+    subtitleBefore:
+      "리드 단계를 지난 브랜드 — 프레젠테이션 받음, 시험 중, 생산 중, 또는 이미 고객. 신규 잠재 고객은 다음으로 이동하십시오:",
     brandPipelineLink: "브랜드 파이프라인",
     allFilter: "전체",
     stagePresentation: "프레젠테이션",
@@ -7248,7 +7508,8 @@ const ko: Translations = {
     title: "공급망 지구본",
     emptyTitle: "아직 지오코딩된 엔티티가 없습니다",
     emptyHint: "각 엔티티의 도시 + 국가에서 lat/lng를 채우려면 지오코더를 실행하십시오:",
-    emptyFooter: "Nominatim은 초당 1회 요청 제한이 있습니다 — 전체 패스에는 몇 분이 소요됩니다. 재실행은 이미 좌표가 있는 행을 건너뜁니다.",
+    emptyFooter:
+      "Nominatim은 초당 1회 요청 제한이 있습니다 — 전체 패스에는 몇 분이 소요됩니다. 재실행은 이미 좌표가 있는 행을 건너뜁니다.",
     factoriesLabel: "공장",
     brandsLabel: "브랜드",
     labsLabel: "랩",
@@ -7276,14 +7537,16 @@ const ko: Translations = {
     crumbDistributors: "디스트리뷰터",
     crumbTiers: "등급",
     headerPrefix: "가격 등급 —",
-    subtitle: "이 디스트리뷰터를 위한 최대 5개의 가격 등급을 설정하십시오. 등급은 이름으로 일반화됩니다 (Tier 1…Tier 5); 디스트리뷰터가 각 등급의 의미를 결정합니다 — 지역, 배송/관세 밴드, 최종 용도 마진, 체인 내 위치. 이 디스트리뷰터에 배정된 공장은 아래 등급으로 배치됩니다.",
+    subtitle:
+      "이 디스트리뷰터를 위한 최대 5개의 가격 등급을 설정하십시오. 등급은 이름으로 일반화됩니다 (Tier 1…Tier 5); 디스트리뷰터가 각 등급의 의미를 결정합니다 — 지역, 배송/관세 밴드, 최종 용도 마진, 체인 내 위치. 이 디스트리뷰터에 배정된 공장은 아래 등급으로 배치됩니다.",
     subDistNoteBefore: "참고: 이 디스트리뷰터는 다음의 하위입니다:",
     subDistNoteAfter: "재고 보충은 FUZE가 아닌 마스터에서 주문합니다.",
     distributorNotFound: "디스트리뷰터를 찾을 수 없습니다.",
     savedMsg: "저장됨.",
     saveBtn: "💾 등급 테이블 저장",
     savingBtn: "저장 중...",
-    saveHint: "빈 $/L은 해당 등급을 지웁니다. 지워진 등급에 배정된 공장은 기본 가격 행으로 폴백됩니다.",
+    saveHint:
+      "빈 $/L은 해당 등급을 지웁니다. 지워진 등급에 배정된 공장은 기본 가격 행으로 폴백됩니다.",
     colTier: "등급",
     colName: "이름",
     colPricePerL: "$/L",
@@ -7295,7 +7558,8 @@ const ko: Translations = {
     colFactories: "공장",
     optionalPlaceholder: "선택",
     assignTitle: "공장을 등급에 배정",
-    noFactoriesLinked: "아직 이 디스트리뷰터에 연결된 공장이 없습니다 — 공장 편집 페이지에서 배정하십시오.",
+    noFactoriesLinked:
+      "아직 이 디스트리뷰터에 연결된 공장이 없습니다 — 공장 편집 페이지에서 배정하십시오.",
     factorySingularPart: "공장이",
     factoryPluralPart: "공장이",
     linkedToPrefix: "에 연결됨:",
@@ -7315,7 +7579,8 @@ const ko: Translations = {
     crumbAdmin: "관리자",
     crumbSampleRequests: "샘플 요청",
     title: "공장 샘플 요청",
-    subtitle: "공장으로부터의 인바운드 FUZE 샘플 / 트라이얼 요청. 조치 필요 행 (SUBMITTED, UNDER_REVIEW, ICP_PENDING)이 상단으로 떠올라 누락되지 않습니다.",
+    subtitle:
+      "공장으로부터의 인바운드 FUZE 샘플 / 트라이얼 요청. 조치 필요 행 (SUBMITTED, UNDER_REVIEW, ICP_PENDING)이 상단으로 떠올라 누락되지 않습니다.",
     tileTotal: "전체",
     tileSubmitted: "제출됨",
     tileUnderReview: "검토 중",
@@ -7353,7 +7618,8 @@ const ko: Translations = {
     crumbSOWs: "SOW",
     crumbDashboard: "대시보드",
     title: "SOW 대시보드",
-    subtitle: "고객 포트폴리오 전반의 모든 활성 SOW. 정체된 항목과 서명되었지만 진척 없는 참여가 누락되지 않도록 상단으로 떠오릅니다. 브랜드를 클릭하여 조치하십시오.",
+    subtitle:
+      "고객 포트폴리오 전반의 모든 활성 SOW. 정체된 항목과 서명되었지만 진척 없는 참여가 누락되지 않도록 상단으로 떠오릅니다. 브랜드를 클릭하여 조치하십시오.",
     cardTotal: "총 SOW",
     cardStale: "14일+ 정체",
     cardSignedNoProgress: "서명됨, 진척 없음",
@@ -7379,7 +7645,8 @@ const ko: Translations = {
     duePrefix: "마감",
     daysAgoSuffix: "일 전",
     healthyLabel: "✓ 정상",
-    footerHint: "정체 = DRAFT/SENT/SIGNED/ACTIVE 상태에서 14일+ 활동 없음. 서명됨-진척없음 = 마일스톤이 정의되었지만 완료된 것이 없는 채로 SIGNED 또는 ACTIVE 상태 30일+. 최근 활동은 SOW 편집, 마일스톤 완료 또는 시험 요청 제출 중 가장 최근입니다.",
+    footerHint:
+      "정체 = DRAFT/SENT/SIGNED/ACTIVE 상태에서 14일+ 활동 없음. 서명됨-진척없음 = 마일스톤이 정의되었지만 완료된 것이 없는 채로 SIGNED 또는 ACTIVE 상태 30일+. 최근 활동은 SOW 편집, 마일스톤 완료 또는 시험 요청 제출 중 가장 최근입니다.",
   },
 
   acmTasks: {
@@ -7431,7 +7698,8 @@ const ko: Translations = {
     resumeBtn: "재개",
     exitPrompt: "종료 사유 (replied / meeting_booked / unqualified / manual_stop / replaced):",
     replyPromptBefore: "무엇을 했나요:",
-    replyPromptAfter: "라고 말했나요? (짧은 요약 — 답장 마법사가 이를 사용해 응답 초안을 작성합니다)",
+    replyPromptAfter:
+      "라고 말했나요? (짧은 요약 — 답장 마법사가 이를 사용해 응답 초안을 작성합니다)",
     statusLabel: "상태:",
     progressLabel: "진행률:",
     sentLabel: "발송됨",
@@ -7472,15 +7740,20 @@ const ko: Translations = {
     printBtn: "🖨 인쇄",
     instructionsTitle: "두 장의 4×6 시트가 인쇄됩니다:",
     page1TitleBold: "1페이지 — 캐리어 스티커 시트:",
-    page1Body: "수직으로 쌓인 5개의 별도 라벨. 점선을 따라 절단하고 각 절단된 샘플에 하나씩 부착하십시오.",
+    page1Body:
+      "수직으로 쌓인 5개의 별도 라벨. 점선을 따라 절단하고 각 절단된 샘플에 하나씩 부착하십시오.",
     page2TitleBold: "2페이지 — 봉투 스티커:",
-    page2Body: "원단 정보 + ICP 요청 데이터 (PO 번호, 등급, 랩)가 포함된 단일 풀 4×6. 절단된 샘플을 담은 비닐 봉투 외부에 부착하십시오.",
-    paperHint: "두 페이지 모두 동일한 4×6 용지 크기를 사용합니다 — 라벨 프린터를 4 × 6인치 + 실제 크기로 설정하고 단일 작업으로 실행하십시오.",
+    page2Body:
+      "원단 정보 + ICP 요청 데이터 (PO 번호, 등급, 랩)가 포함된 단일 풀 4×6. 절단된 샘플을 담은 비닐 봉투 외부에 부착하십시오.",
+    paperHint:
+      "두 페이지 모두 동일한 4×6 용지 크기를 사용합니다 — 라벨 프린터를 4 × 6인치 + 실제 크기로 설정하고 단일 작업으로 실행하십시오.",
     multiRequestsTitleBefore: "이 원단에는",
     multiRequestsTitleAfter: "개의 시험 요청이 기록되어 있습니다",
-    multiRequestsBody: "봉투 스티커는 선택한 요청에서 가져옵니다. 기본값은 가장 최근. 과거 ICP 런의 라벨을 다시 인쇄하려면 다른 것을 선택하십시오:",
+    multiRequestsBody:
+      "봉투 스티커는 선택한 요청에서 가져옵니다. 기본값은 가장 최근. 과거 ICP 런의 라벨을 다시 인쇄하려면 다른 것을 선택하십시오:",
     noRequestWarn: "⚠ 이 원단에 아직 ICP 요청이 연결되지 않았습니다.",
-    noRequestBody: "봉투 스티커는 원단 신원을 인쇄하지만 PO 번호, 등급 또는 랩이 없습니다. 다음에서 ICP 샘플 준비 마법사를 실행하십시오:",
+    noRequestBody:
+      "봉투 스티커는 원단 신원을 인쇄하지만 PO 번호, 등급 또는 랩이 없습니다. 다음에서 ICP 샘플 준비 마법사를 실행하십시오:",
     noRequestSuffix: "랩에 보낼 경우 먼저.",
     ofLabel: "/",
     icpSampleSubmission: "ICP 샘플 제출",
@@ -7489,7 +7762,8 @@ const ko: Translations = {
     appliedRecipePrefix: "적용된 레시피:",
     bathSuffix: "배스",
     driedPrefix: "건조됨",
-    noIcpRequestBox: "연결된 ICP 요청 없음. 발송 전에 샘플 준비 마법사를 실행하거나 이 라벨에 손으로 PO 번호를 적으십시오.",
+    noIcpRequestBox:
+      "연결된 ICP 요청 없음. 발송 전에 샘플 준비 마법사를 실행하거나 이 라벨에 손으로 PO 번호를 적으십시오.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "브랜드",
     fieldFactory: "공장",
@@ -7565,7 +7839,8 @@ const ko: Translations = {
     failedTitle: "확인 실패",
     resendVerificationBtn: "확인 이메일 재전송",
     checkEmailTitle: "이메일을 확인하십시오",
-    checkEmailBody: "확인 링크가 이메일 주소로 전송되었습니다. 계정을 확인하려면 링크를 클릭하십시오.",
+    checkEmailBody:
+      "확인 링크가 이메일 주소로 전송되었습니다. 계정을 확인하려면 링크를 클릭하십시오.",
     resendEmailBtn: "이메일 재전송",
     sendingBtn: "전송 중...",
     errVerifyFailed: "이메일 확인 실패",
@@ -7577,7 +7852,8 @@ const ko: Translations = {
     crumbPublicDocs: "공개 문서",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE 제품 라인에 대한 공개 참조 문서.",
-    headerLeadAfter: "제품 라인. 비공개 문서 (전체 TDS/SDS, 내부 가격, 도포 가이드)는 귀하의 역할에 맞는 FUZE Atlas 포털에 로그인하십시오.",
+    headerLeadAfter:
+      "제품 라인. 비공개 문서 (전체 TDS/SDS, 내부 가격, 도포 가이드)는 귀하의 역할에 맞는 FUZE Atlas 포털에 로그인하십시오.",
     catTdsSds: "TDS / SDS",
     catToxicology: "독성학",
     catPricing: "가격",
@@ -7627,21 +7903,30 @@ const ko: Translations = {
     backLink: "← FUZE 기초로 돌아가기",
     kicker: "FUZE 스토리",
     heroTitle: "재활용 전자제품에서 영구 항균까지",
-    heroBody: "FUZE 메타머티리얼은 액체 레이저 어블레이션을 통해 생산됩니다: 30암페어 레이저, 1m² 생산 테이블, 재활용 전자제품 원료. 전체 생산 셀은 태양광으로 가동될 수 있습니다. 우리는 단순히 항균이 아닙니다 — 우리는 귀사의 원단에서 끝나는 전자 폐기물 업사이클링 운영입니다.",
+    heroBody:
+      "FUZE 메타머티리얼은 액체 레이저 어블레이션을 통해 생산됩니다: 30암페어 레이저, 1m² 생산 테이블, 재활용 전자제품 원료. 전체 생산 셀은 태양광으로 가동될 수 있습니다. 우리는 단순히 항균이 아닙니다 — 우리는 귀사의 원단에서 끝나는 전자 폐기물 업사이클링 운영입니다.",
     card1Title: "재활용 원료",
-    card1Body: "FUZE 활성 성분 1그램은 수명이 다한 전자제품에서 회수한 원소 귀금속에서 유래합니다. 우리는 채광하지 않습니다. 우리는 신규 원료를 정련하지 않습니다. 우리는 매립지에 묻히거나 소각될 금속을 회수합니다.",
+    card1Body:
+      "FUZE 활성 성분 1그램은 수명이 다한 전자제품에서 회수한 원소 귀금속에서 유래합니다. 우리는 채광하지 않습니다. 우리는 신규 원료를 정련하지 않습니다. 우리는 매립지에 묻히거나 소각될 금속을 회수합니다.",
     card2Title: "액체 레이저 어블레이션",
-    card2Body: "30암페어 레이저 펄스가 99.998% 초순수 18메가옴 DI 워터에 잠긴 금속 원료를 기화시킵니다. 응축되어 나오는 것은 FUZE 메타머티리얼입니다 — 고밀도 원소 동소체, 전달된 스톡 농도 20 ppm. 용매 없음. 전구체 화학 없음. 계면활성제 없음.",
+    card2Body:
+      "30암페어 레이저 펄스가 99.998% 초순수 18메가옴 DI 워터에 잠긴 금속 원료를 기화시킵니다. 응축되어 나오는 것은 FUZE 메타머티리얼입니다 — 고밀도 원소 동소체, 전달된 스톡 농도 20 ppm. 용매 없음. 전구체 화학 없음. 계면활성제 없음.",
     card3Title: "태양광 가능한 생산",
-    card3Body: "1m² 생산 셀은 맑은 날 주거용 태양광 어레이가 생산하는 양 정도의 전기로 작동합니다. FUZE에 헌신하는 브랜드는 생산 단계에서 넷제로가 될 수 있는 항균 공급망에 헌신하는 것입니다 — 어떤 금속 이온 / zinc / QAC 경쟁사도 주장할 수 없는 것입니다.",
+    card3Body:
+      "1m² 생산 셀은 맑은 날 주거용 태양광 어레이가 생산하는 양 정도의 전기로 작동합니다. FUZE에 헌신하는 브랜드는 생산 단계에서 넷제로가 될 수 있는 항균 공급망에 헌신하는 것입니다 — 어떤 금속 이온 / zinc / QAC 경쟁사도 주장할 수 없는 것입니다.",
     esgTitle: "이것이 귀사 ESG 보고서에서 의미하는 바",
-    esgBullet1: "✓ 순환 원료 클레임 — FUZE는 수명이 다한 전자제품에서 생산되어 귀사의 순환 경제 약속을 뒷받침합니다.",
-    esgBullet2: "✓ 넷제로 가능 생산 — 생산 셀은 태양광 호환입니다. 재생 가능 공급 계약과 연결하면 항균 단계는 스코프 2 배출에 제로 기여합니다.",
+    esgBullet1:
+      "✓ 순환 원료 클레임 — FUZE는 수명이 다한 전자제품에서 생산되어 귀사의 순환 경제 약속을 뒷받침합니다.",
+    esgBullet2:
+      "✓ 넷제로 가능 생산 — 생산 셀은 태양광 호환입니다. 재생 가능 공급 계약과 연결하면 항균 단계는 스코프 2 배출에 제로 기여합니다.",
     esgBullet3: "✓ 신규 채광 기여 제로 — 분쟁 광물이나 광업 유래 공급망과 조율할 필요 없습니다.",
-    esgBullet4: "✓ PFAS-free, 포름알데히드 free, 바인더 free, 큐어링 오븐 free — 경쟁사가 요구하는 모든 석유화학 투입을 FUZE는 제거합니다.",
-    esgBullet5: "✓ 문서화된 물 청결성 — FUZE는 세탁수로 아무것도 용출되지 않습니다. 도시 수처리 부담에 대한 후속 기여 = 0.",
+    esgBullet4:
+      "✓ PFAS-free, 포름알데히드 free, 바인더 free, 큐어링 오븐 free — 경쟁사가 요구하는 모든 석유화학 투입을 FUZE는 제거합니다.",
+    esgBullet5:
+      "✓ 문서화된 물 청결성 — FUZE는 세탁수로 아무것도 용출되지 않습니다. 도시 수처리 부담에 대한 후속 기여 = 0.",
     differentTitle: "다른 종류의 항균 회사",
-    differentBody: "대부분의 항균 텍스타일 회사는 화학 회사입니다. 그들은 합성 화학 드럼을 방직 공장에 혼합, 희석, 제형화 및 발송합니다. 우리는 재료 과학 운영입니다: 물에서 금속을 어블레이션하고 그 결과를 발송합니다. 단순함이 차별화 요소입니다. 원단에 더 적은 화학. 세탁수에 더 적은 화학. 생산 라인에 더 적은 화학. 귀사 ESG 보고서에 더 적은 화학.",
+    differentBody:
+      "대부분의 항균 텍스타일 회사는 화학 회사입니다. 그들은 합성 화학 드럼을 방직 공장에 혼합, 희석, 제형화 및 발송합니다. 우리는 재료 과학 운영입니다: 물에서 금속을 어블레이션하고 그 결과를 발송합니다. 단순함이 차별화 요소입니다. 원단에 더 적은 화학. 세탁수에 더 적은 화학. 생산 라인에 더 적은 화학. 귀사 ESG 보고서에 더 적은 화학.",
     backBasicsBtn: "FUZE 기초로 돌아가기",
     seeSustainabilityBtn: "지속 가능성 영향 보기",
   },
@@ -7650,8 +7935,10 @@ const ko: Translations = {
     heroTitle: "프레스 키트",
     heroSubtitle: "FUZE Biotech의 로고, 이미지, 보도 자료 및 회사 배경.",
     aboutTitle: "FUZE Biotech 소개",
-    aboutBody1: "FUZE Biotech은 미국 Utah주 Salt Lake City에 본사를 두고 있으며, FUZE 메타머티리얼을 중심으로 구축된 독점 항균 텍스타일 가공을 개발합니다. 이 처리는 표준 텍스타일 마감 중 섬유에 영구적으로 결합합니다 — PFAS 없음, 바인더 없음, 원단의 촉감이나 통기성에 화학적 변화 없음.",
-    aboutBody2: "제품은 EPA 등록 (연방), California EPA 승인 (2026년 1분기), OEKO-TEX Standard 100 Class I 및 bluesign® 승인을 받았습니다. 성능은 독립 제3자 랩에 의해 ASTM E2149, AATCC 100, AATCC 30, ISO 18184 및 ISO 20743에 검증되었습니다.",
+    aboutBody1:
+      "FUZE Biotech은 미국 Utah주 Salt Lake City에 본사를 두고 있으며, FUZE 메타머티리얼을 중심으로 구축된 독점 항균 텍스타일 가공을 개발합니다. 이 처리는 표준 텍스타일 마감 중 섬유에 영구적으로 결합합니다 — PFAS 없음, 바인더 없음, 원단의 촉감이나 통기성에 화학적 변화 없음.",
+    aboutBody2:
+      "제품은 EPA 등록 (연방), California EPA 승인 (2026년 1분기), OEKO-TEX Standard 100 Class I 및 bluesign® 승인을 받았습니다. 성능은 독립 제3자 랩에 의해 ASTM E2149, AATCC 100, AATCC 30, ISO 18184 및 ISO 20743에 검증되었습니다.",
     foundedLabel: "설립",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "주소",
@@ -7696,27 +7983,36 @@ const ko: Translations = {
     heroTitle: "클레임, 인증 및 방법론",
     heroSubtitle: "FUZE 작동 원리, 인증 사항 및 그렇게 시험하는 이유.",
     techTitle: "FUZE 기술",
-    techBody1: "FUZE는 FUZE 메타머티리얼을 중심으로 구축된 독점 항균 텍스타일 가공입니다 — Salt Lake City 시설에서 재활용 전자제품으로부터 액체 레이저 어블레이션을 통해 생산됩니다. 이 처리는 표준 텍스타일 마감 중 섬유에 영구적으로 결합합니다 (익소스트, 패드-건조-큐어 또는 스프레이 도포) 원단의 촉감, 염색, 드레이프 또는 통기성을 변경하지 않습니다.",
-    techBody2: "FUZE는 설계상 비용출형입니다. 박테리아 감소는 박테리아 세포와 섬유 표면의 결합된 FUZE 메타머티리얼 간의 직접 물리적 접촉을 통해 발생합니다 — 세탁수로 방출되는 화학물질 없음, PFAS 없음, 바인더 없음, 큐어링 화학 없음. 이 자세는 FUZE를 모든 규제 순풍의 올바른 쪽에 위치시킵니다 (Texas AG PFAS 조사, California SB-707).",
-    techBody3: "처리 등급: F1 풀 스펙트럼 (1.0 mg/kg, 100회 세탁 검증) · F2 고급 (0.75 mg/kg, 75회 세탁) · F3 코어 (0.5 mg/kg, 50회 세탁) · F4 기초 (0.25 mg/kg, 25회 세탁). 세탁 횟수는 독립 랩 AATCC 100 + ISO 20743 시험을 통해 문서화되며 요청 시 게시됩니다.",
+    techBody1:
+      "FUZE는 FUZE 메타머티리얼을 중심으로 구축된 독점 항균 텍스타일 가공입니다 — Salt Lake City 시설에서 재활용 전자제품으로부터 액체 레이저 어블레이션을 통해 생산됩니다. 이 처리는 표준 텍스타일 마감 중 섬유에 영구적으로 결합합니다 (익소스트, 패드-건조-큐어 또는 스프레이 도포) 원단의 촉감, 염색, 드레이프 또는 통기성을 변경하지 않습니다.",
+    techBody2:
+      "FUZE는 설계상 비용출형입니다. 박테리아 감소는 박테리아 세포와 섬유 표면의 결합된 FUZE 메타머티리얼 간의 직접 물리적 접촉을 통해 발생합니다 — 세탁수로 방출되는 화학물질 없음, PFAS 없음, 바인더 없음, 큐어링 화학 없음. 이 자세는 FUZE를 모든 규제 순풍의 올바른 쪽에 위치시킵니다 (Texas AG PFAS 조사, California SB-707).",
+    techBody3:
+      "처리 등급: F1 풀 스펙트럼 (1.0 mg/kg) · F2 고급 (0.75 mg/kg) · F3 코어 (0.5 mg/kg) · F4 기초 (0.25 mg/kg). 모든 등급은 섬유에 영구적으로 부착됩니다. 등급은 원단의 부착량을 정하는 것이며 세탁 횟수를 정하는 것이 아닙니다. 세탁 후 원단에 대한 독립 시험기관의 AATCC 100 및 ISO 20743 보고서는 요청 시 제공합니다.",
     certsTitle: "인증",
     certEpaTitle: "EPA 등록 (연방)",
     certEpaBody: "FUZE 화학은 미국 환경 보호청에 항균 살충제로 등록되어 있습니다.",
     certCaEpaTitle: "California EPA 승인 (2026년 1분기)",
-    certCaEpaBody: "California의 더 엄격한 체제 하에서 액티브웨어, 영유아/어린이 텍스타일 및 의료 용도에 대해 승인됨.",
+    certCaEpaBody:
+      "California의 더 엄격한 체제 하에서 액티브웨어, 영유아/어린이 텍스타일 및 의료 용도에 대해 승인됨.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
     certOekoBody: "직접 피부 접촉용으로 안전 인증 — 영유아 및 속옷 포함.",
     certBluesignTitle: "bluesign® 승인",
     certBluesignBody: "bluesign 기준 하에서 작업자, 소비자 및 환경에 안전한 것으로 검증된 화학.",
     certPfasTitle: "PFAS-free",
-    certPfasBody: "제형 어디에도 과불소 및 폴리불소 알킬 물질 제로. 바인더 없음, 큐어링 보조제 없음.",
+    certPfasBody:
+      "제형 어디에도 과불소 및 폴리불소 알킬 물질 제로. 바인더 없음, 큐어링 보조제 없음.",
     certStandardsTitle: "검증된 표준",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — 제3자 보고서는 요청 시 제공됩니다.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — 제3자 보고서는 요청 시 제공됩니다.",
     standardsTitle: "시험 표준",
-    standardsBody: "텍스타일에 대한 항균 성능은 단일 숫자가 아닙니다 — 어떤 표준에서 시험을 실행했는지, 그리고 그 표준이 화학에 맞는지에 크게 좌우됩니다. FUZE가 방법에 어떻게 매핑되는지 다음과 같습니다.",
+    standardsBody:
+      "텍스타일에 대한 항균 성능은 단일 숫자가 아닙니다 — 어떤 표준에서 시험을 실행했는지, 그리고 그 표준이 화학에 맞는지에 크게 좌우됩니다. FUZE가 방법에 어떻게 매핑되는지 다음과 같습니다.",
     jabTitle: "왜 ASTM E2149를 선도하는가",
-    jabBody: "ASTM E2149는 비용출형 항균제용으로 설계된 시험이기 때문에 우리는 이것으로 시험합니다. AATCC 100에 의존하는 경쟁사 화학은 AATCC 100의 적층 형상이 용출 이온이 층간 공간을 포화시키는 데 도움이 되기 때문에 그렇게 합니다 — 시험은 구조상 용출을 선호합니다. FUZE는 설계상 용출되지 않습니다. 올바른 시험에서 만납시다.",
-    jabFootnote: "(경쟁사 귀속: 적층 시험 주의 사항은 금속 이온, 금속 염화물 및 quat 기반 마감재에 적용됩니다 — FUZE에는 적용되지 않습니다.)",
+    jabBody:
+      "ASTM E2149는 비용출형 항균제용으로 설계된 시험이기 때문에 우리는 이것으로 시험합니다. AATCC 100에 의존하는 경쟁사 화학은 AATCC 100의 적층 형상이 용출 이온이 층간 공간을 포화시키는 데 도움이 되기 때문에 그렇게 합니다 — 시험은 구조상 용출을 선호합니다. FUZE는 설계상 용출되지 않습니다. 올바른 시험에서 만납시다.",
+    jabFootnote:
+      "(경쟁사 귀속: 적층 시험 주의 사항은 금속 이온, 금속 염화물 및 quat 기반 마감재에 적용됩니다 — FUZE에는 적용되지 않습니다.)",
     documentsTitle: "문서",
     pressKitLink: "프레스 키트",
   },
@@ -7725,10 +8021,12 @@ const ko: Translations = {
     backLink: "← FUZE 기초로 돌아가기",
     kicker: "컴플라이언스 및 인증",
     heroTitle: "브랜드가 요구하는 모든 인증 스택",
-    heroBody: "공급자 설문지를 위한 단일 스크린샷. EPA 연방 + California, OEKO-TEX Standard 100 Class I, bluesign® 승인, PFAS-free, 포름알데히드 free, ZDHC 정렬. 4개 등급 전반의 항균 / 항바이러스 / 항진균 시험 데이터 — 보고서는 요청 시 제공.",
+    heroBody:
+      "공급자 설문지를 위한 단일 스크린샷. EPA 연방 + California, OEKO-TEX Standard 100 Class I, bluesign® 승인, PFAS-free, 포름알데히드 free, ZDHC 정렬. 4개 등급 전반의 항균 / 항바이러스 / 항진균 시험 데이터 — 보고서는 요청 시 제공.",
     activeBadge: "활성 ✓",
     docCopiesTitle: "실제 문서 사본이 필요하신가요?",
-    docCopiesBody: "문서 센터는 모든 인증, SDS, TDS 및 COA의 라이브 PDF 사본을 보관합니다. 컴플라이언스 팀은 공급자 설문지를 위해 직접 다운로드할 수 있습니다.",
+    docCopiesBody:
+      "문서 센터는 모든 인증, SDS, TDS 및 COA의 라이브 PDF 사본을 보관합니다. 컴플라이언스 팀은 공급자 설문지를 위해 직접 다운로드할 수 있습니다.",
     docCenterCta: "문서 센터 열기 →",
     backBasicsBtn: "FUZE 기초로 돌아가기",
     whatYouCanClaimBtn: "주장할 수 있는 것 →",
@@ -7764,7 +8062,8 @@ const ko: Translations = {
     batchPlaceholder: "배치 코드",
     mintBtn: "발행",
     mintingBusy: "발행 중…",
-    mintFootnote: "발행당 최대 500개. 선택한 QR 생성기를 사용하여 결과 토큰을 행택에 QR 코드로 인쇄하십시오 (각 URL은 정확히 verify 페이지 URL입니다).",
+    mintFootnote:
+      "발행당 최대 500개. 선택한 QR 생성기를 사용하여 결과 토큰을 행택에 QR 코드로 인쇄하십시오 (각 URL은 정확히 verify 페이지 URL입니다).",
     mintFailedError: "발행 실패",
     tokenSingular: "토큰",
     tokenPlural: "토큰",
@@ -7831,7 +8130,8 @@ const ko: Translations = {
     loadingLabel: "관리자 로드 중",
     crumb: "관리자",
     heading: "관리자",
-    subtitle: "FUZE-Ops 제어 표면. 모듈을 선택하여 들어가거나, 전체 탐색은 사이드바를 사용하십시오.",
+    subtitle:
+      "FUZE-Ops 제어 표면. 모듈을 선택하여 들어가거나, 전체 탐색은 사이드바를 사용하십시오.",
     openPrefix: "열기",
     fastPathLabel: "빠른 경로",
     dataEntryHubTitle: "데이터 입력 허브",
@@ -7841,7 +8141,8 @@ const ko: Translations = {
     commandCenterBody: "6개의 지표 타일, 브랜드 × 공장 주기 매트릭스, 최근 활동, 대기열.",
     weeklyLabel: "주간",
     mondayReviewTitle: "월요일 검토 대기열",
-    mondayReviewBody: "AI 플래그된 시험 런 + 브랜드 거부. 일요일 22:00 UTC 이메일로 안건을 시드합니다.",
+    mondayReviewBody:
+      "AI 플래그된 시험 런 + 브랜드 거부. 일요일 22:00 UTC 이메일로 안건을 시드합니다.",
   },
 
   brandEngagement: {
@@ -7917,7 +8218,8 @@ const ko: Translations = {
 
   recipeSearch: {
     heading: "레시피 검색",
-    subtitle: "네트워크 전반의 FUZE 레시피 라이브러리. Atlas의 모든 검증된 원단에서 검색하십시오 — 작업 중인 것과 검증된 레시피를 매칭하십시오, 원단이 귀사의 것이 아닐 때도. 범위 외 행은 익명화되지만 레시피 물리는 표시됩니다.",
+    subtitle:
+      "네트워크 전반의 FUZE 레시피 라이브러리. Atlas의 모든 검증된 원단에서 검색하십시오 — 작업 중인 것과 검증된 레시피를 매칭하십시오, 원단이 귀사의 것이 아닐 때도. 범위 외 행은 익명화되지만 레시피 물리는 표시됩니다.",
     keywordPlaceholder: "키워드 (면, 저지, 트윌...)",
     anyCategory: "모든 카테고리",
     knit: "편직",
@@ -7931,12 +8233,14 @@ const ko: Translations = {
     searchingBtn: "검색 중...",
     searchBtn: "검색",
     emptyTitle: "아직 일치하는 레시피가 없습니다.",
-    emptyBody: "필터를 넓혀 보십시오 — 또는 개발 중인 원단을 보려면 \"검증된 벤치 시험\" 필터를 제거하십시오.",
+    emptyBody:
+      '필터를 넓혀 보십시오 — 또는 개발 중인 원단을 보려면 "검증된 벤치 시험" 필터를 제거하십시오.',
   },
 
   importBrands: {
     title: "대량 가져오기 — 브랜드",
-    subtitle: "전시회, 목록 또는 조사 덤프에서 브랜드 후보 CSV를 붙여넣거나 업로드하십시오. 열을 매핑하고, 검증을 미리보고, CLI가 사용하는 동일한 시드 브랜드 헬퍼를 통해 멱등적으로 기록합니다.",
+    subtitle:
+      "전시회, 목록 또는 조사 덤프에서 브랜드 후보 CSV를 붙여넣거나 업로드하십시오. 열을 매핑하고, 검증을 미리보고, CLI가 사용하는 동일한 시드 브랜드 헬퍼를 통해 멱등적으로 기록합니다.",
     backLabel: "브랜드 파이프라인",
     brandNameLabel: "브랜드 이름",
     brandNameHint: "(자연 키 — 업서트는 여기서 키됨)",
@@ -7954,7 +8258,8 @@ const ko: Translations = {
 
   importContacts: {
     title: "대량 가져오기 — 연락처",
-    subtitle: "연락처 CSV를 붙여넣거나 업로드하십시오. 이메일이 자연 키입니다 — 존재할 때 이메일로 업서트합니다. 이메일은 없지만 LinkedIn URL이 있는 행은 '이메일 누락'으로 가져와서 기존 Apollo 보강 작업이 추적할 수 있습니다. 둘 다 없는 행은 거부됩니다.",
+    subtitle:
+      "연락처 CSV를 붙여넣거나 업로드하십시오. 이메일이 자연 키입니다 — 존재할 때 이메일로 업서트합니다. 이메일은 없지만 LinkedIn URL이 있는 행은 '이메일 누락'으로 가져와서 기존 Apollo 보강 작업이 추적할 수 있습니다. 둘 다 없는 행은 거부됩니다.",
     backLabel: "리드 관리",
     firstNameLabel: "이름",
     lastNameLabel: "성",
@@ -7972,7 +8277,8 @@ const ko: Translations = {
 
   importFactories: {
     title: "대량 가져오기 — 공장",
-    subtitle: "공장 CSV를 붙여넣거나 업로드하십시오. 이름으로 업서트하고 (자연 키), 제공하시면 디스트리뷰터에 연결하고, Atlas에 이미 존재하는 각 브랜드에 대해 SupplyChainLink 행을 스탬프합니다. 아직 존재하지 않는 브랜드는 '누락'으로 보고되므로 먼저 브랜드 가져오기를 실행할 수 있습니다.",
+    subtitle:
+      "공장 CSV를 붙여넣거나 업로드하십시오. 이름으로 업서트하고 (자연 키), 제공하시면 디스트리뷰터에 연결하고, Atlas에 이미 존재하는 각 브랜드에 대해 SupplyChainLink 행을 스탬프합니다. 아직 존재하지 않는 브랜드는 '누락'으로 보고되므로 먼저 브랜드 가져오기를 실행할 수 있습니다.",
     backLabel: "공장",
     factoryNameLabel: "공장 이름",
     factoryNameHint: "(자연 키 — 업서트는 여기서 키됨)",
@@ -7989,7 +8295,8 @@ const ko: Translations = {
     unavailableTitle: "보고서 사용 불가",
     unavailableBodyPrefix: "장기 접근을 위해 다음에서 로그인하십시오:",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "그리고 내 보고서에서 보고서를 찾거나, 이 이메일이 발송된 곳에 답장하십시오.",
+    unavailableBodySuffix:
+      "그리고 내 보고서에서 보고서를 찾거나, 이 이메일이 발송된 곳에 답장하십시오.",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · 도포 및 검증 보고서",
     heading: "FUZE 처리 레시피 및 검증",
@@ -8031,7 +8338,8 @@ const ko: Translations = {
   bdSequencesList: {
     kicker: "BD Wizard",
     heading: "시퀀스",
-    subtitlePrefix: "장기 퍼널 아웃바운드. Cron이 시간별로 단계를 진행합니다. 준비된 단계는 다음에 대기합니다:",
+    subtitlePrefix:
+      "장기 퍼널 아웃바운드. Cron이 시간별로 단계를 진행합니다. 준비된 단계는 다음에 대기합니다:",
     subtitleSuffix: "검토를 위해 — 자동 발송되는 것은 없습니다.",
     openWizardBtn: "BD Wizard 열기 →",
     stepAwaitingSingular: "검토 대기 단계",
@@ -8073,10 +8381,13 @@ const ko: Translations = {
     afterWashesPrefix: "후속",
     afterWashesSuffix: "회 세탁",
     whatDoesThisMean: "이것이 무엇을 의미하나요?",
-    explainerP1: "FUZE는 독점 항균 텍스타일 가공입니다. FUZE 메타머티리얼은 표준 텍스타일 마감 중 섬유 표면에 영구적으로 결합합니다 — 용출 없음, PFAS 없음, 원단의 촉감이나 통기성에 화학적 변화 없음.",
-    explainerP2: "박테리아 감소는 결합된 메타머티리얼과의 직접 접촉을 통해 발생합니다 — 그래서 FUZE는 ASTM E2149 (비용출형 항균제용으로 설계된 접촉 사멸 시험)를 선도하며, 적층 형상 검증을 위해 AATCC 100을 함께 사용합니다.",
+    explainerP1:
+      "FUZE는 독점 항균 텍스타일 가공입니다. FUZE 메타머티리얼은 표준 텍스타일 마감 중 섬유 표면에 영구적으로 결합합니다 — 용출 없음, PFAS 없음, 원단의 촉감이나 통기성에 화학적 변화 없음.",
+    explainerP2:
+      "박테리아 감소는 결합된 메타머티리얼과의 직접 접촉을 통해 발생합니다 — 그래서 FUZE는 ASTM E2149 (비용출형 항균제용으로 설계된 접촉 사멸 시험)를 선도하며, 적층 형상 검증을 위해 AATCC 100을 함께 사용합니다.",
     certificationsLabel: "인증:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® 승인, EPA 등록, California EPA 승인 (2026년 1분기), PFAS-free.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® 승인, EPA 등록, California EPA 승인 (2026년 1분기), PFAS-free.",
     sustainabilityTitle: "지속 가능성",
     sustainabilityBody: "현재까지 이 원단에 소비된 FUZE.",
     seeMorePrefix: "더 보기",
@@ -8128,8 +8439,10 @@ const ko: Translations = {
     chipLabel: "FUZE Atlas 초대",
     headingMiddle: "초대됨",
     headingSuffix: "FUZE 공급망에",
-    heroSubtitleFallbackPrefix: "는 공급망 전반에 걸쳐 항균 텍스타일 프로그램을 조정하기 위해 FUZE Atlas를 사용합니다.",
-    heroSubtitleFallbackSuffix: "참여하면 공장이 시험용 원단을 제출하고, FUZE 주문을 하고, ICP 결과를 추적할 수 있습니다 — 모두 브랜드와 직접 연결됩니다.",
+    heroSubtitleFallbackPrefix:
+      "는 공급망 전반에 걸쳐 항균 텍스타일 프로그램을 조정하기 위해 FUZE Atlas를 사용합니다.",
+    heroSubtitleFallbackSuffix:
+      "참여하면 공장이 시험용 원단을 제출하고, FUZE 주문을 하고, ICP 결과를 추적할 수 있습니다 — 모두 브랜드와 직접 연결됩니다.",
     notePrefix: "노트:",
     closedPrefix: "이 초대는 이미",
     closedReachOutPrefix: "다음에 문의하십시오:",
@@ -8149,7 +8462,8 @@ const ko: Translations = {
     bdCrumb: "BD",
     crumb: "플레이북",
     heading: "BD 플레이북",
-    subtitle: "카테고리 태그된 아웃리치 안내. 사용하는 것을 즐겨찾기에 추가하십시오; 브랜드는 Brand.textileCategory 기반의 권장 플레이북을 표시합니다.",
+    subtitle:
+      "카테고리 태그된 아웃리치 안내. 사용하는 것을 즐겨찾기에 추가하십시오; 브랜드는 Brand.textileCategory 기반의 권장 플레이북을 표시합니다.",
     failedFallback: "실패",
     emptyBody: "이 카테고리에 아직 플레이북이 없습니다.",
     emptySeedHint: "트리거",
@@ -8162,12 +8476,14 @@ const ko: Translations = {
     adminCrumb: "관리자",
     crumb: "ICP 상관",
     heading: "ICP × AB 상관",
-    subtitle: "Joseph (KUIU)이 물어본 차트. Atlas의 모든 브랜드 표시 가능한 시험 런에 걸쳐 원단의 FUZE 잔량 (ICP 측정)을 항균 사멸률에 대해 플로팅. 최적 적합선 + R² 오버레이.",
+    subtitle:
+      "Joseph (KUIU)이 물어본 차트. Atlas의 모든 브랜드 표시 가능한 시험 런에 걸쳐 원단의 FUZE 잔량 (ICP 측정)을 항균 사멸률에 대해 플로팅. 최적 적합선 + R² 오버레이.",
     errorContext: "ICP 상관 로드",
     couldntLoadPrefix: "상관 데이터를 로드할 수 없습니다",
     networkError: "네트워크 오류.",
     loadingState: "상관 데이터 로드 중…",
-    footnote: "고객 대상 카피는 \"FUZE 잔량\"을 사용합니다 — 랩의 ICP 보고서에서의 메타머티리얼 측정. 고객 산출물에는 항상 FUZE / 메타머티리얼로 라벨링됩니다 (CLAUDE.md 브랜드 보이스 규칙).",
+    footnote:
+      '고객 대상 카피는 "FUZE 잔량"을 사용합니다 — 랩의 ICP 보고서에서의 메타머티리얼 측정. 고객 산출물에는 항상 FUZE / 메타머티리얼로 라벨링됩니다 (CLAUDE.md 브랜드 보이스 규칙).',
   },
 
   engagementDebug: {
@@ -8189,7 +8505,6 @@ const ko: Translations = {
     loading: "로드 중…",
     failedToLoad: "로드 실패",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -8274,7 +8589,8 @@ const ko: Translations = {
     unknownHeaderTitle: "매핑되지 않은 열",
     unknownHeaderBlurb: "이 열들은 인식되지 않았습니다. 값은 각 원단 행에 메모로 보존됩니다.",
     aliasesUnresolvedTitle: "각 공장을 기존 공장에 매핑",
-    aliasesUnresolvedBlurb: "이 공장 이름들과 일치하는 항목이 없습니다. 커밋 전에 기존 공장을 선택하거나 새로 만드세요.",
+    aliasesUnresolvedBlurb:
+      "이 공장 이름들과 일치하는 항목이 없습니다. 커밋 전에 기존 공장을 선택하거나 새로 만드세요.",
     aliasMillLabel: "CSV의 공장 이름",
     aliasFactoryPlaceholder: "공장 선택…",
     aliasFactorySearch: "공장 검색",

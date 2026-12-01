@@ -7802,7 +7802,7 @@ const zhCN: Translations = {
     techBody2:
       "FUZE 在设计上即为非浸出型。细菌减少通过细菌细胞与纤维表面结合的 FUZE 元材料之间的直接物理接触实现——洗涤水中无化学品释放、无 PFAS、无粘合剂、无固化化学品。这一姿态使 FUZE 在所有监管利好（得州 AG PFAS 调查、加州 SB-707）面前都处于有利的一侧。",
     techBody3:
-      "处理等级：F1 Full Spectrum（1.0 mg/kg，已验证 100 次水洗）· F2 Advanced（0.75 mg/kg，75 次水洗）· F3 Core（0.5 mg/kg，50 次水洗）· F4 Foundation（0.25 mg/kg，25 次水洗）。水洗次数通过独立实验室的 AATCC 100 + ISO 20743 测试记录，可应要求提供。",
+      "处理等级：F1 Full Spectrum（1.0 mg/kg）· F2 Advanced（0.75 mg/kg）· F3 Core（0.5 mg/kg）· F4 Foundation（0.25 mg/kg）。每个等级都永久附着在纤维上；等级决定的是织物上的负载量，而不是水洗次数。可应要求提供独立实验室对水洗后织物出具的 AATCC 100 和 ISO 20743 报告。",
     certsTitle: "认证",
     certEpaTitle: "EPA 注册（联邦级）",
     certEpaBody: "FUZE 化学品已在美国环境保护署（EPA）注册为抗菌农药。",

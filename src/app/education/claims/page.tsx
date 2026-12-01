@@ -32,7 +32,7 @@ const PRODUCT_CLAIMS: ClaimRow[] = [
     id: "permanent-antimicrobial",
     claim: "Permanent antimicrobial protection",
     defensibility: "with-data",
-    why: "Defensible at FUZE F1/F2 with the AATCC 100 wash-test reports we can share. 'Permanent' here means 'persists through the documented wash count' — pair the claim with the tier-specific data sheet.",
+    why: "Defensible with the third-party wash-test reports we can share (AATCC 100 at F1/F2, ASTM E2149 at every level). 'Permanent' means the treatment is attached to the fiber; it is not a wash count bought with dosage. Pair the claim with the test report for the fabric.",
   },
   {
     id: "kills-bacteria",
@@ -132,23 +132,38 @@ const CERT_CLAIMS: ClaimRow[] = [
   },
 ];
 
-function ClaimSection({ title, rows, T }: { title: string; rows: ClaimRow[]; T: Translations["educationClaims"] }) {
+function ClaimSection({
+  title,
+  rows,
+  T,
+}: {
+  title: string;
+  rows: ClaimRow[];
+  T: Translations["educationClaims"];
+}) {
   return (
     <section className="bg-white border border-slate-200 rounded-2xl p-6">
       <h2 className="text-lg font-black text-slate-900 mb-4">{title}</h2>
       <div className="space-y-3">
         {rows.map((r) => (
-          <div key={r.id} className="flex gap-3 items-start border-b border-slate-100 pb-3 last:border-0 last:pb-0">
+          <div
+            key={r.id}
+            className="flex gap-3 items-start border-b border-slate-100 pb-3 last:border-0 last:pb-0"
+          >
             <span
               className={`shrink-0 mt-0.5 inline-block w-20 text-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider ${
                 r.defensibility === "ok"
                   ? "bg-emerald-600 text-white"
                   : r.defensibility === "with-data"
-                  ? "bg-amber-500 text-white"
-                  : "bg-red-600 text-white"
+                    ? "bg-amber-500 text-white"
+                    : "bg-red-600 text-white"
               }`}
             >
-              {r.defensibility === "ok" ? T.badgeCiteFreely : r.defensibility === "with-data" ? T.badgeWithData : T.badgeAvoid}
+              {r.defensibility === "ok"
+                ? T.badgeCiteFreely
+                : r.defensibility === "with-data"
+                  ? T.badgeWithData
+                  : T.badgeAvoid}
             </span>
             <div className="flex-1">
               <div className="text-sm font-bold text-slate-900">{r.claim}</div>
@@ -161,18 +176,26 @@ function ClaimSection({ title, rows, T }: { title: string; rows: ClaimRow[]; T: 
   );
 }
 
-export default async function ClaimsPage({ searchParams }: { searchParams?: Promise<{ lang?: string }> }) {
+export default async function ClaimsPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ lang?: string }>;
+}) {
   const sp = (await searchParams) || {};
   const T = (await getServerTranslations(sp.lang)).educationClaims;
   return (
     <div className="max-w-5xl mx-auto p-4 md:p-6 space-y-6">
       <div className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-6 md:p-8">
-        <Link href="/education" className="text-xs text-emerald-300 hover:text-emerald-200">{T.backLink}</Link>
-        <div className="text-xs font-bold uppercase tracking-wider text-emerald-300 mt-2 mb-1">{T.eyebrow}</div>
+        <Link href="/education" className="text-xs text-emerald-300 hover:text-emerald-200">
+          {T.backLink}
+        </Link>
+        <div className="text-xs font-bold uppercase tracking-wider text-emerald-300 mt-2 mb-1">
+          {T.eyebrow}
+        </div>
         <h1 className="text-3xl md:text-4xl font-black tracking-tight">{T.pageTitle}</h1>
         <p className="mt-3 text-sm md:text-base text-slate-300 max-w-3xl">
-          {T.pageIntro} <strong>{T.introCiteFreely}</strong>,
-          <strong> {T.introWithData}</strong>, or <strong>{T.introAvoid}</strong> {T.introTail}
+          {T.pageIntro} <strong>{T.introCiteFreely}</strong>,<strong> {T.introWithData}</strong>, or{" "}
+          <strong>{T.introAvoid}</strong> {T.introTail}
         </p>
       </div>
 
@@ -182,14 +205,22 @@ export default async function ClaimsPage({ searchParams }: { searchParams?: Prom
 
       <section className="bg-amber-50 border border-amber-300 rounded-2xl p-6">
         <h2 className="text-lg font-black text-amber-900 mb-2">{T.fifraTitle}</h2>
-        <p className="text-sm text-amber-800 leading-relaxed">
-          {T.fifraBody}
-        </p>
+        <p className="text-sm text-amber-800 leading-relaxed">{T.fifraBody}</p>
       </section>
 
       <div className="flex flex-wrap gap-3">
-        <Link href="/education" className="px-4 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-bold hover:bg-slate-800">{T.backToBasics}</Link>
-        <Link href="/education/compliance" className="px-4 py-2.5 rounded-lg bg-blue-600 text-white text-sm font-bold hover:bg-blue-700">{T.seeCerts}</Link>
+        <Link
+          href="/education"
+          className="px-4 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-bold hover:bg-slate-800"
+        >
+          {T.backToBasics}
+        </Link>
+        <Link
+          href="/education/compliance"
+          className="px-4 py-2.5 rounded-lg bg-blue-600 text-white text-sm font-bold hover:bg-blue-700"
+        >
+          {T.seeCerts}
+        </Link>
       </div>
     </div>
   );

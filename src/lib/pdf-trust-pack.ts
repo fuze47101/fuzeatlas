@@ -83,10 +83,10 @@ function fmtDate(iso: string | null | undefined): string {
 }
 
 const TIER_BLURB: Record<string, string> = {
-  F1: "Full Spectrum — 100-wash claim, third-party validated.",
-  F2: "Advanced Performance — 75-wash claim, third-party validated.",
-  F3: "Core Performance — 50-wash claim.",
-  F4: "Essential Protection — 25-wash claim.",
+  F1: "Full Spectrum — permanent attachment, third-party validated.",
+  F2: "Advanced Performance — permanent attachment, third-party validated.",
+  F3: "Core Performance — permanent attachment.",
+  F4: "Essential Protection — permanent attachment.",
 };
 
 const CERTIFICATIONS = [
@@ -119,9 +119,7 @@ const CERTIFICATIONS = [
 
 export function generateTrustPackHtml(input: TrustPackInput): string {
   const { brand, factories, recentTestRuns, generatedAt, preparedFor } = input;
-  const tierBlurb = brand.requiredFuzeTier
-    ? TIER_BLURB[brand.requiredFuzeTier] || ""
-    : "";
+  const tierBlurb = brand.requiredFuzeTier ? TIER_BLURB[brand.requiredFuzeTier] || "" : "";
 
   return `<!DOCTYPE html>
 <html lang="en">

@@ -88,7 +88,8 @@ const it: Translations = {
     groupLabPortal: "Portale Laboratorio",
     allModules: "Tutti i moduli (Home)",
     module: "Modulo",
-    pickModuleHint: "Scegli un modulo dalle schede a destra. La barra laterale si focalizzerà solo sugli strumenti di quel modulo. Premi «Home» per cambiare modulo in qualsiasi momento.",
+    pickModuleHint:
+      "Scegli un modulo dalle schede a destra. La barra laterale si focalizzerà solo sugli strumenti di quel modulo. Premi «Home» per cambiare modulo in qualsiasi momento.",
     viewAs: "Visualizza come...",
     exitViewAs: "Esci da Visualizza",
     viewAsSwitching: "Cambio in corso...",
@@ -207,7 +208,8 @@ const it: Translations = {
     noBrands: "Nessun marchio",
     deleteBrand: "Elimina Marchio",
     deleteConfirm: "Eliminare {name}?",
-    deleteHasRecords: "Questo marchio ha {details}. L'eliminazione potrebbe fallire se ci sono record collegati.",
+    deleteHasRecords:
+      "Questo marchio ha {details}. L'eliminazione potrebbe fallire se ci sono record collegati.",
     deleteSafe: "Questo marchio non ha record collegati e può essere eliminato in sicurezza.",
     adminCode: "Codice Admin",
     adminCodePlaceholder: "Inserire codice admin per confermare",
@@ -565,7 +567,8 @@ const it: Translations = {
   // ─── Research ───
   research: {
     title: "AI Brand Intelligence",
-    subtitle: "Ricerca basata sull'AI su {name} — trova decisori, informazioni aziendali e opportunità di vendita",
+    subtitle:
+      "Ricerca basata sull'AI su {name} — trova decisori, informazioni aziendali e opportunità di vendita",
     lastResearched: "Ultima ricerca: {date} alle {time}",
     runResearch: "Avvia Ricerca",
     rerunResearch: "Riavvia Ricerca",
@@ -573,7 +576,8 @@ const it: Translations = {
     saveContacts: "Salva Contatti nel Brand",
     dualAiResearching: "Dual-AI sta ricercando {name}...",
     readyToResearch: "Pronto per ricercare {name}",
-    readyDescription: "Clicca 'Avvia Ricerca' per far analizzare all'AI questo brand e trovare contatti chiave, opportunità e angoli di vendita.",
+    readyDescription:
+      "Clicca 'Avvia Ricerca' per far analizzare all'AI questo brand e trovare contatti chiave, opportunità e angoli di vendita.",
     companyOverview: "Panoramica Aziendale",
     keyDecisionMakers: "Decisori Chiave",
     opportunityAnalysis: "Analisi delle Opportunità",
@@ -616,7 +620,8 @@ const it: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "Importa CSV",
-    subtitle: "Carica un'esportazione CSV. Creeremo/aggiorneremo Tessuti, creeremo Invii quando esiste FUZE # e salveremo ogni riga in SourceRecord per la tracciabilità.",
+    subtitle:
+      "Carica un'esportazione CSV. Creeremo/aggiorneremo Tessuti, creeremo Invii quando esiste FUZE # e salveremo ogni riga in SourceRecord per la tracciabilità.",
     sourceLabel: "Etichetta tabella sorgente",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "File CSV",
@@ -672,18 +677,23 @@ const it: Translations = {
     pleaseWait: "Attendere prego...",
     createAdminBtn: "Crea account amministratore",
     signInBtn: "Accedi",
-    setupHelp: "Questo crea il primo account amministratore. Puoi aggiungere altri utenti in seguito dalle Impostazioni.",
+    setupHelp:
+      "Questo crea il primo account amministratore. Puoi aggiungere altri utenti in seguito dalle Impostazioni.",
     brandAccessTitle: "Accesso partner del marchio",
-    brandAccessDesc: "Sei un marchio alla ricerca di soluzioni tessili antimicrobiche? Richiedi l'accesso per visualizzare i tessuti, i risultati dei test e gestire il programma FUZE.",
+    brandAccessDesc:
+      "Sei un marchio alla ricerca di soluzioni tessili antimicrobiche? Richiedi l'accesso per visualizzare i tessuti, i risultati dei test e gestire il programma FUZE.",
     requestBrandAccess: "Richiedi accesso marchio",
     factoryAccessTitle: "Accesso fabbrica / stabilimento tessile",
-    factoryAccessDesc: "Sei uno stabilimento tessile o un partner di fabbrica? Registrati per inviare tessuti, richiedere test FUZE, monitorare i risultati e gestire la produzione.",
+    factoryAccessDesc:
+      "Sei uno stabilimento tessile o un partner di fabbrica? Registrati per inviare tessuti, richiedere test FUZE, monitorare i risultati e gestire la produzione.",
     requestFactoryAccess: "Richiedi accesso fabbrica",
     labAccessTitle: "Accesso Laboratorio",
-    labAccessDesc: "Sei un laboratorio di test? Registrati per gestire il tuo catalogo di test, i prezzi e ricevere richieste di test dai clienti FUZE.",
+    labAccessDesc:
+      "Sei un laboratorio di test? Registrati per gestire il tuo catalogo di test, i prezzi e ricevere richieste di test dai clienti FUZE.",
     requestLabAccess: "Richiedi accesso al laboratorio",
     faqTitle: "FUZE FAQ & Base di conoscenza",
-    faqDesc: "Hai domande sulla tecnologia antimicrobica FUZE? Cerca nella nostra base di conoscenza.",
+    faqDesc:
+      "Hai domande sulla tecnologia antimicrobica FUZE? Cerca nella nostra base di conoscenza.",
     faqPlaceholder: "Es: Come si lega il metamateriale FUZE alle fibre?",
     faqSearch: "Cerca",
     tagline: "Piattaforma di intelligence tessile antimicrobica",
@@ -746,14 +756,244 @@ const it: Translations = {
     websitePlaceholder: "https://acmeclothing.com",
     fabricTypesPlaceholder: "Abbigliamento atletico, uniformi alberghiere, tessuti medicali...",
     antimicrobialPlaceholder: "es. Silvadur, Ultra-Fresh, Sanitized, nessuno",
-    notesPlaceholder: "Qualsiasi altra cosa che vorresti farci sapere sulle esigenze del tuo programma...",
+    notesPlaceholder:
+      "Qualsiasi altra cosa che vorresti farci sapere sulle esigenze del tuo programma...",
     footer: "FUZE Biotech Inc. · Piattaforma di Intelligence Tessile",
   },
-  home: { goodMorning: "Buongiorno", goodAfternoon: "Buon pomeriggio", goodEvening: "Buonasera", subtitle: "Scegli un modulo per iniziare. La navigazione a sinistra si sposterà automaticamente.", quickJump: "Salto rapido", bizDev: "Sviluppo Commerciale", bizDevBlurb: "Lead, clienti, outreach, ricavi", salesPipeline: "Vendite & Pipeline", salesPipelineBlurb: "BD Wizard, sequenze, prezzi", operations: "Operazioni", operationsBlurb: "Ordini, magazzino, spedizione, consumo", qualityLabs: "Qualità & Laboratori", qualityLabsBlurb: "Tessuti, ricette, test, certificazione", partners: "Partner", partnersBlurb: "Marchi, fabbriche, distributori", resources: "Risorse & Documenti", resourcesBlurb: "Libreria documenti, SDS/TDS/COA, prezzi", admin: "Amministratore", adminBlurb: "Utenti, impostazioni, log di audit, permessi" },
-  modules: { bdWizard: "BD Wizard", bdSequences: "Sequenze BD", bdScoreboard: "Tabellone BD", bdFunnel: "Funnel BD", bdCalendar: "Calendario BD", bdPlaybooks: "Playbook BD", brandPipeline: "Pipeline marchi", brandDiscovery: "Scoperta marchi", contactHygiene: "Igiene contatti", conversionTracking: "Tracciamento conversioni", pricingVolume: "Prezzi & Volume", invoices: "Fatture", myTasks: "Le mie attività", meetings: "Riunioni", kpiDashboard: "Dashboard KPI", submissions: "Invii", tests: "Test", ordersDashboard: "Dashboard ordini", productionBatches: "Lotti di produzione", worldwideInventory: "Inventario globale", consumptionReorder: "Consumo & Riordino", distributorRestocks: "Rifornimenti distributori", sampleTracking: "Tracciamento campioni", shippingDocs: "Documenti di spedizione", commandCenter: "Centro di comando", supplyChainGlobe: "Globo catena di fornitura", fabrics: "Tessuti", fabricIntake: "Accettazione tessuti", fuzeFabricLibrary: "Libreria tessuti FUZE", recipeLibrary: "Libreria ricette", recipeCalculator: "Calcolatore ricette", recipeBenchSop: "SOP bench ricette", icpSamplePrep: "Preparazione campione ICP", icpPrepSop: "SOP preparazione ICP", testRequests: "Richieste test", ongoingTests: "Test in corso", sampleTrials: "Prove campione", testRepository: "Repository test", interLabVariance: "Varianza inter-lab", labReviewQueue: "Coda revisione lab", testCatalogPricing: "Catalogo & Prezzi test", solarisIrTest: "Test IR Solaris (FZ-500)", brandPartners: "Partner marchi", factories: "Fabbriche", distributors: "Distributori", distributorDocuments: "Documenti distributori", labs: "Laboratori", documentLibrary: "Libreria documenti", productDocuments: "Documenti prodotto (TDS/SDS/COA)", sows: "SOW", pricingCalculator: "Calcolatore prezzi", applicationCalculator: "Calcolatore applicazione", fuzeBasics: "Basi FUZE", howFuzeWorks: "Come funziona FUZE", lifeCycleAnalysis: "Analisi ciclo di vita", testingValidation: "Test & Validazione", performanceStack: "Prestazioni (F1–F4)", fuzeStory: "Storia FUZE", applicationMethods: "Metodi di applicazione", sustainabilityReport: "Report di sostenibilità", pressKit: "Press kit (admin)", publicClaims: "Dichiarazioni pubbliche", complianceCertifications: "Conformità & Certificazioni", marketLandscape: "Panorama di mercato", weeklySummary: "Riepilogo settimanale", weeklyExecReview: "Revisione esecutiva settimanale", fuzeAiFaq: "FUZE AI FAQ", myProfile: "Il mio profilo", notifications: "Notifiche", userManagement: "Gestione utenti", accessRequests: "Richieste di accesso", availabilitySettings: "Impostazioni disponibilità", exchangeRates: "Tassi di cambio", emailTemplates: "Modelli email", auditLog: "Log di audit", orders: "Ordini", pipeline: "Pipeline", documents: "Documenti", education: "Formazione", testResults: "Risultati test", contacts: "Contatti", documentCenter: "Centro documenti", bookMeeting: "Prenota riunione", factorySearch: "Cerca fabbrica", pricingEnvironment: "Prezzi & Ambiente", sustainability: "Sostenibilità", esgImpactReport: "Report impatto ESG", submitFabric: "Invia tessuto", fabricsAndSubmissions: "Tessuti & Invii", uploadTestReport: "Carica report test", requestTest: "Richiedi test", myRequests: "Le mie richieste", orderFuze: "Ordina FUZE", pricing: "Prezzi", restockFromFuze: "Rifornisci da FUZE", factoryOrders: "Ordini fabbrica", subDistributorOrders: "Ordini sub-distributore", inventoryPricing: "Inventario & Prezzi", fabricPortfolio: "Portfolio tessuti", applyForTest: "Richiedi test", testReports: "Report test", brandPipelineLeads: "Pipeline marchi (Lead)", recipeSearch: "Cerca ricetta", testCatalog: "Catalogo test", uploadReports: "Carica report", uploadHistory: "Cronologia caricamenti", formsAndDocuments: "Moduli & Documenti", labProfile: "Profilo lab" },
-  accounts: { title: "Account", subtitle: "Marchi che hanno superato la fase Lead.", searchPlaceholder: "Cerca account per nome o contatto…", empty: "Nessun account in questa vista", emptyBlurb: "Gli account appaiono quando un marchio passa da LEAD a PRESENTATION.", backToPipeline: "Vai alla Pipeline marchi", backToLead: "← Torna a Lead", stagePresentation: "Presentazione", stageBrandTesting: "Test marchio", stageFactoryOnboarding: "Onboarding fabbrica", stageFactoryTesting: "Test fabbrica", stageProduction: "Produzione", stageBrandExpansion: "Riconnetti", stageCustomerWon: "Cliente acquisito" },
-  ordersDashboard: { title: "Dashboard ordini", subtitle: "Vista globale della pipeline ordini FUZE.", activeOrders: "Ordini attivi", pendingApproval: "in attesa di approvazione", shippedWeek: "Spediti questa settimana", shippedMonth: "Spediti (30g)", consumed: "Consumati (30g)", fabricTreated: "tessuto trattato", openPipeline: "Pipeline aperta", litersInFlight: "L in viaggio", distributorStock: "Stock distributori", globalWarehouses: "magazzini globali", restockOpen: "Ordini di rifornimento aperti", lowStock: "Distributori con stock basso", belowReorder: "sotto il punto di riordino", byStatus: "Ordini per stato", weeklyVolume: "Volume settimanale spedito (ultime 8 settimane)", barHeightHint: "altezza barra = litri spediti", topFactories: "Fabbriche principali (90g)", topBrands: "Marchi principali (90g)", attention: "Ordini che richiedono attenzione", restockInFlight: "Rifornimenti in viaggio", recentEvents: "Eventi recenti del ciclo di vita", statusDraft: "BOZZA", statusQuoted: "QUOTATO", statusPendingApproval: "IN ATTESA DI APPROVAZIONE", statusApproved: "APPROVATO", statusProcessing: "IN ELABORAZIONE", statusShipped: "SPEDITO", statusDelivered: "CONSEGNATO", statusCancelled: "ANNULLATO", noFactoryOrders: "Nessun ordine fabbrica negli ultimi 90 giorni.", noBrandAllocations: "Nessuna allocazione marchio negli ultimi 90 giorni.", noActionable: "Nessun ordine aperto. 🎉", aboveReorder: "Tutti i distributori sopra il punto di riordino. ✓", noRestockInFlight: "Nessun ordine di rifornimento aperto.", noRecentEvents: "Nessun evento recente.", ordersWord: "ordini", colOrder: "Ordine", colFactory: "Fabbrica", colBrand: "Marchio", colVolume: "Volume", colValue: "Valore", colDistributor: "Distributore", colStatus: "Stato", tagsSuffix: "etichette", directUSA: "Diretto USA", reorderAtPrefix: "riordina a", loadContext: "Carica dashboard ordini", loadFailed: "Impossibile caricare la dashboard ordini", networkError: "Errore di rete durante il caricamento.", noData: "Nessun dato restituito." },
-  distributorRestockAdmin: { title: "Gestione rifornimento distributori", subtitle: "FUZE → prezzi, livelli di stock e adempimento ordini", activeDistributors: "Distributori attivi", openOrders: "Ordini aperti", distributorStockGlobal: "Stock distributore (globale)", openOrderSingular: "ordine aperto", openOrderPlural: "ordini aperti", fuzePricing: "Prezzo FUZE", stockOnHand: "Stock disponibile", openOrdersHeader: "Ordini aperti", edit: "Modifica", cancel: "Annulla", save: "Salva", pricePerL: "Prezzo/L", pricingNotesPlaceholder: "Note di prezzo (opzionale)", savePricing: "Salva prezzo", noPricingSet: "⚠ Prezzo non impostato", perLiter: "/litro", litersPh: "Litri", bottlesPh: "Bottiglie", reorderAtPh: "Riordina a", saveInventory: "Salva inventario", bottlesSuffix: "bottiglie", reorderAtPrefix: "Riordina a", lowFlag: "· BASSO", trackingLabel: "Tracking:", cancelBtn: "Annulla", trackingNumPh: "N. tracking", carrierPh: "Corriere (DHL, FedEx…)", markShipped: "Contrassegna come spedito" },
+  home: {
+    goodMorning: "Buongiorno",
+    goodAfternoon: "Buon pomeriggio",
+    goodEvening: "Buonasera",
+    subtitle:
+      "Scegli un modulo per iniziare. La navigazione a sinistra si sposterà automaticamente.",
+    quickJump: "Salto rapido",
+    bizDev: "Sviluppo Commerciale",
+    bizDevBlurb: "Lead, clienti, outreach, ricavi",
+    salesPipeline: "Vendite & Pipeline",
+    salesPipelineBlurb: "BD Wizard, sequenze, prezzi",
+    operations: "Operazioni",
+    operationsBlurb: "Ordini, magazzino, spedizione, consumo",
+    qualityLabs: "Qualità & Laboratori",
+    qualityLabsBlurb: "Tessuti, ricette, test, certificazione",
+    partners: "Partner",
+    partnersBlurb: "Marchi, fabbriche, distributori",
+    resources: "Risorse & Documenti",
+    resourcesBlurb: "Libreria documenti, SDS/TDS/COA, prezzi",
+    admin: "Amministratore",
+    adminBlurb: "Utenti, impostazioni, log di audit, permessi",
+  },
+  modules: {
+    bdWizard: "BD Wizard",
+    bdSequences: "Sequenze BD",
+    bdScoreboard: "Tabellone BD",
+    bdFunnel: "Funnel BD",
+    bdCalendar: "Calendario BD",
+    bdPlaybooks: "Playbook BD",
+    brandPipeline: "Pipeline marchi",
+    brandDiscovery: "Scoperta marchi",
+    contactHygiene: "Igiene contatti",
+    conversionTracking: "Tracciamento conversioni",
+    pricingVolume: "Prezzi & Volume",
+    invoices: "Fatture",
+    myTasks: "Le mie attività",
+    meetings: "Riunioni",
+    kpiDashboard: "Dashboard KPI",
+    submissions: "Invii",
+    tests: "Test",
+    ordersDashboard: "Dashboard ordini",
+    productionBatches: "Lotti di produzione",
+    worldwideInventory: "Inventario globale",
+    consumptionReorder: "Consumo & Riordino",
+    distributorRestocks: "Rifornimenti distributori",
+    sampleTracking: "Tracciamento campioni",
+    shippingDocs: "Documenti di spedizione",
+    commandCenter: "Centro di comando",
+    supplyChainGlobe: "Globo catena di fornitura",
+    fabrics: "Tessuti",
+    fabricIntake: "Accettazione tessuti",
+    fuzeFabricLibrary: "Libreria tessuti FUZE",
+    recipeLibrary: "Libreria ricette",
+    recipeCalculator: "Calcolatore ricette",
+    recipeBenchSop: "SOP bench ricette",
+    icpSamplePrep: "Preparazione campione ICP",
+    icpPrepSop: "SOP preparazione ICP",
+    testRequests: "Richieste test",
+    ongoingTests: "Test in corso",
+    sampleTrials: "Prove campione",
+    testRepository: "Repository test",
+    interLabVariance: "Varianza inter-lab",
+    labReviewQueue: "Coda revisione lab",
+    testCatalogPricing: "Catalogo & Prezzi test",
+    solarisIrTest: "Test IR Solaris (FZ-500)",
+    brandPartners: "Partner marchi",
+    factories: "Fabbriche",
+    distributors: "Distributori",
+    distributorDocuments: "Documenti distributori",
+    labs: "Laboratori",
+    documentLibrary: "Libreria documenti",
+    productDocuments: "Documenti prodotto (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "Calcolatore prezzi",
+    applicationCalculator: "Calcolatore applicazione",
+    fuzeBasics: "Basi FUZE",
+    howFuzeWorks: "Come funziona FUZE",
+    lifeCycleAnalysis: "Analisi ciclo di vita",
+    testingValidation: "Test & Validazione",
+    performanceStack: "Prestazioni (F1–F4)",
+    fuzeStory: "Storia FUZE",
+    applicationMethods: "Metodi di applicazione",
+    sustainabilityReport: "Report di sostenibilità",
+    pressKit: "Press kit (admin)",
+    publicClaims: "Dichiarazioni pubbliche",
+    complianceCertifications: "Conformità & Certificazioni",
+    marketLandscape: "Panorama di mercato",
+    weeklySummary: "Riepilogo settimanale",
+    weeklyExecReview: "Revisione esecutiva settimanale",
+    fuzeAiFaq: "FUZE AI FAQ",
+    myProfile: "Il mio profilo",
+    notifications: "Notifiche",
+    userManagement: "Gestione utenti",
+    accessRequests: "Richieste di accesso",
+    availabilitySettings: "Impostazioni disponibilità",
+    exchangeRates: "Tassi di cambio",
+    emailTemplates: "Modelli email",
+    auditLog: "Log di audit",
+    orders: "Ordini",
+    pipeline: "Pipeline",
+    documents: "Documenti",
+    education: "Formazione",
+    testResults: "Risultati test",
+    contacts: "Contatti",
+    documentCenter: "Centro documenti",
+    bookMeeting: "Prenota riunione",
+    factorySearch: "Cerca fabbrica",
+    pricingEnvironment: "Prezzi & Ambiente",
+    sustainability: "Sostenibilità",
+    esgImpactReport: "Report impatto ESG",
+    submitFabric: "Invia tessuto",
+    fabricsAndSubmissions: "Tessuti & Invii",
+    uploadTestReport: "Carica report test",
+    requestTest: "Richiedi test",
+    myRequests: "Le mie richieste",
+    orderFuze: "Ordina FUZE",
+    pricing: "Prezzi",
+    restockFromFuze: "Rifornisci da FUZE",
+    factoryOrders: "Ordini fabbrica",
+    subDistributorOrders: "Ordini sub-distributore",
+    inventoryPricing: "Inventario & Prezzi",
+    fabricPortfolio: "Portfolio tessuti",
+    applyForTest: "Richiedi test",
+    testReports: "Report test",
+    brandPipelineLeads: "Pipeline marchi (Lead)",
+    recipeSearch: "Cerca ricetta",
+    testCatalog: "Catalogo test",
+    uploadReports: "Carica report",
+    uploadHistory: "Cronologia caricamenti",
+    formsAndDocuments: "Moduli & Documenti",
+    labProfile: "Profilo lab",
+  },
+  accounts: {
+    title: "Account",
+    subtitle: "Marchi che hanno superato la fase Lead.",
+    searchPlaceholder: "Cerca account per nome o contatto…",
+    empty: "Nessun account in questa vista",
+    emptyBlurb: "Gli account appaiono quando un marchio passa da LEAD a PRESENTATION.",
+    backToPipeline: "Vai alla Pipeline marchi",
+    backToLead: "← Torna a Lead",
+    stagePresentation: "Presentazione",
+    stageBrandTesting: "Test marchio",
+    stageFactoryOnboarding: "Onboarding fabbrica",
+    stageFactoryTesting: "Test fabbrica",
+    stageProduction: "Produzione",
+    stageBrandExpansion: "Riconnetti",
+    stageCustomerWon: "Cliente acquisito",
+  },
+  ordersDashboard: {
+    title: "Dashboard ordini",
+    subtitle: "Vista globale della pipeline ordini FUZE.",
+    activeOrders: "Ordini attivi",
+    pendingApproval: "in attesa di approvazione",
+    shippedWeek: "Spediti questa settimana",
+    shippedMonth: "Spediti (30g)",
+    consumed: "Consumati (30g)",
+    fabricTreated: "tessuto trattato",
+    openPipeline: "Pipeline aperta",
+    litersInFlight: "L in viaggio",
+    distributorStock: "Stock distributori",
+    globalWarehouses: "magazzini globali",
+    restockOpen: "Ordini di rifornimento aperti",
+    lowStock: "Distributori con stock basso",
+    belowReorder: "sotto il punto di riordino",
+    byStatus: "Ordini per stato",
+    weeklyVolume: "Volume settimanale spedito (ultime 8 settimane)",
+    barHeightHint: "altezza barra = litri spediti",
+    topFactories: "Fabbriche principali (90g)",
+    topBrands: "Marchi principali (90g)",
+    attention: "Ordini che richiedono attenzione",
+    restockInFlight: "Rifornimenti in viaggio",
+    recentEvents: "Eventi recenti del ciclo di vita",
+    statusDraft: "BOZZA",
+    statusQuoted: "QUOTATO",
+    statusPendingApproval: "IN ATTESA DI APPROVAZIONE",
+    statusApproved: "APPROVATO",
+    statusProcessing: "IN ELABORAZIONE",
+    statusShipped: "SPEDITO",
+    statusDelivered: "CONSEGNATO",
+    statusCancelled: "ANNULLATO",
+    noFactoryOrders: "Nessun ordine fabbrica negli ultimi 90 giorni.",
+    noBrandAllocations: "Nessuna allocazione marchio negli ultimi 90 giorni.",
+    noActionable: "Nessun ordine aperto. 🎉",
+    aboveReorder: "Tutti i distributori sopra il punto di riordino. ✓",
+    noRestockInFlight: "Nessun ordine di rifornimento aperto.",
+    noRecentEvents: "Nessun evento recente.",
+    ordersWord: "ordini",
+    colOrder: "Ordine",
+    colFactory: "Fabbrica",
+    colBrand: "Marchio",
+    colVolume: "Volume",
+    colValue: "Valore",
+    colDistributor: "Distributore",
+    colStatus: "Stato",
+    tagsSuffix: "etichette",
+    directUSA: "Diretto USA",
+    reorderAtPrefix: "riordina a",
+    loadContext: "Carica dashboard ordini",
+    loadFailed: "Impossibile caricare la dashboard ordini",
+    networkError: "Errore di rete durante il caricamento.",
+    noData: "Nessun dato restituito.",
+  },
+  distributorRestockAdmin: {
+    title: "Gestione rifornimento distributori",
+    subtitle: "FUZE → prezzi, livelli di stock e adempimento ordini",
+    activeDistributors: "Distributori attivi",
+    openOrders: "Ordini aperti",
+    distributorStockGlobal: "Stock distributore (globale)",
+    openOrderSingular: "ordine aperto",
+    openOrderPlural: "ordini aperti",
+    fuzePricing: "Prezzo FUZE",
+    stockOnHand: "Stock disponibile",
+    openOrdersHeader: "Ordini aperti",
+    edit: "Modifica",
+    cancel: "Annulla",
+    save: "Salva",
+    pricePerL: "Prezzo/L",
+    pricingNotesPlaceholder: "Note di prezzo (opzionale)",
+    savePricing: "Salva prezzo",
+    noPricingSet: "⚠ Prezzo non impostato",
+    perLiter: "/litro",
+    litersPh: "Litri",
+    bottlesPh: "Bottiglie",
+    reorderAtPh: "Riordina a",
+    saveInventory: "Salva inventario",
+    bottlesSuffix: "bottiglie",
+    reorderAtPrefix: "Riordina a",
+    lowFlag: "· BASSO",
+    trackingLabel: "Tracking:",
+    cancelBtn: "Annulla",
+    trackingNumPh: "N. tracking",
+    carrierPh: "Corriere (DHL, FedEx…)",
+    markShipped: "Contrassegna come spedito",
+  },
   distributorPortal: {
     crumb: "Portale Distributore",
     landing: {
@@ -843,8 +1083,7 @@ const it: Translations = {
     restock: {
       crumbCurrent: "Rifornimento",
       pageTitle: "Rifornimento da FUZE",
-      pageSubtitle:
-        "Ordina carboy, gaylord o container da FUZE Direct a Salt Lake City.",
+      pageSubtitle: "Ordina carboy, gaylord o container da FUZE Direct a Salt Lake City.",
     },
     restockNew: {
       crumbCurrent: "Nuovo",
@@ -883,8 +1122,7 @@ const it: Translations = {
     documentsPage: {
       crumbCurrent: "Documenti",
       pageTitle: "Documenti",
-      pageSubtitle:
-        "Pacchetto di conformità, C of A, BOL, dogana e documenti import/export.",
+      pageSubtitle: "Pacchetto di conformità, C of A, BOL, dogana e documenti import/export.",
     },
     testRequestPage: {
       crumbCurrent: "Richiedi test",
@@ -931,13 +1169,79 @@ const it: Translations = {
         "Invita compagni di team, gestisci ruoli e revoca l'accesso per i membri usciti.",
     },
   },
-  restock: { title: "Rifornisci da FUZE", subtitle: "Ordina prodotti FUZE direttamente dalla sede di Salt Lake City", yourPrice: "Il tuo prezzo FUZE", perLiter: "per litro", fobSlc: "FOB Salt Lake City", pricingNotSet: "Prezzo non impostato", pricingNotSetBlurb: "Contatta andrew@fuze47.com per impostare il prezzo", newOrder: "Nuovo ordine di rifornimento", selectUnit: "Seleziona tipo di unità", quantity: "Quantità", shipTo: "Spedisci all'indirizzo registrato", notes: "Note (opzionale)", submit: "Invia ordine per approvazione", pricingRequired: "Prezzo non impostato — Contatta FUZE HQ", summary: "Riepilogo ordine", total: "Totale", history: "Cronologia ordini", noOrders: "Nessun ordine di rifornimento ancora", confirmReceipt: "Conferma ricezione", unitCarboy: "Carboy", unitGaylord: "Gaylord", unit20: "Container 20'", unit40: "Container 40'", internationalMin: "Distributori internazionali: minimo 1 Gaylord (32 carboy / 608 L)", noShelfLife: "FUZE non ha data di scadenza — stock indefinito", everyShipment: "Ogni spedizione include SDS e COA tramite QR", leadTime: "Tempo di produzione: tipicamente 10-14 giorni" },
-  batches: { title: "Lotti di produzione", subtitle: "A ogni lotto viene assegnato un design di adesivo QR.", newBatch: "+ Nuovo lotto", logNew: "Registra nuovo lotto di produzione", productionDate: "Data di produzione", volumeProduced: "Volume prodotto (L)", bottles: "Bottiglie (19 L)", concentration: "Concentrazione (mg/L)", coaUrl: "URL COA", qcPassed: "QC superato", qcFailed: "QC fallito", coaAttached: "COA allegato", coaPending: "COA in attesa", ordersFilled: "Ordini evasi", totalScans: "Scansioni totali", stickerQr: "Adesivo QR", downloadPng: "Scarica PNG", editUpload: "Modifica / Carica COA", empty: "Nessun lotto ancora registrato", emptyHint: "Registra ogni produzione qui." },
-  verify: { authRequired: "Accesso Atlas richiesto", authBlurb: "I dettagli sono disponibili solo per gli utenti Atlas.", logIn: "Accedi ad Atlas →", noAccountBlurb: "Nessun account? Contatta", notFoundTitle: "Lotto non trovato", returnToAtlas: "Torna ad Atlas →", batchVerification: "Verifica lotto", produced: "Prodotto", batchDetails: "Dettagli lotto", bottlesFilled: "Bottiglie riempite", documents: "Documenti", coa: "Certificato di analisi (COA)", coaBlurb: "Verifica delle specifiche", coaPendingNote: "Il certificato di analisi per questo lotto non è ancora stato caricato.", noDocs: "TDS / SDS non ancora caricati." },
+  restock: {
+    title: "Rifornisci da FUZE",
+    subtitle: "Ordina prodotti FUZE direttamente dalla sede di Salt Lake City",
+    yourPrice: "Il tuo prezzo FUZE",
+    perLiter: "per litro",
+    fobSlc: "FOB Salt Lake City",
+    pricingNotSet: "Prezzo non impostato",
+    pricingNotSetBlurb: "Contatta andrew@fuze47.com per impostare il prezzo",
+    newOrder: "Nuovo ordine di rifornimento",
+    selectUnit: "Seleziona tipo di unità",
+    quantity: "Quantità",
+    shipTo: "Spedisci all'indirizzo registrato",
+    notes: "Note (opzionale)",
+    submit: "Invia ordine per approvazione",
+    pricingRequired: "Prezzo non impostato — Contatta FUZE HQ",
+    summary: "Riepilogo ordine",
+    total: "Totale",
+    history: "Cronologia ordini",
+    noOrders: "Nessun ordine di rifornimento ancora",
+    confirmReceipt: "Conferma ricezione",
+    unitCarboy: "Carboy",
+    unitGaylord: "Gaylord",
+    unit20: "Container 20'",
+    unit40: "Container 40'",
+    internationalMin: "Distributori internazionali: minimo 1 Gaylord (32 carboy / 608 L)",
+    noShelfLife: "FUZE non ha data di scadenza — stock indefinito",
+    everyShipment: "Ogni spedizione include SDS e COA tramite QR",
+    leadTime: "Tempo di produzione: tipicamente 10-14 giorni",
+  },
+  batches: {
+    title: "Lotti di produzione",
+    subtitle: "A ogni lotto viene assegnato un design di adesivo QR.",
+    newBatch: "+ Nuovo lotto",
+    logNew: "Registra nuovo lotto di produzione",
+    productionDate: "Data di produzione",
+    volumeProduced: "Volume prodotto (L)",
+    bottles: "Bottiglie (19 L)",
+    concentration: "Concentrazione (mg/L)",
+    coaUrl: "URL COA",
+    qcPassed: "QC superato",
+    qcFailed: "QC fallito",
+    coaAttached: "COA allegato",
+    coaPending: "COA in attesa",
+    ordersFilled: "Ordini evasi",
+    totalScans: "Scansioni totali",
+    stickerQr: "Adesivo QR",
+    downloadPng: "Scarica PNG",
+    editUpload: "Modifica / Carica COA",
+    empty: "Nessun lotto ancora registrato",
+    emptyHint: "Registra ogni produzione qui.",
+  },
+  verify: {
+    authRequired: "Accesso Atlas richiesto",
+    authBlurb: "I dettagli sono disponibili solo per gli utenti Atlas.",
+    logIn: "Accedi ad Atlas →",
+    noAccountBlurb: "Nessun account? Contatta",
+    notFoundTitle: "Lotto non trovato",
+    returnToAtlas: "Torna ad Atlas →",
+    batchVerification: "Verifica lotto",
+    produced: "Prodotto",
+    batchDetails: "Dettagli lotto",
+    bottlesFilled: "Bottiglie riempite",
+    documents: "Documenti",
+    coa: "Certificato di analisi (COA)",
+    coaBlurb: "Verifica delle specifiche",
+    coaPendingNote: "Il certificato di analisi per questo lotto non è ancora stato caricato.",
+    noDocs: "TDS / SDS non ancora caricati.",
+  },
   factoryPortal: {
     crumb: "Portale Fabbrica",
     welcomeBack: "Bentornato",
-    welcomeSubtitle: "Gestisci le tue sottomissioni di tessuto FUZE e monitora i progressi del trattamento",
+    welcomeSubtitle:
+      "Gestisci le tue sottomissioni di tessuto FUZE e monitora i progressi del trattamento",
     statActiveFabrics: "Tessuti attivi",
     statPendingSubmissions: "Sottomissioni in attesa",
     statCompletedTests: "Test completati",
@@ -1015,13 +1319,14 @@ const it: Translations = {
       uploadFailed: "Caricamento fallito. Riprova.",
       savedBanner: "✓ File caricato e salvato",
       savedBlurb:
-        "Il file è nel sistema. La confidenza del parser mostra quanti dati abbiamo estratto automaticamente — anche allo 0%, il PDF viene salvato e un admin lo esaminerà. Apparirà in tabella con l'etichetta ⏳ \"In attesa di revisione\".",
+        'Il file è nel sistema. La confidenza del parser mostra quanti dati abbiamo estratto automaticamente — anche allo 0%, il PDF viene salvato e un admin lo esaminerà. Apparirà in tabella con l\'etichetta ⏳ "In attesa di revisione".',
       parsedReport: "Report analizzato",
       aiVisionBadge: "🧠 AI Vision",
       aiVisionBlurb:
         "Il PDF aveva poco o nessun livello di testo (scansione immagine). Claude AI vision ha letto direttamente il documento ed estratto i seguenti campi. Esamina attentamente — l'estrazione può perdere o interpretare male i numeri in scansioni di bassa qualità.",
       confidence: "{count}% confidenza",
-      lowConfidence: "Analisi a bassa confidenza. Il formato potrebbe non essere ancora supportato. Un admin esaminerà il file caricato.",
+      lowConfidence:
+        "Analisi a bassa confidenza. Il formato potrebbe non essere ancora supportato. Un admin esaminerà il file caricato.",
       fieldTestType: "Tipo di test",
       fieldReportNumber: "Report #",
       fieldLab: "Lab",
@@ -1038,19 +1343,22 @@ const it: Translations = {
       colLab: "Lab · Data",
       colAction: "Azione",
       statusPending: "⏳ In attesa di revisione",
-      statusPendingTitle: "Salvato con successo ma il parser non ha potuto estrarre i dati. Un admin esaminerà e collegherà.",
+      statusPendingTitle:
+        "Salvato con successo ma il parser non ha potuto estrarre i dati. Un admin esaminerà e collegherà.",
       statusConfirmed: "✓ Confermato",
       unlinked: "non collegato",
       washes: "{count} lavaggi",
       factoryLabel: "fabbrica: {code}",
       download: "↓ Scarica",
       awaitingReview: "In attesa di revisione admin",
-      footerNote: "I report appaiono come \"non collegato\" finché il parser non li collega automaticamente. Se uno è in attesa oltre 24 ore, scrivi a {email} e collegheremo manualmente.",
+      footerNote:
+        'I report appaiono come "non collegato" finché il parser non li collega automaticamente. Se uno è in attesa oltre 24 ore, scrivi a {email} e collegheremo manualmente.',
     },
     network: {
       crumbCurrent: "Rete marchi",
       pageTitle: "Rete marchi",
-      pageSubtitle: "I marchi che fornisci tramite Atlas, più inviti in attesa. Accetta un invito per unirti alla catena di fornitura del marchio.",
+      pageSubtitle:
+        "I marchi che fornisci tramite Atlas, più inviti in attesa. Accetta un invito per unirti alla catena di fornitura del marchio.",
       loading: "Caricamento rete...",
       statBrands: "Marchi",
       statPending: "In attesa",
@@ -1072,9 +1380,11 @@ const it: Translations = {
     specs: {
       crumbCurrent: "Specifiche marchio",
       pageTitle: "Specifiche marchio",
-      pageSubtitle: "Ogni marchio che acquista tessuto dalla tua fabbrica con i loro requisiti di livello FUZE e cadenza ICP. Usa come foglio di riferimento per ciò che ogni marchio si aspetta.",
+      pageSubtitle:
+        "Ogni marchio che acquista tessuto dalla tua fabbrica con i loro requisiti di livello FUZE e cadenza ICP. Usa come foglio di riferimento per ciò che ogni marchio si aspetta.",
       loading: "Caricamento specifiche...",
-      noBrands: "Nessuna specifica ancora — nessun marchio è attualmente collegato a questa fabbrica.",
+      noBrands:
+        "Nessuna specifica ancora — nessun marchio è attualmente collegato a questa fabbrica.",
       tierLabel: "Livello richiesto:",
       cadenceHeader: "Cadenza ICP",
       cadenceEveryOrders: "Ogni {n} ordini",
@@ -1087,7 +1397,8 @@ const it: Translations = {
     inventoryView: {
       crumbCurrent: "Inventario FUZE",
       pageTitle: "Inventario FUZE",
-      pageSubtitle: "Il FUZE disponibile in questa fabbrica più il tasso di consumo a 30 giorni e i giorni rimanenti previsti. Disponibile = ordini ricevuti − consumo registrato.",
+      pageSubtitle:
+        "Il FUZE disponibile in questa fabbrica più il tasso di consumo a 30 giorni e i giorni rimanenti previsti. Disponibile = ordini ricevuti − consumo registrato.",
       loading: "Caricamento inventario...",
       onHandLabel: "Disponibile (L)",
       orderedLabel: "Totale ordinato (L)",
@@ -1105,7 +1416,8 @@ const it: Translations = {
     },
     recipeRequests: {
       pageTitle: "Richieste ricette",
-      pageSubtitle: "I marchi inviano richieste di ricette FUZE sui tuoi tessuti. Accetta per avviare il lavoro; quando lo sviluppo è completo, FUZE Ops allegherà la ricetta verificata.",
+      pageSubtitle:
+        "I marchi inviano richieste di ricette FUZE sui tuoi tessuti. Accetta per avviare il lavoro; quando lo sviluppo è completo, FUZE Ops allegherà la ricetta verificata.",
       loading: "Caricamento richieste...",
       empty: "Nessuna richiesta di ricetta ancora.",
       emptyBlurb: "Quando un marchio richiede una ricetta per uno dei tuoi tessuti, apparirà qui.",
@@ -1121,7 +1433,8 @@ const it: Translations = {
       notesLabel: "Note",
       ackButton: "Conferma",
       acking: "Conferma in corso...",
-      ackHint: "Contrassegna la richiesta come in sviluppo in modo che il marchio sappia che la stai gestendo.",
+      ackHint:
+        "Contrassegna la richiesta come in sviluppo in modo che il marchio sappia che la stai gestendo.",
       ackFailed: "Conferma fallita",
     },
     orderDetail: {
@@ -1154,7 +1467,8 @@ const it: Translations = {
       shipSubmit: "Contrassegna come spedito",
       shipDefaultCarrier: "vettore",
       shipTitleVia: "Spedito tramite {carrier}",
-      receivePrompt: "Conferma che questa spedizione sia arrivata in buone condizioni alla tua struttura.",
+      receivePrompt:
+        "Conferma che questa spedizione sia arrivata in buone condizioni alla tua struttura.",
       receiveNotesPlaceholder: "Note ricezione (condizione, sigilli, temperatura, danni...)",
       receiveSubmit: "Conferma ricezione",
       receiveTitle: "Ricevuto in fabbrica",
@@ -1180,7 +1494,8 @@ const it: Translations = {
       timelineHeader: "Linea temporale ciclo di vita",
       timelineEmpty: "Nessun evento ancora.",
       qrTitle: "QR Code spedizione",
-      qrBlurb: "Stampa questo sull'etichetta della spedizione. Scansione → SDS, COA, linea temporale dal vivo.",
+      qrBlurb:
+        "Stampa questo sull'etichetta della spedizione. Scansione → SDS, COA, linea temporale dal vivo.",
       qrDownload: "Scarica QR",
       validationHeader: "Validazione applicazione",
       validationOk: "Il volume corrisponde alla matematica dell'applicazione",
@@ -1250,18 +1565,20 @@ const it: Translations = {
       acceptQuote: "Accetta quotazione e invia",
       acceptingQuote: "Accettazione...",
       reviewLater: "Rivedi più tardi",
-      acceptInfoBlurb: "L'accettazione invia questo ordine al tuo account manager FUZE per approvazione ed evasione.",
+      acceptInfoBlurb:
+        "L'accettazione invia questo ordine al tuo account manager FUZE per approvazione ed evasione.",
       orderTypePrompt: "Cosa vuoi ordinare?",
       calcToggle: "Calcola dalla specifica tessuto",
       calcRecommended: "(consigliato)",
-      calcIntro: "Inserisci le specifiche del tessuto e calcoleremo il volume FUZE esatto necessario — incluso il tuo buffer di sprechi.",
+      calcIntro:
+        "Inserisci le specifiche del tessuto e calcoleremo il volume FUZE esatto necessario — incluso il tuo buffer di sprechi.",
       calcMethodLabel: "Metodo trattamento",
       methodExhaustLabel: "Esaurimento (bagno di tintura)",
       methodExhaustDesc: "Metodo esaurimento bagno",
       methodPadDryCureLabel: "Pad-Asciuga-Cura",
       methodPadDryCureDesc: "Foulard + asciuga + cura",
       methodSprayLabel: "Spray",
-      methodSprayDesc: "Spaziatura testa 6\", 15 m/min",
+      methodSprayDesc: 'Spaziatura testa 6", 15 m/min',
       calcMassLabel: "Massa totale tessuto (kg)",
       calcMassPlaceholder: "Se conosci già la massa totale, inseriscila qui",
       calcOrCompute: "OPPURE calcola dalle dimensioni",
@@ -1317,26 +1634,31 @@ const it: Translations = {
       brandsAttributionLabel: "Marchio(i) per cui è questo ordine",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ Aggiungi un altro marchio",
-      brandsAttributionBlurb: "Ogni ordine deve essere collegato ad almeno un marchio. Questo traccia l'uso per gestione account, commissioni e rimborsi marchio.",
+      brandsAttributionBlurb:
+        "Ogni ordine deve essere collegato ad almeno un marchio. Questo traccia l'uso per gestione account, commissioni e rimborsi marchio.",
       brandsAttributionSplit: " Dividi la percentuale di volume tra marchi.",
       brandSelectPlaceholder: "Seleziona marchio...",
       brandNotListed: "Marchio non elencato? Richiedi di aggiungerlo",
       requestNewBrand: "Richiedi nuovo marchio",
-      requestNewBrandBlurb: "Invia una richiesta e FUZE contatterà il marchio e lo aggiungerà al sistema. Puoi continuare a effettuare il tuo ordine una volta che il marchio è approvato.",
+      requestNewBrandBlurb:
+        "Invia una richiesta e FUZE contatterà il marchio e lo aggiungerà al sistema. Puoi continuare a effettuare il tuo ordine una volta che il marchio è approvato.",
       requestBrandNamePlaceholder: "Nome marchio *",
       requestBrandWebsitePlaceholder: "Sito web (opzionale)",
       requestBrandContactPlaceholder: "Il tuo contatto lì (opzionale)",
       requestBrandSubmit: "Invia richiesta marchio",
       requestBrandSubmitting: "Invio...",
-      requestBrandSuccess: "Richiesta marchio \"{name}\" inviata! FUZE esaminerà e contatterà.",
+      requestBrandSuccess: 'Richiesta marchio "{name}" inviata! FUZE esaminerà e contatterà.',
       requestBrandFailed: "Invio richiesta marchio fallito",
-      atLeastOneBrand: "Seleziona almeno un marchio per cui è questo ordine. Se il marchio non è elencato, usa 'Richiedi nuovo marchio' per aggiungerlo.",
-      allocationsTotalError: "Le allocazioni di volume marchio devono totalizzare 100%. Attualmente: {pct}%",
+      atLeastOneBrand:
+        "Seleziona almeno un marchio per cui è questo ordine. Se il marchio non è elencato, usa 'Richiedi nuovo marchio' per aggiungerlo.",
+      allocationsTotalError:
+        "Le allocazioni di volume marchio devono totalizzare 100%. Attualmente: {pct}%",
       fabricLabelOptional: "Tessuto (opzionale)",
       fabricSelectPlaceholder: "Seleziona tessuto...",
       fabricHint: "Quale tessuto viene trattato?",
       purposeLabel: "Scopo / Note",
-      purposePlaceholderSample: "es. Sviluppo nuovo account — test FUZE su jersey poliestere per Rhone",
+      purposePlaceholderSample:
+        "es. Sviluppo nuovo account — test FUZE su jersey poliestere per Rhone",
       purposePlaceholderHangtag: "es. Hangtag certificati FUZE per produzione Q3",
       purposePlaceholderDefault: "es. Produzione per Marchio X — consegna Q3",
       shippingAddressHeader: "Indirizzo spedizione",
@@ -1346,7 +1668,8 @@ const it: Translations = {
       additionalNotesLabel: "Note aggiuntive",
       additionalNotesPlaceholder: "Eventuali istruzioni speciali per questo ordine...",
       sampleSubsidyTitle: "Supporto campioni FUZE",
-      sampleSubsidyBlurb: "FUZE sussidia 50% dei costi degli ordini campione per aiutarti a sviluppare nuovi account e testare nuovi tessuti. La tua quotazione rifletterà automaticamente il sussidio.",
+      sampleSubsidyBlurb:
+        "FUZE sussidia 50% dei costi degli ordini campione per aiutarti a sviluppare nuovi account e testare nuovi tessuti. La tua quotazione rifletterà automaticamente il sussidio.",
       getQuote: "Ottieni quotazione",
       generatingQuote: "Generazione quotazione...",
       cancel: "Annulla",
@@ -1382,7 +1705,8 @@ const it: Translations = {
       cancelOrder: "Annulla ordine",
       close: "Chiudi",
       validationHeader: "Validazione applicazione",
-      validationDetail: "Atteso {expected} L per {mass} kg al livello {tier}. Effettivo: {actual} L.",
+      validationDetail:
+        "Atteso {expected} L per {mass} kg al livello {tier}. Effettivo: {actual} L.",
       validationOk: "Il volume corrisponde all'applicazione",
       validationInfo: "Volume entro 10% dell'atteso — ok",
       validationWarn: "Volume devia 10–25% — esamina",
@@ -1648,7 +1972,8 @@ const it: Translations = {
       catOrderStatus: "Cambi di stato degli ordini",
       catOrderStatusDesc: "Quando un ordine si muove attraverso gli stati di evasione",
       catOrderFlag: "Flag di applicazione dell'ordine",
-      catOrderFlagDesc: "Quando il volume di un ordine non corrisponde ai calcoli dell'applicazione",
+      catOrderFlagDesc:
+        "Quando il volume di un ordine non corrisponde ai calcoli dell'applicazione",
       catApprovalPending: "Approvazioni in sospeso",
       catApprovalPendingDesc:
         "Quando un invio / risultato di test / ordine necessita della tua approvazione (CRITICO — mantieni attivo)",
@@ -1666,14 +1991,56 @@ const it: Translations = {
         "Sei un admin — riceverai ogni notifica indipendentemente da queste impostazioni. Si applicano comunque ai tuoi colleghi.",
     },
   },
-  fabricTimeline: { crumbCurrent: "Linea temporale", pageTitle: "FUZE {n} — Ciclo di vita", pageSubtitle: "Ogni evento per FUZE {n}.", loading: "Caricamento…", notFound: "Tessuto non trovato.", forbidden: "Nessun accesso a questa linea temporale.", filterAll: "Tutti", filterSubmissions: "Invii", filterTests: "Test", filterRecipes: "Ricette", filterOrders: "Ordini", filterConsumption: "Consumo", empty: "Nessun evento corrisponde ai filtri.", print: "Stampa" },
-  portalFeed: { header: "Appena successo", blurb: "Gli ultimi 10 eventi del tuo account.", empty: "Niente di nuovo.", goTo: "Apri →", loading: "Caricamento…" },
-  library: { crumbCurrent: "Libreria", pageTitle: "Libreria documenti", pageSubtitle: "Documenti di riferimento FUZE.", loading: "Caricamento…", catAll: "Tutti", catTdsSds: "TDS / SDS", catToxicology: "Tossicologia", catPricing: "Prezzi", catSustainability: "Sostenibilità", catEducation: "Formazione", catClaimsCompliance: "Dichiarazioni & Conformità", catApplicationGuide: "Guida applicazione", catCaseStudy: "Caso studio", colTitle: "Titolo", colDescription: "Descrizione", colCategory: "Categoria", colVersion: "Versione", colEffective: "In vigore", colDownload: "Scarica", noDocs: "Nessun documento per il tuo ruolo.", download: "↓ Scarica" },
+  fabricTimeline: {
+    crumbCurrent: "Linea temporale",
+    pageTitle: "FUZE {n} — Ciclo di vita",
+    pageSubtitle: "Ogni evento per FUZE {n}.",
+    loading: "Caricamento…",
+    notFound: "Tessuto non trovato.",
+    forbidden: "Nessun accesso a questa linea temporale.",
+    filterAll: "Tutti",
+    filterSubmissions: "Invii",
+    filterTests: "Test",
+    filterRecipes: "Ricette",
+    filterOrders: "Ordini",
+    filterConsumption: "Consumo",
+    empty: "Nessun evento corrisponde ai filtri.",
+    print: "Stampa",
+  },
+  portalFeed: {
+    header: "Appena successo",
+    blurb: "Gli ultimi 10 eventi del tuo account.",
+    empty: "Niente di nuovo.",
+    goTo: "Apri →",
+    loading: "Caricamento…",
+  },
+  library: {
+    crumbCurrent: "Libreria",
+    pageTitle: "Libreria documenti",
+    pageSubtitle: "Documenti di riferimento FUZE.",
+    loading: "Caricamento…",
+    catAll: "Tutti",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "Tossicologia",
+    catPricing: "Prezzi",
+    catSustainability: "Sostenibilità",
+    catEducation: "Formazione",
+    catClaimsCompliance: "Dichiarazioni & Conformità",
+    catApplicationGuide: "Guida applicazione",
+    catCaseStudy: "Caso studio",
+    colTitle: "Titolo",
+    colDescription: "Descrizione",
+    colCategory: "Categoria",
+    colVersion: "Versione",
+    colEffective: "In vigore",
+    colDownload: "Scarica",
+    noDocs: "Nessun documento per il tuo ruolo.",
+    download: "↓ Scarica",
+  },
   admin: {
     commandCenter: {
       pageTitle: "Centro di Comando",
-      pageSubtitle:
-        "Tutto in movimento sulla rete FUZE. Aggiornamento automatico ogni 30 secondi.",
+      pageSubtitle: "Tutto in movimento sulla rete FUZE. Aggiornamento automatico ogni 30 secondi.",
       loading: "Caricamento…",
       mActiveBrands: "Brand attivi (30gg)",
       mShippingFactories: "Stabilimenti in spedizione (30gg)",
@@ -1734,7 +2101,7 @@ const it: Translations = {
       save: "Salva",
       saving: "Salvataggio…",
       cancel: "Annulla",
-      delConfirm: "Eliminare il modello \"{name}\"?",
+      delConfirm: 'Eliminare il modello "{name}"?',
       saveFailed: "Salvataggio fallito",
     },
     inventory: {
@@ -1790,7 +2157,8 @@ const it: Translations = {
       statTestsPassed: "Test superati",
       statTestsPending: "Test in attesa",
       quickFabricsTitle: "Tessuti",
-      quickFabricsSingular: "{count} tessuto registrato — aggiungi un nuovo tessuto o richiedi test",
+      quickFabricsSingular:
+        "{count} tessuto registrato — aggiungi un nuovo tessuto o richiedi test",
       quickFabricsPlural: "{count} tessuti registrati — aggiungi un nuovo tessuto o richiedi test",
       quickSubmissionsTitle: "Invii e flusso di lavoro",
       quickSubmissionsBlurb: "Traccia i tuoi tessuti attraverso la pipeline di trattamento FUZE",
@@ -1810,13 +2178,12 @@ const it: Translations = {
       gettingStartedTitle: "Per iniziare",
       gettingStarted1Title: "Aggiungi i tuoi tessuti",
       gettingStarted1Body:
-        "Vai su Tessuti e clicca \"+ Aggiungi tessuto\" per registrare il tuo tessuto con composizione, peso e dettagli costruttivi.",
+        'Vai su Tessuti e clicca "+ Aggiungi tessuto" per registrare il tuo tessuto con composizione, peso e dettagli costruttivi.',
       gettingStarted2Title: "Richiedi test",
       gettingStarted2Body:
-        "Clicca \"Richiedi test\" su qualsiasi tessuto per inviare una richiesta di test a FUZE o a un laboratorio partner.",
+        'Clicca "Richiedi test" su qualsiasi tessuto per inviare una richiesta di test a FUZE o a un laboratorio partner.',
       gettingStarted3Title: "Monitora i progressi",
-      gettingStarted3Body:
-        "Monitora i tuoi invii attraverso la pipeline nella pagina Invii.",
+      gettingStarted3Body: "Monitora i tuoi invii attraverso la pipeline nella pagina Invii.",
       yourFabricsHeader: "I tuoi tessuti",
       viewAll: "Visualizza tutto →",
       colFuzeNumber: "FUZE #",
@@ -2046,10 +2413,12 @@ const it: Translations = {
       logoPreview: "Anteprima logo →",
       primaryColorLabel: "Colore principale del brand",
       primaryColorPlaceholder: "#0c8ea8",
-      primaryColorHint: "Esadecimale, es. #0c8ea8. Renderizzato come banda di accento nella landing.",
+      primaryColorHint:
+        "Esadecimale, es. #0c8ea8. Renderizzato come banda di accento nella landing.",
       heroHeadlineLabel: "Titolo hero",
       heroHeadlinePlaceholder: "es. Benvenuto nel programma FUZE KUIU",
-      heroHeadlineHint: "Sostituisce il saluto di benvenuto predefinito nella parte superiore del portale.",
+      heroHeadlineHint:
+        "Sostituisce il saluto di benvenuto predefinito nella parte superiore del portale.",
       heroSubheadLabel: "Sottotitolo hero",
       heroSubheadPlaceholder: "es. La tua catena di fornitura a colpo d'occhio",
       heroSubheadHint: "Seconda riga opzionale sotto il titolo hero.",
@@ -2186,7 +2555,8 @@ const it: Translations = {
     },
     submissions: {
       pageTitle: "Invii e flusso di lavoro",
-      pageSubtitle: "{brand} — Traccia i tuoi invii di tessuti attraverso la pipeline di trattamento FUZE",
+      pageSubtitle:
+        "{brand} — Traccia i tuoi invii di tessuti attraverso la pipeline di trattamento FUZE",
       loading: "Caricamento invii...",
       unableToLoad: "Impossibile caricare",
       statTotal: "Invii totali",
@@ -2345,7 +2715,8 @@ const it: Translations = {
       pageSubtitle:
         "Specifiche di ogni brand di cui testi i tessuti. Usalo per valutare i risultati rispetto al livello e alla cadenza giusti.",
       loading: "Caricamento specifiche…",
-      noBrands: "Nessuna specifica brand ancora — nessuno degli stabilimenti che gestisci è attualmente collegato a un brand con una specifica stabilita.",
+      noBrands:
+        "Nessuna specifica brand ancora — nessuno degli stabilimenti che gestisci è attualmente collegato a un brand con una specifica stabilita.",
       tierLabel: "Livello richiesto:",
       cadenceHeader: "Cadenza ICP",
       cadenceEveryOrders: "Ogni {n} ordini",
@@ -2378,7 +2749,8 @@ const it: Translations = {
       quickProfileLabel: "Profilo laboratorio",
       quickProfileDesc: "Aggiorna le tue informazioni",
       recentRequestsHeader: "Richieste di test recenti",
-      noRequests: "Nessuna richiesta di test ancora. Appariranno qui quando i clienti invieranno ordini.",
+      noRequests:
+        "Nessuna richiesta di test ancora. Appariranno qui quando i clienti invieranno ordini.",
       colPoNumber: "Numero PO",
       colBrand: "Brand",
       colFabric: "Tessuto",
@@ -2410,13 +2782,13 @@ const it: Translations = {
     labTestsPage: {
       crumbCurrent: "Test del laboratorio",
       pageTitle: "Test del laboratorio",
-      pageSubtitle: "I test supportati da questo laboratorio, con controlli di modifica/disattivazione.",
+      pageSubtitle:
+        "I test supportati da questo laboratorio, con controlli di modifica/disattivazione.",
     },
     uploadsPage: {
       crumbCurrent: "Caricamenti",
       pageTitle: "Report caricati",
-      pageSubtitle:
-        "Report di test caricati dal tuo team di laboratorio, con stato di analisi.",
+      pageSubtitle: "Report di test caricati dal tuo team di laboratorio, con stato di analisi.",
     },
     uploadPage: {
       crumbCurrent: "Carica",
@@ -2470,7 +2842,23 @@ const it: Translations = {
         "Modulo di laboratorio passo-passo per questo tipo di test. Salva mentre procedi.",
     },
   },
-  productDocs: { title: "Documenti prodotto", subtitle: "Documenti comuni a tutto il prodotto (TDS, SDS, guida applicazione). Statici e applicabili a ogni lotto.", upload: "Carica", update: "Aggiorna", cancel: "Annulla", save: "Salva", noDoc: "Documento non ancora caricato.", uploadedBy: "Caricato da", viewFile: "Vedi file →", titleField: "Titolo", version: "Versione (es. v3.1)", fileUrl: "URL file (PDF)", effectiveDate: "Data di entrata in vigore", description: "Descrizione / note" },
+  productDocs: {
+    title: "Documenti prodotto",
+    subtitle:
+      "Documenti comuni a tutto il prodotto (TDS, SDS, guida applicazione). Statici e applicabili a ogni lotto.",
+    upload: "Carica",
+    update: "Aggiorna",
+    cancel: "Annulla",
+    save: "Salva",
+    noDoc: "Documento non ancora caricato.",
+    uploadedBy: "Caricato da",
+    viewFile: "Vedi file →",
+    titleField: "Titolo",
+    version: "Versione (es. v3.1)",
+    fileUrl: "URL file (PDF)",
+    effectiveDate: "Data di entrata in vigore",
+    description: "Descrizione / note",
+  },
 
   recipeReport: {
     recipeReport: "Report Ricetta",
@@ -2486,7 +2874,8 @@ const it: Translations = {
     method: "Metodo",
     measuredPickup: "Pickup misurato",
     dryToWetBasis: "secco-bagnato · media triplicata",
-    pickupDataUnusable: "⚠ Dati pickup inutilizzabili — non fare affidamento sui valori di ricetta sottostanti.",
+    pickupDataUnusable:
+      "⚠ Dati pickup inutilizzabili — non fare affidamento sui valori di ricetta sottostanti.",
     pickupRerun:
       "Nessun pickup secco-bagnato valido registrato. Ripeti questo test di laboratorio con un campione asciutto pesato prima e dopo il passaggio FUZE pad.",
     fourTierTitle: "Ricetta Bagno a Quattro Livelli — g di FUZE per L di bagno",
@@ -2510,7 +2899,8 @@ const it: Translations = {
       "da aggiungere per un bagno di quel volume, quindi rabbocca fino al volume del bagno con acqua DI.",
     pickupShort: "Pickup",
     stockShort: "Stock FUZE",
-    adjustmentTitle: "Regolazione di Produzione per Tessuto Umido in Ingresso — g di FUZE per L di bagno",
+    adjustmentTitle:
+      "Regolazione di Produzione per Tessuto Umido in Ingresso — g di FUZE per L di bagno",
     adjustmentIntro1: "Se il tuo tessuto entra nel FUZE padder",
     adjustmentIntro2: "già umido",
     adjustmentIntro3:
@@ -2524,7 +2914,7 @@ const it: Translations = {
     effectivePickup: "Pickup effettivo",
     tooWet: "troppo umido",
     adjustmentFooter:
-      "\"troppo umido\" significa che l'umidità in ingresso è pari o superiore al pickup di equilibrio del padder — il tessuto non può accettare ulteriore bagno FUZE a quel target di livello. Asciuga ulteriormente il tessuto prima del trattamento, o usa un bagno più concentrato (livello inferiore → ricetta base mg/kg superiore).",
+      '"troppo umido" significa che l\'umidità in ingresso è pari o superiore al pickup di equilibrio del padder — il tessuto non può accettare ulteriore bagno FUZE a quel target di livello. Asciuga ulteriormente il tessuto prima del trattamento, o usa un bagno più concentrato (livello inferiore → ricetta base mg/kg superiore).',
     measurements: "Misurazioni",
     triplicateRuns: "Tre prove campione",
     run: "Prova",
@@ -2645,8 +3035,7 @@ const it: Translations = {
   verifyBatch: {
     authRequired: "Accesso ad Atlas richiesto",
     authBatchPrefix: "Lotto",
-    authBlurb:
-      "dettagli — inclusi COA, TDS, SDS — sono disponibili solo per gli utenti di Atlas.",
+    authBlurb: "dettagli — inclusi COA, TDS, SDS — sono disponibili solo per gli utenti di Atlas.",
     loginCta: "Accedi ad Atlas →",
     noAccountQuestion: "Non hai un account? Contatta",
     notFoundTitle: "Lotto non trovato",
@@ -2670,7 +3059,8 @@ const it: Translations = {
     coaPending: "COA in attesa",
     coaPendingBlurb: "Il certificato di analisi non è stato ancora caricato per questo lotto.",
     view: "Vedi →",
-    docsEmpty: "TDS / SDS non ancora caricati. L'amministratore può aggiungerli in Documenti prodotto.",
+    docsEmpty:
+      "TDS / SDS non ancora caricati. L'amministratore può aggiungerli in Documenti prodotto.",
     footerAddress: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "Domande?",
     footerReturnAtlas: "Torna ad Atlas",
@@ -2728,7 +3118,8 @@ const it: Translations = {
     sampleConditionPlaceholder: "Buona, danneggiata, ecc.",
     saveChanges: "Salva modifiche",
     advanceTo: "Avanzare a {status}?",
-    advanceMessage: "Questa azione aggiornerà lo stato della spedizione e registrerà un evento nella catena di custodia. L'azione può essere annullata da un amministratore.",
+    advanceMessage:
+      "Questa azione aggiornerà lo stato della spedizione e registrerà un evento nella catena di custodia. L'azione può essere annullata da un amministratore.",
     updateTo: "Aggiorna a {status}",
     statusUpdated: "Stato spedizione aggiornato a {status}",
     failedUpdateStatus: "Impossibile aggiornare lo stato della spedizione",
@@ -2789,8 +3180,10 @@ const it: Translations = {
     invoiceMarkedAs: "Fattura contrassegnata come {status}",
     markPaidPrompt: "Contrassegnare questa fattura come pagata?",
     cancelInvoicePrompt: "Annullare questa fattura?",
-    paidConfirmMsg: "Questa azione registrerà la fattura come pagata e aggiornerà i calcoli dei ricavi. Procedere?",
-    cancelConfirmMsg: "Questa azione annullerà la fattura. È possibile ripristinare lo stato in seguito, se necessario.",
+    paidConfirmMsg:
+      "Questa azione registrerà la fattura come pagata e aggiornerà i calcoli dei ricavi. Procedere?",
+    cancelConfirmMsg:
+      "Questa azione annullerà la fattura. È possibile ripristinare lo stato in seguito, se necessario.",
     markAsPaid: "Contrassegna come pagata",
     cancelInvoice: "Annulla fattura",
     confirm: "Conferma",
@@ -2811,7 +3204,8 @@ const it: Translations = {
     activity: "Attività",
     itemSingular: "elemento",
     itemPlural: "elementi",
-    noActivity: "Nessuna attività ancora. Invia un'email o registra una chiamata per iniziare la cronologia.",
+    noActivity:
+      "Nessuna attività ancora. Invia un'email o registra una chiamata per iniziare la cronologia.",
     logCallTitle: "Registra una chiamata",
     logCallPlaceholder: "Di cosa avete parlato? Esito, obiezioni, prossimi passi...",
     addNoteTitle: "Aggiungi una nota",
@@ -2819,7 +3213,8 @@ const it: Translations = {
     moveBrandHint: "Sposta questo contatto su un altro brand (cambio di lavoro, M&A, ecc.)",
     moveBrandBtn: "↪ Sposta a un altro brand",
     moveContactTitle: "Sposta contatto a un altro brand",
-    moveContactDesc: "Viene registrata una nota sia sulla cronologia del brand precedente che su quella del nuovo, per mantenere pulita la traccia di audit.",
+    moveContactDesc:
+      "Viene registrata una nota sia sulla cronologia del brand precedente che su quella del nuovo, per mantenere pulita la traccia di audit.",
     searchBrands: "Cerca brand...",
     noMatches: "Nessuna corrispondenza.",
     current: "(attuale)",
@@ -2841,7 +3236,8 @@ const it: Translations = {
     subject: "Oggetto",
     message: "Messaggio",
     attachments: "Allegati",
-    attachmentsHint: "Trascina i file qui o clicca per allegare (PDF, DOCX, immagini, ecc. — 25 MB totali)",
+    attachmentsHint:
+      "Trascina i file qui o clicca per allegare (PDF, DOCX, immagini, ecc. — 25 MB totali)",
     attachmentsExceed: "Gli allegati superano 25 MB totali — Resend non li accetterà.",
     removeFile: "Rimuovi {name}",
     sending: "Invio in corso…",
@@ -2949,7 +3345,7 @@ const it: Translations = {
     days: "Giorni",
     rush: "Urgente",
     preferredLabel: "Preferito",
-    deletePrompt: "Eliminare \"{name}\"?",
+    deletePrompt: 'Eliminare "{name}"?',
     uploadedToast: "Caricato {name}",
     deletedToast: "Eliminato {name}",
     labAdded: "Laboratorio aggiunto con successo",
@@ -2962,14 +3358,16 @@ const it: Translations = {
   educationMain: {
     kicker: "Basi FUZE",
     pageTitle: "Come funziona davvero FUZE — e perché è diverso",
-    pageIntro: "Un primer in quattro sezioni su cosa applica FUZE al tessuto, come uccide i batteri, quali test lo misurano correttamente e cosa significa quando un brand sceglie tra noi e un concorrente silver-ion / zinco / QAC.",
+    pageIntro:
+      "Un primer in quattro sezioni su cosa applica FUZE al tessuto, come uccide i batteri, quali test lo misurano correttamente e cosa significa quando un brand sceglie tra noi e un concorrente silver-ion / zinco / QAC.",
     forBrands: "Per i brand",
     forFactories: "Per gli stabilimenti",
     forDistributors: "Per i distributori",
     forSalesReps: "Per i rappresentanti commerciali",
     segmentKicker: "Pitch per segmento",
     segmentTitle: "FUZE per il tuo settore specifico",
-    segmentIntro: "La scienza esposta sopra è universale. Ogni segmento qui sotto ha la scala dei livelli FUZE consigliata, il pacchetto di test, i checkmark normativi e un gancio di outreach adattato a quel pubblico.",
+    segmentIntro:
+      "La scienza esposta sopra è universale. Ogni segmento qui sotto ha la scala dei livelli FUZE consigliata, il pacchetto di test, i checkmark normativi e un gancio di outreach adattato a quel pubblico.",
     openSegment: "Apri pagina segmento →",
     dosageKicker: "Sezione 1 — Footprint",
     mechanismKicker: "Sezione 2 — Meccanismo",
@@ -2986,7 +3384,8 @@ const it: Translations = {
 
   meetingsAdmin: {
     pageTitle: "Riunioni e calendario",
-    pageSubtitle: "Pianifica riunioni, traccia milestone della pipeline, sincronizza con Teams e Calendar",
+    pageSubtitle:
+      "Pianifica riunioni, traccia milestone della pipeline, sincronizza con Teams e Calendar",
     newMeeting: "+ Nuova riunione",
     loadMeetingsContext: "Carica riunioni",
     networkLoadError: "Errore di rete durante il caricamento delle riunioni.",
@@ -3038,10 +3437,12 @@ const it: Translations = {
     typeSowReview: "Revisione SOW",
     typeCustom: "Personalizzato",
     deleteMeetingTitle: "Eliminare la riunione?",
-    deleteMeetingMsg: "Questa azione eliminerà permanentemente la riunione. L'operazione non può essere annullata.",
+    deleteMeetingMsg:
+      "Questa azione eliminerà permanentemente la riunione. L'operazione non può essere annullata.",
     deleteMeetingConfirm: "Elimina riunione",
     cancelMeetingTitle: "Annullare la riunione?",
-    cancelMeetingMsg: "Questa azione contrassegnerà la riunione come annullata. È ancora possibile visualizzarla nel filtro Annullate.",
+    cancelMeetingMsg:
+      "Questa azione contrassegnerà la riunione come annullata. È ancora possibile visualizzarla nel filtro Annullate.",
     cancelMeetingConfirm: "Annulla riunione",
     scheduleFromTpl: "Pianifica: {tpl}",
     newMeetingTitle: "Nuova riunione",
@@ -3112,7 +3513,8 @@ const it: Translations = {
     notes: "Note",
     saveChanges: "Salva modifiche",
     deleteRecipeTitle: "Eliminare la ricetta?",
-    deleteRecipeMsg: "Questa azione eliminerà permanentemente la ricetta dalla libreria. L'operazione non può essere annullata.",
+    deleteRecipeMsg:
+      "Questa azione eliminerà permanentemente la ricetta dalla libreria. L'operazione non può essere annullata.",
     deleteRecipeConfirm: "Elimina ricetta",
     recipeCreated: "Ricetta creata",
     failedCreate: "Impossibile creare la ricetta",
@@ -3120,7 +3522,7 @@ const it: Translations = {
     failedUpdate: "Impossibile aggiornare la ricetta",
     recipeDeleted: "Ricetta eliminata",
     failedDelete: "Impossibile eliminare la ricetta",
-    recipeCloned: "Ricetta clonata come \"{name}\"",
+    recipeCloned: 'Ricetta clonata come "{name}"',
     failedClone: "Impossibile clonare la ricetta",
     copySuffix: "(Copia)",
   },
@@ -3145,7 +3547,8 @@ const it: Translations = {
     statusComplete: "Completata",
     statusCancelled: "Annullata",
     createFormTitle: "Nuova richiesta di test",
-    createFormSubtitle: "Crea un PO per i test di laboratorio — genera automaticamente il numero PO",
+    createFormSubtitle:
+      "Crea un PO per i test di laboratorio — genera automaticamente il numero PO",
     labelLab: "Laboratorio",
     requiredMarker: "*",
     labelBrand: "Brand",
@@ -3181,7 +3584,7 @@ const it: Translations = {
     estimatedTotal: "Totale stimato:",
     cancelBtn: "Annulla",
     createBtn: "Crea PO e salva bozza",
-    noRequestsWithStatus: "Nessuna richiesta di test con stato \"{label}\"",
+    noRequestsWithStatus: 'Nessuna richiesta di test con stato "{label}"',
     noRequestsYet: "Nessuna richiesta di test ancora",
     createFirst: "Crea la tua prima richiesta di test",
     returnedForRevision: "Restituita per revisione",
@@ -3298,7 +3701,7 @@ const it: Translations = {
     manageCategoryTooltip: "Gestisci categoria",
     noDocsThisCategory: "Nessun documento in questa categoria.",
     noDocsYet: "Nessun documento di conformità ancora caricato.",
-    getStartedHint: "Clicca su \"Carica documento\" per iniziare.",
+    getStartedHint: 'Clicca su "Carica documento" per iniziare.',
     colDocument: "Documento",
     colCategory: "Categoria",
     colVersion: "Versione",
@@ -3336,7 +3739,8 @@ const it: Translations = {
     saveChanges: "Salva modifiche",
     cancel: "Annulla",
     deleteDocConfirmTitle: "Eliminare il documento?",
-    deleteDocConfirmMsg: "Questa azione rimuoverà permanentemente il documento di conformità dalla libreria. L'operazione non può essere annullata.",
+    deleteDocConfirmMsg:
+      "Questa azione rimuoverà permanentemente il documento di conformità dalla libreria. L'operazione non può essere annullata.",
     deleteDocConfirmBtn: "Elimina documento",
     manageHeaderTemplate: "Gestisci: {icon} {label}",
     inCategoryCount: "{count} {label} in questa categoria",
@@ -3348,7 +3752,8 @@ const it: Translations = {
     renameCount: "Rinomina {count} {label}",
     renaming: "Rinomina in corso...",
     back: "Indietro",
-    deleteCategoryWarning: "Tutti i {count} {label} verranno spostati nella categoria selezionata qui sotto.",
+    deleteCategoryWarning:
+      "Tutti i {count} {label} verranno spostati nella categoria selezionata qui sotto.",
     moveDocsTo: "Sposta documenti in",
     deleting: "Eliminazione...",
     deleteCategoryConfirm: "Elimina categoria e sposta documenti",
@@ -3387,20 +3792,27 @@ const it: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "Protocollo di test certificato FUZE",
-    metaDescription: "Protocollo di test obbligatorio per tessuto trattato FUZE. Verifica ICP-first, sterilizzazione solo UV, terreno di crescita a basso tenore di zolfo, ASTM E2149 come test primario.",
+    metaDescription:
+      "Protocollo di test obbligatorio per tessuto trattato FUZE. Verifica ICP-first, sterilizzazione solo UV, terreno di crescita a basso tenore di zolfo, ASTM E2149 come test primario.",
     breadcrumbEducation: "Formazione",
     breadcrumbCurrent: "Protocollo di test certificato",
     requiredReadingBadge: "Lettura obbligatoria",
     pageTitle: "Protocollo di test certificato FUZE",
-    heroBlurb: "Questo è l'unico protocollo di test che FUZE Technologies supporterà. Qualsiasi deviazione — diversa sterilizzazione, diverso terreno di crescita, diverso tempo di contatto o saltare la verifica ICP — invalida i risultati e fa perdere tempo e denaro a tutti. Leggere questa pagina per intero prima di richiedere un test, fare domanda per l'accesso ad Atlas o inviare campioni a qualsiasi laboratorio.",
+    heroBlurb:
+      "Questo è l'unico protocollo di test che FUZE Technologies supporterà. Qualsiasi deviazione — diversa sterilizzazione, diverso terreno di crescita, diverso tempo di contatto o saltare la verifica ICP — invalida i risultati e fa perdere tempo e denaro a tutti. Leggere questa pagina per intero prima di richiedere un test, fare domanda per l'accesso ad Atlas o inviare campioni a qualsiasi laboratorio.",
     sevenRulesLabel: "Le sette regole",
-    rule1: "ICP per primo. Nessun test antimicrobico inizia senza la conferma ICP del caricamento del tessuto in mg/kg.",
-    rule2: "Sterilizzazione SOLO UV. Autoclave a 120°C apre nylon, poliestere e miste sintetiche — distrugge il test.",
+    rule1:
+      "ICP per primo. Nessun test antimicrobico inizia senza la conferma ICP del caricamento del tessuto in mg/kg.",
+    rule2:
+      "Sterilizzazione SOLO UV. Autoclave a 120°C apre nylon, poliestere e miste sintetiche — distrugge il test.",
     rule3: "Terreno di crescita a basso tenore di zolfo. Mueller Hinton Broth è preferito.",
-    rule4: "Tempo di contatto ASTM E2149: minimo 24 ore. Utilizzare E. coli come organismo di test.",
+    rule4:
+      "Tempo di contatto ASTM E2149: minimo 24 ore. Utilizzare E. coli come organismo di test.",
     rule5: "ASTM E2149 è il test primario raccomandato per ogni livello FUZE.",
-    rule6: "AATCC 100, ISO 20743 e JIS L 1902 sono supportati SOLO a ICP ≥ 1,0 mg/kg (F1 Full Spectrum) con sterilizzazione UV.",
-    rule7: "Utilizzare l'organismo di test corretto per ogni metodo (vedi tabella in §4b). Per claim anti-odore / activewear, utilizzare Moraxella osloensis.",
+    rule6:
+      "AATCC 100, ISO 20743 e JIS L 1902 sono supportati SOLO a ICP ≥ 1,0 mg/kg (F1 Full Spectrum) con sterilizzazione UV.",
+    rule7:
+      "Utilizzare l'organismo di test corretto per ogni metodo (vedi tabella in §4b). Per claim anti-odore / activewear, utilizzare Moraxella osloensis.",
     section1Title: "ICP per primo — nessuna eccezione",
     section2Title: "Sterilizzazione — solo UV",
     section3Title: "Terreno di crescita — basso tenore di zolfo",
@@ -3425,20 +3837,25 @@ const it: Translations = {
     antiOdorBadge: "Posizionamento anti-odore — perché Moraxella è importante",
     runItLabel: "Come eseguirlo:",
     questionsCardTitle: "Domande sul protocollo?",
-    questionsCardBlurb: "Chiedi nella chat FUZE AI FAQ — ha questo protocollo indicizzato e può rispondere a domande specifiche su soglie ICP, selezione del laboratorio, preparazione del campione, sequenziamento dei test o come richiedere al laboratorio le condizioni corrette.",
+    questionsCardBlurb:
+      "Chiedi nella chat FUZE AI FAQ — ha questo protocollo indicizzato e può rispondere a domande specifiche su soglie ICP, selezione del laboratorio, preparazione del campione, sequenziamento dei test o come richiedere al laboratorio le condizioni corrette.",
     openFaqBtn: "Apri FUZE AI FAQ →",
-    versionFooter: "Protocollo v1.0 · Pubblicato 2026-05-20 · Basato sulla batteria di validazione BV Hong Kong (maggio 2026) e sull'indagine sul fallimento CAI-Textile. Aggiornamenti pubblicati trimestralmente.",
+    versionFooter:
+      "Protocollo v1.0 · Pubblicato 2026-05-20 · Basato sulla batteria di validazione BV Hong Kong (maggio 2026) e sull'indagine sul fallimento CAI-Textile. Aggiornamenti pubblicati trimestralmente.",
   },
 
   educationLifecycle: {
     metaTitle: "Analisi del ciclo di vita FUZE",
-    metaDescription: "LCA dalla culla alla tomba per il trattamento antimicrobico tessile FUZE — produzione, distribuzione, applicazione, fase d'uso, fine vita.",
+    metaDescription:
+      "LCA dalla culla alla tomba per il trattamento antimicrobico tessile FUZE — produzione, distribuzione, applicazione, fase d'uso, fine vita.",
     backLink: "← Torna alle basi FUZE",
     heroEyebrow: "Analisi del ciclo di vita",
     heroTitle: "FUZE — Dalla culla alla tomba",
-    heroBlurbPrefix: "Un profilo ambientale strutturato in cinque fasi del trattamento antimicrobico FUZE, secondo il framework",
+    heroBlurbPrefix:
+      "Un profilo ambientale strutturato in cinque fasi del trattamento antimicrobico FUZE, secondo il framework",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " per la LCA. Unità funzionale: un metro quadrato di tessuto a maglia trattato F1 (200 g/m², 100 cicli di lavaggio industriale). Confine del sistema: dalla culla alla tomba, nessuna esclusione.",
+    heroBlurbSuffix:
+      " per la LCA. Unità funzionale: un metro quadrato di tessuto a maglia trattato F1 (200 g/m², 100 cicli di lavaggio industriale). Confine del sistema: dalla culla alla tomba, nessuna esclusione.",
     badgeBrandTeams: "Per team di sostenibilità dei brand",
     badgeFramework: "Framework ISO 14040 / 14044",
     badgeCradle: "Dalla culla alla tomba",
@@ -3447,43 +3864,55 @@ const it: Translations = {
     stageOfTemplate: "Fase {n} di 5 — {label}",
     compareEyebrow: "Analisi comparativa",
     compareTitle: "FUZE vs. chimica antimicrobica tradizionale",
-    compareBlurb: "Confronto fianco a fianco con le tre chimiche tradizionali più comuni utilizzate nel finissaggio di abbigliamento e tessili per la casa.",
+    compareBlurb:
+      "Confronto fianco a fianco con le tre chimiche tradizionali più comuni utilizzate nel finissaggio di abbigliamento e tessili per la casa.",
     compareColAttribute: "Attributo",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "La distinzione più rilevante è il caricamento del principio attivo sul tessuto. FUZE raggiunge prestazioni antimicrobiche equivalenti o superiori a un caricamento attivo 50-500× inferiore rispetto alle chimiche tradizionali a rilascio ionico — il driver fondamentale del profilo ambientale di FUZE in ogni fase del ciclo di vita a valle.",
+    compareFooter:
+      "La distinzione più rilevante è il caricamento del principio attivo sul tessuto. FUZE raggiunge prestazioni antimicrobiche equivalenti o superiori a un caricamento attivo 50-500× inferiore rispetto alle chimiche tradizionali a rilascio ionico — il driver fondamentale del profilo ambientale di FUZE in ogni fase del ciclo di vita a valle.",
     headlineEyebrow: "Il dato chiave",
     headlineNumber: "50-500×",
     headlineMid: " caricamento attivo inferiore sul tessuto con prestazioni antimicrobiche ",
     headlineEquivalent: "equivalenti o superiori",
     headlineSuffix: "",
-    headlineBlurb: "rispetto ai finissaggi tradizionali silver-ion, silver-chloride e ammonio quaternario. Meno principio attivo significa meno materia prima, meno effluente di lavaggio, meno carico di trattamento delle acque reflue e meno rilascio ambientale a valle in ogni fase successiva del ciclo di vita.",
+    headlineBlurb:
+      "rispetto ai finissaggi tradizionali silver-ion, silver-chloride e ammonio quaternario. Meno principio attivo significa meno materia prima, meno effluente di lavaggio, meno carico di trattamento delle acque reflue e meno rilascio ambientale a valle in ogni fase successiva del ciclo di vita.",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® approvato",
     badgeEPA: "EPA registrato a livello federale",
     badgePFASfree: "Senza PFAS",
     esgTitle: "Cosa significa nel tuo report ESG / di sostenibilità",
     esgBullet1Title: "Claim di materia prima circolare",
-    esgBullet1Text: " — FUZE è prodotto da elettronica a fine vita, a supporto dei tuoi impegni di economia circolare.",
+    esgBullet1Text:
+      " — FUZE è prodotto da elettronica a fine vita, a supporto dei tuoi impegni di economia circolare.",
     esgBullet2Title: "Produzione net-zero compatibile",
-    esgBullet2Text: " — la cella di produzione è compatibile con il solare, a supporto degli impegni di energia rinnovabile a monte della tua supply chain.",
+    esgBullet2Text:
+      " — la cella di produzione è compatibile con il solare, a supporto degli impegni di energia rinnovabile a monte della tua supply chain.",
     esgBullet3Title: "Zero rilascio metallico nell'effluente di lavaggio",
-    esgBullet3Text: " — FUZE è non rilascio per design. Il tuo contributo a valle al carico di trattamento delle acque municipali da questo finissaggio = 0.",
+    esgBullet3Text:
+      " — FUZE è non rilascio per design. Il tuo contributo a valle al carico di trattamento delle acque municipali da questo finissaggio = 0.",
     esgBullet4Title: "Senza PFAS, senza formaldeide, senza leganti",
-    esgBullet4Text: " — ogni input petrolchimico richiesto dalle alternative tradizionali, FUZE lo elimina.",
+    esgBullet4Text:
+      " — ogni input petrolchimico richiesto dalle alternative tradizionali, FUZE lo elimina.",
     esgBullet5Title: "Compatibile con riciclo meccanico e chimico",
-    esgBullet5Text: " — gli articoli trattati possono rientrare nei tuoi programmi di circolarità senza contaminare i flussi di fibra recuperata.",
+    esgBullet5Text:
+      " — gli articoli trattati possono rientrare nei tuoi programmi di circolarità senza contaminare i flussi di fibra recuperata.",
     esgBullet6Title: "Compatibile con ZDHC MRSL",
     esgBullet6Text: " — nessuna sostanza segnalata. Compatibile con ZDHC Conformance Level 3.",
     methodologyEyebrow: "Nota metodologica",
     methodologyTitle: "Perché ASTM E2149 è il test di efficacia primario per FUZE",
-    methodologyPara1: "I team di sostenibilità dei brand spesso chiedono perché i test di efficacia primari di FUZE siano riportati con ASTM E2149 piuttosto che AATCC 100 per F3 e F4. La risposta breve: ASTM E2149 è il test di contatto dinamico progettato per la chimica contatto-uccisione non a rilascio. Premia il contatto fisico diretto tra la cellula batterica e la superficie della fibra con metamateriale legato — che è esattamente il meccanismo di FUZE.",
-    methodologyPara2Lead: "AATCC 100 impila strati di tessuto attorno a un coupon inoculato e misura le unità formanti colonie sopravvissute. Era stato progettato per antimicrobici a ",
+    methodologyPara1:
+      "I team di sostenibilità dei brand spesso chiedono perché i test di efficacia primari di FUZE siano riportati con ASTM E2149 piuttosto che AATCC 100 per F3 e F4. La risposta breve: ASTM E2149 è il test di contatto dinamico progettato per la chimica contatto-uccisione non a rilascio. Premia il contatto fisico diretto tra la cellula batterica e la superficie della fibra con metamateriale legato — che è esattamente il meccanismo di FUZE.",
+    methodologyPara2Lead:
+      "AATCC 100 impila strati di tessuto attorno a un coupon inoculato e misura le unità formanti colonie sopravvissute. Era stato progettato per antimicrobici a ",
     methodologyPara2Em: "rilascio",
-    methodologyPara2Suffix: " — chimiche che rilasciano ioni nell'umidità circostante e uccidono i batteri tramite quel campo ionico. La geometria a strati favorisce le chimiche a rilascio; gli ioni rilasciati saturano lo spazio tra gli strati.",
-    methodologyPara3: "FUZE supera AATCC 100 ai livelli più alti (F1 e F2), dove la densità di metamateriale è sufficiente a superare la geometria del test. Per F3 e F4, il test di efficacia primario appropriato è ASTM E2149. Gli audit dei brand ricevono ASTM E2149 su tutti e quattro i livelli, con AATCC 100 affiancato per F1 e F2 come vista complementare.",
+    methodologyPara2Suffix:
+      " — chimiche che rilasciano ioni nell'umidità circostante e uccidono i batteri tramite quel campo ionico. La geometria a strati favorisce le chimiche a rilascio; gli ioni rilasciati saturano lo spazio tra gli strati.",
+    methodologyPara3:
+      "FUZE supera AATCC 100 ai livelli più alti (F1 e F2), dove la densità di metamateriale è sufficiente a superare la geometria del test. Per F3 e F4, il test di efficacia primario appropriato è ASTM E2149. Gli audit dei brand ricevono ASTM E2149 su tutti e quattro i livelli, con AATCC 100 affiancato per F1 e F2 come vista complementare.",
     ctaBack: "← Torna alle basi FUZE",
     ctaStory: "La storia FUZE →",
     ctaApplication: "Metodi di applicazione →",
@@ -3491,9 +3920,11 @@ const it: Translations = {
   },
 
   shippingDocsPage: {
-    lockedTitle: "La generazione di documenti di spedizione è disponibile solo per gli utenti interni.",
+    lockedTitle:
+      "La generazione di documenti di spedizione è disponibile solo per gli utenti interni.",
     pageTitle: "Documenti di spedizione",
-    pageSubtitle: "Genera contratti di vendita, fatture, distinte di imballaggio e certificati di analisi",
+    pageSubtitle:
+      "Genera contratti di vendita, fatture, distinte di imballaggio e certificati di analisi",
     tabSalesContract: "Contratto di vendita",
     tabInvoice: "Fattura",
     tabPackingList: "Distinta di imballaggio",
@@ -3572,12 +4003,14 @@ const it: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "Richiesta inviata",
-    submittedBlurb: "Grazie per il tuo interesse a diventare uno stabilimento partner FUZE. Il nostro team esaminerà la tua candidatura e ti contatterà entro 2-3 giorni lavorativi.",
+    submittedBlurb:
+      "Grazie per il tuo interesse a diventare uno stabilimento partner FUZE. Il nostro team esaminerà la tua candidatura e ti contatterà entro 2-3 giorni lavorativi.",
     alreadyHaveAccount: "Hai già un account?",
     signIn: "Accedi",
     pageEyebrow: "Richiesta di accesso al portale stabilimenti",
     cardTitle: "Richiedi accesso al portale",
-    cardBlurb: "Compila il modulo qui sotto per richiedere l'accesso al portale stabilimenti FUZE. Gestisci gli invii di tessuti, traccia i trattamenti FUZE e collabora con i brand.",
+    cardBlurb:
+      "Compila il modulo qui sotto per richiedere l'accesso al portale stabilimenti FUZE. Gestisci gli invii di tessuti, traccia i trattamenti FUZE e collabora con i brand.",
     section1Title: "Le tue informazioni",
     section2Title: "Dettagli stabilimento",
     section3Title: "Capacità dello stabilimento",
@@ -3618,7 +4051,8 @@ const it: Translations = {
     productTypesPlaceholder: "es. abbigliamento sportivo, denim, tessili medicali",
     methodsLabel: "Metodi di applicazione FUZE di interesse",
     notesLabel: "Note aggiuntive",
-    notesPlaceholder: "Parlaci del tuo stabilimento e perché sei interessato a una partnership con FUZE...",
+    notesPlaceholder:
+      "Parlaci del tuo stabilimento e perché sei interessato a una partnership con FUZE...",
     submittingBtn: "Invio in corso...",
     submitBtn: "Invia richiesta di accesso",
     pageFooter: "FUZE Biotech Inc. · Piattaforma di Textile Intelligence",
@@ -3685,7 +4119,7 @@ const it: Translations = {
     modalTitle: "Approva richiesta di accesso",
     modalFromTemplate: " da ",
     modalProvidedLabel: "Nome azienda fornito:",
-    modalSaveAsLabel: "Salva come (modifica se necessario — es. aggiungi città \"BV Xiaoxing\"):",
+    modalSaveAsLabel: 'Salva come (modifica se necessario — es. aggiungi città "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "Nome azienda canonico",
     modalRequestSuffix: " richiesta",
     modalTypeChangedTemplate: "(era {type} — l'hai modificato)",
@@ -3704,18 +4138,20 @@ const it: Translations = {
     modalRoleSalesManager: "Sales Manager",
     modalRoleEmployee: "Dipendente",
     modalRoleAdmin: "Amministratore",
-    modalInternalNote: "✓ Utente interno — non creerà o collegherà alcun brand/stabilimento/laboratorio/distributore.",
+    modalInternalNote:
+      "✓ Utente interno — non creerà o collegherà alcun brand/stabilimento/laboratorio/distributore.",
     modalLinkExisting: "Collega a {entity} esistente:",
     modalSearchPlaceholder: "Cerca {entities}...",
     modalNoMatching: "Nessun {entities} corrispondente trovato",
-    modalCrossTypeHeader: "💡 Corrispondenze trovate in altri tipi di entità — intendevi uno di questi?",
+    modalCrossTypeHeader:
+      "💡 Corrispondenze trovate in altri tipi di entità — intendevi uno di questi?",
     modalSwitchToTemplate: "passa a {type}",
     modalCreateNew: "+ Crea nuovo {entity}:",
     modalSelectOrCreate: "Seleziona un {entity} esistente o scegli di crearne uno nuovo",
     modalCancelBtn: "Annulla",
     modalApproveAsTemplate: "Approva come {role}",
     modalApproveLinkTemplate: "Approva e collega a {name}",
-    modalApproveCreateTemplate: "Approva e crea \"{name}\"",
+    modalApproveCreateTemplate: 'Approva e crea "{name}"',
     modalApproveCreateFallback: "Azienda",
     factoriesPlural: "stabilimenti",
     entityPluralSuffix: "i",
@@ -3733,7 +4169,8 @@ const it: Translations = {
     cancelBtn: "Annulla",
     addUserBtn: "+ Aggiungi utente",
     unassignedHeaderTemplate: "{count} {label} attivi senza assegnazione di entità",
-    unassignedBlurb: "Questi utenti hanno un ruolo che richiede un collegamento a brand/stabilimento/distributore/laboratorio, ma non è impostato. Possono accedere ma il loro portale sarà vuoto fino all'assegnazione.",
+    unassignedBlurb:
+      "Questi utenti hanno un ruolo che richiede un collegamento a brand/stabilimento/distributore/laboratorio, ma non è impostato. Possono accedere ma il loro portale sarà vuoto fino all'assegnazione.",
     missingLabel: " — {entity} mancante",
     fixBtn: "Correggi →",
     addFormTitle: "Aggiungi nuovo utente",
@@ -3751,7 +4188,8 @@ const it: Translations = {
     selectDistributor: "— Seleziona distributore —",
     assignLab: "Assegna al laboratorio",
     selectLab: "— Seleziona laboratorio —",
-    labHint: "Gli utenti laboratorio possono caricare report di test e visualizzare i test assegnati al loro laboratorio",
+    labHint:
+      "Gli utenti laboratorio possono caricare report di test e visualizzare i test assegnati al loro laboratorio",
     creating: "Creazione in corso...",
     createUser: "Crea utente",
     youBadge: "Tu",
@@ -3803,7 +4241,8 @@ const it: Translations = {
     deleteConfirmPre: "Questa azione ",
     deleteConfirmEm: "eliminerà permanentemente",
     deleteConfirmFromSystem: " dal sistema.",
-    deleteIrreversible: "L'azione non può essere annullata. Anche tutti i dati associati (notifiche, log di audit, note) verranno rimossi.",
+    deleteIrreversible:
+      "L'azione non può essere annullata. Anche tutti i dati associati (notifiche, log di audit, note) verranno rimossi.",
     failedCreate: "Impossibile creare l'utente",
     failedUpdate: "Impossibile aggiornare l'utente",
     networkError: "Errore di rete",
@@ -3828,10 +4267,12 @@ const it: Translations = {
     statusLabel: "Stato",
     timezoneLabel: "Fuso orario (IANA, es. America/Denver, Asia/Taipei)",
     timezonePlaceholder: "America/Denver",
-    timezoneHint: "Le notifiche non urgenti tra le 22:00 e le 07:00 ora locale vengono posticipate alle 08:00 del mattino successivo. Errori e segnali che richiedono approvazione vengono comunque inviati immediatamente.",
+    timezoneHint:
+      "Le notifiche non urgenti tra le 22:00 e le 07:00 ora locale vengono posticipate alle 08:00 del mattino successivo. Errori e segnali che richiedono approvazione vengono comunque inviati immediatamente.",
     outboundHeader: "Identità email in uscita",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "Quando invii email in uscita tramite il BD Wizard, l'email apparirà come inviata da questo indirizzo. Le risposte tornano normalmente alla tua casella. Riceverai anche una copia BCC di ogni invio per sapere esattamente cosa è stato inviato.",
+    outboundBlurb:
+      "Quando invii email in uscita tramite il BD Wizard, l'email apparirà come inviata da questo indirizzo. Le risposte tornano normalmente alla tua casella. Riceverai anche una copia BCC di ogni invio per sapere esattamente cosa è stato inviato.",
     fromEmailLabel: "Da: Email",
     allowedDomainsLabel: "Domini consentiti: ",
     fromDisplayNameLabel: "Da: Nome visualizzato",
@@ -3839,12 +4280,14 @@ const it: Translations = {
     previewLabel: "Anteprima",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (predefinito)",
     signatureHeader: "Firma email",
-    signatureBlurb: "Aggiunta alle email in uscita inviate tramite il BD Wizard. Va bene testo semplice — mantienila breve. Se lasci vuoto questo campo, non verrà aggiunta nessuna firma.",
+    signatureBlurb:
+      "Aggiunta alle email in uscita inviate tramite il BD Wizard. Va bene testo semplice — mantienila breve. Se lasci vuoto questo campo, non verrà aggiunta nessuna firma.",
     signaturePlaceholder: "Mario Rossi\nFUZE Industries\n+39 02 1234 5678",
     charCountTemplate: "{count} / 4000 caratteri",
     calendarHeader: "Sottoscrizione calendario",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "Sottoscrivi la tua app di calendario a una vista in sola lettura delle tue riunioni Atlas e dei task CRM aperti. Gli aggiornamenti si propagano automaticamente — nessun permesso IT richiesto. L'URL contiene un token privato, non condividerlo.",
+    calendarBlurb:
+      "Sottoscrivi la tua app di calendario a una vista in sola lettura delle tue riunioni Atlas e dei task CRM aperti. Gli aggiornamenti si propagano automaticamente — nessun permesso IT richiesto. L'URL contiene un token privato, non condividerlo.",
     copyUrl: "Copia URL",
     copiedCheck: "Copiato ✓",
     subscribeBtn: "Sottoscrivi →",
@@ -3854,7 +4297,8 @@ const it: Translations = {
     calendarGoogle: "Google Calendar:",
     calendarGoogleSteps: " Altri calendari + → Da URL → incolla l'URL.",
     calendarApple: "Apple Calendar:",
-    calendarAppleSteps: " File → Nuova sottoscrizione calendario → incolla l'URL → imposta auto-aggiornamento a 1 ora.",
+    calendarAppleSteps:
+      " File → Nuova sottoscrizione calendario → incolla l'URL → imposta auto-aggiornamento a 1 ora.",
     loadingSubscriptionUrl: "Caricamento URL di sottoscrizione…",
     savedFlag: "Salvato.",
     cancelBtn: "Annulla",
@@ -3868,13 +4312,15 @@ const it: Translations = {
     accessDenied: "Accesso super admin richiesto",
     backLink: "← Tessuti",
     pageTitle: "Arricchimento dati FUZE Input (FI)",
-    pageSubtitle: "Scansiona, estrapola e genera dati di tessuto mancanti con euristiche basate sulla probabilità",
+    pageSubtitle:
+      "Scansiona, estrapola e genera dati di tessuto mancanti con euristiche basate sulla probabilità",
     step1Title: "Fase 1: Scansione completezza dati",
     runScan: "Esegui scansione",
     scanning: "Scansione in corso...",
     totalFabricsTemplate: "{n} tessuti totali",
     step2Title: "Fase 2: Arricchimento campo FI",
-    step2Subtitle: "Estrapola costruzione, peso, larghezza, filato, miscela da dati CSV grezzi + euristiche",
+    step2Subtitle:
+      "Estrapola costruzione, peso, larghezza, filato, miscela da dati CSV grezzi + euristiche",
     previewDryRun: "Anteprima (dry run)",
     analyzing: "Analisi in corso...",
     applyToTemplate: "Applica a {n} tessuti",
@@ -3891,7 +4337,8 @@ const it: Translations = {
     colContentAdded: "Contenuto aggiunto",
     colReasons: "Motivi",
     step3Title: "Fase 3: Generazione profilo test ICP",
-    step3Subtitle: "Genera risultati probabili di test antimicrobici ICP + stime antibatteriche di conferma",
+    step3Subtitle:
+      "Genera risultati probabili di test antimicrobici ICP + stime antibatteriche di conferma",
     previewIcp: "Anteprima profili ICP",
     generateIcpTemplate: "Genera {n} profili ICP",
     creating: "Creazione in corso...",
@@ -3914,16 +4361,20 @@ const it: Translations = {
     noteHeader: "Nota:",
     noteBody: " Tutti i dati generati automaticamente sono contrassegnati con marcatori ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) e devono essere esaminati prima dell'uso in report destinati al cliente. L'arricchimento è reversibile — filtrare per \"[FI]\" nelle note per trovare tutti i record popolati automaticamente.",
-    confirmEnrichApply: "Questa azione aggiornerà i record di tessuto con dati stimati FI. Continuare?",
-    confirmIcpApply: "Questa azione creerà profili di test ICP stimati FI per i tessuti senza dati ICP. Continuare?",
+    noteAfterCode:
+      " (FUZE Input) e devono essere esaminati prima dell'uso in report destinati al cliente. L'arricchimento è reversibile — filtrare per \"[FI]\" nelle note per trovare tutti i record popolati automaticamente.",
+    confirmEnrichApply:
+      "Questa azione aggiornerà i record di tessuto con dati stimati FI. Continuare?",
+    confirmIcpApply:
+      "Questa azione creerà profili di test ICP stimati FI per i tessuti senza dati ICP. Continuare?",
   },
 
   pricingPage: {
     crumbDashboard: "Dashboard",
     crumbCurrent: "Prezzi e confronto ambientale",
     pageTitle: "Prezzi FUZE e punteggio ambientale",
-    pageSubtitle: "Calcola il costo di applicazione FUZE, confronta con i concorrenti e genera punteggi di impatto ambientale.",
+    pageSubtitle:
+      "Calcola il costo di applicazione FUZE, confronta con i concorrenti e genera punteggi di impatto ambientale.",
 
     calculatorTitle: "Calcolatore di quotazione FUZE",
     currencyLabel: "Valuta",
@@ -3960,21 +4411,26 @@ const it: Translations = {
 
     comparisonTitle: "Analisi di sostituzione concorrente",
     editCompetitorPricing: "Modifica prezzi concorrenti →",
-    comparisonSubtitle: "Seleziona l'antimicrobico attualmente utilizzato dal tuo cliente per visualizzare i risparmi ambientali e di costo.",
+    comparisonSubtitle:
+      "Seleziona l'antimicrobico attualmente utilizzato dal tuo cliente per visualizzare i risparmi ambientali e di costo.",
     realIntelTemplate: "({n} con intel reali)",
     competitorProductLabel: "Prodotto concorrente attuale",
     competitorSelectPlaceholder: "Seleziona concorrente...",
     benchmarkLabel: "Benchmark di confronto concorrente",
-    benchmarkValueTemplate: "FUZE {id} — Integrazione permanente vs cicli di riapplicazione del concorrente",
+    benchmarkValueTemplate:
+      "FUZE {id} — Integrazione permanente vs cicli di riapplicazione del concorrente",
 
     tierLadderTitle: "Scala dei livelli FUZE — ogni livello è permanente",
-    tierLadderSubtitle: "Ogni step aggiunge un altro strato di prestazioni FUZE sopra la baseline antimicrobica",
+    tierLadderSubtitle:
+      "Ogni step aggiunge un altro strato di prestazioni FUZE sopra la baseline antimicrobica",
     validatedByLabel: "Validato da",
     selectedBadge: "Selezionato",
-    tierLadderFooter: "Clicca su qualsiasi livello per renderlo il confronto attivo qui sotto. Il costo per metro rimane costante per l'intera vita di lavaggio del livello scelto — non esistono prezzi per lavaggio o per ciclo su FUZE.",
+    tierLadderFooter:
+      "Clicca su qualsiasi livello per renderlo il confronto attivo qui sotto. Il costo per metro rimane costante per l'intera vita di lavaggio del livello scelto — non esistono prezzi per lavaggio o per ciclo su FUZE.",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
-    millAppliedNote: "Entrambi i prodotti sono applicati in stabilimento. Nessuno può essere riapplicato a un capo già spedito al cliente. Ciò che li distingue è",
+    millAppliedNote:
+      "Entrambi i prodotti sono applicati in stabilimento. Nessuno può essere riapplicato a un capo già spedito al cliente. Ciò che li distingue è",
     millAppliedNoteEmphasis: "se la dichiarazione di lavaggio è validata da terzi",
     costPerMeterLabel: "Costo per metro",
     washClaimLabel: "Lavaggi dichiarati",
@@ -3986,7 +4442,8 @@ const it: Translations = {
     costDifferenceLabel: "Differenza di costo a FUZE {id}:",
     cheaperThanTemplate: "{delta}/m più economico di {competitor}",
     premiumForTemplate: "+{delta}/m premium per validazione da terzi a {washes} lavaggi",
-    priceMatchText: "match di prezzo — sposta la conversazione su chimica, rilascio e dati di lavaggio validati",
+    priceMatchText:
+      "match di prezzo — sposta la conversazione su chimica, rilascio e dati di lavaggio validati",
     defendHeader: "Cosa puoi effettivamente difendere in una conversazione con un brand",
 
     meetUsTitle: "Incontraci sul test giusto",
@@ -4042,7 +4499,8 @@ const it: Translations = {
     binderKeptFromWater: "Legante non immesso in acqua",
     totalDischargeEliminated: "Scarico totale eliminato",
     carbonReductionLabel: "Riduzione stimata dell'impronta di carbonio",
-    carbonReductionNote: "Dall'eliminazione della produzione del legante, dall'energia di polimerizzazione e dalla ridotta produzione chimica",
+    carbonReductionNote:
+      "Dall'eliminazione della produzione del legante, dall'energia di polimerizzazione e dalla ridotta produzione chimica",
     compositeScoreLabel: "Punteggio composito ambientale",
     competitorToxicityHeader: "Tossicità acquatica e ambientale del concorrente",
 
@@ -4051,7 +4509,8 @@ const it: Translations = {
     competitorAppsTemplate: "{product} — {n} applicazion{s} richieste",
     appLabel: "App",
     lifetimeProtection: "Protezione EPA per tutta la vita — applicazione singola",
-    retreatmentNote: "Ogni ritrattamento richiede stripping, riapplicazione di chimica + legante e nuova polimerizzazione — aumentando costi di stabilimento, scarti e scarico ambientale",
+    retreatmentNote:
+      "Ogni ritrattamento richiede stripping, riapplicazione di chimica + legante e nuova polimerizzazione — aumentando costi di stabilimento, scarti e scarico ambientale",
 
     saveTemplate: "Risparmia {amount}/m",
     trueCostWinner: "Vincitore in costo reale",
@@ -4060,7 +4519,8 @@ const it: Translations = {
     lifetimeApprovalLabel: "L'unica approvazione per tutta la vita",
 
     epaComparisonTitle: "Confronto registrazione EPA",
-    epaComparisonSubtitle: "Molti prodotti concorrenti sono stati registrati decenni fa secondo standard di efficacia e tossicità molto meno rigorosi.",
+    epaComparisonSubtitle:
+      "Molti prodotti concorrenti sono stati registrati decenni fa secondo standard di efficacia e tossicità molto meno rigorosi.",
     epaRegNumLabel: "N. reg. EPA:",
     epaFirstRegLabel: "Prima registrazione:",
     epaYearsAgoTemplate: "({n} anni fa)",
@@ -4077,11 +4537,13 @@ const it: Translations = {
     curingRequiredLabel: "Polimerizzazione richiesta:",
     heavyMetalLeachLabel: "Rilascio metalli pesanti:",
     zeroValue: "Zero",
-    fuzeEpaNote: "FUZE è l'unico trattamento antimicrobico tessile con durabilità per tutta la vita verificata da EPA. Applicazione singola, nessun legante, nessuna polimerizzazione, nessuno scarico ambientale.",
+    fuzeEpaNote:
+      "FUZE è l'unico trattamento antimicrobico tessile con durabilità per tutta la vita verificata da EPA. Applicazione singola, nessun legante, nessuna polimerizzazione, nessuno scarico ambientale.",
     regContextHeader: "Contesto normativo",
 
     fullCompetitorTitle: "Registro EPA completo dei concorrenti",
-    competitorsTrackedTemplate: "{n} prodotti concorrenti tracciati attraverso tutti i tipi di chimica.",
+    competitorsTrackedTemplate:
+      "{n} prodotti concorrenti tracciati attraverso tutti i tipi di chimica.",
     colProduct: "Prodotto",
     colCompany: "Azienda",
     colChemistry: "Chimica",
@@ -4091,12 +4553,14 @@ const it: Translations = {
     colLink: "Link",
     viewLink: "Vedi",
 
-    selectCompetitorPlaceholder: "Seleziona un prodotto concorrente sopra per generare l'analisi di sostituzione ambientale",
+    selectCompetitorPlaceholder:
+      "Seleziona un prodotto concorrente sopra per generare l'analisi di sostituzione ambientale",
   },
 
   sustainabilityPage: {
     heroTitle: "Calcolatore di impatto di sostenibilità FUZE",
-    heroSubtitle: "Quantifica il beneficio ambientale del passaggio a FUZE — per report ESG, marketing brand e dichiarazioni su hangtag.",
+    heroSubtitle:
+      "Quantifica il beneficio ambientale del passaggio a FUZE — per report ESG, marketing brand e dichiarazioni su hangtag.",
 
     configTitle: "Configura il tuo confronto",
     currentAntimicrobial: "Antimicrobico attuale",
@@ -4107,7 +4571,8 @@ const it: Translations = {
     annualProduction: "Produzione annuale (m)",
 
     exportTitle: "Esporta report di sostenibilità + intelligence competitiva",
-    exportSubtitle: "Genera un report brandizzato pronto per PDF con teardown completi dei concorrenti, dati EPA e analisi dell'impatto ambientale.",
+    exportSubtitle:
+      "Genera un report brandizzato pronto per PDF con teardown completi dei concorrenti, dati EPA e analisi dell'impatto ambientale.",
     generating: "Generazione in corso...",
     exportSingleTemplate: "Esporta {product} vs FUZE",
     exportAll: "Esporta tutti i concorrenti",
@@ -4125,11 +4590,14 @@ const it: Translations = {
     sustainabilityScore: "Punteggio di sostenibilità",
     versusTemplate: "vs {product}",
     co2SavedLabel: "CO₂ risparmiata per metro",
-    co2BreakdownTemplate: "Da produzione legante eliminata ({binder}g), energia di polimerizzazione ({curing}g), chimica ({chem}g)",
+    co2BreakdownTemplate:
+      "Da produzione legante eliminata ({binder}g), energia di polimerizzazione ({curing}g), chimica ({chem}g)",
     waterSavedLabel: "Acqua risparmiata per metro",
-    waterSavedNote: "Acque reflue contaminate non generate — la produzione e l'applicazione FUZE creano zero effluenti",
+    waterSavedNote:
+      "Acque reflue contaminate non generate — la produzione e l'applicazione FUZE creano zero effluenti",
     energySavedLabel: "Energia di stabilimento risparmiata per metro",
-    energyNoCuringTemplate: "Nessun forno di polimerizzazione a {temp}°C necessario — FUZE si lega a temperatura ambiente",
+    energyNoCuringTemplate:
+      "Nessun forno di polimerizzazione a {temp}°C necessario — FUZE si lega a temperatura ambiente",
     energyCompetitorNoCuring: "Anche il concorrente non richiede polimerizzazione",
 
     environmentalRating: "Valutazione ambientale",
@@ -4146,7 +4614,8 @@ const it: Translations = {
     recyclableLabel: "Riciclabile",
     notRecyclableLabel: "Non riciclabile",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "Richiede ai produttori tessili di finanziare e implementare programmi di raccolta e riciclaggio. I leganti chimici e gli agenti di polimerizzazione che impediscono il recupero pulito delle fibre creano rischi di conformità e tariffe di responsabilità del produttore più elevate. I tessili trattati FUZE rimangono completamente riciclabili.",
+    sb707Body:
+      "Richiede ai produttori tessili di finanziare e implementare programmi di raccolta e riciclaggio. I leganti chimici e gli agenti di polimerizzazione che impediscono il recupero pulito delle fibre creano rischi di conformità e tariffe di responsabilità del produttore più elevate. I tessili trattati FUZE rimangono completamente riciclabili.",
 
     stage1Nav: "Impianto chimico",
     stage2Nav: "Applicazione in stabilimento",
@@ -4154,7 +4623,8 @@ const it: Translations = {
     stage4Nav: "Consumatore e amministrazione",
 
     stage1Title: "Fase 1: Produzione impianto chimico",
-    stage1Subtitle: "Prima che {product} raggiunga uno stabilimento — l'impronta produttiva di {company}",
+    stage1Subtitle:
+      "Prima che {product} raggiunga uno stabilimento — l'impronta produttiva di {company}",
     stage1Co2Label: "kg CO₂ all'impianto",
     stage1WasteLabel: "kg rifiuti chimici",
     stage1VocLabel: "kg COV emessi",
@@ -4168,7 +4638,8 @@ const it: Translations = {
     synthesisLabel: "kg CO₂ — Sintesi",
     synthesisNote: "Formulazione prodotto, miscelazione",
     fuzeMfgHeader: "Profilo produttivo FUZE",
-    fuzeMfgBody: "Ablazione laser liquida a 30 ampere su un tavolo da 1m². Materia prima da elettronica riciclata. Compatibile con energia solare.",
+    fuzeMfgBody:
+      "Ablazione laser liquida a 30 ampere su un tavolo da 1m². Materia prima da elettronica riciclata. Compatibile con energia solare.",
     fuzeMfgEmph: "Zero sostanze chimiche. Zero rifiuti. Zero COV. Zero acqua di processo.",
 
     stage2Title: "Fase 2: Applicazione in stabilimento tessile",
@@ -4186,7 +4657,8 @@ const it: Translations = {
     offGassingRequired: "Off-gassing richiesto",
     zeroOffGassing: "Zero off-gassing",
     fuzeAppHeader: "Profilo di applicazione FUZE",
-    fuzeAppBody: "Si integra in attrezzature esistenti di bagno tintura, esaurimento o spray. Zero passaggi aggiuntivi. Si lega a temperatura ambiente.",
+    fuzeAppBody:
+      "Si integra in attrezzature esistenti di bagno tintura, esaurimento o spray. Zero passaggi aggiuntivi. Si lega a temperatura ambiente.",
     noBinder: "Nessun legante.",
     noCuring: "Nessuna polimerizzazione.",
     noEnergy: "Nessuna energia.",
@@ -4203,9 +4675,11 @@ const it: Translations = {
     treatmentEnergyNote: "Pompe, reattori, filtrazione",
     whatThisCovers: "Cosa copre:",
     aboutWashTemplate: "Riguardo al numero di {n} lavaggi:",
-    epaRegistersBody: "EPA registra il principio attivo come pesticida. EPA NON valida né certifica alcun numero di lavaggi. La dichiarazione di {n} lavaggi per {product} è auto-pubblicata da {company} —",
+    epaRegistersBody:
+      "EPA registra il principio attivo come pesticida. EPA NON valida né certifica alcun numero di lavaggi. La dichiarazione di {n} lavaggi per {product} è auto-pubblicata da {company} —",
     noEpaRegHeader: "Nessuna registrazione EPA.",
-    noEpaRegBody: "non è registrato a livello federale come antimicrobico. I brand che citano questo prodotto come \"antimicrobico\" nel marketing sono esposti al rischio FIFRA.",
+    noEpaRegBody:
+      'non è registrato a livello federale come antimicrobico. I brand che citano questo prodotto come "antimicrobico" nel marketing sono esposti al rischio FIFRA.',
     competitorTrueCost: "Costo reale {product}/metro",
     antimicrobialLine: "Antimicrobico:",
     wastewaterLine: "+ Trattamento acque reflue:",
@@ -4232,7 +4706,8 @@ const it: Translations = {
     zeroLeaching: "Zero rilascio.",
     zeroMicroplastic: "Zero microplastica.",
     zeroMunicipalBurden: "Zero carico municipale.",
-    fuzeConsumerBody: "Il metamateriale FUZE non si rilascia nell'acqua di lavaggio domestico. Nessun legante = nessun rilascio di polimero. Costo zero di trattamento presso gli impianti idrici municipali.",
+    fuzeConsumerBody:
+      "Il metamateriale FUZE non si rilascia nell'acqua di lavaggio domestico. Nessun legante = nessun rilascio di polimero. Costo zero di trattamento presso gli impianti idrici municipali.",
 
     per10kHeaderTemplate: "Per 10.000 capi — passando da {product} a FUZE",
     kgCo2: "kg CO₂",
@@ -4247,22 +4722,28 @@ const it: Translations = {
     totalTrueCostSavings: "Risparmi totali di costo reale",
 
     annualImpactTemplate: "Impatto annuale del brand a {n} metri/anno",
-    annualImpactSubtitle: "Numeri che il tuo brand può utilizzare in report ESG, dichiarazioni di sostenibilità e materiali di marketing.",
+    annualImpactSubtitle:
+      "Numeri che il tuo brand può utilizzare in report ESG, dichiarazioni di sostenibilità e materiali di marketing.",
 
     productionProfileTitle: "Profilo di sostenibilità della produzione FUZE",
     productionProfileSubtitle: "Come si produce FUZE — e perché è importante per il tuo brand.",
     recycledMetalSource: "Fonte di metallo riciclato",
-    recycledMetalNote: "Allotropo ad alta densità sintetizzato da metalli recuperati da flussi di rifiuti elettronici. Nessuna estrazione vergine necessaria.",
+    recycledMetalNote:
+      "Allotropo ad alta densità sintetizzato da metalli recuperati da flussi di rifiuti elettronici. Nessuna estrazione vergine necessaria.",
     laserSynthesis: "Sintesi laser",
-    laserSynthesisNote: "Il laser da 30 ampere è l'unica fonte di energia per la produzione del metamateriale. Nessun calore, nessuna pressione, nessuna reazione chimica. Solo fisica.",
+    laserSynthesisNote:
+      "Il laser da 30 ampere è l'unica fonte di energia per la produzione del metamateriale. Nessun calore, nessuna pressione, nessuna reazione chimica. Solo fisica.",
     pureWater: "Acqua pura al 99,98%",
-    pureWaterNote: "Il prodotto è composto al 99,98% da acqua deionizzata con sospensione di metamateriale FUZE. Nessun legante, nessun tensioattivo, nessun stabilizzante, nessun additivo di alcun tipo.",
+    pureWaterNote:
+      "Il prodotto è composto al 99,98% da acqua deionizzata con sospensione di metamateriale FUZE. Nessun legante, nessun tensioattivo, nessun stabilizzante, nessun additivo di alcun tipo.",
     closedLoopPackaging: "Imballaggio a ciclo chiuso",
-    closedLoopNote: "Bottiglie PET-1 riciclabili restituite per il riutilizzo. Unico rifiuto di produzione: sostituzione periodica del filtro dell'acqua DI (non pericoloso).",
+    closedLoopNote:
+      "Bottiglie PET-1 riciclabili restituite per il riutilizzo. Unico rifiuto di produzione: sostituzione periodica del filtro dell'acqua DI (non pericoloso).",
     producesZeroHeader: "Cosa FUZE produce a zero:",
 
     appFlexTitle: "Flessibilità di applicazione in stabilimento",
-    appFlexSubtitle: "FUZE si integra nel tuo processo esistente — nessuna modifica delle apparecchiature, nessun passaggio aggiuntivo, nessuna energia aggiuntiva.",
+    appFlexSubtitle:
+      "FUZE si integra nel tuo processo esistente — nessuna modifica delle apparecchiature, nessun passaggio aggiuntivo, nessuna energia aggiuntiva.",
 
     pricingLink: "Strumento di confronto prezzi e ambiente →",
     exportReportTemplate: "Esporta report {product} vs FUZE",
@@ -4272,7 +4753,8 @@ const it: Translations = {
     backLink: "← Torna alle basi FUZE",
     eyebrow: "Cosa puoi dichiarare",
     pageTitle: "Dichiarazioni di brand difendibili per tessuto trattato FUZE",
-    pageIntro: "Un riferimento per team di conformità, marketing brand e copy di hangtag. Tre categorie: dichiarazioni di prodotto, dichiarazioni di sostenibilità e dichiarazioni di certificazione. Ogni riga è valutata",
+    pageIntro:
+      "Un riferimento per team di conformità, marketing brand e copy di hangtag. Tre categorie: dichiarazioni di prodotto, dichiarazioni di sostenibilità e dichiarazioni di certificazione. Ogni riga è valutata",
     introCiteFreely: "cita liberamente",
     introWithData: "cita con dati specifici per livello",
     introAvoid: "evita",
@@ -4284,7 +4766,8 @@ const it: Translations = {
     badgeWithData: "Con dati",
     badgeAvoid: "Evita",
     fifraTitle: "Una nota su FIFRA",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) regola le dichiarazioni antimicrobiche negli Stati Uniti. L'esenzione per articolo trattato consente dichiarazioni descrittive come \"trattato antimicrobicamente\" senza registrazione EPA separata a livello di prodotto, ma le dichiarazioni specifiche di patogeni (\"uccide il 99,9% di E. coli\") richiedono dati di test a supporto legati alla registrazione del principio attivo. Questa pagina è una guida, non consulenza legale — esaminare con il proprio team interno di conformità i copy di marketing proposti prima della pubblicazione.",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) regola le dichiarazioni antimicrobiche negli Stati Uniti. L\'esenzione per articolo trattato consente dichiarazioni descrittive come "trattato antimicrobicamente" senza registrazione EPA separata a livello di prodotto, ma le dichiarazioni specifiche di patogeni ("uccide il 99,9% di E. coli") richiedono dati di test a supporto legati alla registrazione del principio attivo. Questa pagina è una guida, non consulenza legale — esaminare con il proprio team interno di conformità i copy di marketing proposti prima della pubblicazione.',
     backToBasics: "Torna alle basi FUZE",
     seeCerts: "Vedi stack di certificazioni",
   },
@@ -4293,12 +4776,14 @@ const it: Translations = {
     backToFabric: "← Torna al tessuto",
     emailToCustomer: "Email al cliente",
     notSafeExternal: "⚠ Non sicuro per invio esterno",
-    notSafeBody: "Questo report manca di informazioni identificative necessarie al cliente per riconoscere l'invio. Compilarle nel record del tessuto prima di inviare via email:",
+    notSafeBody:
+      "Questo report manca di informazioni identificative necessarie al cliente per riconoscere l'invio. Compilarle nel record del tessuto prima di inviare via email:",
     editFabricRecord: "→ Modifica record tessuto",
 
     coverEyebrow: "FUZE Biotech · Report di applicazione e validazione",
     coverTitle: "Ricetta di trattamento e validazione FUZE",
-    issuedTemplate: "Emesso il {date} · Il documento copre la ricetta di bagno consigliata, la validazione interna pad/dry e la verifica ICP di laboratorio indipendente.",
+    issuedTemplate:
+      "Emesso il {date} · Il documento copre la ricetta di bagno consigliata, la validazione interna pad/dry e la verifica ICP di laboratorio indipendente.",
 
     preparedForHeader: "Preparato per",
     brandLabel: "Brand",
@@ -4317,19 +4802,25 @@ const it: Translations = {
     executiveSummaryHeader: "Sintesi esecutiva",
     summaryValidatedPrefix: "FUZE Biotech ha validato",
     summaryFuzeTier: "per la compatibilità con il trattamento FUZE",
-    summaryTreatmentSuffix: "utilizzando un sistema di finissaggio antimicrobico proprietario a metamateriale. La ricetta seguente è stata derivata da un pickup di liquore misurato di",
+    summaryTreatmentSuffix:
+      "utilizzando un sistema di finissaggio antimicrobico proprietario a metamateriale. La ricetta seguente è stata derivata da un pickup di liquore misurato di",
     summaryOnBenchTest: "su bench test",
-    summaryApplicationDetails: "e viene applicata tramite apparecchiature standard di finissaggio tessile (pad-dry-cure) a temperatura ambiente senza ausiliari, leganti o passaggi di risciacquo richiesti.",
+    summaryApplicationDetails:
+      "e viene applicata tramite apparecchiature standard di finissaggio tessile (pad-dry-cure) a temperatura ambiente senza ausiliari, leganti o passaggi di risciacquo richiesti.",
     summaryBenchDepositPrefix: "La validazione interna su banco ha depositato",
     summaryBenchExpectedPrefix: "rispetto a un target previsto di",
-    summaryBenchAffinityTemplate: "sul tessuto (affinità {n}%), confermando che la ricetta raggiunge il livello entro le tolleranze operative standard.",
-    summaryThirdPartyLab: "Un laboratorio terzo ha misurato indipendentemente il deposito FUZE sul campione trattato, validando che la ricetta sia pronta per la produzione (vedi Sezione 5).",
-    summaryComplianceLine: "FUZE è OEKO-TEX Standard 100 Class I, bluesign® approvato, EPA registrato e senza PFAS. Il metamateriale FUZE si lega elementalmente alle fibre durante il finissaggio tessile standard.",
+    summaryBenchAffinityTemplate:
+      "sul tessuto (affinità {n}%), confermando che la ricetta raggiunge il livello entro le tolleranze operative standard.",
+    summaryThirdPartyLab:
+      "Un laboratorio terzo ha misurato indipendentemente il deposito FUZE sul campione trattato, validando che la ricetta sia pronta per la produzione (vedi Sezione 5).",
+    summaryComplianceLine:
+      "FUZE è OEKO-TEX Standard 100 Class I, bluesign® approvato, EPA registrato e senza PFAS. Il metamateriale FUZE si lega elementalmente alle fibre durante il finissaggio tessile standard.",
 
     recommendedRecipeHeader: "Ricetta consigliata",
     recipeFor100L: "Per ogni",
     recipeMixIn: "di bagno, miscelare",
-    recipeOfFuzeStockTemplate: "di stock FUZE ({stock} mg/L) con acqua DI fino al volume. Si ottiene una concentrazione di bagno di",
+    recipeOfFuzeStockTemplate:
+      "di stock FUZE ({stock} mg/L) con acqua DI fino al volume. Si ottiene una concentrazione di bagno di",
     recipeYieldTemplate: "che deposita",
     recipeOnFabricTemplate: "sul tessuto — Livello",
     methodLabel: "Metodo:",
@@ -4341,22 +4832,28 @@ const it: Translations = {
     curingForTime: "per",
     curingThenCureAt: "poi polimerizzare a",
     noBinderTagline: "Nessun legante. Nessuna chimica ausiliaria. Nessun risciacquo.",
-    bondsDuringDryCure: "FUZE si lega esclusivamente durante la fase di asciugatura/polimerizzazione.",
+    bondsDuringDryCure:
+      "FUZE si lega esclusivamente durante la fase di asciugatura/polimerizzazione.",
     derivedFromBenchTemplate: "Derivato dal bench test validato",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "Nessun bench test validato registrato per questo tessuto.",
-    noBenchTestBody: "Eseguire il calcolatore di ricette per produrre un % di pickup misurato prima di poter compilare questa sezione.",
+    noBenchTestBody:
+      "Eseguire il calcolatore di ricette per produrre un % di pickup misurato prima di poter compilare questa sezione.",
 
     productionScaleHeader: "FUZE richiesto (dimensioni bagno di produzione)",
-    productionScaleNoteTemplate: "Stock FUZE a {stock} mg/L. I numeri sono esatti per il pickup misurato del {pickup}% — rieseguire se le condizioni di linea modificano il pickup di più di ±2 punti percentuali.",
+    productionScaleNoteTemplate:
+      "Stock FUZE a {stock} mg/L. I numeri sono esatti per il pickup misurato del {pickup}% — rieseguire se le condizioni di linea modificano il pickup di più di ±2 punti percentuali.",
     colBathSize: "Dimensione bagno",
     fuzeStockLabel: "Stock FUZE",
     bathPpmLabel: "bagno:",
     fabricPpmLabel: "tessuto:",
-    bathTopupNote: "Rabboccare il bagno con acqua DI fino a raggiungere la dimensione del bagno indicata nell'intestazione della colonna. Esempio: per un bagno di 200 L a F1, miscelare i mL di stock FUZE elencati con acqua DI fino a un volume totale di 200 L.",
+    bathTopupNote:
+      "Rabboccare il bagno con acqua DI fino a raggiungere la dimensione del bagno indicata nell'intestazione della colonna. Esempio: per un bagno di 200 L a F1, miscelare i mL di stock FUZE elencati con acqua DI fino a un volume totale di 200 L.",
     unitReference: "Riferimento unità:",
-    unitReferenceBody: "ppm bagno = mg di metamateriale FUZE per L di acqua di bagno. ppm tessuto = mg per kg di tessuto asciutto (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0,0001%.",
-    matrixUnavailable: "Matrice FUZE richiesto non disponibile — richiede un % di pickup misurato da un bench test validato.",
+    unitReferenceBody:
+      "ppm bagno = mg di metamateriale FUZE per L di acqua di bagno. ppm tessuto = mg per kg di tessuto asciutto (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0,0001%.",
+    matrixUnavailable:
+      "Matrice FUZE richiesto non disponibile — richiede un % di pickup misurato da un bench test validato.",
 
     inHouseValidationHeader: "Validazione interna",
     benchTestLabel: "Bench test",
@@ -4380,8 +4877,10 @@ const it: Translations = {
     colFuzeOnFabric: "FUZE su tessuto (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "Metodo",
-    icpExplainer: "Risultati ICP-OES espressi come metamateriale FUZE elementale. Sul tessuto solido, ppm e mg/kg sono numericamente equivalenti (1 ppm = 1 mg per 1 kg di tessuto).",
-    noLabResults: "Nessun risultato ICP di laboratorio terzo ancora registrato per questo tessuto. La validazione su banco (Sezione 5) è l'attuale prova della ricetta.",
+    icpExplainer:
+      "Risultati ICP-OES espressi come metamateriale FUZE elementale. Sul tessuto solido, ppm e mg/kg sono numericamente equivalenti (1 ppm = 1 mg per 1 kg di tessuto).",
+    noLabResults:
+      "Nessun risultato ICP di laboratorio terzo ancora registrato per questo tessuto. La validazione su banco (Sezione 5) è l'attuale prova della ricetta.",
     antibacterialHeader: "Efficacia antibatterica (laboratorio terzo)",
     reductionLabel: "riduzione",
     activityLabel: "A =",
@@ -4393,23 +4892,31 @@ const it: Translations = {
     myReports: "I miei report",
     portalStepsIntro: "Per trovarlo il mese prossimo:",
     portalStep1: "Apri",
-    portalStep2a: "Accedi con l'email a cui questo report è stato inviato. Se non hai ancora una password, clicca",
-    portalStep2b: "\"Password dimenticata / Imposta password\"",
+    portalStep2a:
+      "Accedi con l'email a cui questo report è stato inviato. Se non hai ancora una password, clicca",
+    portalStep2b: '"Password dimenticata / Imposta password"',
     portalStep2c: "e ti invieremo via email un link monouso.",
     portalStep3: "Nella barra laterale, apri",
-    portalStep3Tail: "— i tuoi report sono ordinati dal più recente e ricercabili per riferimento cliente, numero articolo o numero FUZE.",
-    portalStep4: "Il link di download nell'email che ha consegnato questo report rimane attivo per 90 giorni; dopodiché, accedi per scaricare una copia aggiornata che includa eventuali nuovi risultati di laboratorio.",
-    troubleLoggingIn: "Problemi di accesso? Rispondi all'email da cui è arrivato questo report — sarà inoltrata al tuo account manager FUZE.",
+    portalStep3Tail:
+      "— i tuoi report sono ordinati dal più recente e ricercabili per riferimento cliente, numero articolo o numero FUZE.",
+    portalStep4:
+      "Il link di download nell'email che ha consegnato questo report rimane attivo per 90 giorni; dopodiché, accedi per scaricare una copia aggiornata che includa eventuali nuovi risultati di laboratorio.",
+    troubleLoggingIn:
+      "Problemi di accesso? Rispondi all'email da cui è arrivato questo report — sarà inoltrata al tuo account manager FUZE.",
 
     appendixHeader: "Appendice",
     fuzeCompliance: "Conformità FUZE",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® approvato · EPA registrato (federale) · California EPA approvato (Q1 2026) · senza PFAS.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® approvato · EPA registrato (federale) · California EPA approvato (Q1 2026) · senza PFAS.",
     testStandards: "Standard di test",
-    testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES secondo metodo di laboratorio.",
+    testStandardsBody:
+      "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES secondo metodo di laboratorio.",
     issuedBy: "Emesso da",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "Versione documento",
-    documentVersionTemplate: "Report live — rigenerato a ogni download dal database Atlas. Bench test {testNum} · pickup {pickup}%.",
+    documentVersionTemplate:
+      "Report live — rigenerato a ogni download dal database Atlas. Bench test {testNum} · pickup {pickup}%.",
     footerTemplate: "FUZE Atlas · Report di applicazione ·",
     printedTemplate: "Stampato {date}",
   },
@@ -4436,7 +4943,8 @@ const it: Translations = {
     step8Title: "Rivedi e salva → ICP",
     step8Desc: "Conferma le ricette, salva, imbusta ed etichetta per ICP",
 
-    step1Intro: "Collega questo bench test a un tessuto già presente in Atlas. Se non è qui, inserisci un'etichetta in testo libero.",
+    step1Intro:
+      "Collega questo bench test a un tessuto già presente in Atlas. Se non è qui, inserisci un'etichetta in testo libero.",
     linkedFabricLabel: "Tessuto collegato",
     freeTextLabel: "Oppure etichetta in testo libero *",
     freeTextPlaceholder: "es. 180 gsm French Terry · Cotone",
@@ -4460,14 +4968,16 @@ const it: Translations = {
     liquorRatioLabel: "Rapporto bagno",
 
     pickupHeader: "💧 Pickup secco-bagnato — esegui in triplicato",
-    pickupRunHelp: "* Esecuzione 1 obbligatoria. Esecuzioni 2 e 3 fortemente consigliate — qualsiasi esecuzione >10% dalla media segnala il campione.",
+    pickupRunHelp:
+      "* Esecuzione 1 obbligatoria. Esecuzioni 2 e 3 fortemente consigliate — qualsiasi esecuzione >10% dalla media segnala il campione.",
     meanPickupTemplate: "Pickup medio ({n} esecuzion{s})",
     meanPickupNote: "Utilizzato per tutti i calcoli della ricetta del bagno",
     maxDeviationLabel: "Deviazione massima esecuzione",
 
     bathPrepHeader: "🧪 Prepara il bagno di bench test",
     bathReservoirNote: "Un bench test tipico utilizza",
-    bathReservoirNoteAfter: "per il serbatoio. Batch più piccoli da 0,5 L vanno bene se hai poco materiale di campione.",
+    bathReservoirNoteAfter:
+      "per il serbatoio. Batch più piccoli da 0,5 L vanno bene se hai poco materiale di campione.",
     targetTierLabel: "Livello target",
     bathVolumeLabel: "Volume bagno (serbatoio)",
     recipeMeasureLabel: "Ricetta — misurare esattamente",
@@ -4513,12 +5023,14 @@ const it: Translations = {
   bdWizard: {
     homeLink: "← Home",
     pageTitle: "BD Wizard",
-    pageSubtitle: "Outbound guidato. Il prossimo brand a maggiore fiducia viene selezionato automaticamente per te.",
+    pageSubtitle:
+      "Outbound guidato. Il prossimo brand a maggiore fiducia viene selezionato automaticamente per te.",
     inQueueTemplate: "({n} in coda)",
     skipBrand: "Salta questo brand →",
 
     setFromAddressHeader: "Imposta il tuo indirizzo From: in uscita prima di inviare",
-    setFromAddressBody: "Senza questo, l'outbound viene spedito dall'indirizzo di notifica generico FUZE Atlas e le risposte non arriveranno nella tua casella.",
+    setFromAddressBody:
+      "Senza questo, l'outbound viene spedito dall'indirizzo di notifica generico FUZE Atlas e le risposte non arriveranno nella tua casella.",
     currentlyLabel: "Attualmente:",
     openProfile: "Apri profilo",
   },
@@ -4528,7 +5040,8 @@ const it: Translations = {
     printButton: "🖨 Stampa / Salva come PDF",
     eyebrow: "FUZE Biotech · SOP laboratorio",
     pageTitle: "Preparazione campione ICP-MS",
-    pageSubtitle: "Taglia → pesa → frammenta → imbusta → spedisci a CTLA (Utah) per verifica ICP-MS",
+    pageSubtitle:
+      "Taglia → pesa → frammenta → imbusta → spedisci a CTLA (Utah) per verifica ICP-MS",
     docLabel: "Doc: SOP-FUZE-LAB-002",
     revLabel: "Rev: 1.0 ·",
 
@@ -4780,7 +5293,8 @@ const it: Translations = {
     linkNone: "— nessuno —",
 
     step2Heading: "2. Snapshot configurazione dispositivo",
-    step2Help: "Queste misurazioni vengono catturate insieme al test in modo da poter riprodurre o confrontare tra unità. I valori predefiniti sono dal banco Solaris standard.",
+    step2Help:
+      "Queste misurazioni vengono catturate insieme al test in modo da poter riprodurre o confrontare tra unità. I valori predefiniti sono dal banco Solaris standard.",
     deviceNameLabel: "Nome dispositivo",
     bulbWattsLabel: "Potenza lampadina (W)",
     bulbTypeLabel: "Tipo lampadina",
@@ -4797,12 +5311,15 @@ const it: Translations = {
     sampleIntervalLabel: "Intervallo campionamento (ms)",
 
     step3Heading: "3. Esecuzione baseline (controllo non trattato)",
-    step3Help: "Eseguire il dispositivo con un tessuto NON TRATTATO della stessa costruzione/colore o senza tessuto. Questa è la nostra linea di confronto.",
+    step3Help:
+      "Eseguire il dispositivo con un tessuto NON TRATTATO della stessa costruzione/colore o senza tessuto. Questa è la nostra linea di confronto.",
     step4Heading: "4. Esecuzione trattato (FUZE applicato)",
-    step4Help: "Eseguire il dispositivo con il tessuto trattato FUZE al livello selezionato. Il formato della serie corrisponde alla baseline.",
+    step4Help:
+      "Eseguire il dispositivo con il tessuto trattato FUZE al livello selezionato. Il formato della serie corrisponde alla baseline.",
     csvFormatLine: "Incolla CSV dal Pi OPPURE inserisci manualmente. Formato:",
     csvFormatExample: "t_sec, piastraA_C, piastraB_C, aria_C, umidità_pct",
-    csvFormatHint: "Riga di intestazione opzionale. Campionamento Pi a 1 Hz per 10 min = 600 righe.",
+    csvFormatHint:
+      "Riga di intestazione opzionale. Campionamento Pi a 1 Hz per 10 min = 600 righe.",
 
     step5Heading: "5. Risultati",
     metricBaselineMaxPlate: "Baseline · temp max piastra",
@@ -4834,7 +5351,8 @@ const it: Translations = {
     crumbDashboard: "Dashboard",
     crumbHere: "Documenti distributori",
     pageTitle: "Gestione documenti distributori",
-    pageSubtitle: "Crea, carica e gestisci certificati di analisi, BOL, dogana e documenti logistici per i distributori",
+    pageSubtitle:
+      "Crea, carica e gestisci certificati di analisi, BOL, dogana e documenti logistici per i distributori",
 
     btnNewDocument: "+ Nuovo documento",
     btnCancel: "Annulla",
@@ -4846,7 +5364,8 @@ const it: Translations = {
     errorFailedCreate: "Impossibile creare il documento",
 
     formHeading: "Crea voce documento",
-    formHelp: "Inserisci direttamente i dettagli del documento. Questa azione crea un record nel database che il distributore può vedere. Allega un URL a un file caricato o lascia vuoto per compilare i dettagli per la stampa/invio email.",
+    formHelp:
+      "Inserisci direttamente i dettagli del documento. Questa azione crea un record nel database che il distributore può vedere. Allega un URL a un file caricato o lascia vuoto per compilare i dettagli per la stampa/invio email.",
     labelDistributor: "Distributore *",
     placeholderDistributor: "Seleziona distributore...",
     labelDocType: "Tipo di documento *",
@@ -4916,7 +5435,8 @@ const it: Translations = {
   consumptionAdmin: {
     loading: "Caricamento dati di consumo...",
     pageTitle: "Consumo e riordino",
-    pageSubtitle: "Traccia l'uso FUZE degli stabilimenti, le date proiettate di esaurimento e i trigger di riordino automatico",
+    pageSubtitle:
+      "Traccia l'uso FUZE degli stabilimenti, le date proiettate di esaurimento e i trigger di riordino automatico",
 
     btnNewOrder: "+ Nuovo ordine",
     btnLogUsage: "+ Registra utilizzo",
@@ -5074,7 +5594,8 @@ const it: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "Brand Discovery",
     pageTitle: "🌎 Brand Discovery globale",
-    pageSubtitle: "Motore multi-AI — trova e valida brand tessili tra Anthropic, OpenAI e Grok, quindi collega automaticamente i contatti Apollo a ogni nuovo brand in modo che il BD Wizard possa utilizzarli immediatamente.",
+    pageSubtitle:
+      "Motore multi-AI — trova e valida brand tessili tra Anthropic, OpenAI e Grok, quindi collega automaticamente i contatti Apollo a ogni nuovo brand in modo che il BD Wizard possa utilizzarli immediatamente.",
 
     statTotalLabel: "Brand totali nel DB",
     backToWizard: "← Torna al Wizard",
@@ -5085,7 +5606,8 @@ const it: Translations = {
     statsNetworkError: "Errore di rete durante il caricamento delle statistiche di discovery.",
 
     autoEnrichTitle: "Auto-arricchimento attivo",
-    autoEnrichBody: "Ogni nuovo brand creato qui riceve fino a 8 contatti senior (fondatore / C-suite / VP / head / director) collegati tramite Apollo people-search per dominio. Il filtro del BD Wizard fa passare questi brand immediatamente — non è necessaria una passata di arricchimento separata.",
+    autoEnrichBody:
+      "Ogni nuovo brand creato qui riceve fino a 8 contatti senior (fondatore / C-suite / VP / head / director) collegati tramite Apollo people-search per dominio. Il filtro del BD Wizard fa passare questi brand immediatamente — non è necessaria una passata di arricchimento separata.",
 
     settingsHeading: "Impostazioni discovery",
     labelCategory: "Categoria",
@@ -5096,7 +5618,8 @@ const it: Translations = {
     btnRunning: "Esecuzione in corso...",
     btnAllCategories: "🌍 Tutte le categorie",
 
-    runningBanner: "⏳ Discovery multi-AI in esecuzione su Anthropic + OpenAI + Grok... Richiede 30-60 secondi per categoria.",
+    runningBanner:
+      "⏳ Discovery multi-AI in esecuzione su Anthropic + OpenAI + Grok... Richiede 30-60 secondi per categoria.",
     errorPrefix: "❌",
     errorDefault: "Discovery non riuscita",
 
@@ -5149,9 +5672,11 @@ const it: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "Test richiesti",
-    requestedTestsBody: "Determinazione quantitativa ICP-MS dell'argento (Ag) su tessuto trattato. Digestione assistita da microonde con acqua regia. 0,5 g per esecuzione di digestione. Riportare il contenuto di argento in mg/kg (ppm) su base peso tessuto per ogni numero di invio tessuto.",
+    requestedTestsBody:
+      "Determinazione quantitativa ICP-MS dell'argento (Ag) su tessuto trattato. Digestione assistita da microonde con acqua regia. 0,5 g per esecuzione di digestione. Riportare il contenuto di argento in mg/kg (ppm) su base peso tessuto per ogni numero di invio tessuto.",
     billingLabel: "Fatturazione:",
-    billingBody: "Si prega di fatturare per numero di invio tessuto in modo da poter riconciliare le voci di PO Atlas indicate sopra.",
+    billingBody:
+      "Si prega di fatturare per numero di invio tessuto in modo da poter riconciliare le voci di PO Atlas indicate sopra.",
 
     manifestHeading: "Manifesto campioni",
     colIndex: "#",
@@ -5211,7 +5736,8 @@ const it: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "Inventario globale",
-    pageSubtitle: "Livelli di stock FUZE globali, trend di consumo, inventario hangtag e tracciamento spedizioni — la vista CFO/dashboard.",
+    pageSubtitle:
+      "Livelli di stock FUZE globali, trend di consumo, inventario hangtag e tracciamento spedizioni — la vista CFO/dashboard.",
     sidelineLead: "Cerchi un controllo veloce di chi sta per esaurire?",
     sidelineLink: "Apri la vista tasso di consumo / giorni di stock →",
     updatedPrefix: "Aggiornato:",
@@ -5257,7 +5783,8 @@ const it: Translations = {
     mobileBottlesCol: "Bottiglie",
 
     weeklyHeading: "Consumo settimanale (ultime 12 settimane)",
-    weeklySubtitle: "Litri spediti a settimana da ordini consegnati, riducendo l'inventario globale",
+    weeklySubtitle:
+      "Litri spediti a settimana da ordini consegnati, riducendo l'inventario globale",
     weeklyEmpty: "Nessun ordine consegnato nelle ultime 12 settimane",
     weeklyOrders: "ordini",
     weeklyAverage: "Media settimanale",
@@ -5269,7 +5796,8 @@ const it: Translations = {
     summaryProjectedSub: "Basato sulla media settimanale",
 
     sourcesHeading: "Fonti di spedizione (sempre)",
-    sourcesSubtitle: "Da dove sono stati spediti gli ordini FUZE — distributori ed evasione diretta",
+    sourcesSubtitle:
+      "Da dove sono stati spediti gli ordini FUZE — distributori ed evasione diretta",
     sourcesEmpty: "Nessun ordine ancora spedito",
     sourcesOrders: "ordini",
 
@@ -5441,7 +5969,8 @@ const it: Translations = {
     rowDrying: "Asciugatura",
     rowCuring: "Polimerizzazione",
 
-    requestBody1: "Determinazione quantitativa ICP-OES / ICP-MS del contenuto FUZE su tessuto trattato.",
+    requestBody1:
+      "Determinazione quantitativa ICP-OES / ICP-MS del contenuto FUZE su tessuto trattato.",
     requestBody2Prefix: "Riportare il contenuto FUZE in",
     requestBody2Bold: "ppm (mg/kg) su base peso tessuto",
     requestBody2Suffix: ". Digestione acida secondo standard del laboratorio.",
@@ -5468,7 +5997,8 @@ const it: Translations = {
     crumbDashboard: "Dashboard",
     crumbHere: "Trial dei campioni",
     pageTitle: "Gestione trial dei campioni",
-    pageSubtitle: "Esamina, approva, spedisci e traccia tutte le richieste di trial campione dello stabilimento",
+    pageSubtitle:
+      "Esamina, approva, spedisci e traccia tutte le richieste di trial campione dello stabilimento",
 
     statTotal: "Totale",
     statNeedsAction: "Richiede azione",
@@ -5538,7 +6068,8 @@ const it: Translations = {
     crumbPartners: "Partner Brand",
     crumbHere: "Portfolio tessuti",
     titleSuffix: "— Portfolio tessuti",
-    subtitle: "Tutti i tessuti di tutti gli stabilimenti per questo brand. {shown} di {total} tessuti mostrati.",
+    subtitle:
+      "Tutti i tessuti di tutti gli stabilimenti per questo brand. {shown} di {total} tessuti mostrati.",
     btnExportCsv: "⬇ Esporta CSV",
 
     searchPlaceholder: "Cerca tessuto #, codice cliente, contenuto…",
@@ -5579,7 +6110,8 @@ const it: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · Qualità e laboratori",
     headerTitle: "Preparazione campioni ICP",
-    headerSubtitle: "Crea un pacchetto di invio CTLA con uno o più campioni di tessuto trattati con FUZE. Un solo PO copre l'intero batch; CTLA fattura per numero di invio tessuto.",
+    headerSubtitle:
+      "Crea un pacchetto di invio CTLA con uno o più campioni di tessuto trattati con FUZE. Un solo PO copre l'intero batch; CTLA fattura per numero di invio tessuto.",
     btnHowTo: "📋 Guida (SOP)",
 
     stepPick: "Seleziona tessuti",
@@ -5597,7 +6129,8 @@ const it: Translations = {
     btnContinue: "Continua →",
 
     step2Heading: "2. Conferma i dettagli del tessuto estratti dalla libreria",
-    step2Sub: "Provengono direttamente dal record tessuto di Atlas — niente reinserimento. Rimuovi le righe non effettivamente nel sacchetto, o torna indietro per aggiungerne altre.",
+    step2Sub:
+      "Provengono direttamente dal record tessuto di Atlas — niente reinserimento. Rimuovi le righe non effettivamente nel sacchetto, o torna indietro per aggiungerne altre.",
     colFuze: "FUZE #",
     colCustomerCode: "Codice cliente",
     colFactoryCode: "Codice stabilimento",
@@ -5609,10 +6142,12 @@ const it: Translations = {
     btnBack: "← Indietro",
 
     step3Heading: "3. Applica FUZE — prepara il bagno, foulardare e asciuga",
-    step3Sub: "Estrai la ricetta direttamente dall'ultimo Recipe Bench Test del tessuto. Scegli il tier FUZE e il volume del bagno — calcoliamo al volo i mL di stock FUZE a 30 ppm + i mL di acqua DI. Foulardare con il micro-foulard verticale alle impostazioni salvate, asciuga nella camera, quindi premi Foulardatura + asciugatura completata per registrare la SampleApplication.",
+    step3Sub:
+      "Estrai la ricetta direttamente dall'ultimo Recipe Bench Test del tessuto. Scegli il tier FUZE e il volume del bagno — calcoliamo al volo i mL di stock FUZE a 30 ppm + i mL di acqua DI. Foulardare con il micro-foulard verticale alle impostazioni salvate, asciuga nella camera, quindi premi Foulardatura + asciugatura completata per registrare la SampleApplication.",
     sampleFallback: "Campione",
     noRecipeTitle: "Nessun Recipe Bench Test collegato a questo tessuto.",
-    noRecipeBody: "Devi prima eseguire il calcolatore di ricetta — è lì che misuriamo il pickup % e salviamo la diluizione per tier. Senza non possiamo costruire un bagno.",
+    noRecipeBody:
+      "Devi prima eseguire il calcolatore di ricetta — è lì che misuriamo il pickup % e salviamo la diluizione per tier. Senza non possiamo costruire un bagno.",
     openRecipeCalc: "Apri calcolatore di ricetta →",
     labelRecipeBench: "Recipe Bench Test",
     pickupPrefix: "Pickup:",
@@ -5642,11 +6177,13 @@ const it: Translations = {
     btnPadDryComplete: "Foulardatura + asciugatura completata →",
     recordedCount: "registrati",
 
-    errorNoBench: "Nessun recipe bench test collegato a questo tessuto. Esegui prima il calcolatore di ricetta.",
+    errorNoBench:
+      "Nessun recipe bench test collegato a questo tessuto. Esegui prima il calcolatore di ricetta.",
     errorBathVolume: "Il volume del bagno deve essere maggiore di 0 L.",
 
     step4Heading: "4. Pesa ogni campione + conferma il tier",
-    step4SubTpl: "Taglia con la fustella da {wheel} cm², frammenta in pezzi da ~5 mm e pesa l'intero sacchetto. Servono più di {ship} g per tessuto — CTLA digerisce {digest} g alla volta.",
+    step4SubTpl:
+      "Taglia con la fustella da {wheel} cm², frammenta in pezzi da ~5 mm e pesa l'intero sacchetto. Servono più di {ship} g per tessuto — CTLA digerisce {digest} g alla volta.",
     labelSampleMass: "Massa del campione (g)",
     massBelow: "⚠ Sotto il minimo di spedizione di {ship} g — taglia di più.",
     labelTierLocked: "Tier FUZE (bloccato dallo Step 3)",
@@ -5658,7 +6195,8 @@ const it: Translations = {
     underSummary: "sotto",
 
     step5Heading: "5. Rivedi e invia a CTLA",
-    step5Sub: "L'invio crea un FUZE PO, aggiunge automaticamente una riga per tessuto (in modo che CTLA possa fatturare per numero di invio) e apre il pacchetto stampabile da inserire nel sacchetto di spedizione.",
+    step5Sub:
+      "L'invio crea un FUZE PO, aggiunge automaticamente una riga per tessuto (in modo che CTLA possa fatturare per numero di invio) e apre il pacchetto stampabile da inserire nel sacchetto di spedizione.",
     labelPriority: "Priorità",
     priorityNormal: "Normale",
     priorityHigh: "Alta",
@@ -5673,7 +6211,8 @@ const it: Translations = {
     colConstructionColor: "Costruzione / colore",
     totalRow: "Totale",
     warningShort: "campioni sotto",
-    warningShortTail: "g. CTLA necessita di almeno {digest} g per esecuzione di digestione — spedisci extra in modo che possano ripetere se necessario.",
+    warningShortTail:
+      "g. CTLA necessita di almeno {digest} g per esecuzione di digestione — spedisci extra in modo che possano ripetere se necessario.",
     btnSubmitting: "Invio in corso…",
     btnCreatePo: "Crea PO e apri pacchetto stampabile →",
   },
@@ -5682,15 +6221,18 @@ const it: Translations = {
     crumbAdmin: "Admin",
     crumbHere: "Igiene contatti",
     pageTitle: "Igiene contatti",
-    pageSubtitle: "Contrassegna contatti placeholder, caselle ruolo e contatti malformati per evitare che i rep sprechino outreach su Mario Rossi. Reversibile — ripristina per rimettere un contatto nel wizard.",
+    pageSubtitle:
+      "Contrassegna contatti placeholder, caselle ruolo e contatti malformati per evitare che i rep sprechino outreach su Mario Rossi. Reversibile — ripristina per rimettere un contatto nel wizard.",
 
     btnPreviewScan: "🔍 Anteprima scansione",
     btnAutoHide: "🙈 Scansiona + nascondi automaticamente",
     btnScanning: "Scansione…",
     btnHiding: "Nascondendo…",
-    titlePreviewScan: "Riesegui lo snapshot di igiene su ogni contatto, senza modificare la visibilità",
+    titlePreviewScan:
+      "Riesegui lo snapshot di igiene su ogni contatto, senza modificare la visibilità",
     titleAutoHide: "Scansiona + nascondi automaticamente i contatti placeholder dal BD Wizard",
-    confirmAutoHide: "Nascondi automaticamente imposterà hiddenFromWizard = true per ogni contatto contrassegnato dalla scansione come placeholder o con email non valida. Questo è reversibile (puoi ripristinare da questa pagina) ma influisce immediatamente sul BD Wizard di ogni rep. Continuare?",
+    confirmAutoHide:
+      "Nascondi automaticamente imposterà hiddenFromWizard = true per ogni contatto contrassegnato dalla scansione come placeholder o con email non valida. Questo è reversibile (puoi ripristinare da questa pagina) ma influisce immediatamente sul BD Wizard di ogni rep. Continuare?",
     promptHide: "Nascondere questo contatto dal BD Wizard? Motivo (opzionale):",
     promptUnhide: "Ripristinare questo contatto? Motivo (opzionale, scritto nelle sue note):",
     failedPrefix: "Non riuscito:",
@@ -5726,7 +6268,8 @@ const it: Translations = {
     searchPlaceholder: "Cerca nome o email…",
 
     emptyTitle: "Nessun contatto corrisponde al filtro corrente.",
-    emptyUnscannedTpl: "{n} contatti non sono mai stati scansionati — premi \"Anteprima scansione\" per popolare.",
+    emptyUnscannedTpl:
+      '{n} contatti non sono mai stati scansionati — premi "Anteprima scansione" per popolare.',
 
     colContact: "Contatto",
     colBrandFactory: "Brand / Stabilimento",
@@ -5745,7 +6288,8 @@ const it: Translations = {
     actionHide: "Nascondi",
     actionUnhide: "Ripristina",
 
-    helpFooter: "La scansione percorre ogni contatto e registra verdetto + flag sulla riga. L'anteprima registra solo il verdetto; Scansiona + nascondi automaticamente imposta inoltre hiddenFromWizard per contatti placeholder e con email non valida. Entrambi reversibili — clicca \"Ripristina\" per riportare un contatto, che riesegue anche lo snapshot nel caso i dati siano stati corretti.",
+    helpFooter:
+      'La scansione percorre ogni contatto e registra verdetto + flag sulla riga. L\'anteprima registra solo il verdetto; Scansiona + nascondi automaticamente imposta inoltre hiddenFromWizard per contatti placeholder e con email non valida. Entrambi reversibili — clicca "Ripristina" per riportare un contatto, che riesegue anche lo snapshot nel caso i dati siano stati corretti.',
 
     verdictReal: "reale",
     verdictSuspect: "sospetto",
@@ -5757,12 +6301,13 @@ const it: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← Impostazioni",
     pageTitle: "Modelli email",
-    pageSubtitle: "Scheletri email riutilizzabili per outreach. Usa {firstName}, {company}, ecc. per personalizzare al volo.",
+    pageSubtitle:
+      "Scheletri email riutilizzabili per outreach. Usa {firstName}, {company}, ecc. per personalizzare al volo.",
     btnNew: "+ Nuovo modello",
     errorRequired: "Titolo, oggetto e corpo sono obbligatori.",
     errorLoadUser: "Caricamento utente non riuscito",
     errorLoadTemplates: "Caricamento modelli non riuscito",
-    confirmArchive: "Archiviare \"{title}\"? Non apparirà più nel selettore.",
+    confirmArchive: 'Archiviare "{title}"? Non apparirà più nel selettore.',
 
     formHeadingEdit: "Modifica modello",
     formHeadingNew: "Nuovo modello",
@@ -5783,12 +6328,14 @@ const it: Translations = {
     btnCancel: "Annulla",
 
     previewHeading: "Anteprima",
-    previewHelp: "Modifica i valori di esempio sotto per vedere come vengono renderizzati i tuoi token.",
+    previewHelp:
+      "Modifica i valori di esempio sotto per vedere come vengono renderizzati i tuoi token.",
     previewSubjectLabel: "Oggetto",
     previewBodyLabel: "Corpo",
 
     slotsHeading: "Slot di selezione rapida BD Wizard",
-    slotsHelp: "Fissa fino a 10 dei tuoi modelli in slot numerati. Nello step Bozza del wizard vedrai una barra di pulsanti 1–10 che riempie con un clic l'oggetto e il corpo.",
+    slotsHelp:
+      "Fissa fino a 10 dei tuoi modelli in slot numerati. Nello step Bozza del wizard vedrai una barra di pulsanti 1–10 che riempie con un clic l'oggetto e il corpo.",
     openBdWizard: "Apri BD Wizard →",
     slotEmptyTitle: "Slot vuoto — assegna sotto.",
     slotEmpty: "vuoto",
@@ -5852,7 +6399,8 @@ const it: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "Libreria tessuti FUZE",
-    pageSubtitle: "Sfoglia tessuti trattati con FUZE e risultati di test verificati attraverso la nostra rete globale. Tutti i dati sono anonimizzati — le identità di stabilimenti e brand sono confidenziali.",
+    pageSubtitle:
+      "Sfoglia tessuti trattati con FUZE e risultati di test verificati attraverso la nostra rete globale. Tutti i dati sono anonimizzati — le identità di stabilimenti e brand sono confidenziali.",
 
     statFabrics: "Tessuti testati",
     statTests: "Test totali",
@@ -5914,7 +6462,8 @@ const it: Translations = {
     businessHoursTitle: "Orari di Apertura",
     startHourLabel: "Ora di Inizio",
     endHourLabel: "Ora di Fine",
-    hoursHintTpl: "Gli orari sono in formato 24 ore (0-23). Slot disponibili dalle {start}:00 alle {end}:00.",
+    hoursHintTpl:
+      "Gli orari sono in formato 24 ore (0-23). Slot disponibili dalle {start}:00 alle {end}:00.",
     slotDurationLabel: "Durata Fascia Oraria",
     minSuffix: "min",
     timezoneLabel: "Fuso Orario",
@@ -5975,25 +6524,38 @@ const it: Translations = {
     backLink: "← Torna alle Basi FUZE",
     kicker: "Metodi di Applicazione",
     heroTitle: "FUZE funziona nella tua linea di finissaggio esistente",
-    heroBody: "Non hai bisogno di una nuova vasca, di un nuovo forno o di un nuovo macchinario per applicare FUZE. Tre percorsi di applicazione coprono ogni configurazione di produzione tessile oggi in funzione. F4 Essential Protection non richiede affatto un forno di polimerizzazione su molti substrati.",
+    heroBody:
+      "Non hai bisogno di una nuova vasca, di un nuovo forno o di un nuovo macchinario per applicare FUZE. Tre percorsi di applicazione coprono ogni configurazione di produzione tessile oggi in funzione. F4 Essential Protection non richiede affatto un forno di polimerizzazione su molti substrati.",
     methodExhaustName: "Esaurimento (bagno di tintura)",
-    methodExhaustDesc: "Aggiungi FUZE al bagno di tintura. Il metamateriale si lega durante il processo di esaurimento della tintura esistente. Nessuna nuova vasca, nessun nuovo recipiente, nessuna nuova linea.",
-    methodExhaustWhen: "Ideale per tintura continua ad alto volume. Il metamateriale si integra con la fase di fissaggio della tintura.",
+    methodExhaustDesc:
+      "Aggiungi FUZE al bagno di tintura. Il metamateriale si lega durante il processo di esaurimento della tintura esistente. Nessuna nuova vasca, nessun nuovo recipiente, nessuna nuova linea.",
+    methodExhaustWhen:
+      "Ideale per tintura continua ad alto volume. Il metamateriale si integra con la fase di fissaggio della tintura.",
     methodPdcName: "Pad-Dry-Cure",
-    methodPdcDesc: "Passa il tessuto attraverso un foulard standard caricato con bagno FUZE diluito. Spremitura, asciugatura e polimerizzazione come faresti normalmente. Temperatura di polimerizzazione 150-170°C.",
-    methodPdcWhen: "Il percorso applicativo più comune. Compatibile con ogni linea di finissaggio tessile oggi in funzione.",
+    methodPdcDesc:
+      "Passa il tessuto attraverso un foulard standard caricato con bagno FUZE diluito. Spremitura, asciugatura e polimerizzazione come faresti normalmente. Temperatura di polimerizzazione 150-170°C.",
+    methodPdcWhen:
+      "Il percorso applicativo più comune. Compatibile con ogni linea di finissaggio tessile oggi in funzione.",
     methodSprayName: "Spruzzo (con distanza tra le testine)",
-    methodSprayDesc: "Distanza tra le testine di 6 pollici, velocità di linea di 15 m/min. Atomizza FUZE diluito sulla superficie del tessuto, poi asciuga/polimerizza. Ideale per capi finiti o substrati non tessuti.",
-    methodSprayWhen: "Capi già tagliati/cuciti, o substrati speciali dove l'esaurimento/PDC non si applicano.",
+    methodSprayDesc:
+      "Distanza tra le testine di 6 pollici, velocità di linea di 15 m/min. Atomizza FUZE diluito sulla superficie del tessuto, poi asciuga/polimerizza. Ideale per capi finiti o substrati non tessuti.",
+    methodSprayWhen:
+      "Capi già tagliati/cuciti, o substrati speciali dove l'esaurimento/PDC non si applicano.",
     whenToUseLabel: "Quando usare",
     operatorTitle: "Perché è importante per un operatore di stabilimento",
-    operatorBullet1: "✓ Nessun nuovo investimento in macchinari. FUZE si inserisce nella tua linea di pad/tintura/spruzzo esistente.",
-    operatorBullet2: "✓ Nessun legante, nessun reticolante, nessuna formaldeide. Meno inventario da gestire, nessun protocollo di gestione di sostanze cancerogene.",
-    operatorBullet3: "✓ Nessuna dipendenza dal forno di polimerizzazione a F4. Le applicazioni di tier inferiore possono asciugarsi all'aria; F1-F3 usano 150-170°C, la stessa gamma del finissaggio PDC standard.",
-    operatorBullet4: "✓ Nessuna scadenza per FUZE immagazzinato. Fusti e taniche possono rimanere nella tua sala di finissaggio indefinitamente senza degradarsi.",
-    operatorBullet5: "✓ La tanica standard da 19L è la più piccola unità d'ordine. Ordina volumi personalizzati (47L, 285L, 1300L) quando hai bisogno di un'esatta corrispondenza.",
+    operatorBullet1:
+      "✓ Nessun nuovo investimento in macchinari. FUZE si inserisce nella tua linea di pad/tintura/spruzzo esistente.",
+    operatorBullet2:
+      "✓ Nessun legante, nessun reticolante, nessuna formaldeide. Meno inventario da gestire, nessun protocollo di gestione di sostanze cancerogene.",
+    operatorBullet3:
+      "✓ Nessuna dipendenza dal forno di polimerizzazione a F4. Le applicazioni di tier inferiore possono asciugarsi all'aria; F1-F3 usano 150-170°C, la stessa gamma del finissaggio PDC standard.",
+    operatorBullet4:
+      "✓ Nessuna scadenza per FUZE immagazzinato. Fusti e taniche possono rimanere nella tua sala di finissaggio indefinitamente senza degradarsi.",
+    operatorBullet5:
+      "✓ La tanica standard da 19L è la più piccola unità d'ordine. Ordina volumi personalizzati (47L, 285L, 1300L) quando hai bisogno di un'esatta corrispondenza.",
     runNumbersTitle: "Calcola i tuoi numeri",
-    runNumbersBody: "Il calcolatore dell'applicazione determina il volume esatto di FUZE necessario per metro quadrato di tessuto al tier scelto. Inserisci il peso del tessuto (gsm), la larghezza e il tier obiettivo — ottieni litri di bagno FUZE, mL di stock concentrato e dollari per metro lineare.",
+    runNumbersBody:
+      "Il calcolatore dell'applicazione determina il volume esatto di FUZE necessario per metro quadrato di tessuto al tier scelto. Inserisci il peso del tessuto (gsm), la larghezza e il tier obiettivo — ottieni litri di bagno FUZE, mL di stock concentrato e dollari per metro lineare.",
     runNumbersCta: "Apri il calcolatore di applicazione →",
     backBasicsBtn: "Torna alle Basi FUZE",
     seePricingBtn: "Vedi prezzi e tier",
@@ -6004,8 +6566,10 @@ const it: Translations = {
     crumbDistributors: "Distributori",
     crumbInventory: "Inventario",
     title: "Inventario Distributori e Tasso di Consumo",
-    subtitle: "Stock disponibile, tasso di consumo a 90 giorni, esaurimento previsto — vista di controllo ordinabile per ogni distributore attivo.",
-    worldwideHintPrefix: "Cerchi inventario delle hangtag, grafici di consumo settimanale o tracciamento delle spedizioni in transito? ",
+    subtitle:
+      "Stock disponibile, tasso di consumo a 90 giorni, esaurimento previsto — vista di controllo ordinabile per ogni distributore attivo.",
+    worldwideHintPrefix:
+      "Cerchi inventario delle hangtag, grafici di consumo settimanale o tracciamento delle spedizioni in transito? ",
     worldwideHintLink: "Apri la vista dashboard mondiale →",
     sumDistributors: "Distributori",
     sumTotalStock: "Stock Totale",
@@ -6030,14 +6594,16 @@ const it: Translations = {
     healthyBadge: "✓ in salute",
     neverLabel: "mai",
     burnSuffix: "L/giorno",
-    footerNote: "Ordinato: prima stock basso, poi inattivi, poi per giorni di stock rimanenti in ordine crescente. \"Consumo giornaliero\" = media mobile a 90 giorni dei litri spediti agli stabilimenti. \"Giorni rimanenti\" = stock attuale ÷ consumo giornaliero. \"Inattivo\" = nessun ordine da stabilimenti negli ultimi 90 giorni. \"Nessun prezzo\" significa che la tariffa all'ingrosso FUZE non è impostata; il distributore non può effettuare ordini di rifornimento. Modifica nella pagina per-distributore.",
+    footerNote:
+      'Ordinato: prima stock basso, poi inattivi, poi per giorni di stock rimanenti in ordine crescente. "Consumo giornaliero" = media mobile a 90 giorni dei litri spediti agli stabilimenti. "Giorni rimanenti" = stock attuale ÷ consumo giornaliero. "Inattivo" = nessun ordine da stabilimenti negli ultimi 90 giorni. "Nessun prezzo" significa che la tariffa all\'ingrosso FUZE non è impostata; il distributore non può effettuare ordini di rifornimento. Modifica nella pagina per-distributore.',
   },
 
   conversionTracking: {
     crumbDashboard: "Dashboard",
     crumbCurrent: "Campione → Produzione",
     title: "Conversione Campione → Produzione",
-    subtitle: "Traccia quali stabilimenti hanno ricevuto campioni e sono passati a ordini di produzione",
+    subtitle:
+      "Traccia quali stabilimenti hanno ricevuto campioni e sono passati a ordini di produzione",
     cardFactoriesSampled: "Stabilimenti Campionati",
     cardConverted: "Convertiti",
     cardConversionRate: "Tasso di Conversione",
@@ -6060,7 +6626,8 @@ const it: Translations = {
 
   testCatalogAdmin: {
     title: "Catalogo Test e Prezzi",
-    subtitle: "Gestisci tipi di test, prezzi, tempi di consegna e requisiti dei campioni. Le modifiche si riflettono immediatamente nel modulo di richiesta test dello stabilimento.",
+    subtitle:
+      "Gestisci tipi di test, prezzi, tempi di consegna e requisiti dei campioni. Le modifiche si riflettono immediatamente nel modulo di richiesta test dello stabilimento.",
     sourcePrefix: "Origine:",
     sourceDb: "Database (gestito dall'admin)",
     sourceStatic: "Valori predefiniti statici",
@@ -6201,7 +6768,8 @@ const it: Translations = {
     failLabel: "NON SUPERATO",
     emptyEmoji: "🔎",
     emptyTitle: "Nessun test corrisponde a questi filtri",
-    emptyBody: "Prova ad ampliare l'intervallo di date, eliminare il filtro tier/superati o rimuovere il vincolo del tipo di test.",
+    emptyBody:
+      "Prova ad ampliare l'intervallo di date, eliminare il filtro tier/superati o rimuovere il vincolo del tipo di test.",
     compareHeader: "Confronta",
     rowTestType: "Tipo di test",
     rowDate: "Data",
@@ -6225,7 +6793,8 @@ const it: Translations = {
 
   batchesAdmin: {
     title: "Lotti di Produzione",
-    subtitle: "Ogni lotto riceve un design di adesivo QR stampato e applicato in modo identico su ogni tanica da 19L di quel lotto.",
+    subtitle:
+      "Ogni lotto riceve un design di adesivo QR stampato e applicato in modo identico su ogni tanica da 19L di quel lotto.",
     newBatchBtn: "+ Nuovo Lotto",
     formTitle: "Registra Nuovo Lotto di Produzione",
     fProductionDate: "Data di Produzione",
@@ -6239,7 +6808,8 @@ const it: Translations = {
     createBtn: "Crea Lotto",
     cancelBtn: "Annulla",
     emptyTitle: "Nessun lotto registrato finora",
-    emptySub: "Registra ogni ciclo di produzione qui in modo che ogni bottiglia possa essere tracciata.",
+    emptySub:
+      "Registra ogni ciclo di produzione qui in modo che ogni bottiglia possa essere tracciata.",
     badgeQcPassed: "✓ QC Superato",
     badgeQcFailed: "⚠ QC Fallito",
     badgeCoaAttached: "📜 COA Allegato",
@@ -6261,7 +6831,8 @@ const it: Translations = {
 
   competitorPricing: {
     title: "Panorama di Mercato",
-    subtitle: "Mercato dei trattamenti antimicrobici per tessili — prezzi, chimica e confronto prodotti tra i fornitori.",
+    subtitle:
+      "Mercato dei trattamenti antimicrobici per tessili — prezzi, chimica e confronto prodotti tra i fornitori.",
     legendVerified: "Dati verificati",
     legendEstimated: "Stimati",
     loading: "Caricamento...",
@@ -6303,9 +6874,10 @@ const it: Translations = {
     crumbAdmin: "Admin",
     crumbCurrent: "Inserimento dati",
     title: "Hub di inserimento dati",
-    subtitle: "Mini-form rapidi per le attività di configurazione più comuni. Ciascuno è il percorso veloce; la modifica più ricca si trova nella pagina per-entità.",
+    subtitle:
+      "Mini-form rapidi per le attività di configurazione più comuni. Ciascuno è il percorso veloce; la modifica più ricca si trova nella pagina per-entità.",
     toastSpecSavedTpl: "Specifica salvata per {name}",
-    toastPricingSavedTpl: "Livello di prezzo \"{label}\" salvato",
+    toastPricingSavedTpl: 'Livello di prezzo "{label}" salvato',
     toastLinkedTpl: "Collegato {brand} → {factory}",
     toastCatalogSavedTpl: "Riga catalogo per {test} salvata",
     cliHeader: "Oppure usa la CLI per il caricamento massivo:",
@@ -6313,7 +6885,8 @@ const it: Translations = {
     fallbackFactory: "stabilimento",
     errSave: "Salvataggio fallito",
     secSpecTitle: "Imposta specifica del marchio",
-    secSpecHint: "Tier + cadenza ICP + documento di protocollo. Attiva il cron di cadenza + la dashboard della supply chain.",
+    secSpecHint:
+      "Tier + cadenza ICP + documento di protocollo. Attiva il cron di cadenza + la dashboard della supply chain.",
     secSpecDeepLinkPrefix: "Oppure vai in profondità: ",
     pickBrand: "— scegli marchio —",
     cadenceBatchesPlaceholder: "cadenza (lotti)",
@@ -6326,7 +6899,8 @@ const it: Translations = {
     discountPlaceholder: "sconto %",
     pricingLabelPlaceholder: "etichetta (Bronzo / Acciaio / Oro)",
     secLinkTitle: "Collega un marchio a uno stabilimento",
-    secLinkHint: "Aggiunge un SupplyChainLink — il marchio vede questo stabilimento nella sua dashboard della supply chain.",
+    secLinkHint:
+      "Aggiunge un SupplyChainLink — il marchio vede questo stabilimento nella sua dashboard della supply chain.",
     pickBrandShort: "— marchio —",
     pickFactory: "— stabilimento —",
     linkBtn: "Collega",
@@ -6349,22 +6923,26 @@ const it: Translations = {
     errDraftFailed: "Bozza fallita",
     errSendFailed: "Invio fallito",
     sentTitle: "Risposta inviata",
-    sentBodyTpl: "La tua risposta a {contact} presso {brand} è stata inviata e registrata nella timeline del contatto.",
+    sentBodyTpl:
+      "La tua risposta a {contact} presso {brand} è stata inviata e registrata nella timeline del contatto.",
     openBrandTpl: "Apri {brand}",
     allSequences: "Tutte le sequenze",
     acmTasks: "Attività ACM",
     kicker: "BD Wizard — Risposta",
     draftTitleTpl: "Redigi una risposta a {contact}",
     exitedRepliedBadge: "✓ Sequenza uscita — risposto",
-    stillActiveBadge: "Sequenza ancora attiva — uscirà come \"risposto\" al primo rilevamento automatico.",
+    stillActiveBadge:
+      'Sequenza ancora attiva — uscirà come "risposto" al primo rilevamento automatico.',
     originalColdLabel: "Email cold originale",
     subjectPrefix: "Oggetto:",
     noSubject: "(nessun oggetto)",
     sentAtTpl: "Inviato {when}",
     noPriorSent: "Nessuna email inviata in precedenza in questa sequenza.",
     summaryLabel: "Cosa hanno detto? (riassunto della risposta)",
-    summaryPlaceholder: "Sono interessati ma vogliono sapere come FUZE F1 si confronta con il loro trattamento esistente. Hanno anche chiesto del MOQ per una produzione campione.",
-    summaryHint: "Questo alimenta il generatore di bozze — la bozza inizierà con la loro risposta, non con FUZE. Mantienilo colloquiale, 1-3 frasi.",
+    summaryPlaceholder:
+      "Sono interessati ma vogliono sapere come FUZE F1 si confronta con il loro trattamento esistente. Hanno anche chiesto del MOQ per una produzione campione.",
+    summaryHint:
+      "Questo alimenta il generatore di bozze — la bozza inizierà con la loro risposta, non con FUZE. Mantienilo colloquiale, 1-3 frasi.",
     draftingBtn: "Redazione…",
     regenerateBtn: "Rigenera bozza",
     generateBtn: "Genera bozza",
@@ -6372,7 +6950,8 @@ const it: Translations = {
     reviewTitle: "Rivedi e invia",
     subjectFieldLabel: "Oggetto",
     bodyFieldLabel: "Corpo",
-    scrubberFlagTpl: "Lo scrubber anti-AI ha segnalato: {list}. Esamina il corpo e riscrivi le frasi che sembrano ancora preconfezionate.",
+    scrubberFlagTpl:
+      "Lo scrubber anti-AI ha segnalato: {list}. Esamina il corpo e riscrivi le frasi che sembrano ancora preconfezionate.",
     sendingBtn: "Invio…",
     sendBtnTpl: "Invia a {recipient}",
     clearDraft: "Cancella bozza",
@@ -6382,7 +6961,8 @@ const it: Translations = {
 
   productDocumentsAdmin: {
     title: "Documenti di Prodotto",
-    introPrefix: "Documenti relativi all'intero prodotto (TDS, SDS, Guida all'Applicazione). Sono statici e si applicano a ogni lotto. I COA specifici per lotto vengono caricati per lotto in ",
+    introPrefix:
+      "Documenti relativi all'intero prodotto (TDS, SDS, Guida all'Applicazione). Sono statici e si applicano a ogni lotto. I COA specifici per lotto vengono caricati per lotto in ",
     introLink: "Lotti di Produzione",
     introSuffix: ".",
     docTypeTDSLabel: "Scheda Tecnica (TDS)",
@@ -6455,7 +7035,8 @@ const it: Translations = {
     colPipeline: "Pipeline $",
     colRefs: "Rif",
     colWon: "Vinti (90g)",
-    footerTpl: "La finestra inizia il {date}. Si aggiorna ogni 5 minuti. \"Email\" = ogni email in uscita inviata dal rappresentante (wizard + pagina marchio + pagina contatto). \"Sequenze\" è il sottoinsieme che è passato attraverso una cadenza multi-step. \"Contatti\" è il numero distinto di persone che il rappresentante ha contattato via email o LinkedIn. \"Convertiti\" = marchi spostati oltre lo stage PRESENTATION nella finestra. Il passaggio ACM mantiene il rappresentante originario come account manager — l'attribuzione commissionale è preservata.",
+    footerTpl:
+      'La finestra inizia il {date}. Si aggiorna ogni 5 minuti. "Email" = ogni email in uscita inviata dal rappresentante (wizard + pagina marchio + pagina contatto). "Sequenze" è il sottoinsieme che è passato attraverso una cadenza multi-step. "Contatti" è il numero distinto di persone che il rappresentante ha contattato via email o LinkedIn. "Convertiti" = marchi spostati oltre lo stage PRESENTATION nella finestra. Il passaggio ACM mantiene il rappresentante originario come account manager — l\'attribuzione commissionale è preservata.',
   },
 
   brandPricingTiers: {
@@ -6465,9 +7046,11 @@ const it: Translations = {
     backToBrandTpl: "← Torna a {name}",
     titlePrefix: "Prezzi per Volume",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "Soglie di consumo cumulativo e lo sconto a cui il marchio si qualifica una volta superato ogni livello. Appare sulla dashboard ",
+    introPrefix:
+      "Soglie di consumo cumulativo e lo sconto a cui il marchio si qualifica una volta superato ogni livello. Appare sulla dashboard ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " del marchio. Le modifiche di prezzo sono contrattuali — solo ADMIN / EMPLOYEE / SALES_MANAGER possono modificare.",
+    introSuffix:
+      " del marchio. Le modifiche di prezzo sono contrattuali — solo ADMIN / EMPLOYEE / SALES_MANAGER possono modificare.",
     formAddTitle: "Aggiungi un nuovo livello di prezzo",
     formEditTitle: "Modifica livello di prezzo",
     fieldThresholdLabel: "Litri soglia",
@@ -6494,14 +7077,16 @@ const it: Translations = {
     errDelete: "Eliminazione fallita",
     errUpdate: "Aggiornamento fallito",
     errLoad: "Impossibile caricare i tier",
-    confirmDeleteTpl: "Eliminare il livello di prezzo {pct}% di sconto a {threshold}? Questa azione non può essere annullata.",
+    confirmDeleteTpl:
+      "Eliminare il livello di prezzo {pct}% di sconto a {threshold}? Questa azione non può essere annullata.",
     configuredTitle: "Prezzi configurati",
     configuredHintPrefix: "Ordinato per soglia crescente. Clicca ",
     configuredHintEdit: "Modifica",
     configuredHintSuffix: " per caricare una riga nel form sopra.",
     emptyEmoji: "📊",
     emptyTitle: "Nessun prezzo per volume configurato finora",
-    emptyBody: "Aggiungi il primo livello sopra. I marchi senza prezzi attivi vedono un messaggio di prezzo standard nella loro pagina prezzi.",
+    emptyBody:
+      "Aggiungi il primo livello sopra. I marchi senza prezzi attivi vedono un messaggio di prezzo standard nella loro pagina prezzi.",
     colThreshold: "Soglia",
     colDiscount: "Sconto",
     colLabel: "Etichetta",
@@ -6523,7 +7108,8 @@ const it: Translations = {
     backShort: "← Indietro",
     printButton: "🖨 Stampa / Salva come PDF",
     unsafeBadge: "⚠ Non sicuro per la condivisione esterna",
-    unsafeIntro: "Questo report manca del contesto cliente necessario al destinatario per identificarlo. Compila i seguenti campi nel record tessuto prima dell'invio:",
+    unsafeIntro:
+      "Questo report manca del contesto cliente necessario al destinatario per identificarlo. Compila i seguenti campi nel record tessuto prima dell'invio:",
     unsafeEditPrefix: "Modifica il tessuto → ",
     unsafeOpenLink: "apri la pagina del tessuto",
     missingBrand: "Marchio",
@@ -6563,7 +7149,8 @@ const it: Translations = {
     preWetLabel: "Campione pre-bagnato",
     wetFromPreWetLabel: "Bagnato dopo pad (da pre-bagnato)",
     pickupWetWetLabel: "Pickup (bagnato → bagnato)",
-    pickupUsedTpl: "Pickup utilizzato per il calcolo della diluizione: {kind} ({pct} %) · Stock FUZE: {stock} mg/L",
+    pickupUsedTpl:
+      "Pickup utilizzato per il calcolo della diluizione: {kind} ({pct} %) · Stock FUZE: {stock} mg/L",
     pickupWetToWet: "Bagnato-a-bagnato",
     pickupDryToWet: "Asciutto-a-bagnato",
     bathRecipeTitle: "Ricetta del Bagno — Tutti i Tier",
@@ -6573,7 +7160,8 @@ const it: Translations = {
     forKgPrefixTpl: "Per {kg} kg",
     targetProdTpl: "Produzione obiettivo: {kg} kg di tessuto · Volume totale del bagno: {volume} L",
     quickBathTitle: "Riferimento rapido bagno — stock FUZE per bagno",
-    quickBathFootTpl: "Pickup {pickup}% · Stock {stock} mg/L · Rabbocca con acqua fino al volume del bagno.",
+    quickBathFootTpl:
+      "Pickup {pickup}% · Stock {stock} mg/L · Rabbocca con acqua fino al volume del bagno.",
     notesTitle: "Note",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "Stampato {when}",
@@ -6584,11 +7172,13 @@ const it: Translations = {
     crumbAdmin: "Admin",
     crumbCurrent: "Importazione HubSpot",
     title: "Migrazione HubSpot → Atlas",
-    intro: "Giorno 1 — estrai ogni Azienda e Contatto dal tuo account HubSpot in Atlas. Idempotente: una nuova esecuzione riprende da dove era stata interrotta e aggiorna le righe esistenti invece di duplicarle. Il giorno 2 aggiungerà Note + Engagement.",
+    intro:
+      "Giorno 1 — estrai ogni Azienda e Contatto dal tuo account HubSpot in Atlas. Idempotente: una nuova esecuzione riprende da dove era stata interrotta e aggiorna le righe esistenti invece di duplicarle. Il giorno 2 aggiungerà Note + Engagement.",
     authChecking: "Verifica connessione HubSpot…",
     authReady: "✓ La chiave HubSpot funziona. Pronto per l'importazione.",
     authFailed: "Connessione HubSpot fallita:",
-    authHint: "Imposta HUBSPOT_API_KEY in Vercel Settings → Environment Variables (scope Production). Il token è un access token di un Private App (Settings → Integrations → Private Apps in HubSpot). Dopo aver aggiunto, ridistribuisci o ricarica forzatamente.",
+    authHint:
+      "Imposta HUBSPOT_API_KEY in Vercel Settings → Environment Variables (scope Production). Il token è un access token di un Private App (Settings → Integrations → Private Apps in HubSpot). Dopo aver aggiunto, ridistribuisci o ricarica forzatamente.",
     previewTitle: "Anteprima sorgente",
     previewRefresh: "↻ Aggiorna",
     previewRefreshing: "Aggiornamento…",
@@ -6600,13 +7190,17 @@ const it: Translations = {
     previewNoCompanies: "Nessuna azienda",
     previewMostRecent: "5 più recenti",
     previewNoName: "(senza nome)",
-    previewFooter: "Questi sono i totali che dovresti aspettarti di trovare in Atlas dopo aver eseguito entrambe le fasi sotto. Le righe campione sono le 5 modificate più di recente — utili per individuare deriva dei campi (email mancanti, domini spazzatura, contatti da form-submission obsoleti).",
+    previewFooter:
+      "Questi sono i totali che dovresti aspettarti di trovare in Atlas dopo aver eseguito entrambe le fasi sotto. Le righe campione sono le 5 modificate più di recente — utili per individuare deriva dei campi (email mancanti, domini spazzatura, contatti da form-submission obsoleti).",
     apiPathLabel: "Percorso API (legacy — richiede un token HubSpot funzionante)",
-    apiPathHint: "Usa questo se hai un access token di un Private App in HUBSPOT_API_KEY. Ricade sul percorso CSV sopra se l'autenticazione fallisce.",
+    apiPathHint:
+      "Usa questo se hai un access token di un Private App in HUBSPOT_API_KEY. Ricade sul percorso CSV sopra se l'autenticazione fallisce.",
     step1Title: "1. Estrai Aziende → Marchi",
-    step1Description: "Viene eseguito per primo. Le Aziende HubSpot diventano righe Atlas Brand nello stage LEAD. Abbinate per hubspotId → dominio sito web → nome. I contatti successivi si collegheranno ai marchi tramite questo abbinamento.",
+    step1Description:
+      "Viene eseguito per primo. Le Aziende HubSpot diventano righe Atlas Brand nello stage LEAD. Abbinate per hubspotId → dominio sito web → nome. I contatti successivi si collegheranno ai marchi tramite questo abbinamento.",
     step2Title: "2. Estrai Contatti",
-    step2Description: "Viene eseguito dopo le aziende in modo che ogni contatto possa collegarsi al suo Marchio tramite l'associazione azienda HubSpot. Abbinati per hubspotId → email. I contatti la cui azienda non è stata importata atterreranno scollegati — riesegui aziende poi contatti per correggere.",
+    step2Description:
+      "Viene eseguito dopo le aziende in modo che ogni contatto possa collegarsi al suo Marchio tramite l'associazione azienda HubSpot. Abbinati per hubspotId → email. I contatti la cui azienda non è stata importata atterreranno scollegati — riesegui aziende poi contatti per correggere.",
     pullNext50: "Estrai i prossimi 50",
     pullUntilDone: "Estrai fino al completamento",
     pullingState: "⏳ Estrazione…",
@@ -6614,8 +7208,10 @@ const it: Translations = {
     completeBtn: "✓ Completato",
     allPulled: "✓ Tutte le righe HubSpot estratte",
     resumeNote: "Cursore di ripresa salvato — il prossimo click continua da dove avevi lasciato.",
-    requireCompaniesFirst: "Estrai prima le aziende in modo che i contatti possano collegarsi al loro marchio.",
-    day2Note: "Giorno 2 (prossima release): Note + Engagement (chiamate, email, riunioni) → diventano righe Atlas Note sul brandId corretto con autore originale + timestamp preservati.",
+    requireCompaniesFirst:
+      "Estrai prima le aziende in modo che i contatti possano collegarsi al loro marchio.",
+    day2Note:
+      "Giorno 2 (prossima release): Note + Engagement (chiamate, email, riunioni) → diventano righe Atlas Note sul brandId corretto con autore originale + timestamp preservati.",
     statPulled: "Estratti",
     statBatches: "Lotti",
     statBrandsCreated: "Marchi creati",
@@ -6653,9 +7249,11 @@ const it: Translations = {
     triageNotesLabel: "Note di triage (interne)",
     triageNotesPlaceholder: "Solo interne — perché è valido / cosa fare / chi lo possiede",
     resolutionLabel: "Risoluzione (mostrata all'utente nell'email di notifica)",
-    resolutionPlaceholder: 'Es. "Il menu a tendina dello stabilimento ora mostra tutti gli stabilimenti approvati. Riprova sulla stessa pagina."',
+    resolutionPlaceholder:
+      'Es. "Il menu a tendina dello stabilimento ora mostra tutti gli stabilimenti approvati. Riprova sulla stessa pagina."',
     changeStatusLabel: "Cambia stato →",
-    fixPromptMessage: "Aggiungi una nota di risoluzione su una riga (mostrata all'utente nell'email):",
+    fixPromptMessage:
+      "Aggiungi una nota di risoluzione su una riga (mostrata all'utente nell'email):",
     catBroken: "Rotto",
     catError: "Errore",
     catBrokenLink: "Link rotto",
@@ -6689,7 +7287,8 @@ const it: Translations = {
     subtitle: "Validazione basata su AI — ogni marchio è reale, attivo e rilevante per FUZE?",
     totalBrandsLabel: "Marchi Totali",
     loadErrorContext: "Carica audit marchi",
-    loadErrorFallback: "Impossibile caricare le statistiche di validazione dei marchi (HTTP {status}).",
+    loadErrorFallback:
+      "Impossibile caricare le statistiche di validazione dei marchi (HTTP {status}).",
     loadErrorNetwork: "Errore di rete durante il caricamento dell'audit dei marchi.",
     progressTitle: "Avanzamento Validazione",
     progressDetailTpl: "{validated} validati / {unvalidated} rimanenti",
@@ -6711,11 +7310,16 @@ const it: Translations = {
     deleteIrrelevantTpl: "Irrilevanti ({count})",
     deleteUnknownTpl: "Sconosciuti ({count})",
     deleteNote: "Solo i marchi senza attività vengono eliminati",
-    confirmDeleteDead: "ELIMINARE tutti i marchi inattivi/inesistenti senza attività? Non può essere annullato.",
-    confirmDeleteIrrelevant: "ELIMINARE tutti i marchi irrilevanti senza attività? Non può essere annullato.",
-    confirmDeleteUnknown: "ELIMINARE tutti i marchi sconosciuti senza attività? Non può essere annullato.",
-    confirmArchiveIrrelevant: "ARCHIVIARE tutti i marchi LEAD irrilevanti? Saranno spostati allo stage Archivio.",
-    confirmArchiveUnknown: "ARCHIVIARE tutti i marchi LEAD sconosciuti? Saranno spostati allo stage Archivio.",
+    confirmDeleteDead:
+      "ELIMINARE tutti i marchi inattivi/inesistenti senza attività? Non può essere annullato.",
+    confirmDeleteIrrelevant:
+      "ELIMINARE tutti i marchi irrilevanti senza attività? Non può essere annullato.",
+    confirmDeleteUnknown:
+      "ELIMINARE tutti i marchi sconosciuti senza attività? Non può essere annullato.",
+    confirmArchiveIrrelevant:
+      "ARCHIVIARE tutti i marchi LEAD irrilevanti? Saranno spostati allo stage Archivio.",
+    confirmArchiveUnknown:
+      "ARCHIVIARE tutti i marchi LEAD sconosciuti? Saranno spostati allo stage Archivio.",
     confirmGeneric: "Eseguire azione di pulizia: {action}?",
     validationLogTitle: "Log di Validazione",
     validationLogClear: "Pulisci",
@@ -6746,7 +7350,8 @@ const it: Translations = {
   shipmentTrackerPage: {
     notFoundTitle: "Spedizione Non Trovata",
     notFoundBodyTpl: "Non siamo riusciti a trovare l'ordine {order}.",
-    notFoundFooter: "Se hai ricevuto questo codice QR su una spedizione FUZE, contatta andrew@fuze47.com.",
+    notFoundFooter:
+      "Se hai ricevuto questo codice QR su una spedizione FUZE, contatta andrew@fuze47.com.",
 
     headerBadge: "FUZE Biotech · Salt Lake City",
     headerSubtitle: "Verifica Spedizione",
@@ -6775,7 +7380,8 @@ const it: Translations = {
 
     sectionTimeline: "Timeline del Ciclo di Vita",
     viewDocument: "Visualizza documento →",
-    timelineEmpty: "Nessun evento del ciclo di vita registrato finora. La timeline si popolerà man mano che la spedizione si muove.",
+    timelineEmpty:
+      "Nessun evento del ciclo di vita registrato finora. La timeline si popolerà man mano che la spedizione si muove.",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "Domande?",
@@ -6820,10 +7426,13 @@ const it: Translations = {
     colMeanSigma: "Media ± σ",
     colPerLab: "Risultati per laboratorio",
     emptyTitle: "Nessun tessuto multi-laboratorio finora",
-    emptyBodyBefore: "La varianza tra laboratori confronta i tessuti testati da ≥2 laboratori negli ultimi",
-    emptyBodyAfter: "giorni. Una volta che hai lo stesso tessuto testato in un laboratorio partner E in FUZE USA (o qualsiasi coppia di 2 laboratori), apparirà qui.",
+    emptyBodyBefore:
+      "La varianza tra laboratori confronta i tessuti testati da ≥2 laboratori negli ultimi",
+    emptyBodyAfter:
+      "giorni. Una volta che hai lo stesso tessuto testato in un laboratorio partner E in FUZE USA (o qualsiasi coppia di 2 laboratori), apparirà qui.",
     biasTitle: "Bias di calibrazione per laboratorio",
-    biasHint: "Media di (risultato di questo laboratorio − media di gruppo) su ogni tessuto condiviso. Positivo = registra valori più alti dei laboratori peer; negativo = registra valori più bassi.",
+    biasHint:
+      "Media di (risultato di questo laboratorio − media di gruppo) su ogni tessuto condiviso. Positivo = registra valori più alti dei laboratori peer; negativo = registra valori più bassi.",
     emptyBias: "Nessun dato di bias finora.",
   },
 
@@ -6852,7 +7461,8 @@ const it: Translations = {
     crumbSalesPipeline: "Vendite e Pipeline",
     crumbBdFunnel: "Funnel BD",
     title: "Funnel della pipeline",
-    subtitle: "Flusso in entrata / uscita negli ultimi 30 / 60 / 90 giorni, più il tasso di conversione stage-to-stage. Originato dalle righe BrandStageTransition scritte ad ogni cambio di Brand.pipelineStage.",
+    subtitle:
+      "Flusso in entrata / uscita negli ultimi 30 / 60 / 90 giorni, più il tasso di conversione stage-to-stage. Originato dalle righe BrandStageTransition scritte ad ogni cambio di Brand.pipelineStage.",
     colStage: "Stage",
     colCurrent: "Attuale",
     colIn30: "In 30g",
@@ -6863,7 +7473,8 @@ const it: Translations = {
     colOut90: "Out 90g",
     colAvgDwell: "Permanenza media",
     colToNext: "→ successivo",
-    footerHint: "Conversione = uscite che sono atterrate sullo stage successivo canonico / totale uscite osservate negli ultimi 90 giorni. Gli stage senza uscite nella finestra mostrano n=0 — sono lenti o stabili, non cattivi.",
+    footerHint:
+      "Conversione = uscite che sono atterrate sullo stage successivo canonico / totale uscite osservate negli ultimi 90 giorni. Gli stage senza uscite nella finestra mostrano n=0 — sono lenti o stabili, non cattivi.",
     errLoadFailed: "Impossibile caricare il funnel",
   },
 
@@ -6903,7 +7514,8 @@ const it: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "Ordine",
     scanToVerifyTitle: "Scansiona per verificare",
-    scanToVerifyBody: "Apri questa etichetta con la fotocamera del telefono per caricare stato della spedizione, ciclo di vita, SDS e COA.",
+    scanToVerifyBody:
+      "Apri questa etichetta con la fotocamera del telefono per caricare stato della spedizione, ciclo di vita, SDS e COA.",
     tierLabel: "Tier",
     volumeLabel: "Volume",
     bottlesSuffix: "bottiglie",
@@ -6920,7 +7532,8 @@ const it: Translations = {
 
   pressKitAdmin: {
     title: "Press kit",
-    subtitle: "Gestisci cosa appare sulla pagina pubblica /press. Disattivando un elemento lo si nasconde senza eliminarlo.",
+    subtitle:
+      "Gestisci cosa appare sulla pagina pubblica /press. Disattivando un elemento lo si nasconde senza eliminarlo.",
     addItemTitle: "Aggiungi elemento",
     urlPlaceholder: "URL",
     captionPlaceholder: "didascalia",
@@ -6943,7 +7556,8 @@ const it: Translations = {
 
   accountsAdmin: {
     title: "Account",
-    subtitleBefore: "Marchi oltre la fase Lead — hanno ricevuto una presentazione, sono in test, in produzione, o già clienti. Per nuovi prospect, vai a",
+    subtitleBefore:
+      "Marchi oltre la fase Lead — hanno ricevuto una presentazione, sono in test, in produzione, o già clienti. Per nuovi prospect, vai a",
     brandPipelineLink: "Pipeline marchi",
     allFilter: "Tutti",
     stagePresentation: "Presentazione",
@@ -6969,7 +7583,8 @@ const it: Translations = {
     title: "Globo catena di fornitura",
     emptyTitle: "Nessuna entità geocodificata ancora",
     emptyHint: "Esegui il geocoder per popolare lat/lng da città + paese di ciascuna entità:",
-    emptyFooter: "Nominatim ha un limite di 1 req/sec — una passata completa richiede alcuni minuti. Le riesecuzioni saltano le righe che hanno già coordinate.",
+    emptyFooter:
+      "Nominatim ha un limite di 1 req/sec — una passata completa richiede alcuni minuti. Le riesecuzioni saltano le righe che hanno già coordinate.",
     factoriesLabel: "fabbriche",
     brandsLabel: "marchi",
     labsLabel: "laboratori",
@@ -6997,14 +7612,16 @@ const it: Translations = {
     crumbDistributors: "Distributori",
     crumbTiers: "Tier",
     headerPrefix: "Tier di prezzo —",
-    subtitle: "Imposta fino a 5 tier di prezzo per questo distributore. I tier sono generici per nome (Tier 1…Tier 5); il distributore decide cosa significa ciascun tier — geografia, fasce di spedizione/tariffa, margine d'uso finale, posizione nella catena. Le fabbriche assegnate a questo distributore vengono collocate in un tier sotto.",
+    subtitle:
+      "Imposta fino a 5 tier di prezzo per questo distributore. I tier sono generici per nome (Tier 1…Tier 5); il distributore decide cosa significa ciascun tier — geografia, fasce di spedizione/tariffa, margine d'uso finale, posizione nella catena. Le fabbriche assegnate a questo distributore vengono collocate in un tier sotto.",
     subDistNoteBefore: "Nota: questo distributore è un sub di",
     subDistNoteAfter: "I loro rifornimenti ordinano dal master, non da FUZE.",
     distributorNotFound: "Distributore non trovato.",
     savedMsg: "Salvato.",
     saveBtn: "💾 Salva tabella tier",
     savingBtn: "Salvataggio...",
-    saveHint: "$/L vuoto cancella quel tier. Le fabbriche assegnate a un tier cancellato torneranno alla riga di prezzo predefinita.",
+    saveHint:
+      "$/L vuoto cancella quel tier. Le fabbriche assegnate a un tier cancellato torneranno alla riga di prezzo predefinita.",
     colTier: "Tier",
     colName: "Nome",
     colPricePerL: "$/L",
@@ -7016,7 +7633,8 @@ const it: Translations = {
     colFactories: "Fabbriche",
     optionalPlaceholder: "opzionale",
     assignTitle: "Assegna fabbriche ai tier",
-    noFactoriesLinked: "Nessuna fabbrica è ancora collegata a questo distributore — assegnale dalla pagina di modifica della fabbrica.",
+    noFactoriesLinked:
+      "Nessuna fabbrica è ancora collegata a questo distributore — assegnale dalla pagina di modifica della fabbrica.",
     factorySingularPart: "fabbrica è",
     factoryPluralPart: "fabbriche sono",
     linkedToPrefix: "collegate a",
@@ -7036,7 +7654,8 @@ const it: Translations = {
     crumbAdmin: "Admin",
     crumbSampleRequests: "Richieste campione",
     title: "Richieste campione dalle fabbriche",
-    subtitle: "Richieste in entrata di campioni / prove FUZE dalle fabbriche. Le righe che richiedono azione (SUBMITTED, UNDER_REVIEW, ICP_PENDING) salgono in cima per non passare inosservate.",
+    subtitle:
+      "Richieste in entrata di campioni / prove FUZE dalle fabbriche. Le righe che richiedono azione (SUBMITTED, UNDER_REVIEW, ICP_PENDING) salgono in cima per non passare inosservate.",
     tileTotal: "Totale",
     tileSubmitted: "Inviate",
     tileUnderReview: "In revisione",
@@ -7074,7 +7693,8 @@ const it: Translations = {
     crumbSOWs: "SOW",
     crumbDashboard: "Dashboard",
     title: "Dashboard SOW",
-    subtitle: "Ogni SOW attivo nel portafoglio clienti. Gli ingaggi fermi e firmati-senza-progresso salgono in cima per non sfuggire. Clicca su un marchio per agire.",
+    subtitle:
+      "Ogni SOW attivo nel portafoglio clienti. Gli ingaggi fermi e firmati-senza-progresso salgono in cima per non sfuggire. Clicca su un marchio per agire.",
     cardTotal: "Totale SOW",
     cardStale: "Fermi 14+g",
     cardSignedNoProgress: "Firmati, senza progresso",
@@ -7100,12 +7720,14 @@ const it: Translations = {
     duePrefix: "scade",
     daysAgoSuffix: "g fa",
     healthyLabel: "✓ sano",
-    footerHint: "Fermo = 14+ giorni senza attività mentre ancora in DRAFT/SENT/SIGNED/ACTIVE. Firmato-senza-progresso = SIGNED o ACTIVE da 30+ giorni con milestone definite ma nessuna completata. L'ultima attività è la più recente tra modifica SOW, completamento milestone o invio richiesta test.",
+    footerHint:
+      "Fermo = 14+ giorni senza attività mentre ancora in DRAFT/SENT/SIGNED/ACTIVE. Firmato-senza-progresso = SIGNED o ACTIVE da 30+ giorni con milestone definite ma nessuna completata. L'ultima attività è la più recente tra modifica SOW, completamento milestone o invio richiesta test.",
   },
 
   acmTasks: {
     title: "🗓️ Attività ACM",
-    subtitle: "I promemoria di settimana-prima + giorno-prima vengono inviati automaticamente tramite bell + email alle 8 AM Taipei.",
+    subtitle:
+      "I promemoria di settimana-prima + giorno-prima vengono inviati automaticamente tramite bell + email alle 8 AM Taipei.",
     tabOpen: "Aperte",
     tabCompleted: "Completate",
     onlyMine: "Solo le mie",
@@ -7150,7 +7772,8 @@ const it: Translations = {
     pauseBtn: "Pausa",
     exitBtn: "Esci",
     resumeBtn: "Riprendi",
-    exitPrompt: "Motivo di uscita (replied / meeting_booked / unqualified / manual_stop / replaced):",
+    exitPrompt:
+      "Motivo di uscita (replied / meeting_booked / unqualified / manual_stop / replaced):",
     replyPromptBefore: "Cosa ha detto",
     replyPromptAfter: "? (breve sintesi — il reply wizard usa questo per redigere una risposta)",
     statusLabel: "Stato:",
@@ -7193,15 +7816,20 @@ const it: Translations = {
     printBtn: "🖨 Stampa",
     instructionsTitle: "Verranno stampati due fogli 4×6:",
     page1TitleBold: "Pagina 1 — foglio adesivi carrier:",
-    page1Body: "5 etichette distinte impilate verticalmente. Taglia lungo le linee tratteggiate e applicane una a ciascun campione tagliato.",
+    page1Body:
+      "5 etichette distinte impilate verticalmente. Taglia lungo le linee tratteggiate e applicane una a ciascun campione tagliato.",
     page2TitleBold: "Pagina 2 — adesivo busta:",
-    page2Body: "un singolo 4×6 intero con informazioni sul tessuto + dati richiesta ICP (PO#, tier, laboratorio). Incollalo all'esterno della busta di plastica che contiene i campioni tagliati.",
-    paperHint: "Entrambe le pagine usano la stessa carta 4×6 — imposta la stampante etichette a 4 × 6 pollici + scala dimensioni reali ed eseguile come un unico job.",
+    page2Body:
+      "un singolo 4×6 intero con informazioni sul tessuto + dati richiesta ICP (PO#, tier, laboratorio). Incollalo all'esterno della busta di plastica che contiene i campioni tagliati.",
+    paperHint:
+      "Entrambe le pagine usano la stessa carta 4×6 — imposta la stampante etichette a 4 × 6 pollici + scala dimensioni reali ed eseguile come un unico job.",
     multiRequestsTitleBefore: "Questo tessuto ha",
     multiRequestsTitleAfter: "richieste di test in archivio",
-    multiRequestsBody: "L'adesivo della busta prende dalla richiesta selezionata. Il predefinito è il più recente. Scegline uno diverso per ristampare le etichette di una sessione ICP passata:",
+    multiRequestsBody:
+      "L'adesivo della busta prende dalla richiesta selezionata. Il predefinito è il più recente. Scegline uno diverso per ristampare le etichette di una sessione ICP passata:",
     noRequestWarn: "⚠ Nessuna richiesta ICP collegata a questo tessuto ancora.",
-    noRequestBody: "L'adesivo busta stamperà l'identità del tessuto ma non avrà PO#, tier o laboratorio. Esegui prima il wizard ICP Sample Prep a",
+    noRequestBody:
+      "L'adesivo busta stamperà l'identità del tessuto ma non avrà PO#, tier o laboratorio. Esegui prima il wizard ICP Sample Prep a",
     noRequestSuffix: "se questo va a un laboratorio.",
     ofLabel: "di",
     icpSampleSubmission: "Invio campione ICP",
@@ -7210,7 +7838,8 @@ const it: Translations = {
     appliedRecipePrefix: "Ricetta applicata:",
     bathSuffix: "bagno",
     driedPrefix: "asciugato",
-    noIcpRequestBox: "Nessuna richiesta ICP collegata. Esegui il wizard Sample Prep prima della spedizione o scrivi il PO# su questa etichetta a mano.",
+    noIcpRequestBox:
+      "Nessuna richiesta ICP collegata. Esegui il wizard Sample Prep prima della spedizione o scrivi il PO# su questa etichetta a mano.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "Marchio",
     fieldFactory: "Fabbrica",
@@ -7263,7 +7892,8 @@ const it: Translations = {
     resettingBtn: "Reimpostazione in corso...",
     backToSignIn: "Torna all'accesso",
     successTitle: "Password reimpostata con successo",
-    successBody: "La tua password è stata reimpostata con successo. Ora puoi accedere con la nuova password.",
+    successBody:
+      "La tua password è stata reimpostata con successo. Ora puoi accedere con la nuova password.",
     signInBtn: "Accedi",
     invalidLinkTitle: "Link di reset non valido",
     invalidLinkBody: "Il link di reset non è valido o è scaduto. Richiedine uno nuovo.",
@@ -7286,7 +7916,8 @@ const it: Translations = {
     failedTitle: "Verifica fallita",
     resendVerificationBtn: "Invia di nuovo email di verifica",
     checkEmailTitle: "Controlla la tua email",
-    checkEmailBody: "Un link di verifica è stato inviato al tuo indirizzo email. Clicca sul link per verificare il tuo account.",
+    checkEmailBody:
+      "Un link di verifica è stato inviato al tuo indirizzo email. Clicca sul link per verificare il tuo account.",
     resendEmailBtn: "Invia di nuovo email",
     sendingBtn: "Invio in corso...",
     errVerifyFailed: "Verifica email fallita",
@@ -7298,7 +7929,8 @@ const it: Translations = {
     crumbPublicDocs: "Documenti pubblici",
     headerPrefix: "FUZE",
     headerLeadBefore: "Documenti di riferimento pubblici per la linea di prodotti FUZE",
-    headerLeadAfter: ". Per i documenti privati (TDS/SDS completi, prezzi interni, guide applicative), accedi al portale FUZE Atlas per il tuo ruolo.",
+    headerLeadAfter:
+      ". Per i documenti privati (TDS/SDS completi, prezzi interni, guide applicative), accedi al portale FUZE Atlas per il tuo ruolo.",
     catTdsSds: "TDS / SDS",
     catToxicology: "Tossicologia",
     catPricing: "Prezzi",
@@ -7348,21 +7980,31 @@ const it: Translations = {
     backLink: "← Torna a Basi FUZE",
     kicker: "La storia FUZE",
     heroTitle: "Da elettronica riciclata ad antimicrobico permanente",
-    heroBody: "Il metamateriale FUZE è prodotto tramite ablazione laser liquida: un laser da 30 ampere, un tavolo di produzione da 1m² e una materia prima di elettronica riciclata. L'intera cella di produzione può essere alimentata a energia solare. Non siamo solo antimicrobici — siamo un'operazione di upcycling di e-waste che finisce nel tuo tessuto.",
+    heroBody:
+      "Il metamateriale FUZE è prodotto tramite ablazione laser liquida: un laser da 30 ampere, un tavolo di produzione da 1m² e una materia prima di elettronica riciclata. L'intera cella di produzione può essere alimentata a energia solare. Non siamo solo antimicrobici — siamo un'operazione di upcycling di e-waste che finisce nel tuo tessuto.",
     card1Title: "Materia prima riciclata",
-    card1Body: "Ogni grammo di principio attivo FUZE proviene da metallo prezioso elementare recuperato da elettronica a fine vita. Non estraiamo. Non raffiniamo materiale vergine. Recuperiamo metallo che altrimenti finirebbe in discarica o sarebbe incenerito.",
+    card1Body:
+      "Ogni grammo di principio attivo FUZE proviene da metallo prezioso elementare recuperato da elettronica a fine vita. Non estraiamo. Non raffiniamo materiale vergine. Recuperiamo metallo che altrimenti finirebbe in discarica o sarebbe incenerito.",
     card2Title: "Ablazione laser liquida",
-    card2Body: "Un impulso laser da 30 ampere vaporizza la materia prima metallica immersa in acqua DI ultrapura 18-megaohm al 99,998%. Ciò che condensa è il metamateriale FUZE — un allotropo elementare ad alta densità, 20 ppm nella concentrazione stock fornita. Niente solventi. Niente chimica precursore. Niente tensioattivi.",
+    card2Body:
+      "Un impulso laser da 30 ampere vaporizza la materia prima metallica immersa in acqua DI ultrapura 18-megaohm al 99,998%. Ciò che condensa è il metamateriale FUZE — un allotropo elementare ad alta densità, 20 ppm nella concentrazione stock fornita. Niente solventi. Niente chimica precursore. Niente tensioattivi.",
     card3Title: "Produzione a energia solare",
-    card3Body: "La cella di produzione da 1m² funziona con circa l'elettricità che un impianto solare residenziale produce in una giornata soleggiata. I marchi che si impegnano con FUZE si impegnano con una catena di fornitura antimicrobica che può essere a zero emissioni nette nello step di produzione — qualcosa che nessun concorrente può vantare.",
+    card3Body:
+      "La cella di produzione da 1m² funziona con circa l'elettricità che un impianto solare residenziale produce in una giornata soleggiata. I marchi che si impegnano con FUZE si impegnano con una catena di fornitura antimicrobica che può essere a zero emissioni nette nello step di produzione — qualcosa che nessun concorrente può vantare.",
     esgTitle: "Cosa significa questo nel tuo report ESG",
-    esgBullet1: "✓ Dichiarazione di materia prima circolare — FUZE è prodotto da elettronica a fine vita, supportando i tuoi impegni di economia circolare.",
-    esgBullet2: "✓ Produzione a zero emissioni nette possibile — la cella di produzione è compatibile con il solare. Abbinato a contratti di fornitura rinnovabile, lo step antimicrobico contribuisce a zero emissioni scope-2.",
-    esgBullet3: "✓ Zero contributo di estrazione vergine — nessun coordinamento richiesto con catene di fornitura derivate da minerali in conflitto o estrazione mineraria.",
-    esgBullet4: "✓ Senza PFAS, senza formaldeide, senza leganti, senza forni di indurimento — ogni input petrolchimico che i concorrenti richiedono, FUZE lo elimina.",
-    esgBullet5: "✓ Pulizia dell'acqua documentata — FUZE non rilascia nulla nell'acqua di lavaggio. Il tuo contributo a valle al carico di trattamento delle acque municipali = 0.",
+    esgBullet1:
+      "✓ Dichiarazione di materia prima circolare — FUZE è prodotto da elettronica a fine vita, supportando i tuoi impegni di economia circolare.",
+    esgBullet2:
+      "✓ Produzione a zero emissioni nette possibile — la cella di produzione è compatibile con il solare. Abbinato a contratti di fornitura rinnovabile, lo step antimicrobico contribuisce a zero emissioni scope-2.",
+    esgBullet3:
+      "✓ Zero contributo di estrazione vergine — nessun coordinamento richiesto con catene di fornitura derivate da minerali in conflitto o estrazione mineraria.",
+    esgBullet4:
+      "✓ Senza PFAS, senza formaldeide, senza leganti, senza forni di indurimento — ogni input petrolchimico che i concorrenti richiedono, FUZE lo elimina.",
+    esgBullet5:
+      "✓ Pulizia dell'acqua documentata — FUZE non rilascia nulla nell'acqua di lavaggio. Il tuo contributo a valle al carico di trattamento delle acque municipali = 0.",
     differentTitle: "Un tipo diverso di azienda antimicrobica",
-    differentBody: "La maggior parte delle aziende antimicrobiche tessili sono aziende chimiche. Mescolano, diluiscono, formulano e spediscono fusti di chimica sintetizzata ai mulini. Noi siamo un'operazione di scienza dei materiali: ablaziamo metallo in acqua e spediamo il risultato. La semplicità è il differenziatore. Meno chimica sul tessuto. Meno chimica nell'acqua di lavaggio. Meno chimica nella linea di produzione. Meno chimica nel tuo report ESG.",
+    differentBody:
+      "La maggior parte delle aziende antimicrobiche tessili sono aziende chimiche. Mescolano, diluiscono, formulano e spediscono fusti di chimica sintetizzata ai mulini. Noi siamo un'operazione di scienza dei materiali: ablaziamo metallo in acqua e spediamo il risultato. La semplicità è il differenziatore. Meno chimica sul tessuto. Meno chimica nell'acqua di lavaggio. Meno chimica nella linea di produzione. Meno chimica nel tuo report ESG.",
     backBasicsBtn: "Torna a Basi FUZE",
     seeSustainabilityBtn: "Vedi impatto sostenibilità",
   },
@@ -7371,8 +8013,10 @@ const it: Translations = {
     heroTitle: "Press kit",
     heroSubtitle: "Loghi, immagini, comunicati e background aziendale per FUZE Biotech.",
     aboutTitle: "Su FUZE Biotech",
-    aboutBody1: "FUZE Biotech, con sede a Salt Lake City, Utah, sviluppa un trattamento antimicrobico tessile proprietario costruito attorno al metamateriale FUZE. Il trattamento si lega permanentemente alle fibre durante la finitura tessile standard — senza PFAS, senza leganti, senza alcun cambiamento chimico alla mano o alla traspirabilità del tessuto.",
-    aboutBody2: "Il prodotto è registrato EPA (federale), approvato California EPA (Q1 2026), OEKO-TEX Standard 100 Class I e approvato bluesign®. Le prestazioni sono validate secondo ASTM E2149, AATCC 100, AATCC 30, ISO 18184 e ISO 20743 da laboratori indipendenti terzi.",
+    aboutBody1:
+      "FUZE Biotech, con sede a Salt Lake City, Utah, sviluppa un trattamento antimicrobico tessile proprietario costruito attorno al metamateriale FUZE. Il trattamento si lega permanentemente alle fibre durante la finitura tessile standard — senza PFAS, senza leganti, senza alcun cambiamento chimico alla mano o alla traspirabilità del tessuto.",
+    aboutBody2:
+      "Il prodotto è registrato EPA (federale), approvato California EPA (Q1 2026), OEKO-TEX Standard 100 Class I e approvato bluesign®. Le prestazioni sono validate secondo ASTM E2149, AATCC 100, AATCC 30, ISO 18184 e ISO 20743 da laboratori indipendenti terzi.",
     foundedLabel: "Fondata",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "Indirizzo",
@@ -7391,7 +8035,8 @@ const it: Translations = {
   changePassword: {
     titleDefault: "Cambia password",
     titleForced: "Imposta la tua nuova password",
-    forcedBanner: "Ti è stata assegnata una password temporanea. Crea una password sicura per continuare.",
+    forcedBanner:
+      "Ti è stata assegnata una password temporanea. Crea una password sicura per continuare.",
     currentPasswordLabel: "Password attuale",
     newPasswordLabel: "Nuova password",
     newPasswordPlaceholder: "Min 8 caratteri, 1 maiuscola, 1 numero",
@@ -7415,29 +8060,42 @@ const it: Translations = {
 
   claimsLandingPage: {
     heroTitle: "Dichiarazioni, certificazioni e metodologia",
-    heroSubtitle: "Come funziona FUZE, per cosa è certificato e perché lo testiamo nel modo in cui lo facciamo.",
+    heroSubtitle:
+      "Come funziona FUZE, per cosa è certificato e perché lo testiamo nel modo in cui lo facciamo.",
     techTitle: "Tecnologia FUZE",
-    techBody1: "FUZE è un trattamento antimicrobico tessile proprietario costruito attorno al metamateriale FUZE — prodotto tramite ablazione laser liquida da elettronica riciclata nella nostra struttura di Salt Lake City. Il trattamento si lega permanentemente alle fibre durante la finitura tessile standard (applicazione exhaust, pad-dry-cure o spray) senza cambiare la mano, il colore, il drappeggio o la traspirabilità del tessuto.",
-    techBody2: "FUZE è non-leaching by design. La riduzione batterica avviene attraverso il contatto fisico diretto tra le cellule batteriche e il metamateriale FUZE legato sulla superficie della fibra — non c'è chimica rilasciata nell'acqua di lavaggio, niente PFAS, niente leganti, niente chimica di indurimento. Questa posizione colloca FUZE dal lato giusto di ogni venta normativa (indagini PFAS del Texas AG, California SB-707).",
-    techBody3: "Tier di trattamento: F1 Full Spectrum (1,0 mg/kg, 100 lavaggi validati) · F2 Advanced (0,75 mg/kg, 75 lavaggi) · F3 Core (0,5 mg/kg, 50 lavaggi) · F4 Foundation (0,25 mg/kg, 25 lavaggi). I conteggi dei lavaggi sono documentati tramite test AATCC 100 + ISO 20743 di laboratori indipendenti, pubblicati su richiesta.",
+    techBody1:
+      "FUZE è un trattamento antimicrobico tessile proprietario costruito attorno al metamateriale FUZE — prodotto tramite ablazione laser liquida da elettronica riciclata nella nostra struttura di Salt Lake City. Il trattamento si lega permanentemente alle fibre durante la finitura tessile standard (applicazione exhaust, pad-dry-cure o spray) senza cambiare la mano, il colore, il drappeggio o la traspirabilità del tessuto.",
+    techBody2:
+      "FUZE è non-leaching by design. La riduzione batterica avviene attraverso il contatto fisico diretto tra le cellule batteriche e il metamateriale FUZE legato sulla superficie della fibra — non c'è chimica rilasciata nell'acqua di lavaggio, niente PFAS, niente leganti, niente chimica di indurimento. Questa posizione colloca FUZE dal lato giusto di ogni venta normativa (indagini PFAS del Texas AG, California SB-707).",
+    techBody3:
+      "Tier di trattamento: F1 Full Spectrum (1,0 mg/kg) · F2 Advanced (0,75 mg/kg) · F3 Core (0,5 mg/kg) · F4 Foundation (0,25 mg/kg). Ogni livello si lega in modo permanente alla fibra; il livello determina il carico sul tessuto, non un numero di lavaggi. I rapporti AATCC 100 e ISO 20743 di laboratori indipendenti su tessuto lavato sono disponibili su richiesta.",
     certsTitle: "Certificazioni",
     certEpaTitle: "Registrato EPA (federale)",
-    certEpaBody: "La chimica FUZE è registrata presso l'U.S. Environmental Protection Agency come pesticida antimicrobico.",
+    certEpaBody:
+      "La chimica FUZE è registrata presso l'U.S. Environmental Protection Agency come pesticida antimicrobico.",
     certCaEpaTitle: "Approvato California EPA (Q1 2026)",
-    certCaEpaBody: "Approvato per casi d'uso activewear, tessili baby/bambini e sanitari secondo il regime più rigoroso della California.",
+    certCaEpaBody:
+      "Approvato per casi d'uso activewear, tessili baby/bambini e sanitari secondo il regime più rigoroso della California.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
-    certOekoBody: "Certificato sicuro per il contatto diretto con la pelle — incluso abbigliamento per neonati e intimo.",
+    certOekoBody:
+      "Certificato sicuro per il contatto diretto con la pelle — incluso abbigliamento per neonati e intimo.",
     certBluesignTitle: "bluesign® approved",
-    certBluesignBody: "Chimica verificata sicura per lavoratori, consumatori e ambiente secondo i criteri bluesign.",
+    certBluesignBody:
+      "Chimica verificata sicura per lavoratori, consumatori e ambiente secondo i criteri bluesign.",
     certPfasTitle: "Senza PFAS",
-    certPfasBody: "Zero sostanze per- e polifluoroalchiliche in qualsiasi parte della formulazione. Senza leganti, senza ausiliari di indurimento.",
+    certPfasBody:
+      "Zero sostanze per- e polifluoroalchiliche in qualsiasi parte della formulazione. Senza leganti, senza ausiliari di indurimento.",
     certStandardsTitle: "Standard validati",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — report di terze parti disponibili su richiesta.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — report di terze parti disponibili su richiesta.",
     standardsTitle: "Standard di test",
-    standardsBody: "Le prestazioni antimicrobiche per i tessili non sono un singolo numero — dipendono fortemente da quale standard hai eseguito il test, e se quello standard si adatta alla chimica. Ecco come FUZE si mappa sui metodi.",
+    standardsBody:
+      "Le prestazioni antimicrobiche per i tessili non sono un singolo numero — dipendono fortemente da quale standard hai eseguito il test, e se quello standard si adatta alla chimica. Ecco come FUZE si mappa sui metodi.",
     jabTitle: "Perché guidiamo con ASTM E2149",
-    jabBody: "Testiamo su ASTM E2149 perché è il test progettato per antimicrobici non-leaching. Le chimiche concorrenti che si affidano ad AATCC 100 lo fanno perché la geometria a strati impilati di AATCC 100 aiuta gli ioni leaching a saturare lo spazio inter-strato — il test favorisce il leaching per costruzione. FUZE non rilascia, by design. Incontraci sul test giusto.",
-    jabFootnote: "(Attribuzione concorrenti: l'avvertenza sui test a strati si applica ai finitori a base ionica, cloruro e quat — non a FUZE.)",
+    jabBody:
+      "Testiamo su ASTM E2149 perché è il test progettato per antimicrobici non-leaching. Le chimiche concorrenti che si affidano ad AATCC 100 lo fanno perché la geometria a strati impilati di AATCC 100 aiuta gli ioni leaching a saturare lo spazio inter-strato — il test favorisce il leaching per costruzione. FUZE non rilascia, by design. Incontraci sul test giusto.",
+    jabFootnote:
+      "(Attribuzione concorrenti: l'avvertenza sui test a strati si applica ai finitori a base ionica, cloruro e quat — non a FUZE.)",
     documentsTitle: "Documenti",
     pressKitLink: "Press kit",
   },
@@ -7446,10 +8104,12 @@ const it: Translations = {
     backLink: "← Torna a Basi FUZE",
     kicker: "Conformità & Certificazioni",
     heroTitle: "Ogni stack di certificazioni che un marchio richiede",
-    heroBody: "Uno screenshot per il tuo questionario vendor. EPA federale + California, OEKO-TEX Standard 100 Class I, bluesign® approved, senza PFAS, senza formaldeide, allineato ZDHC. Dati di test antibatterici / antivirali / antifungini sui quattro tier — report disponibili su richiesta.",
+    heroBody:
+      "Uno screenshot per il tuo questionario vendor. EPA federale + California, OEKO-TEX Standard 100 Class I, bluesign® approved, senza PFAS, senza formaldeide, allineato ZDHC. Dati di test antibatterici / antivirali / antifungini sui quattro tier — report disponibili su richiesta.",
     activeBadge: "Attivo ✓",
     docCopiesTitle: "Servono copie effettive dei documenti?",
-    docCopiesBody: "Il Document Center contiene le copie PDF live di ogni certificazione, SDS, TDS e COA. I team di conformità possono scaricarle direttamente per i questionari vendor.",
+    docCopiesBody:
+      "Il Document Center contiene le copie PDF live di ogni certificazione, SDS, TDS e COA. I team di conformità possono scaricarle direttamente per i questionari vendor.",
     docCenterCta: "Apri Document Center →",
     backBasicsBtn: "Torna a Basi FUZE",
     whatYouCanClaimBtn: "Cosa puoi dichiarare →",
@@ -7461,11 +8121,13 @@ const it: Translations = {
     statTestsPassed: "Test superati (12 mesi)",
     statCountries: "Paesi di spedizione",
     activeTiersTitle: "Tier FUZE attivi",
-    activeTiersBody: "Livelli di trattamento attualmente in produzione presso strutture certificate.",
+    activeTiersBody:
+      "Livelli di trattamento attualmente in produzione presso strutture certificate.",
     lastPassedLabel: "Ultimo superato",
     aboutSummaryTitle: "Sulla tecnologia FUZE",
     verifyCtaTitle: "Verifica un prodotto specifico",
-    verifyCtaBody: "Ogni prodotto certificato porta un codice QR univoco collegato al suo lotto di produzione e alla cronologia dei test.",
+    verifyCtaBody:
+      "Ogni prodotto certificato porta un codice QR univoco collegato al suo lotto di produzione e alla cronologia dei test.",
     verifyCtaBtn: "Cerca un prodotto →",
     footerCertifiedBy: "Certificato da FUZE Atlas",
     brandSiteLink: "Sito del marchio →",
@@ -7485,7 +8147,8 @@ const it: Translations = {
     batchPlaceholder: "codice lotto",
     mintBtn: "Genera",
     mintingBusy: "Generazione…",
-    mintFootnote: "Massimo 500 per generazione. Stampa i token risultanti come codici QR su hangtag utilizzando il generatore QR di tua scelta (ogni URL è esattamente l'URL della pagina di verifica).",
+    mintFootnote:
+      "Massimo 500 per generazione. Stampa i token risultanti come codici QR su hangtag utilizzando il generatore QR di tua scelta (ogni URL è esattamente l'URL della pagina di verifica).",
     mintFailedError: "Generazione fallita",
     tokenSingular: "token",
     tokenPlural: "token",
@@ -7501,7 +8164,8 @@ const it: Translations = {
 
   bookMeetingPage: {
     heading: "Programma una riunione",
-    subtitle: "Seleziona una data e un'ora disponibili per prenotare la tua riunione con il nostro team.",
+    subtitle:
+      "Seleziona una data e un'ora disponibili per prenotare la tua riunione con il nostro team.",
     selectDateTitle: "Seleziona data",
     availableTimesPrefix: "Orari disponibili il",
     loadingSlots: "Caricamento slot...",
@@ -7529,7 +8193,8 @@ const it: Translations = {
     adminCrumb: "Admin",
     crumb: "Log di audit",
     heading: "Log di audit",
-    subtitle: "Tracciamento completo di audit su ogni entità. Filtra per azione, entità o data. Conservazione 90 giorni.",
+    subtitle:
+      "Tracciamento completo di audit su ogni entità. Filtra per azione, entità o data. Conservazione 90 giorni.",
     errorContext: "Caricamento log di audit",
     couldntLoadPrefix: "Impossibile caricare il log di audit",
     networkError: "Errore di rete durante il caricamento del log di audit.",
@@ -7552,17 +8217,21 @@ const it: Translations = {
     loadingLabel: "Caricamento admin",
     crumb: "Admin",
     heading: "Admin",
-    subtitle: "Superfici di controllo FUZE-Ops. Seleziona un modulo per approfondire oppure usa la barra laterale per la navigazione completa.",
+    subtitle:
+      "Superfici di controllo FUZE-Ops. Seleziona un modulo per approfondire oppure usa la barra laterale per la navigazione completa.",
     openPrefix: "Apri",
     fastPathLabel: "Percorso rapido",
     dataEntryHubTitle: "Hub di inserimento dati",
-    dataEntryHubBody: "Imposta specifiche del brand, tier di prezzo, collegamento alla supply chain, prezzi di laboratorio — tutto in un'unica pagina.",
+    dataEntryHubBody:
+      "Imposta specifiche del brand, tier di prezzo, collegamento alla supply chain, prezzi di laboratorio — tutto in un'unica pagina.",
     liveStateLabel: "Stato in tempo reale",
     commandCenterTitle: "Command Center",
-    commandCenterBody: "Sei riquadri metrici, matrice di cadenza brand × stabilimento, attività recenti, code.",
+    commandCenterBody:
+      "Sei riquadri metrici, matrice di cadenza brand × stabilimento, attività recenti, code.",
     weeklyLabel: "Settimanale",
     mondayReviewTitle: "Coda di revisione del lunedì",
-    mondayReviewBody: "Esecuzioni di test segnalate dall'IA + rifiuti dei brand. L'email della domenica alle 22:00 UTC alimenta l'agenda.",
+    mondayReviewBody:
+      "Esecuzioni di test segnalate dall'IA + rifiuti dei brand. L'email della domenica alle 22:00 UTC alimenta l'agenda.",
   },
 
   brandEngagement: {
@@ -7596,7 +8265,8 @@ const it: Translations = {
     sendFailedError: "Invio non riuscito",
     sentSuccessPrefix: "✓ Report inviato a",
     directUrlLabel: "URL di download diretto:",
-    sentSuccessBody: "Il cliente può accedervi anche da I miei report dopo aver effettuato l'accesso a FUZE Atlas.",
+    sentSuccessBody:
+      "Il cliente può accedervi anche da I miei report dopo aver effettuato l'accesso a FUZE Atlas.",
     recipientEmailLabel: "Email del destinatario",
     recipientNameLabel: "Nome del destinatario",
     optionalSuffix: "(facoltativo)",
@@ -7638,7 +8308,8 @@ const it: Translations = {
 
   recipeSearch: {
     heading: "Ricerca ricette",
-    subtitle: "Libreria di ricette FUZE a livello di rete. Cerca tra ogni tessuto convalidato in Atlas — abbina ciò su cui stai lavorando a una ricetta comprovata, anche quando il tessuto non è tuo. Le righe fuori dal tuo perimetro sono anonimizzate, ma la fisica della ricetta resta visibile.",
+    subtitle:
+      "Libreria di ricette FUZE a livello di rete. Cerca tra ogni tessuto convalidato in Atlas — abbina ciò su cui stai lavorando a una ricetta comprovata, anche quando il tessuto non è tuo. Le righe fuori dal tuo perimetro sono anonimizzate, ma la fisica della ricetta resta visibile.",
     keywordPlaceholder: "Parola chiave (cotone, jersey, twill...)",
     anyCategory: "Qualsiasi categoria",
     knit: "Maglia",
@@ -7652,12 +8323,14 @@ const it: Translations = {
     searchingBtn: "Ricerca in corso...",
     searchBtn: "Cerca",
     emptyTitle: "Nessuna ricetta corrispondente al momento.",
-    emptyBody: "Prova ad ampliare i filtri — oppure rimuovi il filtro \"test di laboratorio convalidato\" se vuoi vedere anche i tessuti ancora in fase di sviluppo.",
+    emptyBody:
+      'Prova ad ampliare i filtri — oppure rimuovi il filtro "test di laboratorio convalidato" se vuoi vedere anche i tessuti ancora in fase di sviluppo.',
   },
 
   importBrands: {
     title: "Importazione in blocco — Brand",
-    subtitle: "Incolla o carica un CSV di brand candidati da una fiera, un elenco o una ricerca. Mapperemo le colonne, mostreremo un'anteprima della convalida e scriveremo in modo idempotente tramite lo stesso helper di seed-brand utilizzato dalla CLI.",
+    subtitle:
+      "Incolla o carica un CSV di brand candidati da una fiera, un elenco o una ricerca. Mapperemo le colonne, mostreremo un'anteprima della convalida e scriveremo in modo idempotente tramite lo stesso helper di seed-brand utilizzato dalla CLI.",
     backLabel: "Pipeline brand",
     brandNameLabel: "Nome del brand",
     brandNameHint: "(chiave naturale — l'upsert è basato qui)",
@@ -7675,7 +8348,8 @@ const it: Translations = {
 
   importContacts: {
     title: "Importazione in blocco — Contatti",
-    subtitle: "Incolla o carica un CSV di contatti. L'email è la chiave naturale — eseguiamo l'upsert per email quando presente. Le righe senza email ma con un URL LinkedIn vengono importate come \"email mancante\" affinché il job di arricchimento Apollo esistente possa rintracciarle. Le righe senza nessuno dei due valori vengono rifiutate.",
+    subtitle:
+      "Incolla o carica un CSV di contatti. L'email è la chiave naturale — eseguiamo l'upsert per email quando presente. Le righe senza email ma con un URL LinkedIn vengono importate come \"email mancante\" affinché il job di arricchimento Apollo esistente possa rintracciarle. Le righe senza nessuno dei due valori vengono rifiutate.",
     backLabel: "Gestione lead",
     firstNameLabel: "Nome",
     lastNameLabel: "Cognome",
@@ -7693,13 +8367,15 @@ const it: Translations = {
 
   importFactories: {
     title: "Importazione in blocco — Stabilimenti",
-    subtitle: "Incolla o carica un CSV di stabilimenti. Eseguiremo l'upsert per nome (chiave naturale), il collegamento a un distributore se ne fornisci uno e l'inserimento di righe SupplyChainLink per ogni brand già esistente in Atlas. I brand non ancora presenti sono segnalati come \"mancanti\" in modo che tu possa prima eseguire un'importazione di brand.",
+    subtitle:
+      "Incolla o carica un CSV di stabilimenti. Eseguiremo l'upsert per nome (chiave naturale), il collegamento a un distributore se ne fornisci uno e l'inserimento di righe SupplyChainLink per ogni brand già esistente in Atlas. I brand non ancora presenti sono segnalati come \"mancanti\" in modo che tu possa prima eseguire un'importazione di brand.",
     backLabel: "Stabilimenti",
     factoryNameLabel: "Nome dello stabilimento",
     factoryNameHint: "(chiave naturale — l'upsert è basato qui)",
     countryLabel: "Paese",
     distributorLabel: "Distributore",
-    distributorHint: "corrispondenza non case-sensitive su Distributor.name; saltato se non trovato",
+    distributorHint:
+      "corrispondenza non case-sensitive su Distributor.name; saltato se non trovato",
     brandsLabel: "Brand",
     brandsHint: "separati da virgole; ogni nome deve esistere come Brand",
     cityLabel: "Città",
@@ -7710,7 +8386,8 @@ const it: Translations = {
     unavailableTitle: "Report non disponibile",
     unavailableBodyPrefix: "Per un accesso a lungo termine, accedi a",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "e trova il report in I miei report, oppure rispondi all'email da cui proviene.",
+    unavailableBodySuffix:
+      "e trova il report in I miei report, oppure rispondi all'email da cui proviene.",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · Report di applicazione e convalida",
     heading: "Ricetta di trattamento FUZE e convalida",
@@ -7752,7 +8429,8 @@ const it: Translations = {
   bdSequencesList: {
     kicker: "BD Wizard",
     heading: "Sequenze",
-    subtitlePrefix: "Outbound a funnel lungo. Il cron fa avanzare i passi ogni ora. I passi pronti restano in",
+    subtitlePrefix:
+      "Outbound a funnel lungo. Il cron fa avanzare i passi ogni ora. I passi pronti restano in",
     subtitleSuffix: "in attesa della tua revisione — nulla viene inviato in automatico.",
     openWizardBtn: "Apri BD Wizard →",
     stepAwaitingSingular: "passo in attesa della tua revisione",
@@ -7794,10 +8472,13 @@ const it: Translations = {
     afterWashesPrefix: "dopo",
     afterWashesSuffix: "lavaggi",
     whatDoesThisMean: "Cosa significa?",
-    explainerP1: "FUZE è un trattamento tessile antimicrobico proprietario. Il metamateriale FUZE si lega in modo permanente alla superficie della fibra durante la finitura tessile standard — nessun rilascio, niente PFAS, nessuna alterazione della mano o della traspirabilità del tessuto.",
-    explainerP2: "La riduzione batterica avviene tramite il contatto diretto con il metamateriale legato — per questo motivo FUZE adotta come riferimento principale ASTM E2149 (il test di contact-kill progettato per gli antimicrobici non rilascianti), accanto ad AATCC 100 per la convalida della geometria a strati.",
+    explainerP1:
+      "FUZE è un trattamento tessile antimicrobico proprietario. Il metamateriale FUZE si lega in modo permanente alla superficie della fibra durante la finitura tessile standard — nessun rilascio, niente PFAS, nessuna alterazione della mano o della traspirabilità del tessuto.",
+    explainerP2:
+      "La riduzione batterica avviene tramite il contatto diretto con il metamateriale legato — per questo motivo FUZE adotta come riferimento principale ASTM E2149 (il test di contact-kill progettato per gli antimicrobici non rilascianti), accanto ad AATCC 100 per la convalida della geometria a strati.",
     certificationsLabel: "Certificazioni:",
-    certificationsBody: "OEKO-TEX Standard 100 Classe I, bluesign® approvato, registrato EPA, approvato California EPA (Q1 2026), PFAS-free.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Classe I, bluesign® approvato, registrato EPA, approvato California EPA (Q1 2026), PFAS-free.",
     sustainabilityTitle: "Sostenibilità",
     sustainabilityBody: "FUZE consumato su questo tessuto fino ad oggi.",
     seeMorePrefix: "Vedi altri",
@@ -7813,8 +8494,10 @@ const it: Translations = {
     metaDescSuffix: "certificati da FUZE Atlas.",
     backArrowPrefix: "←",
     headingSuffix: "— impatto ESG",
-    heroSubtitle: "Snapshot trimestrali dei tessuti certificati FUZE e degli esiti dei test antimicrobici.",
-    emptyBody: "Nessuno snapshot pubblicato al momento. I report trimestrali vengono pubblicati all'inizio del trimestre successivo.",
+    heroSubtitle:
+      "Snapshot trimestrali dei tessuti certificati FUZE e degli esiti dei test antimicrobici.",
+    emptyBody:
+      "Nessuno snapshot pubblicato al momento. I report trimestrali vengono pubblicati all'inizio del trimestre successivo.",
     statFabricsCertified: "Tessuti certificati",
     statTestsPassed: "Test superati",
     statFuzeLiters: "Litri di FUZE",
@@ -7827,7 +8510,8 @@ const it: Translations = {
   forgotPassword: {
     brandSubtitle: "Reimposta la password",
     cardTitle: "Hai dimenticato la password?",
-    cardBody: "Inserisci il tuo indirizzo email e ti invieremo un link per reimpostare la password.",
+    cardBody:
+      "Inserisci il tuo indirizzo email e ti invieremo un link per reimpostare la password.",
     emailLabel: "Indirizzo email",
     emailPlaceholder: "tu@801inc.com",
     sendBtn: "Invia link di reimpostazione",
@@ -7837,7 +8521,8 @@ const it: Translations = {
     failedFallback: "Impossibile elaborare la richiesta",
     networkError: "Errore di rete",
     checkEmailTitle: "Controlla la tua email",
-    checkEmailBody: "Se esiste un account con questa email, riceverai a breve un link per reimpostare la password.",
+    checkEmailBody:
+      "Se esiste un account con questa email, riceverai a breve un link per reimpostare la password.",
     backToSignIn: "Torna all'accesso",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -7849,8 +8534,10 @@ const it: Translations = {
     chipLabel: "Invito FUZE Atlas",
     headingMiddle: "ha invitato",
     headingSuffix: "nella propria supply chain FUZE",
-    heroSubtitleFallbackPrefix: "utilizza FUZE Atlas per coordinare programmi tessili antimicrobici lungo la propria supply chain.",
-    heroSubtitleFallbackSuffix: "L'adesione consente allo stabilimento di sottoporre i tessuti a test, effettuare ordini FUZE e tracciare i risultati ICP — tutto direttamente collegato al brand.",
+    heroSubtitleFallbackPrefix:
+      "utilizza FUZE Atlas per coordinare programmi tessili antimicrobici lungo la propria supply chain.",
+    heroSubtitleFallbackSuffix:
+      "L'adesione consente allo stabilimento di sottoporre i tessuti a test, effettuare ordini FUZE e tracciare i risultati ICP — tutto direttamente collegato al brand.",
     notePrefix: "Nota da",
     closedPrefix: "Questo invito è già stato",
     closedReachOutPrefix: "Contatta",
@@ -7870,7 +8557,8 @@ const it: Translations = {
     bdCrumb: "BD",
     crumb: "Playbook",
     heading: "Playbook BD",
-    subtitle: "Guida all'outreach taggata per categoria. Aggiungi ai preferiti quelli che usi; i brand mostrano un playbook suggerito in base a Brand.textileCategory.",
+    subtitle:
+      "Guida all'outreach taggata per categoria. Aggiungi ai preferiti quelli che usi; i brand mostrano un playbook suggerito in base a Brand.textileCategory.",
     failedFallback: "Non riuscito",
     emptyBody: "Nessun playbook al momento per questa categoria.",
     emptySeedHint: "Attiva",
@@ -7883,12 +8571,14 @@ const it: Translations = {
     adminCrumb: "Admin",
     crumb: "Correlazione ICP",
     heading: "Correlazione ICP × AB",
-    subtitle: "Il grafico richiesto da Joseph (KUIU). FUZE residuo sul tessuto (misurato via ICP) confrontato con il tasso di abbattimento batterico in ogni esecuzione di test visibile al brand in Atlas. Linea di best-fit + R² sovrapposti.",
+    subtitle:
+      "Il grafico richiesto da Joseph (KUIU). FUZE residuo sul tessuto (misurato via ICP) confrontato con il tasso di abbattimento batterico in ogni esecuzione di test visibile al brand in Atlas. Linea di best-fit + R² sovrapposti.",
     errorContext: "Caricamento correlazione ICP",
     couldntLoadPrefix: "Impossibile caricare i dati di correlazione",
     networkError: "Errore di rete.",
     loadingState: "Caricamento dati di correlazione…",
-    footnote: "I testi rivolti al cliente usano \"FUZE residuo\" — la misurazione del metamateriale dal report ICP del laboratorio. Sempre etichettato FUZE / metamateriale nei deliverable per i clienti (regola di brand voice da CLAUDE.md).",
+    footnote:
+      'I testi rivolti al cliente usano "FUZE residuo" — la misurazione del metamateriale dal report ICP del laboratorio. Sempre etichettato FUZE / metamateriale nei deliverable per i clienti (regola di brand voice da CLAUDE.md).',
   },
 
   engagementDebug: {
@@ -7910,7 +8600,6 @@ const it: Translations = {
     loading: "Caricamento…",
     failedToLoad: "Impossibile caricare",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -7993,9 +8682,11 @@ const it: Translations = {
     summaryAmRows: "Record antimicrobici",
     summaryAliases: "Alias fabbrica appresi",
     unknownHeaderTitle: "Colonne non mappate",
-    unknownHeaderBlurb: "Queste colonne non sono state riconosciute. I valori sono conservati come note su ogni riga.",
+    unknownHeaderBlurb:
+      "Queste colonne non sono state riconosciute. I valori sono conservati come note su ogni riga.",
     aliasesUnresolvedTitle: "Mappa ogni fabbrica a una esistente",
-    aliasesUnresolvedBlurb: "Non siamo riusciti ad abbinare questi nomi di fabbrica. Scegli una esistente o creane una nuova prima del commit.",
+    aliasesUnresolvedBlurb:
+      "Non siamo riusciti ad abbinare questi nomi di fabbrica. Scegli una esistente o creane una nuova prima del commit.",
     aliasMillLabel: "Nome fabbrica nel CSV",
     aliasFactoryPlaceholder: "Scegli una fabbrica…",
     aliasFactorySearch: "Cerca fabbriche",

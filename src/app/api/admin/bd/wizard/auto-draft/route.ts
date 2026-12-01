@@ -45,16 +45,13 @@ const REG_TRIGGERS: Record<string, string[]> = {
   ],
   workwear: [
     "Healthcare workwear infection-control claims",
-    "Industrial workwear durability (F1 100 washes)",
+    "Industrial workwear durability (permanent attachment to the fiber)",
   ],
   medical: [
     "ISO 18184 antiviral standard for medical textiles",
     "FDA-adjacent positioning for healthcare fabrics",
   ],
-  industrial: [
-    "OEM antimicrobial spec compliance",
-    "PFAS-free industrial textile chemistry",
-  ],
+  industrial: ["OEM antimicrobial spec compliance", "PFAS-free industrial textile chemistry"],
 };
 
 const VOICE_DENYLIST = [
@@ -149,7 +146,7 @@ ABSOLUTE BRAND-VOICE RULES (any violation = caller will reject and regenerate):
 - If you'd be tempted to describe the active ingredient, say "FUZE metamaterial" or "proprietary metamaterial antimicrobial treatment"
 - Standards we cite: AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743
 - Certifications we cite: OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered (federal), California EPA approved Q1 2026, PFAS-free
-- Tiers: F1 (100 washes), F2 (75), F3 (50), F4 (25)
+- Levels: F1 (1.0 mg/kg), F2 (0.75), F3 (0.5), F4 (0.25). Every level is permanent. Never tie a level to a number of washes
 
 Background knowledge:
 ${FUZE_KNOWLEDGE.slice(0, 4000)}

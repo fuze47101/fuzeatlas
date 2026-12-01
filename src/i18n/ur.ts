@@ -88,7 +88,8 @@ const ur: Translations = {
     groupLabPortal: "لیب پورٹل",
     allModules: "تمام ماڈیولز (ہوم)",
     module: "ماڈیول",
-    pickModuleHint: "دائیں جانب کے کارڈز سے ایک ماڈیول منتخب کریں۔ سائڈ بار صرف اس ماڈیول کے ٹولز پر فوکس کرے گا۔ ماڈیولز تبدیل کرنے کے لیے کبھی بھی \"ہوم\" پر کلک کریں۔",
+    pickModuleHint:
+      'دائیں جانب کے کارڈز سے ایک ماڈیول منتخب کریں۔ سائڈ بار صرف اس ماڈیول کے ٹولز پر فوکس کرے گا۔ ماڈیولز تبدیل کرنے کے لیے کبھی بھی "ہوم" پر کلک کریں۔',
     viewAs: "بطور دیکھیں...",
     exitViewAs: "دیکھنا ختم کریں",
     viewAsSwitching: "تبدیل ہو رہا ہے...",
@@ -233,7 +234,8 @@ const ur: Translations = {
     loading: "برانڈز لوڈ ہو رہے ہیں...",
     hasLinkedRecords: "اس برانڈ میں",
     deleteMayFail: "منسلک ریکارڈز ہونے پر حذف ناکام ہو سکتا ہے۔",
-    noLinkedRecords: "اس برانڈ میں کوئی منسلک ریکارڈ نہیں ہے اور محفوظ طریقے سے حذف کیا جا سکتا ہے۔",
+    noLinkedRecords:
+      "اس برانڈ میں کوئی منسلک ریکارڈ نہیں ہے اور محفوظ طریقے سے حذف کیا جا سکتا ہے۔",
     brandNameRequired: "برانڈ کا نام ضروری ہے",
     createBrandFailed: "برانڈ بنانے میں ناکام",
     notFound: "نہیں ملا",
@@ -573,7 +575,8 @@ const ur: Translations = {
     saveContacts: "رابطے برانڈ میں محفوظ کریں",
     dualAiResearching: "Dual-AI {name} پر تحقیق کر رہا ہے...",
     readyToResearch: "{name} پر تحقیق کے لیے تیار",
-    readyDescription: "AI سے اس برانڈ کا تجزیہ کرانے اور اہم رابطے، مواقع اور فروخت کے زاویے تلاش کرنے کے لیے 'تحقیق شروع کریں' پر کلک کریں۔",
+    readyDescription:
+      "AI سے اس برانڈ کا تجزیہ کرانے اور اہم رابطے، مواقع اور فروخت کے زاویے تلاش کرنے کے لیے 'تحقیق شروع کریں' پر کلک کریں۔",
     companyOverview: "کمپنی کا جائزہ",
     keyDecisionMakers: "اہم فیصلہ ساز",
     opportunityAnalysis: "مواقع کا تجزیہ",
@@ -616,7 +619,8 @@ const ur: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "CSV درآمد",
-    subtitle: "CSV ایکسپورٹ اپلوڈ کریں۔ ہم کپڑے بنائیں/اپ ڈیٹ کریں گے، FUZE # موجود ہونے پر جمع بنائیں گے اور ٹریس ایبلٹی کے لیے ہر قطار SourceRecord میں محفوظ کریں گے۔",
+    subtitle:
+      "CSV ایکسپورٹ اپلوڈ کریں۔ ہم کپڑے بنائیں/اپ ڈیٹ کریں گے، FUZE # موجود ہونے پر جمع بنائیں گے اور ٹریس ایبلٹی کے لیے ہر قطار SourceRecord میں محفوظ کریں گے۔",
     sourceLabel: "ماخذ ٹیبل لیبل",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "CSV فائل",
@@ -674,16 +678,20 @@ const ur: Translations = {
     signInBtn: "سائن ان",
     setupHelp: "یہ پہلا ایڈمن اکاؤنٹ بناتا ہے۔ آپ بعد میں سیٹنگز سے مزید صارفین شامل کر سکتے ہیں۔",
     brandAccessTitle: "برانڈ پارٹنر رسائی",
-    brandAccessDesc: "کیا آپ اینٹی مائکروبیل ٹیکسٹائل حل تلاش کرنے والے برانڈ ہیں؟ اپنے کپڑوں، ٹیسٹ کے نتائج دیکھنے اور FUZE پروگرام کا انتظام کرنے کے لیے رسائی کی درخواست کریں۔",
+    brandAccessDesc:
+      "کیا آپ اینٹی مائکروبیل ٹیکسٹائل حل تلاش کرنے والے برانڈ ہیں؟ اپنے کپڑوں، ٹیسٹ کے نتائج دیکھنے اور FUZE پروگرام کا انتظام کرنے کے لیے رسائی کی درخواست کریں۔",
     requestBrandAccess: "برانڈ رسائی کی درخواست کریں",
     factoryAccessTitle: "فیکٹری / مل رسائی",
-    factoryAccessDesc: "کیا آپ ٹیکسٹائل مل یا فیکٹری پارٹنر ہیں؟ کپڑے جمع کرانے، FUZE ٹیسٹنگ کی درخواست کرنے، نتائج ٹریک کرنے اور پیداوار کا انتظام کرنے کے لیے رجسٹر کریں۔",
+    factoryAccessDesc:
+      "کیا آپ ٹیکسٹائل مل یا فیکٹری پارٹنر ہیں؟ کپڑے جمع کرانے، FUZE ٹیسٹنگ کی درخواست کرنے، نتائج ٹریک کرنے اور پیداوار کا انتظام کرنے کے لیے رجسٹر کریں۔",
     requestFactoryAccess: "فیکٹری رسائی کی درخواست کریں",
     labAccessTitle: "لیب رسائی",
-    labAccessDesc: "کیا آپ ٹیسٹنگ لیبارٹری ہیں؟ اپنا ٹیسٹ کیٹلاگ، قیمتیں منظم کرنے اور FUZE صارفین سے ٹیسٹ کی درخواستیں وصول کرنے کے لیے رجسٹر کریں۔",
+    labAccessDesc:
+      "کیا آپ ٹیسٹنگ لیبارٹری ہیں؟ اپنا ٹیسٹ کیٹلاگ، قیمتیں منظم کرنے اور FUZE صارفین سے ٹیسٹ کی درخواستیں وصول کرنے کے لیے رجسٹر کریں۔",
     requestLabAccess: "لیب رسائی کی درخواست",
     faqTitle: "FUZE عمومی سوالات اور علم کی بنیاد",
-    faqDesc: "FUZE اینٹی مائکروبیل ٹیکنالوجی کے بارے میں سوالات ہیں؟ ہماری علم کی بنیاد میں تلاش کریں۔",
+    faqDesc:
+      "FUZE اینٹی مائکروبیل ٹیکنالوجی کے بارے میں سوالات ہیں؟ ہماری علم کی بنیاد میں تلاش کریں۔",
     faqPlaceholder: "مثال: FUZE میٹامیٹیریل ریشے سے کیسے جڑتا ہے؟",
     faqSearch: "تلاش",
     tagline: "اینٹی مائکروبیل ٹیکسٹائل انٹیلیجنس پلیٹ فارم",
@@ -749,11 +757,239 @@ const ur: Translations = {
     notesPlaceholder: "آپ کی پروگرام کی ضروریات کے بارے میں آپ ہمیں اور کیا بتانا چاہیں گے...",
     footer: "FUZE Biotech Inc. · ٹیکسٹائل انٹیلی جنس پلیٹ فارم",
   },
-  home: { goodMorning: "صبح بخیر", goodAfternoon: "دوپہر بخیر", goodEvening: "شام بخیر", subtitle: "شروع کرنے کے لیے ماڈیول منتخب کریں۔ بائیں نیویگیشن خودکار طور پر سوئچ ہو جائے گی۔", quickJump: "تیز جمپ", bizDev: "کاروباری ترقی", bizDevBlurb: "Lead, کسٹمر, آؤٹ ریچ, آمدنی", salesPipeline: "سیلز & پائپ لائن", salesPipelineBlurb: "BD Wizard, ترتیب, قیمت", operations: "آپریشنز", operationsBlurb: "آرڈرز, اسٹاک, شپنگ, کھپت", qualityLabs: "کوالٹی & لیبز", qualityLabsBlurb: "کپڑا, ریسیپی, جانچ, سرٹیفکیشن", partners: "شراکت دار", partnersBlurb: "برانڈز, فیکٹریز, ڈسٹری بیوٹرز", resources: "وسائل & دستاویزات", resourcesBlurb: "دستاویز لائبریری, SDS/TDS/COA, قیمت", admin: "ایڈمن", adminBlurb: "صارفین, ترتیبات, آڈٹ لاگ, اجازتیں" },
-  modules: { bdWizard: "BD Wizard", bdSequences: "BD ترتیب", bdScoreboard: "BD اسکور بورڈ", bdFunnel: "BD funnel", bdCalendar: "BD کیلنڈر", bdPlaybooks: "BD playbook", brandPipeline: "برانڈ پائپ لائن", brandDiscovery: "برانڈ تلاش", contactHygiene: "رابطہ صفائی", conversionTracking: "تبدیلی ٹریکنگ", pricingVolume: "قیمت & حجم", invoices: "انوائسز", myTasks: "میرے کام", meetings: "ملاقاتیں", kpiDashboard: "KPI ڈیش بورڈ", submissions: "جمع کرائیں", tests: "ٹیسٹ", ordersDashboard: "آرڈر ڈیش بورڈ", productionBatches: "پروڈکشن بیچز", worldwideInventory: "عالمی انوینٹری", consumptionReorder: "کھپت & دوبارہ آرڈر", distributorRestocks: "ڈسٹری بیوٹر ری اسٹاک", sampleTracking: "نمونہ ٹریکنگ", shippingDocs: "شپنگ دستاویزات", commandCenter: "کمانڈ سینٹر", supplyChainGlobe: "سپلائی چین گلوب", fabrics: "کپڑے", fabricIntake: "کپڑا انٹیک", fuzeFabricLibrary: "FUZE کپڑا لائبریری", recipeLibrary: "ریسیپی لائبریری", recipeCalculator: "ریسیپی کیلکولیٹر", recipeBenchSop: "ریسیپی بینچ SOP", icpSamplePrep: "ICP نمونہ تیاری", icpPrepSop: "ICP تیاری SOP", testRequests: "ٹیسٹ کی درخواستیں", ongoingTests: "جاری ٹیسٹ", sampleTrials: "نمونہ آزمائشیں", testRepository: "ٹیسٹ ذخیرہ", interLabVariance: "لیبز کے درمیان فرق", labReviewQueue: "لیب جائزہ قطار", testCatalogPricing: "ٹیسٹ کیٹلاگ & قیمت", solarisIrTest: "Solaris IR ٹیسٹ (FZ-500)", brandPartners: "برانڈ شراکت دار", factories: "فیکٹریز", distributors: "ڈسٹری بیوٹرز", distributorDocuments: "ڈسٹری بیوٹر دستاویزات", labs: "لیبز", documentLibrary: "دستاویز لائبریری", productDocuments: "پراڈکٹ دستاویزات (TDS/SDS/COA)", sows: "SOW", pricingCalculator: "قیمت کیلکولیٹر", applicationCalculator: "اپلیکیشن کیلکولیٹر", fuzeBasics: "FUZE بنیادی باتیں", howFuzeWorks: "FUZE کیسے کام کرتا ہے", lifeCycleAnalysis: "زندگی کا چکر تجزیہ", testingValidation: "ٹیسٹنگ & توثیق", performanceStack: "کارکردگی (F1–F4)", fuzeStory: "FUZE کہانی", applicationMethods: "اپلیکیشن طریقے", sustainabilityReport: "پائیداری رپورٹ", pressKit: "پریس کٹ (ایڈمن)", publicClaims: "عوامی دعوے", complianceCertifications: "تعمیل & سرٹیفکیشن", marketLandscape: "مارکیٹ منظر", weeklySummary: "ہفتہ وار خلاصہ", weeklyExecReview: "ہفتہ وار ایگزیکٹو جائزہ", fuzeAiFaq: "FUZE AI FAQ", myProfile: "میرا پروفائل", notifications: "اطلاعات", userManagement: "صارف انتظام", accessRequests: "رسائی کی درخواستیں", availabilitySettings: "دستیابی کی ترتیبات", exchangeRates: "ایکسچینج ریٹ", emailTemplates: "ای میل ٹیمپلیٹس", auditLog: "آڈٹ لاگ", orders: "آرڈرز", pipeline: "پائپ لائن", documents: "دستاویزات", education: "تعلیم", testResults: "ٹیسٹ کے نتائج", contacts: "رابطے", documentCenter: "دستاویز مرکز", bookMeeting: "میٹنگ بک کریں", factorySearch: "فیکٹری تلاش", pricingEnvironment: "قیمت & ماحول", sustainability: "پائیداری", esgImpactReport: "ESG اثر رپورٹ", submitFabric: "کپڑا جمع کرائیں", fabricsAndSubmissions: "کپڑے & جمع کرائیں", uploadTestReport: "ٹیسٹ رپورٹ اپ لوڈ", requestTest: "ٹیسٹ کی درخواست", myRequests: "میری درخواستیں", orderFuze: "FUZE آرڈر", pricing: "قیمت", restockFromFuze: "FUZE سے ری اسٹاک", factoryOrders: "فیکٹری آرڈرز", subDistributorOrders: "ذیلی ڈسٹری بیوٹر آرڈرز", inventoryPricing: "انوینٹری & قیمت", fabricPortfolio: "کپڑا پورٹ فولیو", applyForTest: "ٹیسٹ کے لیے درخواست", testReports: "ٹیسٹ رپورٹس", brandPipelineLeads: "برانڈ پائپ لائن (Lead)", recipeSearch: "ریسیپی تلاش", testCatalog: "ٹیسٹ کیٹلاگ", uploadReports: "رپورٹس اپ لوڈ", uploadHistory: "اپ لوڈ تاریخ", formsAndDocuments: "فارمز & دستاویزات", labProfile: "لیب پروفائل" },
-  accounts: { title: "اکاؤنٹس", subtitle: "Lead مرحلے سے گزرنے والے برانڈز۔", searchPlaceholder: "نام یا رابطے سے اکاؤنٹ تلاش کریں…", empty: "اس منظر میں ابھی کوئی اکاؤنٹ نہیں", emptyBlurb: "اکاؤنٹس اس وقت نظر آتے ہیں جب برانڈز LEAD سے PRESENTATION پر جاتے ہیں۔", backToPipeline: "برانڈ پائپ لائن پر جائیں", backToLead: "← Lead پر واپس", stagePresentation: "پیشکش", stageBrandTesting: "برانڈ ٹیسٹنگ", stageFactoryOnboarding: "فیکٹری آن بورڈنگ", stageFactoryTesting: "فیکٹری ٹیسٹنگ", stageProduction: "پروڈکشن", stageBrandExpansion: "دوبارہ جوڑیں", stageCustomerWon: "کسٹمر جیتا" },
-  ordersDashboard: { title: "آرڈر ڈیش بورڈ", subtitle: "FUZE آرڈر پائپ لائن کا عالمی منظر۔", activeOrders: "فعال آرڈرز", pendingApproval: "منظوری زیر التواء", shippedWeek: "اس ہفتے بھیجا گیا", shippedMonth: "بھیجا گیا (30 دن)", consumed: "کھپت (30 دن)", fabricTreated: "کپڑا علاج شدہ", openPipeline: "کھلی پائپ لائن", litersInFlight: "L سفر میں", distributorStock: "ڈسٹری بیوٹر اسٹاک", globalWarehouses: "عالمی گودام", restockOpen: "کھلے ری اسٹاک آرڈرز", lowStock: "کم اسٹاک ڈسٹری بیوٹرز", belowReorder: "دوبارہ آرڈر پوائنٹ سے کم", byStatus: "حالت کے مطابق آرڈرز", weeklyVolume: "ہفتہ وار شپنگ حجم", barHeightHint: "بار کی اونچائی = بھیجے گئے لیٹر", topFactories: "اعلیٰ فیکٹریز (90 دن)", topBrands: "اعلیٰ برانڈز (90 دن)", attention: "توجہ درکار آرڈرز", restockInFlight: "سفر میں ری اسٹاک", recentEvents: "حالیہ زندگی کے چکر کے واقعات", statusDraft: "مسودہ", statusQuoted: "اقتباس", statusPendingApproval: "منظوری زیر التواء", statusApproved: "منظور شدہ", statusProcessing: "پروسیسنگ", statusShipped: "بھیجا گیا", statusDelivered: "پہنچایا گیا", statusCancelled: "منسوخ", noFactoryOrders: "گزشتہ 90 دنوں میں کوئی فیکٹری آرڈر نہیں۔", noBrandAllocations: "گزشتہ 90 دنوں میں کوئی برانڈ مختص نہیں۔", noActionable: "کوئی کھلے آرڈرز نہیں۔ 🎉", aboveReorder: "تمام ڈسٹری بیوٹرز دوبارہ آرڈر پوائنٹ سے اوپر ہیں۔ ✓", noRestockInFlight: "کوئی کھلے ری اسٹاک آرڈرز نہیں۔", noRecentEvents: "کوئی حالیہ واقعات نہیں۔", ordersWord: "آرڈرز", colOrder: "آرڈر", colFactory: "فیکٹری", colBrand: "برانڈ", colVolume: "حجم", colValue: "قدر", colDistributor: "ڈسٹری بیوٹر", colStatus: "حالت", tagsSuffix: "ٹیگز", directUSA: "براہ راست USA", reorderAtPrefix: "دوبارہ آرڈر", loadContext: "آرڈر ڈیش بورڈ لوڈ", loadFailed: "آرڈر ڈیش بورڈ لوڈ نہیں ہو سکا", networkError: "آرڈر ڈیش بورڈ لوڈ کرتے وقت نیٹ ورک کی خرابی۔", noData: "کوئی ڈیٹا واپس نہیں آیا۔" },
-  distributorRestockAdmin: { title: "ڈسٹری بیوٹر ری اسٹاک انتظام", subtitle: "FUZE → قیمت، اسٹاک کی سطح اور آرڈر کی تکمیل", activeDistributors: "فعال ڈسٹری بیوٹرز", openOrders: "کھلے آرڈرز", distributorStockGlobal: "ڈسٹری بیوٹر اسٹاک (عالمی)", openOrderSingular: "کھلا آرڈر", openOrderPlural: "کھلے آرڈرز", fuzePricing: "FUZE قیمت", stockOnHand: "ہاتھ میں اسٹاک", openOrdersHeader: "کھلے آرڈرز", edit: "ترمیم", cancel: "منسوخ", save: "محفوظ", pricePerL: "فی L قیمت", pricingNotesPlaceholder: "قیمت کے نوٹس (اختیاری)", savePricing: "قیمت محفوظ", noPricingSet: "⚠ قیمت مقرر نہیں", perLiter: "/لیٹر", litersPh: "لیٹر", bottlesPh: "بوتلیں", reorderAtPh: "دوبارہ آرڈر", saveInventory: "انوینٹری محفوظ", bottlesSuffix: "بوتلیں", reorderAtPrefix: "دوبارہ آرڈر", lowFlag: "· کم", trackingLabel: "ٹریکنگ:", cancelBtn: "منسوخ", trackingNumPh: "ٹریکنگ #", carrierPh: "کیریئر (DHL, FedEx…)", markShipped: "بھیجا گیا کے طور پر نشان زد کریں" },
+  home: {
+    goodMorning: "صبح بخیر",
+    goodAfternoon: "دوپہر بخیر",
+    goodEvening: "شام بخیر",
+    subtitle: "شروع کرنے کے لیے ماڈیول منتخب کریں۔ بائیں نیویگیشن خودکار طور پر سوئچ ہو جائے گی۔",
+    quickJump: "تیز جمپ",
+    bizDev: "کاروباری ترقی",
+    bizDevBlurb: "Lead, کسٹمر, آؤٹ ریچ, آمدنی",
+    salesPipeline: "سیلز & پائپ لائن",
+    salesPipelineBlurb: "BD Wizard, ترتیب, قیمت",
+    operations: "آپریشنز",
+    operationsBlurb: "آرڈرز, اسٹاک, شپنگ, کھپت",
+    qualityLabs: "کوالٹی & لیبز",
+    qualityLabsBlurb: "کپڑا, ریسیپی, جانچ, سرٹیفکیشن",
+    partners: "شراکت دار",
+    partnersBlurb: "برانڈز, فیکٹریز, ڈسٹری بیوٹرز",
+    resources: "وسائل & دستاویزات",
+    resourcesBlurb: "دستاویز لائبریری, SDS/TDS/COA, قیمت",
+    admin: "ایڈمن",
+    adminBlurb: "صارفین, ترتیبات, آڈٹ لاگ, اجازتیں",
+  },
+  modules: {
+    bdWizard: "BD Wizard",
+    bdSequences: "BD ترتیب",
+    bdScoreboard: "BD اسکور بورڈ",
+    bdFunnel: "BD funnel",
+    bdCalendar: "BD کیلنڈر",
+    bdPlaybooks: "BD playbook",
+    brandPipeline: "برانڈ پائپ لائن",
+    brandDiscovery: "برانڈ تلاش",
+    contactHygiene: "رابطہ صفائی",
+    conversionTracking: "تبدیلی ٹریکنگ",
+    pricingVolume: "قیمت & حجم",
+    invoices: "انوائسز",
+    myTasks: "میرے کام",
+    meetings: "ملاقاتیں",
+    kpiDashboard: "KPI ڈیش بورڈ",
+    submissions: "جمع کرائیں",
+    tests: "ٹیسٹ",
+    ordersDashboard: "آرڈر ڈیش بورڈ",
+    productionBatches: "پروڈکشن بیچز",
+    worldwideInventory: "عالمی انوینٹری",
+    consumptionReorder: "کھپت & دوبارہ آرڈر",
+    distributorRestocks: "ڈسٹری بیوٹر ری اسٹاک",
+    sampleTracking: "نمونہ ٹریکنگ",
+    shippingDocs: "شپنگ دستاویزات",
+    commandCenter: "کمانڈ سینٹر",
+    supplyChainGlobe: "سپلائی چین گلوب",
+    fabrics: "کپڑے",
+    fabricIntake: "کپڑا انٹیک",
+    fuzeFabricLibrary: "FUZE کپڑا لائبریری",
+    recipeLibrary: "ریسیپی لائبریری",
+    recipeCalculator: "ریسیپی کیلکولیٹر",
+    recipeBenchSop: "ریسیپی بینچ SOP",
+    icpSamplePrep: "ICP نمونہ تیاری",
+    icpPrepSop: "ICP تیاری SOP",
+    testRequests: "ٹیسٹ کی درخواستیں",
+    ongoingTests: "جاری ٹیسٹ",
+    sampleTrials: "نمونہ آزمائشیں",
+    testRepository: "ٹیسٹ ذخیرہ",
+    interLabVariance: "لیبز کے درمیان فرق",
+    labReviewQueue: "لیب جائزہ قطار",
+    testCatalogPricing: "ٹیسٹ کیٹلاگ & قیمت",
+    solarisIrTest: "Solaris IR ٹیسٹ (FZ-500)",
+    brandPartners: "برانڈ شراکت دار",
+    factories: "فیکٹریز",
+    distributors: "ڈسٹری بیوٹرز",
+    distributorDocuments: "ڈسٹری بیوٹر دستاویزات",
+    labs: "لیبز",
+    documentLibrary: "دستاویز لائبریری",
+    productDocuments: "پراڈکٹ دستاویزات (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "قیمت کیلکولیٹر",
+    applicationCalculator: "اپلیکیشن کیلکولیٹر",
+    fuzeBasics: "FUZE بنیادی باتیں",
+    howFuzeWorks: "FUZE کیسے کام کرتا ہے",
+    lifeCycleAnalysis: "زندگی کا چکر تجزیہ",
+    testingValidation: "ٹیسٹنگ & توثیق",
+    performanceStack: "کارکردگی (F1–F4)",
+    fuzeStory: "FUZE کہانی",
+    applicationMethods: "اپلیکیشن طریقے",
+    sustainabilityReport: "پائیداری رپورٹ",
+    pressKit: "پریس کٹ (ایڈمن)",
+    publicClaims: "عوامی دعوے",
+    complianceCertifications: "تعمیل & سرٹیفکیشن",
+    marketLandscape: "مارکیٹ منظر",
+    weeklySummary: "ہفتہ وار خلاصہ",
+    weeklyExecReview: "ہفتہ وار ایگزیکٹو جائزہ",
+    fuzeAiFaq: "FUZE AI FAQ",
+    myProfile: "میرا پروفائل",
+    notifications: "اطلاعات",
+    userManagement: "صارف انتظام",
+    accessRequests: "رسائی کی درخواستیں",
+    availabilitySettings: "دستیابی کی ترتیبات",
+    exchangeRates: "ایکسچینج ریٹ",
+    emailTemplates: "ای میل ٹیمپلیٹس",
+    auditLog: "آڈٹ لاگ",
+    orders: "آرڈرز",
+    pipeline: "پائپ لائن",
+    documents: "دستاویزات",
+    education: "تعلیم",
+    testResults: "ٹیسٹ کے نتائج",
+    contacts: "رابطے",
+    documentCenter: "دستاویز مرکز",
+    bookMeeting: "میٹنگ بک کریں",
+    factorySearch: "فیکٹری تلاش",
+    pricingEnvironment: "قیمت & ماحول",
+    sustainability: "پائیداری",
+    esgImpactReport: "ESG اثر رپورٹ",
+    submitFabric: "کپڑا جمع کرائیں",
+    fabricsAndSubmissions: "کپڑے & جمع کرائیں",
+    uploadTestReport: "ٹیسٹ رپورٹ اپ لوڈ",
+    requestTest: "ٹیسٹ کی درخواست",
+    myRequests: "میری درخواستیں",
+    orderFuze: "FUZE آرڈر",
+    pricing: "قیمت",
+    restockFromFuze: "FUZE سے ری اسٹاک",
+    factoryOrders: "فیکٹری آرڈرز",
+    subDistributorOrders: "ذیلی ڈسٹری بیوٹر آرڈرز",
+    inventoryPricing: "انوینٹری & قیمت",
+    fabricPortfolio: "کپڑا پورٹ فولیو",
+    applyForTest: "ٹیسٹ کے لیے درخواست",
+    testReports: "ٹیسٹ رپورٹس",
+    brandPipelineLeads: "برانڈ پائپ لائن (Lead)",
+    recipeSearch: "ریسیپی تلاش",
+    testCatalog: "ٹیسٹ کیٹلاگ",
+    uploadReports: "رپورٹس اپ لوڈ",
+    uploadHistory: "اپ لوڈ تاریخ",
+    formsAndDocuments: "فارمز & دستاویزات",
+    labProfile: "لیب پروفائل",
+  },
+  accounts: {
+    title: "اکاؤنٹس",
+    subtitle: "Lead مرحلے سے گزرنے والے برانڈز۔",
+    searchPlaceholder: "نام یا رابطے سے اکاؤنٹ تلاش کریں…",
+    empty: "اس منظر میں ابھی کوئی اکاؤنٹ نہیں",
+    emptyBlurb: "اکاؤنٹس اس وقت نظر آتے ہیں جب برانڈز LEAD سے PRESENTATION پر جاتے ہیں۔",
+    backToPipeline: "برانڈ پائپ لائن پر جائیں",
+    backToLead: "← Lead پر واپس",
+    stagePresentation: "پیشکش",
+    stageBrandTesting: "برانڈ ٹیسٹنگ",
+    stageFactoryOnboarding: "فیکٹری آن بورڈنگ",
+    stageFactoryTesting: "فیکٹری ٹیسٹنگ",
+    stageProduction: "پروڈکشن",
+    stageBrandExpansion: "دوبارہ جوڑیں",
+    stageCustomerWon: "کسٹمر جیتا",
+  },
+  ordersDashboard: {
+    title: "آرڈر ڈیش بورڈ",
+    subtitle: "FUZE آرڈر پائپ لائن کا عالمی منظر۔",
+    activeOrders: "فعال آرڈرز",
+    pendingApproval: "منظوری زیر التواء",
+    shippedWeek: "اس ہفتے بھیجا گیا",
+    shippedMonth: "بھیجا گیا (30 دن)",
+    consumed: "کھپت (30 دن)",
+    fabricTreated: "کپڑا علاج شدہ",
+    openPipeline: "کھلی پائپ لائن",
+    litersInFlight: "L سفر میں",
+    distributorStock: "ڈسٹری بیوٹر اسٹاک",
+    globalWarehouses: "عالمی گودام",
+    restockOpen: "کھلے ری اسٹاک آرڈرز",
+    lowStock: "کم اسٹاک ڈسٹری بیوٹرز",
+    belowReorder: "دوبارہ آرڈر پوائنٹ سے کم",
+    byStatus: "حالت کے مطابق آرڈرز",
+    weeklyVolume: "ہفتہ وار شپنگ حجم",
+    barHeightHint: "بار کی اونچائی = بھیجے گئے لیٹر",
+    topFactories: "اعلیٰ فیکٹریز (90 دن)",
+    topBrands: "اعلیٰ برانڈز (90 دن)",
+    attention: "توجہ درکار آرڈرز",
+    restockInFlight: "سفر میں ری اسٹاک",
+    recentEvents: "حالیہ زندگی کے چکر کے واقعات",
+    statusDraft: "مسودہ",
+    statusQuoted: "اقتباس",
+    statusPendingApproval: "منظوری زیر التواء",
+    statusApproved: "منظور شدہ",
+    statusProcessing: "پروسیسنگ",
+    statusShipped: "بھیجا گیا",
+    statusDelivered: "پہنچایا گیا",
+    statusCancelled: "منسوخ",
+    noFactoryOrders: "گزشتہ 90 دنوں میں کوئی فیکٹری آرڈر نہیں۔",
+    noBrandAllocations: "گزشتہ 90 دنوں میں کوئی برانڈ مختص نہیں۔",
+    noActionable: "کوئی کھلے آرڈرز نہیں۔ 🎉",
+    aboveReorder: "تمام ڈسٹری بیوٹرز دوبارہ آرڈر پوائنٹ سے اوپر ہیں۔ ✓",
+    noRestockInFlight: "کوئی کھلے ری اسٹاک آرڈرز نہیں۔",
+    noRecentEvents: "کوئی حالیہ واقعات نہیں۔",
+    ordersWord: "آرڈرز",
+    colOrder: "آرڈر",
+    colFactory: "فیکٹری",
+    colBrand: "برانڈ",
+    colVolume: "حجم",
+    colValue: "قدر",
+    colDistributor: "ڈسٹری بیوٹر",
+    colStatus: "حالت",
+    tagsSuffix: "ٹیگز",
+    directUSA: "براہ راست USA",
+    reorderAtPrefix: "دوبارہ آرڈر",
+    loadContext: "آرڈر ڈیش بورڈ لوڈ",
+    loadFailed: "آرڈر ڈیش بورڈ لوڈ نہیں ہو سکا",
+    networkError: "آرڈر ڈیش بورڈ لوڈ کرتے وقت نیٹ ورک کی خرابی۔",
+    noData: "کوئی ڈیٹا واپس نہیں آیا۔",
+  },
+  distributorRestockAdmin: {
+    title: "ڈسٹری بیوٹر ری اسٹاک انتظام",
+    subtitle: "FUZE → قیمت، اسٹاک کی سطح اور آرڈر کی تکمیل",
+    activeDistributors: "فعال ڈسٹری بیوٹرز",
+    openOrders: "کھلے آرڈرز",
+    distributorStockGlobal: "ڈسٹری بیوٹر اسٹاک (عالمی)",
+    openOrderSingular: "کھلا آرڈر",
+    openOrderPlural: "کھلے آرڈرز",
+    fuzePricing: "FUZE قیمت",
+    stockOnHand: "ہاتھ میں اسٹاک",
+    openOrdersHeader: "کھلے آرڈرز",
+    edit: "ترمیم",
+    cancel: "منسوخ",
+    save: "محفوظ",
+    pricePerL: "فی L قیمت",
+    pricingNotesPlaceholder: "قیمت کے نوٹس (اختیاری)",
+    savePricing: "قیمت محفوظ",
+    noPricingSet: "⚠ قیمت مقرر نہیں",
+    perLiter: "/لیٹر",
+    litersPh: "لیٹر",
+    bottlesPh: "بوتلیں",
+    reorderAtPh: "دوبارہ آرڈر",
+    saveInventory: "انوینٹری محفوظ",
+    bottlesSuffix: "بوتلیں",
+    reorderAtPrefix: "دوبارہ آرڈر",
+    lowFlag: "· کم",
+    trackingLabel: "ٹریکنگ:",
+    cancelBtn: "منسوخ",
+    trackingNumPh: "ٹریکنگ #",
+    carrierPh: "کیریئر (DHL, FedEx…)",
+    markShipped: "بھیجا گیا کے طور پر نشان زد کریں",
+  },
   distributorPortal: {
     crumb: "ڈسٹری بیوٹر پورٹل",
     landing: {
@@ -843,8 +1079,7 @@ const ur: Translations = {
     restock: {
       crumbCurrent: "ری اسٹاک",
       pageTitle: "FUZE سے ری اسٹاک",
-      pageSubtitle:
-        "Salt Lake City میں FUZE Direct سے کاربوائے، گیلورڈ یا کنٹینر آرڈر کریں۔",
+      pageSubtitle: "Salt Lake City میں FUZE Direct سے کاربوائے، گیلورڈ یا کنٹینر آرڈر کریں۔",
     },
     restockNew: {
       crumbCurrent: "نیا",
@@ -866,8 +1101,7 @@ const ur: Translations = {
     fabricsList: {
       crumbCurrent: "فیبرک",
       pageTitle: "ٹیسٹ شدہ فیبرک",
-      pageSubtitle:
-        "ہر فیبرک جو آپ کی ڈسٹری بیوٹر پائپ لائن سے گزرا ہے — جمع کرنا، علاج، ٹیسٹ۔",
+      pageSubtitle: "ہر فیبرک جو آپ کی ڈسٹری بیوٹر پائپ لائن سے گزرا ہے — جمع کرنا، علاج، ٹیسٹ۔",
     },
     inventoryView: {
       crumbCurrent: "انوینٹری",
@@ -883,8 +1117,7 @@ const ur: Translations = {
     documentsPage: {
       crumbCurrent: "دستاویزات",
       pageTitle: "دستاویزات",
-      pageSubtitle:
-        "تعمیل کا پیک، C of A، BOL، کسٹمز اور درآمد/برآمد کی دستاویزات۔",
+      pageSubtitle: "تعمیل کا پیک، C of A، BOL، کسٹمز اور درآمد/برآمد کی دستاویزات۔",
     },
     testRequestPage: {
       crumbCurrent: "ٹیسٹ کے لیے درخواست",
@@ -931,13 +1164,79 @@ const ur: Translations = {
         "ٹیم کے ساتھیوں کو دعوت دیں، کرداروں کا انتظام کریں، اور رخصت ہونے والے ارکان کے لیے رسائی واپس لیں۔",
     },
   },
-  restock: { title: "FUZE سے ری اسٹاک", subtitle: "Salt Lake City ہیڈکوارٹر سے براہ راست FUZE پراڈکٹ آرڈر کریں", yourPrice: "آپ کی FUZE قیمت", perLiter: "فی لیٹر", fobSlc: "FOB Salt Lake City", pricingNotSet: "قیمت مقرر نہیں", pricingNotSetBlurb: "قیمت مقرر کرنے کے لیے andrew@fuze47.com سے رابطہ کریں", newOrder: "نیا ری اسٹاک آرڈر", selectUnit: "یونٹ کی قسم منتخب کریں", quantity: "مقدار", shipTo: "رجسٹرڈ پتے پر بھیجیں", notes: "نوٹس (اختیاری)", submit: "منظوری کے لیے آرڈر جمع کرائیں", pricingRequired: "قیمت مقرر نہیں — FUZE HQ سے رابطہ کریں", summary: "آرڈر کا خلاصہ", total: "کل", history: "آرڈر کی تاریخ", noOrders: "ابھی تک کوئی ری اسٹاک آرڈر نہیں", confirmReceipt: "وصولی کی تصدیق کریں", unitCarboy: "Carboy", unitGaylord: "Gaylord", unit20: "20' کنٹینر", unit40: "40' کنٹینر", internationalMin: "بین الاقوامی ڈسٹری بیوٹرز: کم از کم 1 Gaylord (32 carboys / 608 L)", noShelfLife: "FUZE کی کوئی شیلف لائف نہیں", everyShipment: "ہر شپمنٹ میں QR کے ذریعے SDS اور COA شامل ہے", leadTime: "پیداواری وقت: عام طور پر 10-14 دن" },
-  batches: { title: "پروڈکشن بیچز", subtitle: "ہر بیچ کو ایک QR اسٹیکر ڈیزائن دیا جاتا ہے۔", newBatch: "+ نیا بیچ", logNew: "نیا پروڈکشن بیچ لاگ کریں", productionDate: "پروڈکشن کی تاریخ", volumeProduced: "پیدا شدہ حجم (L)", bottles: "بوتلیں (19 L)", concentration: "ارتکاز (mg/L)", coaUrl: "COA URL", qcPassed: "QC پاس", qcFailed: "QC ناکام", coaAttached: "COA منسلک", coaPending: "COA زیر التواء", ordersFilled: "آرڈرز پورے کیے گئے", totalScans: "کل اسکینز", stickerQr: "QR اسٹیکر", downloadPng: "PNG ڈاؤن لوڈ", editUpload: "ترمیم / COA اپ لوڈ", empty: "ابھی تک کوئی بیچز نہیں", emptyHint: "ہر پروڈکشن کو یہاں لاگ کریں۔" },
-  verify: { authRequired: "Atlas سائن ان درکار", authBlurb: "تفصیلات صرف Atlas صارفین کے لیے۔", logIn: "Atlas میں لاگ ان →", noAccountBlurb: "اکاؤنٹ نہیں؟ رابطہ کریں", notFoundTitle: "بیچ نہیں ملا", returnToAtlas: "Atlas پر واپس →", batchVerification: "بیچ کی توثیق", produced: "پیدا کیا گیا", batchDetails: "بیچ کی تفصیلات", bottlesFilled: "بھری ہوئی بوتلیں", documents: "دستاویزات", coa: "تجزیہ سرٹیفکیٹ (COA)", coaBlurb: "اس بیچ کی تصریحات کی توثیق", coaPendingNote: "اس بیچ کے لیے تجزیہ سرٹیفکیٹ ابھی اپ لوڈ نہیں ہوا۔", noDocs: "TDS / SDS ابھی اپ لوڈ نہیں ہوئے۔" },
+  restock: {
+    title: "FUZE سے ری اسٹاک",
+    subtitle: "Salt Lake City ہیڈکوارٹر سے براہ راست FUZE پراڈکٹ آرڈر کریں",
+    yourPrice: "آپ کی FUZE قیمت",
+    perLiter: "فی لیٹر",
+    fobSlc: "FOB Salt Lake City",
+    pricingNotSet: "قیمت مقرر نہیں",
+    pricingNotSetBlurb: "قیمت مقرر کرنے کے لیے andrew@fuze47.com سے رابطہ کریں",
+    newOrder: "نیا ری اسٹاک آرڈر",
+    selectUnit: "یونٹ کی قسم منتخب کریں",
+    quantity: "مقدار",
+    shipTo: "رجسٹرڈ پتے پر بھیجیں",
+    notes: "نوٹس (اختیاری)",
+    submit: "منظوری کے لیے آرڈر جمع کرائیں",
+    pricingRequired: "قیمت مقرر نہیں — FUZE HQ سے رابطہ کریں",
+    summary: "آرڈر کا خلاصہ",
+    total: "کل",
+    history: "آرڈر کی تاریخ",
+    noOrders: "ابھی تک کوئی ری اسٹاک آرڈر نہیں",
+    confirmReceipt: "وصولی کی تصدیق کریں",
+    unitCarboy: "Carboy",
+    unitGaylord: "Gaylord",
+    unit20: "20' کنٹینر",
+    unit40: "40' کنٹینر",
+    internationalMin: "بین الاقوامی ڈسٹری بیوٹرز: کم از کم 1 Gaylord (32 carboys / 608 L)",
+    noShelfLife: "FUZE کی کوئی شیلف لائف نہیں",
+    everyShipment: "ہر شپمنٹ میں QR کے ذریعے SDS اور COA شامل ہے",
+    leadTime: "پیداواری وقت: عام طور پر 10-14 دن",
+  },
+  batches: {
+    title: "پروڈکشن بیچز",
+    subtitle: "ہر بیچ کو ایک QR اسٹیکر ڈیزائن دیا جاتا ہے۔",
+    newBatch: "+ نیا بیچ",
+    logNew: "نیا پروڈکشن بیچ لاگ کریں",
+    productionDate: "پروڈکشن کی تاریخ",
+    volumeProduced: "پیدا شدہ حجم (L)",
+    bottles: "بوتلیں (19 L)",
+    concentration: "ارتکاز (mg/L)",
+    coaUrl: "COA URL",
+    qcPassed: "QC پاس",
+    qcFailed: "QC ناکام",
+    coaAttached: "COA منسلک",
+    coaPending: "COA زیر التواء",
+    ordersFilled: "آرڈرز پورے کیے گئے",
+    totalScans: "کل اسکینز",
+    stickerQr: "QR اسٹیکر",
+    downloadPng: "PNG ڈاؤن لوڈ",
+    editUpload: "ترمیم / COA اپ لوڈ",
+    empty: "ابھی تک کوئی بیچز نہیں",
+    emptyHint: "ہر پروڈکشن کو یہاں لاگ کریں۔",
+  },
+  verify: {
+    authRequired: "Atlas سائن ان درکار",
+    authBlurb: "تفصیلات صرف Atlas صارفین کے لیے۔",
+    logIn: "Atlas میں لاگ ان →",
+    noAccountBlurb: "اکاؤنٹ نہیں؟ رابطہ کریں",
+    notFoundTitle: "بیچ نہیں ملا",
+    returnToAtlas: "Atlas پر واپس →",
+    batchVerification: "بیچ کی توثیق",
+    produced: "پیدا کیا گیا",
+    batchDetails: "بیچ کی تفصیلات",
+    bottlesFilled: "بھری ہوئی بوتلیں",
+    documents: "دستاویزات",
+    coa: "تجزیہ سرٹیفکیٹ (COA)",
+    coaBlurb: "اس بیچ کی تصریحات کی توثیق",
+    coaPendingNote: "اس بیچ کے لیے تجزیہ سرٹیفکیٹ ابھی اپ لوڈ نہیں ہوا۔",
+    noDocs: "TDS / SDS ابھی اپ لوڈ نہیں ہوئے۔",
+  },
   factoryPortal: {
     crumb: "فیکٹری پورٹل",
     welcomeBack: "خوش آمدید",
-    welcomeSubtitle: "اپنے FUZE کپڑے کے جمع کرانے کا انتظام کریں اور علاج کی پیش رفت کا سراغ لگائیں",
+    welcomeSubtitle:
+      "اپنے FUZE کپڑے کے جمع کرانے کا انتظام کریں اور علاج کی پیش رفت کا سراغ لگائیں",
     statActiveFabrics: "فعال کپڑے",
     statPendingSubmissions: "زیر التواء جمع",
     statCompletedTests: "مکمل ٹیسٹ",
@@ -1015,13 +1314,14 @@ const ur: Translations = {
       uploadFailed: "اپ لوڈ ناکام۔ براہ کرم دوبارہ کوشش کریں۔",
       savedBanner: "✓ فائل اپ لوڈ اور محفوظ ہو گئی",
       savedBlurb:
-        "آپ کی فائل سسٹم میں ہے۔ پارسر اعتماد ظاہر کرتا ہے کہ ہم نے کتنا ڈیٹا خودکار طور پر نکالا — 0% پر بھی، PDF محفوظ ہو جاتی ہے اور ایڈمن اس کا جائزہ لے گا۔ ٹیبل میں ⏳ \"جائزہ زیر التواء\" لیبل کے ساتھ ظاہر ہو گی۔",
+        'آپ کی فائل سسٹم میں ہے۔ پارسر اعتماد ظاہر کرتا ہے کہ ہم نے کتنا ڈیٹا خودکار طور پر نکالا — 0% پر بھی، PDF محفوظ ہو جاتی ہے اور ایڈمن اس کا جائزہ لے گا۔ ٹیبل میں ⏳ "جائزہ زیر التواء" لیبل کے ساتھ ظاہر ہو گی۔',
       parsedReport: "پارس شدہ رپورٹ",
       aiVisionBadge: "🧠 AI Vision",
       aiVisionBlurb:
         "PDF میں بہت کم یا کوئی ٹیکسٹ لیئر نہیں تھی (امیج سکین)۔ Claude AI ویژن نے براہ راست دستاویز پڑھی اور درج ذیل فیلڈز نکالیں۔ احتیاط سے جائزہ لیں — کم معیار کی سکینز میں نکالنا اعداد چھوڑ سکتا ہے یا غلط تشریح کر سکتا ہے۔",
       confidence: "{count}% اعتماد",
-      lowConfidence: "کم اعتماد پارسنگ۔ فارمیٹ ابھی تک سپورٹڈ نہ ہو۔ ایڈمن اپ لوڈ کی گئی فائل کا جائزہ لے گا۔",
+      lowConfidence:
+        "کم اعتماد پارسنگ۔ فارمیٹ ابھی تک سپورٹڈ نہ ہو۔ ایڈمن اپ لوڈ کی گئی فائل کا جائزہ لے گا۔",
       fieldTestType: "ٹیسٹ کی قسم",
       fieldReportNumber: "رپورٹ #",
       fieldLab: "لیب",
@@ -1038,19 +1338,22 @@ const ur: Translations = {
       colLab: "لیب · تاریخ",
       colAction: "عمل",
       statusPending: "⏳ جائزہ زیر التواء",
-      statusPendingTitle: "کامیابی سے محفوظ ہو گیا لیکن پارسر ڈیٹا نہیں نکال سکا۔ ایڈمن جائزہ لے گا اور لنک کرے گا۔",
+      statusPendingTitle:
+        "کامیابی سے محفوظ ہو گیا لیکن پارسر ڈیٹا نہیں نکال سکا۔ ایڈمن جائزہ لے گا اور لنک کرے گا۔",
       statusConfirmed: "✓ تصدیق شدہ",
       unlinked: "غیر منسلک",
       washes: "{count} دھلائی",
       factoryLabel: "فیکٹری: {code}",
       download: "↓ ڈاؤن لوڈ",
       awaitingReview: "ایڈمن جائزے کے منتظر",
-      footerNote: "پارسر خودکار طور پر لنک کرنے تک رپورٹیں \"غیر منسلک\" کے طور پر ظاہر ہوتی ہیں۔ اگر 24 گھنٹے سے زیادہ زیر التواء ہے، {email} پر لکھیں اور ہم دستی طور پر لنک کریں گے۔",
+      footerNote:
+        'پارسر خودکار طور پر لنک کرنے تک رپورٹیں "غیر منسلک" کے طور پر ظاہر ہوتی ہیں۔ اگر 24 گھنٹے سے زیادہ زیر التواء ہے، {email} پر لکھیں اور ہم دستی طور پر لنک کریں گے۔',
     },
     network: {
       crumbCurrent: "برانڈ نیٹ ورک",
       pageTitle: "برانڈ نیٹ ورک",
-      pageSubtitle: "Atlas کے ذریعے آپ جن برانڈز کو سپلائی کرتے ہیں، نیز زیر التواء دعوت نامے۔ برانڈ کی سپلائی چین میں شامل ہونے کے لیے دعوت قبول کریں۔",
+      pageSubtitle:
+        "Atlas کے ذریعے آپ جن برانڈز کو سپلائی کرتے ہیں، نیز زیر التواء دعوت نامے۔ برانڈ کی سپلائی چین میں شامل ہونے کے لیے دعوت قبول کریں۔",
       loading: "نیٹ ورک لوڈ ہو رہا ہے...",
       statBrands: "برانڈز",
       statPending: "زیر التواء",
@@ -1072,7 +1375,8 @@ const ur: Translations = {
     specs: {
       crumbCurrent: "برانڈ کی تصریحات",
       pageTitle: "برانڈ کی تصریحات",
-      pageSubtitle: "ہر وہ برانڈ جو آپ کی فیکٹری سے کپڑا لیتا ہے، ان کی FUZE درجے اور ICP کیڈنس کی ضروریات کے ساتھ۔ ہر برانڈ کی توقعات کے لیے ریفرنس شیٹ کے طور پر استعمال کریں۔",
+      pageSubtitle:
+        "ہر وہ برانڈ جو آپ کی فیکٹری سے کپڑا لیتا ہے، ان کی FUZE درجے اور ICP کیڈنس کی ضروریات کے ساتھ۔ ہر برانڈ کی توقعات کے لیے ریفرنس شیٹ کے طور پر استعمال کریں۔",
       loading: "تصریحات لوڈ ہو رہی ہیں...",
       noBrands: "ابھی تک کوئی تصریحات نہیں — اس وقت اس فیکٹری سے کوئی برانڈ منسلک نہیں۔",
       tierLabel: "مطلوبہ درجہ:",
@@ -1087,7 +1391,8 @@ const ur: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE انوینٹری",
       pageTitle: "FUZE انوینٹری",
-      pageSubtitle: "اس فیکٹری میں آپ کا دستیاب FUZE اور 30 دن کی استعمال کی شرح اور پیش گوئی شدہ باقی دن۔ دستیاب = موصول شدہ آرڈر − لاگ شدہ استعمال۔",
+      pageSubtitle:
+        "اس فیکٹری میں آپ کا دستیاب FUZE اور 30 دن کی استعمال کی شرح اور پیش گوئی شدہ باقی دن۔ دستیاب = موصول شدہ آرڈر − لاگ شدہ استعمال۔",
       loading: "انوینٹری لوڈ ہو رہی ہے...",
       onHandLabel: "دستیاب (L)",
       orderedLabel: "کل آرڈر (L)",
@@ -1105,7 +1410,8 @@ const ur: Translations = {
     },
     recipeRequests: {
       pageTitle: "ترکیب کی درخواستیں",
-      pageSubtitle: "برانڈز آپ کے کپڑوں پر FUZE ترکیب کی درخواستیں جمع کراتے ہیں۔ کام شروع کرنے کے لیے تسلیم کریں؛ جب ڈیولپمنٹ مکمل ہو، FUZE Ops تصدیق شدہ ترکیب منسلک کرے گا۔",
+      pageSubtitle:
+        "برانڈز آپ کے کپڑوں پر FUZE ترکیب کی درخواستیں جمع کراتے ہیں۔ کام شروع کرنے کے لیے تسلیم کریں؛ جب ڈیولپمنٹ مکمل ہو، FUZE Ops تصدیق شدہ ترکیب منسلک کرے گا۔",
       loading: "درخواستیں لوڈ ہو رہی ہیں...",
       empty: "ابھی تک کوئی ترکیب کی درخواست نہیں۔",
       emptyBlurb: "جب کوئی برانڈ آپ کے کسی کپڑے کے لیے ترکیب مانگتا ہے، تو یہ یہاں ظاہر ہوگا۔",
@@ -1121,7 +1427,8 @@ const ur: Translations = {
       notesLabel: "نوٹس",
       ackButton: "تسلیم",
       acking: "تسلیم کر رہا ہے...",
-      ackHint: "درخواست کو ڈیولپمنٹ میں کے طور پر نشان زد کرتا ہے تاکہ برانڈ جان سکے کہ آپ اسے سنبھال رہے ہیں۔",
+      ackHint:
+        "درخواست کو ڈیولپمنٹ میں کے طور پر نشان زد کرتا ہے تاکہ برانڈ جان سکے کہ آپ اسے سنبھال رہے ہیں۔",
       ackFailed: "تسلیم کرنا ناکام",
     },
     orderDetail: {
@@ -1250,18 +1557,20 @@ const ur: Translations = {
       acceptQuote: "کوٹیشن قبول کریں اور جمع کریں",
       acceptingQuote: "قبول کیا جا رہا ہے...",
       reviewLater: "بعد میں جائزہ لیں",
-      acceptInfoBlurb: "قبول کرنا اس آرڈر کو منظوری اور تکمیل کے لیے آپ کے FUZE اکاؤنٹ مینیجر کو بھیجے گا۔",
+      acceptInfoBlurb:
+        "قبول کرنا اس آرڈر کو منظوری اور تکمیل کے لیے آپ کے FUZE اکاؤنٹ مینیجر کو بھیجے گا۔",
       orderTypePrompt: "آپ کیا آرڈر کرنا چاہیں گے؟",
       calcToggle: "کپڑے کی تصریح سے حساب کریں",
       calcRecommended: "(تجویز کردہ)",
-      calcIntro: "اپنے کپڑے کی تصریحات درج کریں اور ہم درکار درست FUZE حجم کا حساب لگائیں گے — آپ کے ضائع بفر سمیت۔",
+      calcIntro:
+        "اپنے کپڑے کی تصریحات درج کریں اور ہم درکار درست FUZE حجم کا حساب لگائیں گے — آپ کے ضائع بفر سمیت۔",
       calcMethodLabel: "علاج کا طریقہ",
       methodExhaustLabel: "اخراج (ڈائی باتھ)",
       methodExhaustDesc: "باتھ اخراج طریقہ",
       methodPadDryCureLabel: "پیڈ-ڈرائی-کیور",
       methodPadDryCureDesc: "فولارڈ + خشک + کیور",
       methodSprayLabel: "سپرے",
-      methodSprayDesc: "6\" ہیڈ سپیسنگ، 15 m/min",
+      methodSprayDesc: '6" ہیڈ سپیسنگ، 15 m/min',
       calcMassLabel: "کل کپڑے کا کمیت (kg)",
       calcMassPlaceholder: "اگر آپ پہلے سے کل کمیت جانتے ہیں، یہاں درج کریں",
       calcOrCompute: "یا جہتوں سے حساب کریں",
@@ -1317,26 +1626,31 @@ const ur: Translations = {
       brandsAttributionLabel: "برانڈ(ز) جن کے لیے یہ آرڈر ہے",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ دوسرا برانڈ شامل کریں",
-      brandsAttributionBlurb: "ہر آرڈر کو کم از کم ایک برانڈ سے منسلک ہونا چاہیے۔ یہ اکاؤنٹ منیجمنٹ، کمیشن، اور برانڈ ریبیٹس کے لیے استعمال کا سراغ لگاتا ہے۔",
+      brandsAttributionBlurb:
+        "ہر آرڈر کو کم از کم ایک برانڈ سے منسلک ہونا چاہیے۔ یہ اکاؤنٹ منیجمنٹ، کمیشن، اور برانڈ ریبیٹس کے لیے استعمال کا سراغ لگاتا ہے۔",
       brandsAttributionSplit: " برانڈز میں حجم فیصد تقسیم کریں۔",
       brandSelectPlaceholder: "برانڈ منتخب کریں...",
       brandNotListed: "برانڈ درج نہیں؟ شامل کرنے کی درخواست کریں",
       requestNewBrand: "نیا برانڈ درخواست",
-      requestNewBrandBlurb: "درخواست جمع کرائیں اور FUZE برانڈ سے رابطہ کرے گا اور انہیں سسٹم میں شامل کرے گا۔ برانڈ منظور ہونے کے بعد آپ اپنا آرڈر جاری رکھ سکتے ہیں۔",
+      requestNewBrandBlurb:
+        "درخواست جمع کرائیں اور FUZE برانڈ سے رابطہ کرے گا اور انہیں سسٹم میں شامل کرے گا۔ برانڈ منظور ہونے کے بعد آپ اپنا آرڈر جاری رکھ سکتے ہیں۔",
       requestBrandNamePlaceholder: "برانڈ کا نام *",
       requestBrandWebsitePlaceholder: "ویب سائٹ (اختیاری)",
       requestBrandContactPlaceholder: "وہاں آپ کا رابطہ (اختیاری)",
       requestBrandSubmit: "برانڈ کی درخواست جمع کرائیں",
       requestBrandSubmitting: "جمع کیا جا رہا ہے...",
-      requestBrandSuccess: "برانڈ \"{name}\" کی درخواست جمع کرا دی گئی! FUZE جائزہ لے گا اور رابطہ کرے گا۔",
+      requestBrandSuccess:
+        'برانڈ "{name}" کی درخواست جمع کرا دی گئی! FUZE جائزہ لے گا اور رابطہ کرے گا۔',
       requestBrandFailed: "برانڈ کی درخواست جمع کرانے میں ناکام",
-      atLeastOneBrand: "براہ کرم کم از کم ایک برانڈ منتخب کریں جس کے لیے یہ آرڈر ہے۔ اگر برانڈ درج نہیں، شامل کرنے کے لیے 'نیا برانڈ درخواست' استعمال کریں۔",
+      atLeastOneBrand:
+        "براہ کرم کم از کم ایک برانڈ منتخب کریں جس کے لیے یہ آرڈر ہے۔ اگر برانڈ درج نہیں، شامل کرنے کے لیے 'نیا برانڈ درخواست' استعمال کریں۔",
       allocationsTotalError: "برانڈ حجم تخصیص کل 100% ہونی چاہیے۔ اس وقت: {pct}%",
       fabricLabelOptional: "کپڑا (اختیاری)",
       fabricSelectPlaceholder: "کپڑا منتخب کریں...",
       fabricHint: "کون سا کپڑا علاج کیا جا رہا ہے؟",
       purposeLabel: "مقصد / نوٹس",
-      purposePlaceholderSample: "مثلاً نئے اکاؤنٹ کی ترقی — Rhone کے لیے پولیسٹر جرسی پر FUZE کی جانچ",
+      purposePlaceholderSample:
+        "مثلاً نئے اکاؤنٹ کی ترقی — Rhone کے لیے پولیسٹر جرسی پر FUZE کی جانچ",
       purposePlaceholderHangtag: "مثلاً Q3 پروڈکشن رن کے لیے FUZE-سرٹیفائیڈ ہینگ ٹیگز",
       purposePlaceholderDefault: "مثلاً برانڈ X کے لیے پروڈکشن رن — Q3 ڈیلیوری",
       shippingAddressHeader: "شپنگ ایڈریس",
@@ -1346,7 +1660,8 @@ const ur: Translations = {
       additionalNotesLabel: "اضافی نوٹس",
       additionalNotesPlaceholder: "اس آرڈر کے لیے کوئی خاص ہدایات...",
       sampleSubsidyTitle: "FUZE نمونہ سپورٹ",
-      sampleSubsidyBlurb: "FUZE نمونہ آرڈر کی لاگت کا 50% سبسڈی دیتا ہے تاکہ آپ نئے اکاؤنٹس بنانے اور نئے کپڑوں کی جانچ میں مدد کر سکیں۔ آپ کی کوٹیشن خودکار طور پر سبسڈی کی عکاسی کرے گی۔",
+      sampleSubsidyBlurb:
+        "FUZE نمونہ آرڈر کی لاگت کا 50% سبسڈی دیتا ہے تاکہ آپ نئے اکاؤنٹس بنانے اور نئے کپڑوں کی جانچ میں مدد کر سکیں۔ آپ کی کوٹیشن خودکار طور پر سبسڈی کی عکاسی کرے گی۔",
       getQuote: "کوٹیشن حاصل کریں",
       generatingQuote: "کوٹیشن جنریٹ ہو رہی ہے...",
       cancel: "منسوخ",
@@ -1666,14 +1981,56 @@ const ur: Translations = {
         "آپ ایڈمن ہیں — آپ ان ترتیبات سے قطع نظر ہر نوٹیفکیشن وصول کریں گے۔ یہ اب بھی آپ کے ساتھیوں پر لاگو ہوتی ہیں۔",
     },
   },
-  fabricTimeline: { crumbCurrent: "ٹائم لائن", pageTitle: "FUZE {n} — زندگی کا چکر", pageSubtitle: "FUZE {n} کے لیے ہر واقعہ۔", loading: "ٹائم لائن لوڈ…", notFound: "کپڑا نہیں ملا۔", forbidden: "اس کپڑے کی ٹائم لائن تک رسائی نہیں۔", filterAll: "تمام", filterSubmissions: "جمع کرائیں", filterTests: "ٹیسٹ", filterRecipes: "ریسیپیز", filterOrders: "آرڈرز", filterConsumption: "کھپت", empty: "فلٹرز سے مماثل کوئی واقعہ نہیں۔", print: "پرنٹ" },
-  portalFeed: { header: "ابھی کیا ہوا", blurb: "آپ کے اکاؤنٹ کے 10 حالیہ واقعات۔", empty: "کچھ نیا نہیں۔", goTo: "کھولیں →", loading: "لوڈ ہو رہا ہے…" },
-  library: { crumbCurrent: "لائبریری", pageTitle: "دستاویز لائبریری", pageSubtitle: "FUZE حوالہ دستاویزات۔", loading: "لوڈ ہو رہا ہے…", catAll: "تمام", catTdsSds: "TDS / SDS", catToxicology: "زہریات", catPricing: "قیمت", catSustainability: "پائیداری", catEducation: "تعلیم", catClaimsCompliance: "دعوے & تعمیل", catApplicationGuide: "اپلیکیشن گائیڈ", catCaseStudy: "کیس اسٹڈی", colTitle: "عنوان", colDescription: "تفصیل", colCategory: "زمرہ", colVersion: "ورژن", colEffective: "موثر", colDownload: "ڈاؤن لوڈ", noDocs: "آپ کے کردار کے لیے ابھی تک کوئی دستاویز نہیں۔", download: "↓ ڈاؤن لوڈ" },
+  fabricTimeline: {
+    crumbCurrent: "ٹائم لائن",
+    pageTitle: "FUZE {n} — زندگی کا چکر",
+    pageSubtitle: "FUZE {n} کے لیے ہر واقعہ۔",
+    loading: "ٹائم لائن لوڈ…",
+    notFound: "کپڑا نہیں ملا۔",
+    forbidden: "اس کپڑے کی ٹائم لائن تک رسائی نہیں۔",
+    filterAll: "تمام",
+    filterSubmissions: "جمع کرائیں",
+    filterTests: "ٹیسٹ",
+    filterRecipes: "ریسیپیز",
+    filterOrders: "آرڈرز",
+    filterConsumption: "کھپت",
+    empty: "فلٹرز سے مماثل کوئی واقعہ نہیں۔",
+    print: "پرنٹ",
+  },
+  portalFeed: {
+    header: "ابھی کیا ہوا",
+    blurb: "آپ کے اکاؤنٹ کے 10 حالیہ واقعات۔",
+    empty: "کچھ نیا نہیں۔",
+    goTo: "کھولیں →",
+    loading: "لوڈ ہو رہا ہے…",
+  },
+  library: {
+    crumbCurrent: "لائبریری",
+    pageTitle: "دستاویز لائبریری",
+    pageSubtitle: "FUZE حوالہ دستاویزات۔",
+    loading: "لوڈ ہو رہا ہے…",
+    catAll: "تمام",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "زہریات",
+    catPricing: "قیمت",
+    catSustainability: "پائیداری",
+    catEducation: "تعلیم",
+    catClaimsCompliance: "دعوے & تعمیل",
+    catApplicationGuide: "اپلیکیشن گائیڈ",
+    catCaseStudy: "کیس اسٹڈی",
+    colTitle: "عنوان",
+    colDescription: "تفصیل",
+    colCategory: "زمرہ",
+    colVersion: "ورژن",
+    colEffective: "موثر",
+    colDownload: "ڈاؤن لوڈ",
+    noDocs: "آپ کے کردار کے لیے ابھی تک کوئی دستاویز نہیں۔",
+    download: "↓ ڈاؤن لوڈ",
+  },
   admin: {
     commandCenter: {
       pageTitle: "کمانڈ سینٹر",
-      pageSubtitle:
-        "FUZE نیٹ ورک پر چلنے والی ہر چیز۔ ہر 30 سیکنڈ میں خودکار طور پر تازہ ہوتی ہے۔",
+      pageSubtitle: "FUZE نیٹ ورک پر چلنے والی ہر چیز۔ ہر 30 سیکنڈ میں خودکار طور پر تازہ ہوتی ہے۔",
       loading: "لوڈ ہو رہا ہے…",
       mActiveBrands: "فعال برانڈز (30 دن)",
       mShippingFactories: "شپنگ فیکٹریاں (30 دن)",
@@ -1734,7 +2091,7 @@ const ur: Translations = {
       save: "محفوظ کریں",
       saving: "محفوظ ہو رہا ہے…",
       cancel: "منسوخ",
-      delConfirm: "ٹیمپلیٹ \"{name}\" حذف کریں؟",
+      delConfirm: 'ٹیمپلیٹ "{name}" حذف کریں؟',
       saveFailed: "محفوظ کرنا ناکام",
     },
     inventory: {
@@ -1798,8 +2155,7 @@ const ur: Translations = {
       quickSupplyChainBlurb:
         "آپ کے اکاؤنٹ کے لیے FUZE-کوٹڈ کپڑے تیار کرنے والی ہر فیکٹری — جمع کرنا، ٹیسٹ اور کھپت۔",
       quickPricingTitle: "قیمت اور والیوم",
-      quickPricingBlurb:
-        "آپ کی سپلائی چین میں مجموعی FUZE کھپت — اور آپ کا موجودہ ڈسکاؤنٹ۔",
+      quickPricingBlurb: "آپ کی سپلائی چین میں مجموعی FUZE کھپت — اور آپ کا موجودہ ڈسکاؤنٹ۔",
       quickFaqTitle: "FUZE FAQ",
       quickFaqBlurb: "FUZE ٹریٹمنٹ، ٹیسٹ اور مزید کے بارے میں سوالات پوچھیں",
       learnLabel: "FUZE سیکھیں",
@@ -1810,13 +2166,12 @@ const ur: Translations = {
       gettingStartedTitle: "شروع کرنا",
       gettingStarted1Title: "اپنے کپڑے شامل کریں",
       gettingStarted1Body:
-        "کپڑے پر جائیں اور اپنے کپڑے کو ساخت، وزن اور تعمیراتی تفصیلات کے ساتھ رجسٹر کرنے کے لیے \"+ کپڑا شامل کریں\" پر کلک کریں۔",
+        'کپڑے پر جائیں اور اپنے کپڑے کو ساخت، وزن اور تعمیراتی تفصیلات کے ساتھ رجسٹر کرنے کے لیے "+ کپڑا شامل کریں" پر کلک کریں۔',
       gettingStarted2Title: "ٹیسٹ کی درخواست کریں",
       gettingStarted2Body:
-        "FUZE یا پارٹنر لیب کو ٹیسٹ کی درخواست جمع کرنے کے لیے کسی بھی کپڑے پر \"ٹیسٹ کی درخواست\" پر کلک کریں۔",
+        'FUZE یا پارٹنر لیب کو ٹیسٹ کی درخواست جمع کرنے کے لیے کسی بھی کپڑے پر "ٹیسٹ کی درخواست" پر کلک کریں۔',
       gettingStarted3Title: "پیش رفت ٹریک کریں",
-      gettingStarted3Body:
-        "جمع کرنے کے صفحے پر پائپ لائن کے ذریعے اپنی جمع کاری کی نگرانی کریں۔",
+      gettingStarted3Body: "جمع کرنے کے صفحے پر پائپ لائن کے ذریعے اپنی جمع کاری کی نگرانی کریں۔",
       yourFabricsHeader: "آپ کے کپڑے",
       viewAll: "سب دیکھیں →",
       colFuzeNumber: "FUZE #",
@@ -2176,7 +2531,8 @@ const ur: Translations = {
       sectionApprovers: "منظور کنندگان",
       sectionOtherContacts: "دیگر رابطے",
       sectionAllContacts: "تمام رابطے",
-      noContacts: "ابھی تک کوئی رابطہ نہیں۔ FUZE کے ساتھ کام کرنے والے اپنے ٹیم کے ارکان شامل کریں۔",
+      noContacts:
+        "ابھی تک کوئی رابطہ نہیں۔ FUZE کے ساتھ کام کرنے والے اپنے ٹیم کے ارکان شامل کریں۔",
       cardEdit: "ترمیم کریں",
       cardRemove: "ہٹائیں",
       cardSave: "محفوظ کریں",
@@ -2276,8 +2632,7 @@ const ur: Translations = {
     testsList: {
       crumbCurrent: "ٹیسٹ",
       pageTitle: "ٹیسٹ کے نتائج",
-      pageSubtitle:
-        "آپ کی سپلائی چین کے کپڑوں کے لیے لیب-تصدیق شدہ نتائج۔",
+      pageSubtitle: "آپ کی سپلائی چین کے کپڑوں کے لیے لیب-تصدیق شدہ نتائج۔",
     },
     libraryPage: {
       crumbCurrent: "لائبریری",
@@ -2345,7 +2700,8 @@ const ur: Translations = {
       pageSubtitle:
         "ہر اس برانڈ کی تفصیلات جس کے کپڑے آپ ٹیسٹ کرتے ہیں۔ نتائج کو درست درجے اور تال کے خلاف اسکور کرنے کے لیے یہ استعمال کریں۔",
       loading: "تفصیلات لوڈ ہو رہی ہیں…",
-      noBrands: "ابھی تک کوئی برانڈ تفصیلات نہیں — آپ جن فیکٹریوں کو سنبھالتے ہیں ان میں سے کوئی فی الحال طے شدہ تفصیلات والے برانڈ سے منسلک نہیں۔",
+      noBrands:
+        "ابھی تک کوئی برانڈ تفصیلات نہیں — آپ جن فیکٹریوں کو سنبھالتے ہیں ان میں سے کوئی فی الحال طے شدہ تفصیلات والے برانڈ سے منسلک نہیں۔",
       tierLabel: "درکار درجہ:",
       cadenceHeader: "ICP تال",
       cadenceEveryOrders: "ہر {n} آرڈرز",
@@ -2378,7 +2734,8 @@ const ur: Translations = {
       quickProfileLabel: "لیب پروفائل",
       quickProfileDesc: "اپنی معلومات اپ ڈیٹ کریں",
       recentRequestsHeader: "حالیہ ٹیسٹ کی درخواستیں",
-      noRequests: "ابھی تک کوئی ٹیسٹ کی درخواست نہیں۔ گاہکوں کے آرڈر جمع کرانے پر یہ یہاں نظر آئیں گے۔",
+      noRequests:
+        "ابھی تک کوئی ٹیسٹ کی درخواست نہیں۔ گاہکوں کے آرڈر جمع کرانے پر یہ یہاں نظر آئیں گے۔",
       colPoNumber: "PO نمبر",
       colBrand: "برانڈ",
       colFabric: "کپڑا",
@@ -2398,8 +2755,7 @@ const ur: Translations = {
     formsPage: {
       crumbCurrent: "فارم",
       pageTitle: "لیب فارم",
-      pageSubtitle:
-        "ہر ٹیسٹ رن کے ساتھ آپ کی ٹیم جو لیب فارم بھرتی ہے ان کے ٹیمپلیٹس۔",
+      pageSubtitle: "ہر ٹیسٹ رن کے ساتھ آپ کی ٹیم جو لیب فارم بھرتی ہے ان کے ٹیمپلیٹس۔",
     },
     catalogPage: {
       crumbCurrent: "ٹیسٹ کیٹلاگ",
@@ -2415,8 +2771,7 @@ const ur: Translations = {
     uploadsPage: {
       crumbCurrent: "اپلوڈز",
       pageTitle: "اپلوڈ شدہ رپورٹس",
-      pageSubtitle:
-        "آپ کی لیب ٹیم کی اپلوڈ کردہ ٹیسٹ رپورٹس، پارس اسٹیٹس کے ساتھ۔",
+      pageSubtitle: "آپ کی لیب ٹیم کی اپلوڈ کردہ ٹیسٹ رپورٹس، پارس اسٹیٹس کے ساتھ۔",
     },
     uploadPage: {
       crumbCurrent: "اپلوڈ",
@@ -2443,8 +2798,7 @@ const ur: Translations = {
     profilePage: {
       crumbCurrent: "پروفائل",
       pageTitle: "لیب پروفائل",
-      pageSubtitle:
-        "اپنی لیب کی رابطے کی معلومات، صلاحیتیں اور ٹرناراؤنڈ اوقات اپ ڈیٹ کریں۔",
+      pageSubtitle: "اپنی لیب کی رابطے کی معلومات، صلاحیتیں اور ٹرناراؤنڈ اوقات اپ ڈیٹ کریں۔",
     },
     teamPage: {
       crumbCurrent: "ٹیم",
@@ -2466,11 +2820,26 @@ const ur: Translations = {
     wizardPage: {
       crumbCurrent: "وزرڈ",
       pageTitle: "ٹیسٹ وزرڈ",
-      pageSubtitle:
-        "اس ٹیسٹ کی قسم کے لیے قدم بہ قدم لیب فارم۔ آگے بڑھتے ہوئے محفوظ کریں۔",
+      pageSubtitle: "اس ٹیسٹ کی قسم کے لیے قدم بہ قدم لیب فارم۔ آگے بڑھتے ہوئے محفوظ کریں۔",
     },
   },
-  productDocs: { title: "پراڈکٹ دستاویزات", subtitle: "پورے پراڈکٹ کے لیے عام دستاویزات (TDS، SDS، اپلیکیشن گائیڈ)۔ جامد اور ہر بیچ پر لاگو۔ بیچ مخصوص COAs پروڈکشن بیچز میں اپ لوڈ کیے جاتے ہیں۔", upload: "اپ لوڈ", update: "اپ ڈیٹ", cancel: "منسوخ", save: "محفوظ", noDoc: "دستاویز ابھی اپ لوڈ نہیں کی گئی۔", uploadedBy: "اپ لوڈر", viewFile: "فائل دیکھیں →", titleField: "عنوان", version: "ورژن (مثلاً v3.1)", fileUrl: "فائل URL (PDF)", effectiveDate: "موثر تاریخ", description: "تفصیل / نوٹس" },
+  productDocs: {
+    title: "پراڈکٹ دستاویزات",
+    subtitle:
+      "پورے پراڈکٹ کے لیے عام دستاویزات (TDS، SDS، اپلیکیشن گائیڈ)۔ جامد اور ہر بیچ پر لاگو۔ بیچ مخصوص COAs پروڈکشن بیچز میں اپ لوڈ کیے جاتے ہیں۔",
+    upload: "اپ لوڈ",
+    update: "اپ ڈیٹ",
+    cancel: "منسوخ",
+    save: "محفوظ",
+    noDoc: "دستاویز ابھی اپ لوڈ نہیں کی گئی۔",
+    uploadedBy: "اپ لوڈر",
+    viewFile: "فائل دیکھیں →",
+    titleField: "عنوان",
+    version: "ورژن (مثلاً v3.1)",
+    fileUrl: "فائل URL (PDF)",
+    effectiveDate: "موثر تاریخ",
+    description: "تفصیل / نوٹس",
+  },
 
   recipeReport: {
     recipeReport: "ریسپی رپورٹ",
@@ -2486,7 +2855,8 @@ const ur: Translations = {
     method: "طریقہ",
     measuredPickup: "ناپا گیا پک اپ",
     dryToWetBasis: "خشک سے گیلا · تین بار اوسط",
-    pickupDataUnusable: "⚠ پک اپ ڈیٹا ناقابل استعمال — نیچے دیے گئے ریسپی ویلیوز پر بھروسہ نہ کریں۔",
+    pickupDataUnusable:
+      "⚠ پک اپ ڈیٹا ناقابل استعمال — نیچے دیے گئے ریسپی ویلیوز پر بھروسہ نہ کریں۔",
     pickupRerun:
       "ریکارڈ پر کوئی درست خشک سے گیلا پک اپ نہیں۔ FUZE pad pass سے پہلے اور بعد میں خشک نمونے کا وزن کر کے یہ بینچ ٹیسٹ دوبارہ چلائیں۔",
     fourTierTitle: "چار سطحی غسل ریسپی — فی L غسل FUZE کے گرام",
@@ -2506,8 +2876,7 @@ const ur: Translations = {
     cookbookNote1:
       "ارتکاز غسل کے سائز کے ساتھ تبدیل نہیں ہوتا — ہر درجے کے کارڈ پر g/L اعداد و شمار دیکھیں۔ اوپر کا ٹیبل دکھاتا ہے",
     cookbookNote2: "FUZE اسٹاک کی کل کمیت",
-    cookbookNote3:
-      "اس حجم کے غسل کے لیے شامل کرنے کے لیے، پھر DI پانی سے غسل کے حجم تک بھر دیں۔",
+    cookbookNote3: "اس حجم کے غسل کے لیے شامل کرنے کے لیے، پھر DI پانی سے غسل کے حجم تک بھر دیں۔",
     pickupShort: "پک اپ",
     stockShort: "اسٹاک FUZE",
     adjustmentTitle: "نم آنے والے کپڑے کے لیے پیداواری ایڈجسٹمنٹ — فی L غسل FUZE کے گرام",
@@ -2524,7 +2893,7 @@ const ur: Translations = {
     effectivePickup: "مؤثر پک اپ",
     tooWet: "بہت گیلا",
     adjustmentFooter:
-      "\"بہت گیلا\" کا مطلب ہے کہ آنے والی نمی padder کے توازن پک اپ پر یا اس سے زیادہ ہے — کپڑا اس درجے کے ہدف پر اضافی FUZE غسل قبول نہیں کر سکتا۔ ٹریٹمنٹ سے پہلے کپڑے کو مزید خشک کریں، یا زیادہ مرتکز غسل استعمال کریں (کم درجہ → اعلیٰ mg/kg بنیاد ریسپی)۔",
+      '"بہت گیلا" کا مطلب ہے کہ آنے والی نمی padder کے توازن پک اپ پر یا اس سے زیادہ ہے — کپڑا اس درجے کے ہدف پر اضافی FUZE غسل قبول نہیں کر سکتا۔ ٹریٹمنٹ سے پہلے کپڑے کو مزید خشک کریں، یا زیادہ مرتکز غسل استعمال کریں (کم درجہ → اعلیٰ mg/kg بنیاد ریسپی)۔',
     measurements: "پیمائش",
     triplicateRuns: "تین بار نمونہ رنز",
     run: "رن",
@@ -2613,8 +2982,7 @@ const ur: Translations = {
 
   verifySku: {
     errorTitle: "اس کوڈ کی توثیق نہیں ہو سکی",
-    errorBlurb:
-      "ہمیں توثیق ڈیٹابیس تک رسائی میں مشکل پیش آئی۔ تھوڑی دیر بعد دوبارہ کوشش کریں۔",
+    errorBlurb: "ہمیں توثیق ڈیٹابیس تک رسائی میں مشکل پیش آئی۔ تھوڑی دیر بعد دوبارہ کوشش کریں۔",
     notCertifiedTitle: "FUZE سے تصدیق شدہ SKU نہیں",
     notCertifiedBlurbPrefix: "کوڈ",
     notCertifiedBlurbSuffix:
@@ -2645,8 +3013,7 @@ const ur: Translations = {
   verifyBatch: {
     authRequired: "Atlas لاگ ان درکار",
     authBatchPrefix: "بیچ",
-    authBlurb:
-      "تفصیلات — بشمول COA، TDS، SDS — صرف Atlas صارفین کے لیے دستیاب ہیں۔",
+    authBlurb: "تفصیلات — بشمول COA، TDS، SDS — صرف Atlas صارفین کے لیے دستیاب ہیں۔",
     loginCta: "Atlas میں لاگ ان کریں →",
     noAccountQuestion: "اکاؤنٹ نہیں ہے؟ رابطہ کریں",
     notFoundTitle: "بیچ نہیں ملا",
@@ -2670,7 +3037,8 @@ const ur: Translations = {
     coaPending: "COA زیر التواء",
     coaPendingBlurb: "اس بیچ کے لیے تجزیہ سرٹیفکیٹ ابھی تک اپ لوڈ نہیں ہوا۔",
     view: "دیکھیں →",
-    docsEmpty: "TDS / SDS ابھی تک اپ لوڈ نہیں ہوئے۔ ایڈمن انہیں پراڈکٹ دستاویزات میں شامل کر سکتا ہے۔",
+    docsEmpty:
+      "TDS / SDS ابھی تک اپ لوڈ نہیں ہوئے۔ ایڈمن انہیں پراڈکٹ دستاویزات میں شامل کر سکتا ہے۔",
     footerAddress: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "سوالات؟",
     footerReturnAtlas: "Atlas پر واپس",
@@ -2728,7 +3096,8 @@ const ur: Translations = {
     sampleConditionPlaceholder: "اچھی، خراب وغیرہ",
     saveChanges: "تبدیلیاں محفوظ کریں",
     advanceTo: "{status} پر منتقل کریں؟",
-    advanceMessage: "یہ شپمنٹ کی حالت اپ ڈیٹ کرے گا اور نگرانی کے سلسلے کا ایک واقعہ ریکارڈ کرے گا۔ یہ عمل ایڈمن کے ذریعے واپس کیا جا سکتا ہے۔",
+    advanceMessage:
+      "یہ شپمنٹ کی حالت اپ ڈیٹ کرے گا اور نگرانی کے سلسلے کا ایک واقعہ ریکارڈ کرے گا۔ یہ عمل ایڈمن کے ذریعے واپس کیا جا سکتا ہے۔",
     updateTo: "{status} پر اپ ڈیٹ",
     statusUpdated: "شپمنٹ کی حالت {status} پر اپ ڈیٹ ہو گئی",
     failedUpdateStatus: "شپمنٹ کی حالت اپ ڈیٹ کرنے میں ناکامی",
@@ -2789,8 +3158,10 @@ const ur: Translations = {
     invoiceMarkedAs: "انوائس {status} نشان زد ہو گئی",
     markPaidPrompt: "اس انوائس کو ادا شدہ نشان زد کریں؟",
     cancelInvoicePrompt: "اس انوائس کو منسوخ کریں؟",
-    paidConfirmMsg: "یہ انوائس کو ادا شدہ ریکارڈ کرے گا اور آمدنی کی گنتی اپ ڈیٹ کرے گا۔ کیا آپ کو یقین ہے؟",
-    cancelConfirmMsg: "یہ انوائس منسوخ کرے گا۔ آپ ضرورت پڑنے پر حالت بعد میں واپس تبدیل کر سکتے ہیں۔",
+    paidConfirmMsg:
+      "یہ انوائس کو ادا شدہ ریکارڈ کرے گا اور آمدنی کی گنتی اپ ڈیٹ کرے گا۔ کیا آپ کو یقین ہے؟",
+    cancelConfirmMsg:
+      "یہ انوائس منسوخ کرے گا۔ آپ ضرورت پڑنے پر حالت بعد میں واپس تبدیل کر سکتے ہیں۔",
     markAsPaid: "ادا شدہ نشان زد کریں",
     cancelInvoice: "انوائس منسوخ کریں",
     confirm: "تصدیق کریں",
@@ -2811,7 +3182,8 @@ const ur: Translations = {
     activity: "سرگرمی",
     itemSingular: "آئٹم",
     itemPlural: "آئٹمز",
-    noActivity: "ابھی تک کوئی سرگرمی نہیں۔ ٹائم لائن شروع کرنے کے لیے ای میل بھیجیں یا کال لاگ کریں۔",
+    noActivity:
+      "ابھی تک کوئی سرگرمی نہیں۔ ٹائم لائن شروع کرنے کے لیے ای میل بھیجیں یا کال لاگ کریں۔",
     logCallTitle: "کال لاگ کریں",
     logCallPlaceholder: "آپ نے کس بارے میں بات کی؟ نتیجہ، اعتراضات، اگلے اقدامات...",
     addNoteTitle: "نوٹ شامل کریں",
@@ -2819,7 +3191,8 @@ const ur: Translations = {
     moveBrandHint: "اس رابطے کو کسی دوسرے برانڈ پر منتقل کریں (کیریئر تبدیلی، M&A وغیرہ)",
     moveBrandBtn: "↪ دوسرے برانڈ پر منتقل کریں",
     moveContactTitle: "رابطے کو دوسرے برانڈ پر منتقل کریں",
-    moveContactDesc: "پرانے اور نئے دونوں برانڈ ٹائم لائنز پر ایک نوٹ لاگ ہو جاتا ہے تاکہ آڈٹ ٹریل صاف رہے۔",
+    moveContactDesc:
+      "پرانے اور نئے دونوں برانڈ ٹائم لائنز پر ایک نوٹ لاگ ہو جاتا ہے تاکہ آڈٹ ٹریل صاف رہے۔",
     searchBrands: "برانڈز تلاش کریں...",
     noMatches: "کوئی مماثلت نہیں۔",
     current: "(موجودہ)",
@@ -2841,7 +3214,8 @@ const ur: Translations = {
     subject: "موضوع",
     message: "پیغام",
     attachments: "منسلکات",
-    attachmentsHint: "فائلیں یہاں چھوڑیں یا منسلک کرنے کے لیے کلک کریں (PDF، DOCX، تصاویر وغیرہ — کل 25 MB)",
+    attachmentsHint:
+      "فائلیں یہاں چھوڑیں یا منسلک کرنے کے لیے کلک کریں (PDF، DOCX، تصاویر وغیرہ — کل 25 MB)",
     attachmentsExceed: "منسلکات کل 25 MB سے زیادہ ہیں — Resend انہیں قبول نہیں کرے گا۔",
     removeFile: "{name} ہٹائیں",
     sending: "بھیجا جا رہا ہے…",
@@ -2949,7 +3323,7 @@ const ur: Translations = {
     days: "دن",
     rush: "فوری",
     preferredLabel: "ترجیحی",
-    deletePrompt: "\"{name}\" حذف کریں؟",
+    deletePrompt: '"{name}" حذف کریں؟',
     uploadedToast: "{name} اپ لوڈ ہو گیا",
     deletedToast: "{name} حذف ہو گیا",
     labAdded: "لیب کامیابی سے شامل ہو گئی",
@@ -2962,14 +3336,16 @@ const ur: Translations = {
   educationMain: {
     kicker: "FUZE بنیادی باتیں",
     pageTitle: "FUZE اصل میں کیسے کام کرتا ہے — اور یہ مختلف کیوں ہے",
-    pageIntro: "چار حصوں پر مشتمل بنیادی کتابچہ — FUZE کپڑے پر کیا لگاتا ہے، بیکٹیریا کو کیسے ختم کرتا ہے، کون سے ٹیسٹ اس کا صحیح اندازہ لگاتے ہیں، اور جب کوئی برانڈ ہمارے اور کسی حریف (آئن خارج کرنے والے / زنک / QAC) کے درمیان انتخاب کر رہا ہو تو اس کا کیا مطلب ہے۔",
+    pageIntro:
+      "چار حصوں پر مشتمل بنیادی کتابچہ — FUZE کپڑے پر کیا لگاتا ہے، بیکٹیریا کو کیسے ختم کرتا ہے، کون سے ٹیسٹ اس کا صحیح اندازہ لگاتے ہیں، اور جب کوئی برانڈ ہمارے اور کسی حریف (آئن خارج کرنے والے / زنک / QAC) کے درمیان انتخاب کر رہا ہو تو اس کا کیا مطلب ہے۔",
     forBrands: "برانڈز کے لیے",
     forFactories: "فیکٹریوں کے لیے",
     forDistributors: "ڈسٹری بیوٹرز کے لیے",
     forSalesReps: "سیلز نمائندوں کے لیے",
     segmentKicker: "سیگمنٹ کے مطابق پچ",
     segmentTitle: "آپ کی مخصوص صنعت کے لیے FUZE",
-    segmentIntro: "اوپر کی سائنس عالمی ہے۔ نیچے ہر سیگمنٹ کے لیے تجویز کردہ FUZE ٹیئر سیڑھی، ٹیسٹ اسٹیک، ریگولیٹری چیک، اور اس سامعین کے لیے تیار کردہ آؤٹ ریچ ہک ہے۔",
+    segmentIntro:
+      "اوپر کی سائنس عالمی ہے۔ نیچے ہر سیگمنٹ کے لیے تجویز کردہ FUZE ٹیئر سیڑھی، ٹیسٹ اسٹیک، ریگولیٹری چیک، اور اس سامعین کے لیے تیار کردہ آؤٹ ریچ ہک ہے۔",
     openSegment: "سیگمنٹ صفحہ کھولیں →",
     dosageKicker: "حصہ 1 — فٹ پرنٹ",
     mechanismKicker: "حصہ 2 — طریقہ کار",
@@ -2986,7 +3362,8 @@ const ur: Translations = {
 
   meetingsAdmin: {
     pageTitle: "میٹنگز & کیلنڈر",
-    pageSubtitle: "میٹنگز شیڈول کریں، پائپ لائن سنگ میل ٹریک کریں، Teams & Calendar کے ساتھ ہم آہنگ کریں",
+    pageSubtitle:
+      "میٹنگز شیڈول کریں، پائپ لائن سنگ میل ٹریک کریں، Teams & Calendar کے ساتھ ہم آہنگ کریں",
     newMeeting: "+ نئی میٹنگ",
     loadMeetingsContext: "میٹنگز لوڈ کریں",
     networkLoadError: "میٹنگز لوڈ کرتے وقت نیٹ ورک کی خرابی۔",
@@ -3041,7 +3418,8 @@ const ur: Translations = {
     deleteMeetingMsg: "یہ اس میٹنگ کو مستقل طور پر حذف کر دے گا۔ یہ عمل واپس نہیں کیا جا سکتا۔",
     deleteMeetingConfirm: "میٹنگ حذف کریں",
     cancelMeetingTitle: "میٹنگ منسوخ کریں؟",
-    cancelMeetingMsg: "یہ میٹنگ کو منسوخ شدہ نشان زد کر دے گا۔ آپ اسے ابھی بھی منسوخ فلٹر میں دیکھ سکتے ہیں۔",
+    cancelMeetingMsg:
+      "یہ میٹنگ کو منسوخ شدہ نشان زد کر دے گا۔ آپ اسے ابھی بھی منسوخ فلٹر میں دیکھ سکتے ہیں۔",
     cancelMeetingConfirm: "میٹنگ منسوخ کریں",
     scheduleFromTpl: "شیڈول: {tpl}",
     newMeetingTitle: "نئی میٹنگ",
@@ -3112,7 +3490,8 @@ const ur: Translations = {
     notes: "نوٹس",
     saveChanges: "تبدیلیاں محفوظ کریں",
     deleteRecipeTitle: "ریسیپی حذف کریں؟",
-    deleteRecipeMsg: "یہ اس ریسیپی کو لائبریری سے مستقل طور پر حذف کر دے گا۔ یہ عمل واپس نہیں کیا جا سکتا۔",
+    deleteRecipeMsg:
+      "یہ اس ریسیپی کو لائبریری سے مستقل طور پر حذف کر دے گا۔ یہ عمل واپس نہیں کیا جا سکتا۔",
     deleteRecipeConfirm: "ریسیپی حذف کریں",
     recipeCreated: "ریسیپی بن گئی",
     failedCreate: "ریسیپی بنانے میں ناکامی",
@@ -3120,7 +3499,7 @@ const ur: Translations = {
     failedUpdate: "ریسیپی اپ ڈیٹ کرنے میں ناکامی",
     recipeDeleted: "ریسیپی حذف ہو گئی",
     failedDelete: "ریسیپی حذف کرنے میں ناکامی",
-    recipeCloned: "ریسیپی \"{name}\" کے طور پر کلون ہو گئی",
+    recipeCloned: 'ریسیپی "{name}" کے طور پر کلون ہو گئی',
     failedClone: "ریسیپی کلون کرنے میں ناکامی",
     copySuffix: "(کاپی)",
   },
@@ -3181,7 +3560,7 @@ const ur: Translations = {
     estimatedTotal: "تخمینی کل:",
     cancelBtn: "منسوخ",
     createBtn: "PO بنائیں & مسودہ محفوظ کریں",
-    noRequestsWithStatus: "حالت \"{label}\" والی کوئی ٹیسٹ درخواست نہیں",
+    noRequestsWithStatus: 'حالت "{label}" والی کوئی ٹیسٹ درخواست نہیں',
     noRequestsYet: "ابھی تک کوئی ٹیسٹ درخواست نہیں",
     createFirst: "اپنی پہلی ٹیسٹ درخواست بنائیں",
     returnedForRevision: "نظرثانی کے لیے واپس",
@@ -3298,7 +3677,7 @@ const ur: Translations = {
     manageCategoryTooltip: "زمرہ منظم کریں",
     noDocsThisCategory: "اس زمرے میں کوئی دستاویز نہیں۔",
     noDocsYet: "ابھی تک کوئی تعمیل دستاویز اپ لوڈ نہیں۔",
-    getStartedHint: "شروع کرنے کے لیے \"دستاویز اپ لوڈ کریں\" پر کلک کریں۔",
+    getStartedHint: 'شروع کرنے کے لیے "دستاویز اپ لوڈ کریں" پر کلک کریں۔',
     colDocument: "دستاویز",
     colCategory: "زمرہ",
     colVersion: "ورژن",
@@ -3336,7 +3715,8 @@ const ur: Translations = {
     saveChanges: "تبدیلیاں محفوظ کریں",
     cancel: "منسوخ",
     deleteDocConfirmTitle: "دستاویز حذف کریں؟",
-    deleteDocConfirmMsg: "یہ اس تعمیل دستاویز کو لائبریری سے مستقل طور پر ہٹا دے گا۔ یہ عمل واپس نہیں کیا جا سکتا۔",
+    deleteDocConfirmMsg:
+      "یہ اس تعمیل دستاویز کو لائبریری سے مستقل طور پر ہٹا دے گا۔ یہ عمل واپس نہیں کیا جا سکتا۔",
     deleteDocConfirmBtn: "دستاویز حذف کریں",
     manageHeaderTemplate: "منظم کریں: {icon} {label}",
     inCategoryCount: "اس زمرے میں {count} {label}",
@@ -3387,20 +3767,26 @@ const ur: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE تصدیق شدہ ٹیسٹنگ پروٹوکول",
-    metaDescription: "FUZE علاج شدہ کپڑے کے لیے درکار ٹیسٹنگ پروٹوکول۔ ICP-اول توثیق، صرف UV جراثیم کشی، کم گندھک گروتھ میڈیم، بنیادی ٹیسٹ کے طور پر ASTM E2149۔",
+    metaDescription:
+      "FUZE علاج شدہ کپڑے کے لیے درکار ٹیسٹنگ پروٹوکول۔ ICP-اول توثیق، صرف UV جراثیم کشی، کم گندھک گروتھ میڈیم، بنیادی ٹیسٹ کے طور پر ASTM E2149۔",
     breadcrumbEducation: "تعلیم",
     breadcrumbCurrent: "تصدیق شدہ ٹیسٹنگ پروٹوکول",
     requiredReadingBadge: "لازمی مطالعہ",
     pageTitle: "FUZE تصدیق شدہ ٹیسٹنگ پروٹوکول",
-    heroBlurb: "یہ واحد ٹیسٹ پروٹوکول ہے جسے FUZE Technologies حمایت دے گا۔ کوئی بھی انحراف — مختلف جراثیم کشی، مختلف گروتھ میڈیم، مختلف رابطہ وقت، یا ICP توثیق چھوڑنا — نتائج کو منسوخ کر دیتا ہے اور ہر کسی کا وقت اور پیسہ ضائع کرتا ہے۔ ٹیسٹ کی درخواست کرنے، Atlas رسائی کی درخواست دینے، یا کسی بھی لیب کو نمونے بھیجنے سے پہلے یہ صفحہ مکمل پڑھیں۔",
+    heroBlurb:
+      "یہ واحد ٹیسٹ پروٹوکول ہے جسے FUZE Technologies حمایت دے گا۔ کوئی بھی انحراف — مختلف جراثیم کشی، مختلف گروتھ میڈیم، مختلف رابطہ وقت، یا ICP توثیق چھوڑنا — نتائج کو منسوخ کر دیتا ہے اور ہر کسی کا وقت اور پیسہ ضائع کرتا ہے۔ ٹیسٹ کی درخواست کرنے، Atlas رسائی کی درخواست دینے، یا کسی بھی لیب کو نمونے بھیجنے سے پہلے یہ صفحہ مکمل پڑھیں۔",
     sevenRulesLabel: "سات اصول",
-    rule1: "ICP پہلے۔ کوئی بھی اینٹی مائکروبیل ٹیسٹ mg/kg میں فیبرک لوڈنگ کی ICP تصدیق کے بغیر شروع نہیں ہوتا۔",
-    rule2: "جراثیم کشی صرف UV۔ 120°C پر آٹوکلیو نائلون، پالئیسٹر، اور مصنوعی مرکبات کو کھول دیتا ہے — ٹیسٹ کو تباہ کر دیتا ہے۔",
+    rule1:
+      "ICP پہلے۔ کوئی بھی اینٹی مائکروبیل ٹیسٹ mg/kg میں فیبرک لوڈنگ کی ICP تصدیق کے بغیر شروع نہیں ہوتا۔",
+    rule2:
+      "جراثیم کشی صرف UV۔ 120°C پر آٹوکلیو نائلون، پالئیسٹر، اور مصنوعی مرکبات کو کھول دیتا ہے — ٹیسٹ کو تباہ کر دیتا ہے۔",
     rule3: "گروتھ میڈیم کم گندھک والا ہے۔ Mueller Hinton Broth کو ترجیح دی جاتی ہے۔",
     rule4: "ASTM E2149 رابطہ وقت کم از کم 24 گھنٹے ہے۔ ٹیسٹ آرگنزم کے طور پر E. coli استعمال کریں۔",
     rule5: "ASTM E2149 ہر FUZE ٹیئر کے لیے بنیادی تجویز کردہ ٹیسٹ ہے۔",
-    rule6: "AATCC 100، ISO 20743، اور JIS L 1902 کی حمایت صرف ICP ≥ 1.0 mg/kg (F1 Full Spectrum) پر UV جراثیم کشی کے ساتھ کی جاتی ہے۔",
-    rule7: "ہر طریقے کے مطابق درست ٹیسٹ آرگنزم استعمال کریں (§4b میں ٹیبل دیکھیں)۔ اینٹی بدبو / ایکٹو ویئر دعووں کے لیے Moraxella osloensis چلائیں۔",
+    rule6:
+      "AATCC 100، ISO 20743، اور JIS L 1902 کی حمایت صرف ICP ≥ 1.0 mg/kg (F1 Full Spectrum) پر UV جراثیم کشی کے ساتھ کی جاتی ہے۔",
+    rule7:
+      "ہر طریقے کے مطابق درست ٹیسٹ آرگنزم استعمال کریں (§4b میں ٹیبل دیکھیں)۔ اینٹی بدبو / ایکٹو ویئر دعووں کے لیے Moraxella osloensis چلائیں۔",
     section1Title: "ICP پہلے — کوئی استثناء نہیں",
     section2Title: "جراثیم کشی — صرف UV",
     section3Title: "گروتھ میڈیم — کم گندھک",
@@ -3425,20 +3811,25 @@ const ur: Translations = {
     antiOdorBadge: "اینٹی بدبو پوزیشننگ — Moraxella کیوں اہم ہے",
     runItLabel: "اسے کیسے چلائیں:",
     questionsCardTitle: "پروٹوکول کے بارے میں سوالات؟",
-    questionsCardBlurb: "FUZE AI FAQ چیٹ میں پوچھیں — اس میں یہ پروٹوکول انڈیکس شدہ ہے اور ICP حدوں، لیب کے انتخاب، نمونہ تیاری، ٹیسٹ کی ترتیب، یا اپنی لیب سے درست شرائط کیسے مانگیں کے بارے میں مخصوص سوالات کا جواب دے سکتا ہے۔",
+    questionsCardBlurb:
+      "FUZE AI FAQ چیٹ میں پوچھیں — اس میں یہ پروٹوکول انڈیکس شدہ ہے اور ICP حدوں، لیب کے انتخاب، نمونہ تیاری، ٹیسٹ کی ترتیب، یا اپنی لیب سے درست شرائط کیسے مانگیں کے بارے میں مخصوص سوالات کا جواب دے سکتا ہے۔",
     openFaqBtn: "FUZE AI FAQ کھولیں →",
-    versionFooter: "پروٹوکول v1.0 · 2026-05-20 کو شائع · BV ہانگ کانگ توثیق بیٹری (مئی 2026) اور CAI-Textile ناکامی کی تحقیقات پر مبنی۔ تازہ کاری سہ ماہی شائع کی جاتی ہے۔",
+    versionFooter:
+      "پروٹوکول v1.0 · 2026-05-20 کو شائع · BV ہانگ کانگ توثیق بیٹری (مئی 2026) اور CAI-Textile ناکامی کی تحقیقات پر مبنی۔ تازہ کاری سہ ماہی شائع کی جاتی ہے۔",
   },
 
   educationLifecycle: {
     metaTitle: "FUZE لائف سائیکل تجزیہ",
-    metaDescription: "FUZE اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ کے لیے cradle-to-grave LCA — پیداوار، تقسیم، اطلاق، استعمال کا مرحلہ، زندگی کا اختتام۔",
+    metaDescription:
+      "FUZE اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ کے لیے cradle-to-grave LCA — پیداوار، تقسیم، اطلاق، استعمال کا مرحلہ، زندگی کا اختتام۔",
     backLink: "← FUZE بنیادی باتوں پر واپس",
     heroEyebrow: "لائف سائیکل تجزیہ",
     heroTitle: "FUZE — Cradle to Grave",
-    heroBlurbPrefix: "FUZE اینٹی مائکروبیل ٹریٹمنٹ کا ایک منظم پانچ مرحلوں کا ماحولیاتی پروفائل، اس کی پیروی کرتا ہے",
+    heroBlurbPrefix:
+      "FUZE اینٹی مائکروبیل ٹریٹمنٹ کا ایک منظم پانچ مرحلوں کا ماحولیاتی پروفائل، اس کی پیروی کرتا ہے",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA فریم ورک۔ فنکشنل یونٹ: F1 علاج شدہ نٹ کپڑے کا ایک مربع میٹر (200 g/m²، 100 صنعتی دھلائی سائیکلز)۔ سسٹم باؤنڈری: cradle-to-grave، کوئی استثناء نہیں۔",
+    heroBlurbSuffix:
+      " LCA فریم ورک۔ فنکشنل یونٹ: F1 علاج شدہ نٹ کپڑے کا ایک مربع میٹر (200 g/m²، 100 صنعتی دھلائی سائیکلز)۔ سسٹم باؤنڈری: cradle-to-grave، کوئی استثناء نہیں۔",
     badgeBrandTeams: "برانڈ پائیداری ٹیموں کے لیے",
     badgeFramework: "ISO 14040 / 14044 فریم ورک",
     badgeCradle: "Cradle-to-grave",
@@ -3447,43 +3838,55 @@ const ur: Translations = {
     stageOfTemplate: "مرحلہ {n} از 5 — {label}",
     compareEyebrow: "تقابلی تجزیہ",
     compareTitle: "FUZE بمقابلہ موجودہ اینٹی مائکروبیل کیمسٹری",
-    compareBlurb: "ملبوسات اور گھریلو ٹیکسٹائل فنشنگ میں استعمال ہونے والی تین سب سے عام موجودہ کیمسٹری کے مقابلے میں ساتھ ساتھ موازنہ۔",
+    compareBlurb:
+      "ملبوسات اور گھریلو ٹیکسٹائل فنشنگ میں استعمال ہونے والی تین سب سے عام موجودہ کیمسٹری کے مقابلے میں ساتھ ساتھ موازنہ۔",
     compareColAttribute: "خاصیت",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "سب سے اہم فرق فیبرک پر فعال لوڈنگ ہے۔ FUZE موجودہ آئن خارج کرنے والی کیمسٹری کے مقابلے میں 50–500× کم فعال لوڈنگ پر مساوی یا برتر اینٹی مائکروبیل کارکردگی حاصل کرتا ہے — ہر بعد کے لائف سائیکل مرحلے پر FUZE کے ماحولیاتی پروفائل کا بنیادی محرک۔",
+    compareFooter:
+      "سب سے اہم فرق فیبرک پر فعال لوڈنگ ہے۔ FUZE موجودہ آئن خارج کرنے والی کیمسٹری کے مقابلے میں 50–500× کم فعال لوڈنگ پر مساوی یا برتر اینٹی مائکروبیل کارکردگی حاصل کرتا ہے — ہر بعد کے لائف سائیکل مرحلے پر FUZE کے ماحولیاتی پروفائل کا بنیادی محرک۔",
     headlineEyebrow: "سرخی",
     headlineNumber: "50–500×",
     headlineMid: " کم فعال لوڈنگ فیبرک پر، ",
     headlineEquivalent: "مساوی یا برتر",
     headlineSuffix: " اینٹی مائکروبیل کارکردگی پر",
-    headlineBlurb: "موجودہ آئن خارج کرنے والے، کلورائڈ، اور quaternary ammonium فنشز کے مقابلے میں۔ کم فعال کا مطلب ہے کم خام مال، کم دھلائی کا فضلہ، کم گندے پانی کے علاج کا بوجھ، اور ہر بعد کے لائف سائیکل مرحلے پر کم ماحولیاتی اخراج۔",
+    headlineBlurb:
+      "موجودہ آئن خارج کرنے والے، کلورائڈ، اور quaternary ammonium فنشز کے مقابلے میں۔ کم فعال کا مطلب ہے کم خام مال، کم دھلائی کا فضلہ، کم گندے پانی کے علاج کا بوجھ، اور ہر بعد کے لائف سائیکل مرحلے پر کم ماحولیاتی اخراج۔",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® منظور شدہ",
     badgeEPA: "EPA وفاقی رجسٹرڈ",
     badgePFASfree: "PFAS سے پاک",
     esgTitle: "آپ کی ESG / پائیداری رپورٹ میں اس کا کیا مطلب ہے",
     esgBullet1Title: "سرکلر فیڈ اسٹاک دعویٰ",
-    esgBullet1Text: " — FUZE زندگی کے اختتام پر الیکٹرانکس سے تیار ہوتا ہے، آپ کے سرکلر اکانومی وعدوں کی حمایت کرتا ہے۔",
+    esgBullet1Text:
+      " — FUZE زندگی کے اختتام پر الیکٹرانکس سے تیار ہوتا ہے، آپ کے سرکلر اکانومی وعدوں کی حمایت کرتا ہے۔",
     esgBullet2Title: "نیٹ زیرو قابل پیداوار",
-    esgBullet2Text: " — پیداواری سیل سولر کے ساتھ موافق ہے، آپ کی سپلائی چین کے اپ اسٹریم میں قابل تجدید توانائی کے وعدوں کی حمایت کرتا ہے۔",
+    esgBullet2Text:
+      " — پیداواری سیل سولر کے ساتھ موافق ہے، آپ کی سپلائی چین کے اپ اسٹریم میں قابل تجدید توانائی کے وعدوں کی حمایت کرتا ہے۔",
     esgBullet3Title: "زیرو دھلائی فضلہ دھاتی اخراج",
-    esgBullet3Text: " — FUZE ڈیزائن سے غیر آئن خارج کرنے والا ہے۔ اس فنش سے میونسپل پانی کے علاج کے بوجھ میں آپ کا ڈاؤن اسٹریم تعاون = 0۔",
+    esgBullet3Text:
+      " — FUZE ڈیزائن سے غیر آئن خارج کرنے والا ہے۔ اس فنش سے میونسپل پانی کے علاج کے بوجھ میں آپ کا ڈاؤن اسٹریم تعاون = 0۔",
     esgBullet4Title: "PFAS سے پاک، فارملڈی ہائیڈ سے پاک، بائنڈر سے پاک",
-    esgBullet4Text: " — ہر پیٹروکیمیکل ان پٹ جو موجودہ کیمسٹری کی ضرورت ہے، FUZE اسے ختم کر دیتا ہے۔",
+    esgBullet4Text:
+      " — ہر پیٹروکیمیکل ان پٹ جو موجودہ کیمسٹری کی ضرورت ہے، FUZE اسے ختم کر دیتا ہے۔",
     esgBullet5Title: "میکانیکل اور کیمیکل ری سائیکلنگ کے ساتھ موافق",
-    esgBullet5Text: " — علاج شدہ اشیاء بازیافت شدہ فائبر اسٹریمز کو آلودہ کیے بغیر آپ کے سرکلرٹی پروگراموں میں دوبارہ داخل ہو سکتی ہیں۔",
+    esgBullet5Text:
+      " — علاج شدہ اشیاء بازیافت شدہ فائبر اسٹریمز کو آلودہ کیے بغیر آپ کے سرکلرٹی پروگراموں میں دوبارہ داخل ہو سکتی ہیں۔",
     esgBullet6Title: "ZDHC MRSL کے ساتھ موافق",
     esgBullet6Text: " — کوئی نشان زدہ مادے نہیں۔ ZDHC مطابقت سطح 3 کے ساتھ موافق۔",
     methodologyEyebrow: "طریقہ کار کا نوٹ",
     methodologyTitle: "ASTM E2149 FUZE کا بنیادی efficacy ٹیسٹ کیوں ہے",
-    methodologyPara1: "برانڈ پائیداری ٹیمیں اکثر پوچھتی ہیں کہ F3 اور F4 پر FUZE کی بنیادی efficacy ٹیسٹنگ AATCC 100 کے بجائے ASTM E2149 کے تحت کیوں رپورٹ کی جاتی ہے۔ مختصر جواب: ASTM E2149 ایک متحرک-رابطہ ٹیسٹ ہے جو غیر آئن خارج کرنے والی رابطہ-قتل کیمسٹری کے لیے ڈیزائن کیا گیا ہے۔ یہ بیکٹیریل سیل اور metamaterial-bonded فائبر سطح کے درمیان براہ راست جسمانی رابطے کو انعام دیتا ہے — جو بالکل FUZE کا طریقہ کار ہے۔",
-    methodologyPara2Lead: "AATCC 100 ایک inoculated coupon کے ارد گرد کپڑے کی تہیں سٹیک کرتا ہے اور زندہ بچ جانے والی colony-forming units کی پیمائش کرتا ہے۔ یہ ",
+    methodologyPara1:
+      "برانڈ پائیداری ٹیمیں اکثر پوچھتی ہیں کہ F3 اور F4 پر FUZE کی بنیادی efficacy ٹیسٹنگ AATCC 100 کے بجائے ASTM E2149 کے تحت کیوں رپورٹ کی جاتی ہے۔ مختصر جواب: ASTM E2149 ایک متحرک-رابطہ ٹیسٹ ہے جو غیر آئن خارج کرنے والی رابطہ-قتل کیمسٹری کے لیے ڈیزائن کیا گیا ہے۔ یہ بیکٹیریل سیل اور metamaterial-bonded فائبر سطح کے درمیان براہ راست جسمانی رابطے کو انعام دیتا ہے — جو بالکل FUZE کا طریقہ کار ہے۔",
+    methodologyPara2Lead:
+      "AATCC 100 ایک inoculated coupon کے ارد گرد کپڑے کی تہیں سٹیک کرتا ہے اور زندہ بچ جانے والی colony-forming units کی پیمائش کرتا ہے۔ یہ ",
     methodologyPara2Em: "آئن خارج کرنے والی",
-    methodologyPara2Suffix: " اینٹی مائکروبیل کے لیے ڈیزائن کیا گیا تھا — کیمسٹری جو اردگرد کی نمی میں آئن خارج کرتی ہے اور اس آئن فیلڈ کے ذریعے بیکٹیریا کو مارتی ہے۔ تہہ دار جیومیٹری آئن خارج کرنے والی کیمسٹری کی مدد کرتی ہے؛ خارج شدہ آئن انٹر لیئر اسپیس کو سیر کرتے ہیں۔",
-    methodologyPara3: "FUZE اعلیٰ ٹیئرز (F1 اور F2) پر AATCC 100 پاس کرتا ہے جہاں metamaterial کی کثافت ٹیسٹ جیومیٹری پر قابو پانے کے لیے کافی ہوتی ہے۔ F3 اور F4 کے لیے، مناسب بنیادی efficacy ٹیسٹ ASTM E2149 ہے۔ برانڈ آڈٹس کو تمام چار ٹیئرز پر ASTM E2149 ملتا ہے، اور F1 اور F2 پر AATCC 100 ایک تکمیلی نظریے کے طور پر۔",
+    methodologyPara2Suffix:
+      " اینٹی مائکروبیل کے لیے ڈیزائن کیا گیا تھا — کیمسٹری جو اردگرد کی نمی میں آئن خارج کرتی ہے اور اس آئن فیلڈ کے ذریعے بیکٹیریا کو مارتی ہے۔ تہہ دار جیومیٹری آئن خارج کرنے والی کیمسٹری کی مدد کرتی ہے؛ خارج شدہ آئن انٹر لیئر اسپیس کو سیر کرتے ہیں۔",
+    methodologyPara3:
+      "FUZE اعلیٰ ٹیئرز (F1 اور F2) پر AATCC 100 پاس کرتا ہے جہاں metamaterial کی کثافت ٹیسٹ جیومیٹری پر قابو پانے کے لیے کافی ہوتی ہے۔ F3 اور F4 کے لیے، مناسب بنیادی efficacy ٹیسٹ ASTM E2149 ہے۔ برانڈ آڈٹس کو تمام چار ٹیئرز پر ASTM E2149 ملتا ہے، اور F1 اور F2 پر AATCC 100 ایک تکمیلی نظریے کے طور پر۔",
     ctaBack: "← FUZE بنیادی باتوں پر واپس",
     ctaStory: "FUZE کہانی →",
     ctaApplication: "اطلاق کے طریقے →",
@@ -3572,12 +3975,14 @@ const ur: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "درخواست جمع ہو گئی",
-    submittedBlurb: "FUZE پارٹنر فیکٹری بننے میں دلچسپی کے لیے شکریہ۔ ہماری ٹیم آپ کی درخواست کا جائزہ لے گی اور 2-3 کاروباری دنوں کے اندر رابطہ کرے گی۔",
+    submittedBlurb:
+      "FUZE پارٹنر فیکٹری بننے میں دلچسپی کے لیے شکریہ۔ ہماری ٹیم آپ کی درخواست کا جائزہ لے گی اور 2-3 کاروباری دنوں کے اندر رابطہ کرے گی۔",
     alreadyHaveAccount: "پہلے سے اکاؤنٹ ہے؟",
     signIn: "سائن ان کریں",
     pageEyebrow: "فیکٹری پورٹل رسائی کی درخواست",
     cardTitle: "پورٹل رسائی کی درخواست",
-    cardBlurb: "FUZE فیکٹری پورٹل تک رسائی کی درخواست کرنے کے لیے نیچے فارم بھریں۔ کپڑے کی جمع آوری منظم کریں، FUZE علاج ٹریک کریں، اور برانڈز کے ساتھ تعاون کریں۔",
+    cardBlurb:
+      "FUZE فیکٹری پورٹل تک رسائی کی درخواست کرنے کے لیے نیچے فارم بھریں۔ کپڑے کی جمع آوری منظم کریں، FUZE علاج ٹریک کریں، اور برانڈز کے ساتھ تعاون کریں۔",
     section1Title: "آپ کی معلومات",
     section2Title: "فیکٹری کی تفصیلات",
     section3Title: "فیکٹری کی صلاحیتیں",
@@ -3685,7 +4090,8 @@ const ur: Translations = {
     modalTitle: "رسائی کی درخواست منظور کریں",
     modalFromTemplate: " از ",
     modalProvidedLabel: "ان کی فراہم کردہ کمپنی کا نام:",
-    modalSaveAsLabel: "اس طرح محفوظ کریں (ضرورت ہو تو ترمیم کریں — مثلاً شہر شامل کریں \"BV Xiaoxing\"):",
+    modalSaveAsLabel:
+      'اس طرح محفوظ کریں (ضرورت ہو تو ترمیم کریں — مثلاً شہر شامل کریں "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "Canonical کمپنی کا نام",
     modalRequestSuffix: " درخواست",
     modalTypeChangedTemplate: "(پہلے {type} تھا — آپ نے بدل دیا)",
@@ -3704,7 +4110,8 @@ const ur: Translations = {
     modalRoleSalesManager: "سیلز مینیجر",
     modalRoleEmployee: "ملازم",
     modalRoleAdmin: "ایڈمن",
-    modalInternalNote: "✓ اندرونی صارف — کوئی برانڈ/فیکٹری/لیب/ڈسٹری بیوٹر نہیں بنائے گا یا لنک کرے گا۔",
+    modalInternalNote:
+      "✓ اندرونی صارف — کوئی برانڈ/فیکٹری/لیب/ڈسٹری بیوٹر نہیں بنائے گا یا لنک کرے گا۔",
     modalLinkExisting: "موجودہ {entity} سے جوڑیں:",
     modalSearchPlaceholder: "{entities} تلاش کریں...",
     modalNoMatching: "کوئی مماثل {entities} نہیں ملی",
@@ -3715,7 +4122,7 @@ const ur: Translations = {
     modalCancelBtn: "منسوخ",
     modalApproveAsTemplate: "{role} کے طور پر منظور کریں",
     modalApproveLinkTemplate: "منظور کریں & {name} سے جوڑیں",
-    modalApproveCreateTemplate: "منظور کریں & \"{name}\" بنائیں",
+    modalApproveCreateTemplate: 'منظور کریں & "{name}" بنائیں',
     modalApproveCreateFallback: "کمپنی",
     factoriesPlural: "فیکٹریز",
     entityPluralSuffix: "",
@@ -3733,7 +4140,8 @@ const ur: Translations = {
     cancelBtn: "منسوخ",
     addUserBtn: "+ صارف شامل کریں",
     unassignedHeaderTemplate: "{count} فعال {label} ادارے کی تفویض سے محروم",
-    unassignedBlurb: "یہ صارفین ایک ایسا کردار رکھتے ہیں جس میں برانڈ/فیکٹری/ڈسٹری بیوٹر/لیب لنک کی ضرورت ہوتی ہے، لیکن کوئی مقرر نہیں۔ وہ سائن ان کر سکتے ہیں لیکن ان کا پورٹل خالی رہے گا جب تک آپ انہیں تفویض نہیں کرتے۔",
+    unassignedBlurb:
+      "یہ صارفین ایک ایسا کردار رکھتے ہیں جس میں برانڈ/فیکٹری/ڈسٹری بیوٹر/لیب لنک کی ضرورت ہوتی ہے، لیکن کوئی مقرر نہیں۔ وہ سائن ان کر سکتے ہیں لیکن ان کا پورٹل خالی رہے گا جب تک آپ انہیں تفویض نہیں کرتے۔",
     missingLabel: " — {entity} غائب",
     fixBtn: "ٹھیک کریں →",
     addFormTitle: "نیا صارف شامل کریں",
@@ -3751,7 +4159,8 @@ const ur: Translations = {
     selectDistributor: "— ڈسٹری بیوٹر منتخب کریں —",
     assignLab: "لیب کو تفویض",
     selectLab: "— لیب منتخب کریں —",
-    labHint: "لیب صارفین ٹیسٹ رپورٹس اپ لوڈ کر سکتے ہیں اور اپنی لیب کو تفویض شدہ ٹیسٹ دیکھ سکتے ہیں",
+    labHint:
+      "لیب صارفین ٹیسٹ رپورٹس اپ لوڈ کر سکتے ہیں اور اپنی لیب کو تفویض شدہ ٹیسٹ دیکھ سکتے ہیں",
     creating: "بنایا جا رہا ہے...",
     createUser: "صارف بنائیں",
     youBadge: "آپ",
@@ -3803,7 +4212,8 @@ const ur: Translations = {
     deleteConfirmPre: "یہ ",
     deleteConfirmEm: "مستقل طور پر حذف کرے گا",
     deleteConfirmFromSystem: " سسٹم سے۔",
-    deleteIrreversible: "یہ عمل واپس نہیں کیا جا سکتا۔ تمام متعلقہ ڈیٹا (اطلاعات، آڈٹ لاگز، نوٹس) بھی ہٹا دیا جائے گا۔",
+    deleteIrreversible:
+      "یہ عمل واپس نہیں کیا جا سکتا۔ تمام متعلقہ ڈیٹا (اطلاعات، آڈٹ لاگز، نوٹس) بھی ہٹا دیا جائے گا۔",
     failedCreate: "صارف بنانے میں ناکامی",
     failedUpdate: "صارف اپ ڈیٹ کرنے میں ناکامی",
     networkError: "نیٹ ورک کی خرابی",
@@ -3816,7 +4226,8 @@ const ur: Translations = {
     couldNotLoad: "پروفائل لوڈ نہیں ہو سکا",
     backHome: "← ہوم",
     pageTitle: "پروفائل کی ترتیبات",
-    pageBlurb: "اپنا اکاؤنٹ اور آپ کی آؤٹ باؤنڈ ای میلز ممکنہ گاہکوں کو کیسے ظاہر ہوں اسے کنفیگر کریں۔",
+    pageBlurb:
+      "اپنا اکاؤنٹ اور آپ کی آؤٹ باؤنڈ ای میلز ممکنہ گاہکوں کو کیسے ظاہر ہوں اسے کنفیگر کریں۔",
     quickEmailTemplates: "✉️ ای میل ٹیمپلیٹس",
     quickAvailability: "📅 دستیابی",
     identityHeader: "شناخت",
@@ -3828,10 +4239,12 @@ const ur: Translations = {
     statusLabel: "حالت",
     timezoneLabel: "ٹائم زون (IANA، مثلاً America/Denver، Asia/Karachi)",
     timezonePlaceholder: "Asia/Karachi",
-    timezoneHint: "مقامی وقت کے مطابق 22:00 اور 07:00 کے درمیان غیر فوری اطلاعات اگلی صبح 08:00 تک ملتوی کر دی جاتی ہیں۔ خرابیاں اور منظوری درکار سگنل قطع نظر فوری طور پر چلتے ہیں۔",
+    timezoneHint:
+      "مقامی وقت کے مطابق 22:00 اور 07:00 کے درمیان غیر فوری اطلاعات اگلی صبح 08:00 تک ملتوی کر دی جاتی ہیں۔ خرابیاں اور منظوری درکار سگنل قطع نظر فوری طور پر چلتے ہیں۔",
     outboundHeader: "آؤٹ باؤنڈ ای میل شناخت",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "جب آپ BD Wizard کے ذریعے آؤٹ باؤنڈ بھیجتے ہیں، تو ای میل اس پتے سے آتی نظر آئے گی۔ جوابات عام طور پر آپ کے ان باکس پر واپس روٹ ہوتے ہیں۔ آپ کو ہر بھیجی گئی ای میل کا BCC خلاصہ بھی موصول ہوگا تاکہ آپ کو بالکل معلوم ہو کیا گیا ہے۔",
+    outboundBlurb:
+      "جب آپ BD Wizard کے ذریعے آؤٹ باؤنڈ بھیجتے ہیں، تو ای میل اس پتے سے آتی نظر آئے گی۔ جوابات عام طور پر آپ کے ان باکس پر واپس روٹ ہوتے ہیں۔ آپ کو ہر بھیجی گئی ای میل کا BCC خلاصہ بھی موصول ہوگا تاکہ آپ کو بالکل معلوم ہو کیا گیا ہے۔",
     fromEmailLabel: "بنام: ای میل",
     allowedDomainsLabel: "اجازت شدہ ڈومینز: ",
     fromDisplayNameLabel: "بنام: ظاہری نام",
@@ -3839,12 +4252,14 @@ const ur: Translations = {
     previewLabel: "پیش نظارہ",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (پہلے سے طے شدہ)",
     signatureHeader: "ای میل دستخط",
-    signatureBlurb: "BD Wizard کے ذریعے بھیجی گئی آؤٹ باؤنڈ ای میلز سے منسلک۔ سادہ ٹیکسٹ ٹھیک ہے — اسے مختصر رکھیں۔ اگر یہ خالی چھوڑ دیا تو کوئی دستخط شامل نہیں ہوتا۔",
+    signatureBlurb:
+      "BD Wizard کے ذریعے بھیجی گئی آؤٹ باؤنڈ ای میلز سے منسلک۔ سادہ ٹیکسٹ ٹھیک ہے — اسے مختصر رکھیں۔ اگر یہ خالی چھوڑ دیا تو کوئی دستخط شامل نہیں ہوتا۔",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 حروف",
     calendarHeader: "کیلنڈر سبسکرپشن",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "اپنی کیلنڈر ایپ کو اپنے Atlas میٹنگز اور کھلے CRM کاموں کے read-only اوورلے سے سبسکرائب کریں۔ اپ ڈیٹس خود کار طریقے سے بہتی ہیں — IT اجازت کی ضرورت نہیں۔ URL میں ایک پرائیویٹ ٹوکن ہوتا ہے، اس لیے اسے شیئر نہ کریں۔",
+    calendarBlurb:
+      "اپنی کیلنڈر ایپ کو اپنے Atlas میٹنگز اور کھلے CRM کاموں کے read-only اوورلے سے سبسکرائب کریں۔ اپ ڈیٹس خود کار طریقے سے بہتی ہیں — IT اجازت کی ضرورت نہیں۔ URL میں ایک پرائیویٹ ٹوکن ہوتا ہے، اس لیے اسے شیئر نہ کریں۔",
     copyUrl: "URL کاپی کریں",
     copiedCheck: "کاپی ہو گیا ✓",
     subscribeBtn: "سبسکرائب کریں →",
@@ -3854,7 +4269,8 @@ const ur: Translations = {
     calendarGoogle: "Google Calendar:",
     calendarGoogleSteps: " Other calendars + → From URL → URL پیسٹ کریں۔",
     calendarApple: "Apple Calendar:",
-    calendarAppleSteps: " File → New Calendar Subscription → URL پیسٹ کریں → آٹو ریفریش 1 گھنٹہ پر سیٹ کریں۔",
+    calendarAppleSteps:
+      " File → New Calendar Subscription → URL پیسٹ کریں → آٹو ریفریش 1 گھنٹہ پر سیٹ کریں۔",
     loadingSubscriptionUrl: "سبسکرپشن URL لوڈ ہو رہا ہے…",
     savedFlag: "محفوظ ہو گیا۔",
     cancelBtn: "منسوخ",
@@ -3874,7 +4290,8 @@ const ur: Translations = {
     scanning: "اسکین جاری ہے...",
     totalFabricsTemplate: "{n} کل کپڑے",
     step2Title: "مرحلہ 2: FI فیلڈ افزودگی",
-    step2Subtitle: "خام CSV ڈیٹا + heuristics سے کنسٹرکشن، وزن، چوڑائی، دھاگہ، آمیزش ایکسٹراپولیٹ کریں",
+    step2Subtitle:
+      "خام CSV ڈیٹا + heuristics سے کنسٹرکشن، وزن، چوڑائی، دھاگہ، آمیزش ایکسٹراپولیٹ کریں",
     previewDryRun: "پیش نظارہ (Dry Run)",
     analyzing: "تجزیہ جاری ہے...",
     applyToTemplate: "{n} کپڑوں پر لاگو کریں",
@@ -3914,16 +4331,19 @@ const ur: Translations = {
     noteHeader: "نوٹ:",
     noteBody: " تمام خودکار طور پر تیار کردہ ڈیٹا اس کے ساتھ ٹیگ کیا جاتا ہے ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) نشانات اور کسٹمر کو دکھائے جانے والی رپورٹس میں استعمال سے پہلے جائزہ لینا چاہیے۔ افزودگی واپس ہو سکتی ہے — تمام خودکار آبادی والے ریکارڈز تلاش کرنے کے لیے نوٹس میں \"[FI]\" سے فلٹر کریں۔",
+    noteAfterCode:
+      ' (FUZE Input) نشانات اور کسٹمر کو دکھائے جانے والی رپورٹس میں استعمال سے پہلے جائزہ لینا چاہیے۔ افزودگی واپس ہو سکتی ہے — تمام خودکار آبادی والے ریکارڈز تلاش کرنے کے لیے نوٹس میں "[FI]" سے فلٹر کریں۔',
     confirmEnrichApply: "یہ FI-تخمینی ڈیٹا کے ساتھ کپڑے کے ریکارڈز اپ ڈیٹ کرے گا۔ جاری رکھیں؟",
-    confirmIcpApply: "یہ ICP ڈیٹا کے بغیر کپڑوں کے لیے FI-تخمینی ICP ٹیسٹ پروفائلز بنائے گا۔ جاری رکھیں؟",
+    confirmIcpApply:
+      "یہ ICP ڈیٹا کے بغیر کپڑوں کے لیے FI-تخمینی ICP ٹیسٹ پروفائلز بنائے گا۔ جاری رکھیں؟",
   },
 
   pricingPage: {
     crumbDashboard: "ڈیش بورڈ",
     crumbCurrent: "قیمت & ماحولیاتی موازنہ",
     pageTitle: "FUZE قیمت & ماحولیاتی اسکور",
-    pageSubtitle: "FUZE اطلاق کی لاگت کا حساب لگائیں، حریفوں کے ساتھ موازنہ کریں، اور ماحولیاتی اثر کے اسکور بنائیں۔",
+    pageSubtitle:
+      "FUZE اطلاق کی لاگت کا حساب لگائیں، حریفوں کے ساتھ موازنہ کریں، اور ماحولیاتی اثر کے اسکور بنائیں۔",
 
     calculatorTitle: "FUZE قیمت کیلکولیٹر",
     currencyLabel: "کرنسی",
@@ -3960,7 +4380,8 @@ const ur: Translations = {
 
     comparisonTitle: "حریف کا تبادلہ تجزیہ",
     editCompetitorPricing: "حریف کی قیمت میں ترمیم →",
-    comparisonSubtitle: "ماحولیاتی اور لاگت کی بچت دیکھنے کے لیے وہ اینٹی مائکروبیل منتخب کریں جو آپ کا کسٹمر فی الحال استعمال کر رہا ہے۔",
+    comparisonSubtitle:
+      "ماحولیاتی اور لاگت کی بچت دیکھنے کے لیے وہ اینٹی مائکروبیل منتخب کریں جو آپ کا کسٹمر فی الحال استعمال کر رہا ہے۔",
     realIntelTemplate: "({n} حقیقی انٹیلی جنس کے ساتھ)",
     competitorProductLabel: "موجودہ حریف پراڈکٹ",
     competitorSelectPlaceholder: "حریف منتخب کریں...",
@@ -3968,13 +4389,16 @@ const ur: Translations = {
     benchmarkValueTemplate: "FUZE {id} — مستقل انضمام بمقابلہ حریف کے دوبارہ اطلاق سائیکلز",
 
     tierLadderTitle: "FUZE ٹیئر سیڑھی — ہر ٹیئر مستقل ہے",
-    tierLadderSubtitle: "ہر قدم اینٹی مائکروبیل بنیاد کے اوپر FUZE کارکردگی کی ایک اور تہہ شامل کرتا ہے",
+    tierLadderSubtitle:
+      "ہر قدم اینٹی مائکروبیل بنیاد کے اوپر FUZE کارکردگی کی ایک اور تہہ شامل کرتا ہے",
     validatedByLabel: "توثیق شدہ بذریعہ",
     selectedBadge: "منتخب",
-    tierLadderFooter: "نیچے فعال موازنہ بنانے کے لیے کسی بھی ٹیئر پر کلک کریں۔ آپ جس بھی ٹیئر کو چنیں اس کی پوری دھلائی زندگی میں فی میٹر لاگت یکساں رہتی ہے — FUZE پر کوئی فی دھلائی یا فی سائیکل قیمت نہیں ہے۔",
+    tierLadderFooter:
+      "نیچے فعال موازنہ بنانے کے لیے کسی بھی ٹیئر پر کلک کریں۔ آپ جس بھی ٹیئر کو چنیں اس کی پوری دھلائی زندگی میں فی میٹر لاگت یکساں رہتی ہے — FUZE پر کوئی فی دھلائی یا فی سائیکل قیمت نہیں ہے۔",
 
     activeTierVsTemplate: "FUZE {id} {name} بمقابلہ {product}",
-    millAppliedNote: "دونوں پراڈکٹ مل پر لگائے جاتے ہیں۔ کسی بھی پراڈکٹ کو کسٹمر کو بھیجے گئے کپڑے پر دوبارہ لگایا نہیں جا سکتا۔ ان کو کیا الگ کرتا ہے وہ ہے",
+    millAppliedNote:
+      "دونوں پراڈکٹ مل پر لگائے جاتے ہیں۔ کسی بھی پراڈکٹ کو کسٹمر کو بھیجے گئے کپڑے پر دوبارہ لگایا نہیں جا سکتا۔ ان کو کیا الگ کرتا ہے وہ ہے",
     millAppliedNoteEmphasis: "آیا دھلائی کا دعویٰ تھرڈ پارٹی سے توثیق شدہ ہے",
     costPerMeterLabel: "فی میٹر لاگت",
     washClaimLabel: "دھلائی کا دعویٰ",
@@ -3986,7 +4410,8 @@ const ur: Translations = {
     costDifferenceLabel: "FUZE {id} پر لاگت کا فرق:",
     cheaperThanTemplate: "{competitor} سے {delta}/m سستا",
     premiumForTemplate: "+{delta}/m {washes}-دھلائی تھرڈ پارٹی توثیق کے لیے اضافی",
-    priceMatchText: "قیمت کا میچ — گفتگو کو کیمسٹری، آئن اخراج، اور توثیق شدہ دھلائی ڈیٹا پر منتقل کریں",
+    priceMatchText:
+      "قیمت کا میچ — گفتگو کو کیمسٹری، آئن اخراج، اور توثیق شدہ دھلائی ڈیٹا پر منتقل کریں",
     defendHeader: "برانڈ گفتگو میں آپ اصل میں کیا دفاع کر سکتے ہیں",
 
     meetUsTitle: "ہم سے درست ٹیسٹ پر ملیں",
@@ -4051,7 +4476,8 @@ const ur: Translations = {
     competitorAppsTemplate: "{product} — {n} اطلاق درکار",
     appLabel: "اطلاق",
     lifetimeProtection: "زندگی بھر EPA تحفظ — واحد اطلاق",
-    retreatmentNote: "ہر دوبارہ علاج کو سٹرپنگ، کیمسٹری + بائنڈر دوبارہ لگانا، اور دوبارہ کیورنگ کی ضرورت ہوتی ہے — فیکٹری لاگت، فضلہ، اور ماحولیاتی اخراج بڑھاتا ہے",
+    retreatmentNote:
+      "ہر دوبارہ علاج کو سٹرپنگ، کیمسٹری + بائنڈر دوبارہ لگانا، اور دوبارہ کیورنگ کی ضرورت ہوتی ہے — فیکٹری لاگت، فضلہ، اور ماحولیاتی اخراج بڑھاتا ہے",
 
     saveTemplate: "{amount}/m بچائیں",
     trueCostWinner: "حقیقی لاگت کا فاتح",
@@ -4060,7 +4486,8 @@ const ur: Translations = {
     lifetimeApprovalLabel: "واحد زندگی بھر منظوری",
 
     epaComparisonTitle: "EPA رجسٹریشن موازنہ",
-    epaComparisonSubtitle: "بہت سے حریف پراڈکٹس دہائیوں پہلے بہت کم سخت efficacy اور زہریلا معیارات کے تحت رجسٹرڈ ہوئے تھے۔",
+    epaComparisonSubtitle:
+      "بہت سے حریف پراڈکٹس دہائیوں پہلے بہت کم سخت efficacy اور زہریلا معیارات کے تحت رجسٹرڈ ہوئے تھے۔",
     epaRegNumLabel: "EPA Reg #:",
     epaFirstRegLabel: "پہلی بار رجسٹرڈ:",
     epaYearsAgoTemplate: "({n} سال پہلے)",
@@ -4077,7 +4504,8 @@ const ur: Translations = {
     curingRequiredLabel: "کیورنگ درکار:",
     heavyMetalLeachLabel: "بھاری دھات کا اخراج:",
     zeroValue: "صفر",
-    fuzeEpaNote: "FUZE واحد اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ ہے جس کی EPA-تصدیق شدہ زندگی بھر کی پائیداری ہے۔ واحد اطلاق، کوئی بائنڈر نہیں، کوئی کیورنگ نہیں، کوئی ماحولیاتی اخراج نہیں۔",
+    fuzeEpaNote:
+      "FUZE واحد اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ ہے جس کی EPA-تصدیق شدہ زندگی بھر کی پائیداری ہے۔ واحد اطلاق، کوئی بائنڈر نہیں، کوئی کیورنگ نہیں، کوئی ماحولیاتی اخراج نہیں۔",
     regContextHeader: "ریگولیٹری سیاق",
 
     fullCompetitorTitle: "مکمل حریف EPA رجسٹری",
@@ -4091,12 +4519,14 @@ const ur: Translations = {
     colLink: "لنک",
     viewLink: "دیکھیں",
 
-    selectCompetitorPlaceholder: "ماحولیاتی displacement تجزیہ بنانے کے لیے اوپر سے حریف پراڈکٹ منتخب کریں",
+    selectCompetitorPlaceholder:
+      "ماحولیاتی displacement تجزیہ بنانے کے لیے اوپر سے حریف پراڈکٹ منتخب کریں",
   },
 
   sustainabilityPage: {
     heroTitle: "FUZE پائیداری اثر کیلکولیٹر",
-    heroSubtitle: "FUZE پر منتقل ہونے کے ماحولیاتی فائدے کا اندازہ لگائیں — ESG رپورٹس، برانڈ مارکیٹنگ، اور ہینگ ٹیگ دعووں کے لیے۔",
+    heroSubtitle:
+      "FUZE پر منتقل ہونے کے ماحولیاتی فائدے کا اندازہ لگائیں — ESG رپورٹس، برانڈ مارکیٹنگ، اور ہینگ ٹیگ دعووں کے لیے۔",
 
     configTitle: "اپنا موازنہ کنفیگر کریں",
     currentAntimicrobial: "موجودہ اینٹی مائکروبیل",
@@ -4107,7 +4537,8 @@ const ur: Translations = {
     annualProduction: "سالانہ پیداوار (m)",
 
     exportTitle: "پائیداری + مسابقتی انٹیلی جنس رپورٹ ایکسپورٹ کریں",
-    exportSubtitle: "مکمل حریف ٹیئر ڈاؤن، EPA ڈیٹا، اور ماحولیاتی اثر تجزیہ کے ساتھ برانڈ شدہ PDF-تیار رپورٹ بنائیں۔",
+    exportSubtitle:
+      "مکمل حریف ٹیئر ڈاؤن، EPA ڈیٹا، اور ماحولیاتی اثر تجزیہ کے ساتھ برانڈ شدہ PDF-تیار رپورٹ بنائیں۔",
     generating: "بنایا جا رہا ہے...",
     exportSingleTemplate: "{product} بمقابلہ FUZE ایکسپورٹ کریں",
     exportAll: "تمام حریف ایکسپورٹ کریں",
@@ -4125,11 +4556,13 @@ const ur: Translations = {
     sustainabilityScore: "پائیداری اسکور",
     versusTemplate: "بمقابلہ {product}",
     co2SavedLabel: "CO₂ بچت فی میٹر",
-    co2BreakdownTemplate: "ختم شدہ بائنڈر پیداوار ({binder}g)، کیورنگ توانائی ({curing}g)، کیمسٹری ({chem}g) سے",
+    co2BreakdownTemplate:
+      "ختم شدہ بائنڈر پیداوار ({binder}g)، کیورنگ توانائی ({curing}g)، کیمسٹری ({chem}g) سے",
     waterSavedLabel: "پانی بچت فی میٹر",
     waterSavedNote: "آلودہ گندا پانی نہیں بنا — FUZE پیداوار اور اطلاق صفر فضلہ پیدا کرتے ہیں",
     energySavedLabel: "فیکٹری توانائی بچت فی میٹر",
-    energyNoCuringTemplate: "کوئی {temp}°C کیورنگ اوون درکار نہیں — FUZE محیطی درجہ حرارت پر جڑتا ہے",
+    energyNoCuringTemplate:
+      "کوئی {temp}°C کیورنگ اوون درکار نہیں — FUZE محیطی درجہ حرارت پر جڑتا ہے",
     energyCompetitorNoCuring: "حریف کو بھی کیورنگ کی ضرورت نہیں",
 
     environmentalRating: "ماحولیاتی درجہ بندی",
@@ -4146,7 +4579,8 @@ const ur: Translations = {
     recyclableLabel: "قابل ری سائیکل",
     notRecyclableLabel: "قابل ری سائیکل نہیں",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "ٹیکسٹائل پروڈیوسرز کو جمع آوری اور ری سائیکلنگ پروگراموں کو فنڈ اور نافذ کرنے کی ضرورت ہوتی ہے۔ کیمیکل بائنڈرز اور کیورنگ ایجنٹس جو صاف فائبر بازیافت کو روکتے ہیں تعمیل کا خطرہ اور بڑھتی ہوئی پروڈیوسر ذمہ داری فیس پیدا کرتے ہیں۔ FUZE علاج شدہ ٹیکسٹائل مکمل طور پر قابل ری سائیکل رہتے ہیں۔",
+    sb707Body:
+      "ٹیکسٹائل پروڈیوسرز کو جمع آوری اور ری سائیکلنگ پروگراموں کو فنڈ اور نافذ کرنے کی ضرورت ہوتی ہے۔ کیمیکل بائنڈرز اور کیورنگ ایجنٹس جو صاف فائبر بازیافت کو روکتے ہیں تعمیل کا خطرہ اور بڑھتی ہوئی پروڈیوسر ذمہ داری فیس پیدا کرتے ہیں۔ FUZE علاج شدہ ٹیکسٹائل مکمل طور پر قابل ری سائیکل رہتے ہیں۔",
 
     stage1Nav: "کیمیکل پلانٹ",
     stage2Nav: "فیکٹری اطلاق",
@@ -4168,7 +4602,8 @@ const ur: Translations = {
     synthesisLabel: "kg CO₂ — ترکیب",
     synthesisNote: "پراڈکٹ کی تشکیل، کمپاؤنڈنگ",
     fuzeMfgHeader: "FUZE مینوفیکچرنگ پروفائل",
-    fuzeMfgBody: "1m² میز پر 30 ایمپ لیکوئیڈ لیزر ابلیشن۔ ری سائیکل شدہ الیکٹرانکس فیڈ اسٹاک۔ سولر کے ساتھ موافق۔",
+    fuzeMfgBody:
+      "1m² میز پر 30 ایمپ لیکوئیڈ لیزر ابلیشن۔ ری سائیکل شدہ الیکٹرانکس فیڈ اسٹاک۔ سولر کے ساتھ موافق۔",
     fuzeMfgEmph: "زیرو کیمیکل۔ زیرو فضلہ۔ زیرو VOCs۔ زیرو پروسیس پانی۔",
 
     stage2Title: "مرحلہ 2: ٹیکسٹائل فیکٹری اطلاق",
@@ -4186,7 +4621,8 @@ const ur: Translations = {
     offGassingRequired: "آف گیسنگ درکار",
     zeroOffGassing: "زیرو آف گیسنگ",
     fuzeAppHeader: "FUZE اطلاق پروفائل",
-    fuzeAppBody: "موجودہ ڈائی باتھ، ایگزاسٹ، یا اسپرے آلات میں ضم ہو جاتا ہے۔ زیرو اضافی اقدامات۔ محیطی درجہ حرارت پر جڑ جاتا ہے۔",
+    fuzeAppBody:
+      "موجودہ ڈائی باتھ، ایگزاسٹ، یا اسپرے آلات میں ضم ہو جاتا ہے۔ زیرو اضافی اقدامات۔ محیطی درجہ حرارت پر جڑ جاتا ہے۔",
     noBinder: "کوئی بائنڈر نہیں۔",
     noCuring: "کوئی کیورنگ نہیں۔",
     noEnergy: "کوئی توانائی نہیں۔",
@@ -4203,9 +4639,11 @@ const ur: Translations = {
     treatmentEnergyNote: "پمپس، reactors، filtration",
     whatThisCovers: "یہ کیا احاطہ کرتا ہے:",
     aboutWashTemplate: "اس {n}-دھلائی نمبر کے بارے میں:",
-    epaRegistersBody: "EPA فعال جزو کو ایک کیڑے مار دوا کے طور پر رجسٹر کرتا ہے۔ EPA کسی بھی دھلائی شمار کی توثیق یا تصدیق نہیں کرتا۔ {product} کے لیے {n}-دھلائی کا دعویٰ {company} کی طرف سے خود شائع شدہ ہے —",
+    epaRegistersBody:
+      "EPA فعال جزو کو ایک کیڑے مار دوا کے طور پر رجسٹر کرتا ہے۔ EPA کسی بھی دھلائی شمار کی توثیق یا تصدیق نہیں کرتا۔ {product} کے لیے {n}-دھلائی کا دعویٰ {company} کی طرف سے خود شائع شدہ ہے —",
     noEpaRegHeader: "کوئی EPA رجسٹریشن نہیں۔",
-    noEpaRegBody: "وفاقی طور پر اینٹی مائکروبیل کے طور پر رجسٹرڈ نہیں ہے۔ مارکیٹنگ میں اس پراڈکٹ کو \"اینٹی مائکروبیل\" کہنے والے برانڈز FIFRA خطرے سے دوچار ہیں۔",
+    noEpaRegBody:
+      'وفاقی طور پر اینٹی مائکروبیل کے طور پر رجسٹرڈ نہیں ہے۔ مارکیٹنگ میں اس پراڈکٹ کو "اینٹی مائکروبیل" کہنے والے برانڈز FIFRA خطرے سے دوچار ہیں۔',
     competitorTrueCost: "{product} حقیقی لاگت/میٹر",
     antimicrobialLine: "اینٹی مائکروبیل:",
     wastewaterLine: "+ گندے پانی کی صفائی:",
@@ -4232,7 +4670,8 @@ const ur: Translations = {
     zeroLeaching: "زیرو اخراج۔",
     zeroMicroplastic: "زیرو مائیکرو پلاسٹک۔",
     zeroMunicipalBurden: "زیرو میونسپل بوجھ۔",
-    fuzeConsumerBody: "FUZE میٹا میٹیریل گھریلو دھلائی کے پانی میں خارج نہیں ہوتا۔ کوئی بائنڈر = کوئی پولیمر شیڈنگ نہیں۔ میونسپل پانی کی سہولیات پر زیرو علاج لاگت۔",
+    fuzeConsumerBody:
+      "FUZE میٹا میٹیریل گھریلو دھلائی کے پانی میں خارج نہیں ہوتا۔ کوئی بائنڈر = کوئی پولیمر شیڈنگ نہیں۔ میونسپل پانی کی سہولیات پر زیرو علاج لاگت۔",
 
     per10kHeaderTemplate: "10,000 کپڑوں پر — {product} سے FUZE پر منتقلی",
     kgCo2: "kg CO₂",
@@ -4247,22 +4686,28 @@ const ur: Translations = {
     totalTrueCostSavings: "کل حقیقی لاگت کی بچت",
 
     annualImpactTemplate: "{n} میٹر/سال پر سالانہ برانڈ اثر",
-    annualImpactSubtitle: "نمبر جو آپ کا برانڈ ESG رپورٹس، پائیداری بیانات، اور مارکیٹنگ مواد میں استعمال کر سکتا ہے۔",
+    annualImpactSubtitle:
+      "نمبر جو آپ کا برانڈ ESG رپورٹس، پائیداری بیانات، اور مارکیٹنگ مواد میں استعمال کر سکتا ہے۔",
 
     productionProfileTitle: "FUZE پیداوار پائیداری پروفائل",
     productionProfileSubtitle: "FUZE کیسے بنتا ہے — اور یہ آپ کے برانڈ کے لیے کیوں اہم ہے۔",
     recycledMetalSource: "ری سائیکل دھات کا ذریعہ",
-    recycledMetalNote: "High density allotrope جو الیکٹرانک فضلہ سے بازیافت شدہ دھاتوں سے ترکیب کیا گیا ہے۔ کوئی virgin کان کنی درکار نہیں۔",
+    recycledMetalNote:
+      "High density allotrope جو الیکٹرانک فضلہ سے بازیافت شدہ دھاتوں سے ترکیب کیا گیا ہے۔ کوئی virgin کان کنی درکار نہیں۔",
     laserSynthesis: "لیزر ترکیب",
-    laserSynthesisNote: "30 ایمپ لیزر میٹا میٹیریل پیداوار کے لیے واحد توانائی کا ذریعہ ہے۔ کوئی حرارت نہیں، کوئی دباؤ نہیں، کوئی کیمیائی تعاملات نہیں۔ صرف فزکس۔",
+    laserSynthesisNote:
+      "30 ایمپ لیزر میٹا میٹیریل پیداوار کے لیے واحد توانائی کا ذریعہ ہے۔ کوئی حرارت نہیں، کوئی دباؤ نہیں، کوئی کیمیائی تعاملات نہیں۔ صرف فزکس۔",
     pureWater: "99.98% خالص پانی",
-    pureWaterNote: "پراڈکٹ 99.98% ڈی آئنائزڈ پانی FUZE میٹا میٹیریل suspension کے ساتھ ہے۔ کوئی بائنڈرز نہیں، کوئی surfactants نہیں، کوئی stabilizers نہیں، کسی بھی قسم کے کوئی اضافی نہیں۔",
+    pureWaterNote:
+      "پراڈکٹ 99.98% ڈی آئنائزڈ پانی FUZE میٹا میٹیریل suspension کے ساتھ ہے۔ کوئی بائنڈرز نہیں، کوئی surfactants نہیں، کوئی stabilizers نہیں، کسی بھی قسم کے کوئی اضافی نہیں۔",
     closedLoopPackaging: "بند لوپ پیکجنگ",
-    closedLoopNote: "PET-1 قابل ری سائیکل بوتلیں دوبارہ استعمال کے لیے واپس کی جاتی ہیں۔ صرف پیداوار فضلہ: متواتر DI پانی فلٹر کی تبدیلی (غیر خطرناک)۔",
+    closedLoopNote:
+      "PET-1 قابل ری سائیکل بوتلیں دوبارہ استعمال کے لیے واپس کی جاتی ہیں۔ صرف پیداوار فضلہ: متواتر DI پانی فلٹر کی تبدیلی (غیر خطرناک)۔",
     producesZeroHeader: "FUZE کس چیز کا زیرو پیدا کرتا ہے:",
 
     appFlexTitle: "فیکٹری اطلاق لچک",
-    appFlexSubtitle: "FUZE آپ کے موجودہ پروسیس میں ضم ہو جاتا ہے — کوئی آلات میں ترمیم نہیں، کوئی اضافی اقدامات نہیں، کوئی اضافی توانائی نہیں۔",
+    appFlexSubtitle:
+      "FUZE آپ کے موجودہ پروسیس میں ضم ہو جاتا ہے — کوئی آلات میں ترمیم نہیں، کوئی اضافی اقدامات نہیں، کوئی اضافی توانائی نہیں۔",
 
     pricingLink: "قیمت & ماحولیاتی موازنہ ٹول →",
     exportReportTemplate: "{product} بمقابلہ FUZE رپورٹ ایکسپورٹ کریں",
@@ -4272,7 +4717,8 @@ const ur: Translations = {
     backLink: "← FUZE بنیادی باتوں پر واپس",
     eyebrow: "آپ کیا دعویٰ کر سکتے ہیں",
     pageTitle: "FUZE علاج شدہ کپڑے کے لیے قابل دفاع برانڈ دعوے",
-    pageIntro: "تعمیل ٹیموں، برانڈ مارکیٹنگ، اور ہینگ ٹیگ کاپی کے لیے ایک حوالہ۔ تین زمرے: پراڈکٹ دعوے، پائیداری دعوے، اور سرٹیفکیشن دعوے۔ ہر قطار درجہ بندی ہے",
+    pageIntro:
+      "تعمیل ٹیموں، برانڈ مارکیٹنگ، اور ہینگ ٹیگ کاپی کے لیے ایک حوالہ۔ تین زمرے: پراڈکٹ دعوے، پائیداری دعوے، اور سرٹیفکیشن دعوے۔ ہر قطار درجہ بندی ہے",
     introCiteFreely: "آزادانہ حوالہ دیں",
     introWithData: "ٹیئر-مخصوص ڈیٹا کے ساتھ حوالہ دیں",
     introAvoid: "اجتناب کریں",
@@ -4284,7 +4730,8 @@ const ur: Translations = {
     badgeWithData: "ڈیٹا کے ساتھ",
     badgeAvoid: "اجتناب کریں",
     fifraTitle: "FIFRA پر ایک نوٹ",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) ریاستہائے متحدہ میں اینٹی مائکروبیل دعووں کو کنٹرول کرتا ہے۔ علاج شدہ آرٹیکل استثناء بغیر علیحدہ پراڈکٹ کی سطح کی EPA رجسٹریشن کے \"اینٹی مائکروبیل-علاج شدہ\" جیسے وضاحتی دعووں کی اجازت دیتا ہے، لیکن مخصوص پیتھوجن دعوے (\"E. coli کے 99.9% کو مارتا ہے\") فعال جزو کی رجسٹریشن سے منسلک ٹیسٹ ڈیٹا کی پشت پناہی کی ضرورت ہوتی ہے۔ یہ صفحہ رہنمائی ہے، قانونی مشورہ نہیں — بھیجنے سے پہلے اپنی اندرونی تعمیل ٹیم کے ساتھ تجویز کردہ مارکیٹنگ کاپی کا جائزہ لیں۔",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) ریاستہائے متحدہ میں اینٹی مائکروبیل دعووں کو کنٹرول کرتا ہے۔ علاج شدہ آرٹیکل استثناء بغیر علیحدہ پراڈکٹ کی سطح کی EPA رجسٹریشن کے "اینٹی مائکروبیل-علاج شدہ" جیسے وضاحتی دعووں کی اجازت دیتا ہے، لیکن مخصوص پیتھوجن دعوے ("E. coli کے 99.9% کو مارتا ہے") فعال جزو کی رجسٹریشن سے منسلک ٹیسٹ ڈیٹا کی پشت پناہی کی ضرورت ہوتی ہے۔ یہ صفحہ رہنمائی ہے، قانونی مشورہ نہیں — بھیجنے سے پہلے اپنی اندرونی تعمیل ٹیم کے ساتھ تجویز کردہ مارکیٹنگ کاپی کا جائزہ لیں۔',
     backToBasics: "FUZE بنیادی باتوں پر واپس",
     seeCerts: "سرٹیفکیشن اسٹیک دیکھیں",
   },
@@ -4293,12 +4740,14 @@ const ur: Translations = {
     backToFabric: "← کپڑے پر واپس",
     emailToCustomer: "کسٹمر کو ای میل",
     notSafeExternal: "⚠ بیرونی طور پر بھیجنا محفوظ نہیں",
-    notSafeBody: "اس رپورٹ میں شناختی معلومات غائب ہیں جو کسٹمر کو جمع کرانے کو پہچاننے کے لیے درکار ہیں۔ ای میل کرنے سے پہلے کپڑے کے ریکارڈ پر یہ بھریں:",
+    notSafeBody:
+      "اس رپورٹ میں شناختی معلومات غائب ہیں جو کسٹمر کو جمع کرانے کو پہچاننے کے لیے درکار ہیں۔ ای میل کرنے سے پہلے کپڑے کے ریکارڈ پر یہ بھریں:",
     editFabricRecord: "→ کپڑے کے ریکارڈ میں ترمیم",
 
     coverEyebrow: "FUZE Biotech · اطلاق & توثیق رپورٹ",
     coverTitle: "FUZE علاج ریسیپی & توثیق",
-    issuedTemplate: "جاری شدہ {date} · دستاویز تجویز کردہ باتھ ریسیپی، اندرونی پیڈ/ڈرائی توثیق، اور آزاد لیب ICP تصدیق کا احاطہ کرتی ہے۔",
+    issuedTemplate:
+      "جاری شدہ {date} · دستاویز تجویز کردہ باتھ ریسیپی، اندرونی پیڈ/ڈرائی توثیق، اور آزاد لیب ICP تصدیق کا احاطہ کرتی ہے۔",
 
     preparedForHeader: "کے لیے تیار",
     brandLabel: "برانڈ",
@@ -4317,19 +4766,25 @@ const ur: Translations = {
     executiveSummaryHeader: "ایگزیکٹو خلاصہ",
     summaryValidatedPrefix: "FUZE Biotech نے توثیق کی ہے",
     summaryFuzeTier: "FUZE کے ساتھ مطابقت کے لیے",
-    summaryTreatmentSuffix: "علاج جو ملکیتی میٹا میٹیریل اینٹی مائکروبیل فنشنگ سسٹم استعمال کرتا ہے۔ نیچے کی ریسیپی ماپی گئی liquor pickup سے اخذ کی گئی تھی",
+    summaryTreatmentSuffix:
+      "علاج جو ملکیتی میٹا میٹیریل اینٹی مائکروبیل فنشنگ سسٹم استعمال کرتا ہے۔ نیچے کی ریسیپی ماپی گئی liquor pickup سے اخذ کی گئی تھی",
     summaryOnBenchTest: "بینچ ٹیسٹ پر",
-    summaryApplicationDetails: "اور معیاری ٹیکسٹائل فنشنگ آلات (pad-dry-cure) کے ذریعے کمرے کے درجہ حرارت پر بغیر کسی معاون، بائنڈر، یا rinse مرحلے کے لگائی جاتی ہے۔",
-    summaryComplianceLine: "FUZE OEKO-TEX Standard 100 Class I، bluesign® منظور شدہ، EPA رجسٹرڈ، اور PFAS سے پاک ہے۔ FUZE میٹا میٹیریل معیاری ٹیکسٹائل فنشنگ کے دوران فائبرز سے elementally جڑتا ہے۔",
+    summaryApplicationDetails:
+      "اور معیاری ٹیکسٹائل فنشنگ آلات (pad-dry-cure) کے ذریعے کمرے کے درجہ حرارت پر بغیر کسی معاون، بائنڈر، یا rinse مرحلے کے لگائی جاتی ہے۔",
+    summaryComplianceLine:
+      "FUZE OEKO-TEX Standard 100 Class I، bluesign® منظور شدہ، EPA رجسٹرڈ، اور PFAS سے پاک ہے۔ FUZE میٹا میٹیریل معیاری ٹیکسٹائل فنشنگ کے دوران فائبرز سے elementally جڑتا ہے۔",
     summaryBenchDepositPrefix: "اندرونی بینچ توثیق نے جمع کیا",
     summaryBenchExpectedPrefix: "متوقع ہدف کے مقابلے میں",
-    summaryBenchAffinityTemplate: "کپڑے پر ({n}% affinity)، تصدیق کرتا ہے کہ ریسیپی معیاری آپریٹنگ رواداری کے اندر ٹیئر پر اترتی ہے۔",
-    summaryThirdPartyLab: "ایک تھرڈ پارٹی لیبارٹری نے علاج شدہ نمونے پر FUZE ڈپازٹ آزادانہ طور پر ناپا، اس بات کی توثیق کرتے ہوئے کہ ریسیپی پروڈکشن-تیار ہے (سیکشن 5 دیکھیں)۔",
+    summaryBenchAffinityTemplate:
+      "کپڑے پر ({n}% affinity)، تصدیق کرتا ہے کہ ریسیپی معیاری آپریٹنگ رواداری کے اندر ٹیئر پر اترتی ہے۔",
+    summaryThirdPartyLab:
+      "ایک تھرڈ پارٹی لیبارٹری نے علاج شدہ نمونے پر FUZE ڈپازٹ آزادانہ طور پر ناپا، اس بات کی توثیق کرتے ہوئے کہ ریسیپی پروڈکشن-تیار ہے (سیکشن 5 دیکھیں)۔",
 
     recommendedRecipeHeader: "تجویز کردہ ریسیپی",
     recipeFor100L: "ہر",
     recipeMixIn: "باتھ کے لیے، ملائیں",
-    recipeOfFuzeStockTemplate: "FUZE اسٹاک کا ({stock} mg/L) DI پانی کے ساتھ حجم تک۔ یہ ایک باتھ ارتکاز پیدا کرتا ہے",
+    recipeOfFuzeStockTemplate:
+      "FUZE اسٹاک کا ({stock} mg/L) DI پانی کے ساتھ حجم تک۔ یہ ایک باتھ ارتکاز پیدا کرتا ہے",
     recipeYieldTemplate: "جو جمع کرتا ہے",
     recipeOnFabricTemplate: "کپڑے پر — ٹیئر",
     methodLabel: "طریقہ:",
@@ -4345,18 +4800,23 @@ const ur: Translations = {
     derivedFromBenchTemplate: "توثیق شدہ بینچ ٹیسٹ سے اخذ کیا گیا",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "اس کپڑے کے لیے فائل پر کوئی توثیق شدہ بینچ ٹیسٹ نہیں۔",
-    noBenchTestBody: "اس سیکشن کو بھرنے سے پہلے ماپا گیا pickup % تیار کرنے کے لیے Recipe Calculator چلائیں۔",
+    noBenchTestBody:
+      "اس سیکشن کو بھرنے سے پہلے ماپا گیا pickup % تیار کرنے کے لیے Recipe Calculator چلائیں۔",
 
     productionScaleHeader: "FUZE درکار (پروڈکشن باتھ سائزز)",
-    productionScaleNoteTemplate: "FUZE اسٹاک {stock} mg/L پر۔ نمبر {pickup}% کے ماپے گئے pickup کے لیے درست ہیں — اگر آپ کی لائن کی شرائط pickup کو ±2 فیصد پوائنٹس سے زیادہ تبدیل کرتی ہیں تو دوبارہ چلائیں۔",
+    productionScaleNoteTemplate:
+      "FUZE اسٹاک {stock} mg/L پر۔ نمبر {pickup}% کے ماپے گئے pickup کے لیے درست ہیں — اگر آپ کی لائن کی شرائط pickup کو ±2 فیصد پوائنٹس سے زیادہ تبدیل کرتی ہیں تو دوبارہ چلائیں۔",
     colBathSize: "باتھ سائز",
     fuzeStockLabel: "FUZE اسٹاک",
     bathPpmLabel: "باتھ:",
     fabricPpmLabel: "کپڑا:",
-    bathTopupNote: "باتھ کو DI پانی سے باتھ سائز کالم ہیڈر تک ٹاپ اپ کریں۔ مثال: F1 پر 200 L باتھ کے لیے، FUZE اسٹاک کی درج شدہ mL DI پانی کے ساتھ ملائیں جب تک کل حجم 200 L کے برابر نہ ہو۔",
+    bathTopupNote:
+      "باتھ کو DI پانی سے باتھ سائز کالم ہیڈر تک ٹاپ اپ کریں۔ مثال: F1 پر 200 L باتھ کے لیے، FUZE اسٹاک کی درج شدہ mL DI پانی کے ساتھ ملائیں جب تک کل حجم 200 L کے برابر نہ ہو۔",
     unitReference: "یونٹ حوالہ:",
-    unitReferenceBody: "باتھ ppm = mg of FUZE میٹا میٹیریل فی L باتھ پانی۔ کپڑا ppm = mg فی kg خشک کپڑا (OWF، کپڑے کے وزن پر)۔ 1 ppm = 1 mg/kg = 0.0001%۔",
-    matrixUnavailable: "FUZE درکار میٹرکس دستیاب نہیں — توثیق شدہ بینچ ٹیسٹ سے ماپے گئے pickup % کی ضرورت ہے۔",
+    unitReferenceBody:
+      "باتھ ppm = mg of FUZE میٹا میٹیریل فی L باتھ پانی۔ کپڑا ppm = mg فی kg خشک کپڑا (OWF، کپڑے کے وزن پر)۔ 1 ppm = 1 mg/kg = 0.0001%۔",
+    matrixUnavailable:
+      "FUZE درکار میٹرکس دستیاب نہیں — توثیق شدہ بینچ ٹیسٹ سے ماپے گئے pickup % کی ضرورت ہے۔",
 
     inHouseValidationHeader: "اندرونی توثیق",
     benchTestLabel: "بینچ ٹیسٹ",
@@ -4380,8 +4840,10 @@ const ur: Translations = {
     colFuzeOnFabric: "کپڑے پر FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "طریقہ",
-    icpExplainer: "ICP-OES نتائج elemental FUZE میٹا میٹیریل کے طور پر ظاہر۔ ٹھوس کپڑے پر، ppm اور mg/kg عددی طور پر مساوی ہیں (1 ppm = 1 mg فی 1 kg کپڑا)۔",
-    noLabResults: "اس کپڑے کے لیے ابھی تک فائل پر کوئی تھرڈ پارٹی لیب ICP نتائج نہیں۔ بینچ توثیق (سیکشن 5) ریسیپی کا موجودہ ثبوت ہے۔",
+    icpExplainer:
+      "ICP-OES نتائج elemental FUZE میٹا میٹیریل کے طور پر ظاہر۔ ٹھوس کپڑے پر، ppm اور mg/kg عددی طور پر مساوی ہیں (1 ppm = 1 mg فی 1 kg کپڑا)۔",
+    noLabResults:
+      "اس کپڑے کے لیے ابھی تک فائل پر کوئی تھرڈ پارٹی لیب ICP نتائج نہیں۔ بینچ توثیق (سیکشن 5) ریسیپی کا موجودہ ثبوت ہے۔",
     antibacterialHeader: "اینٹی بیکٹیریل efficacy (تھرڈ پارٹی)",
     reductionLabel: "کمی",
     activityLabel: "A =",
@@ -4393,23 +4855,31 @@ const ur: Translations = {
     myReports: "میری رپورٹس",
     portalStepsIntro: "اگلے مہینے اسے ڈھونڈنے کے لیے:",
     portalStep1: "کھولیں",
-    portalStep2a: "اس ای میل کے ساتھ سائن ان کریں جس پر یہ رپورٹ بھیجی گئی تھی۔ اگر آپ کے پاس ابھی تک پاس ورڈ نہیں ہے تو کلک کریں",
-    portalStep2b: "\"پاس ورڈ بھول گئے / پاس ورڈ سیٹ کریں\"",
+    portalStep2a:
+      "اس ای میل کے ساتھ سائن ان کریں جس پر یہ رپورٹ بھیجی گئی تھی۔ اگر آپ کے پاس ابھی تک پاس ورڈ نہیں ہے تو کلک کریں",
+    portalStep2b: '"پاس ورڈ بھول گئے / پاس ورڈ سیٹ کریں"',
     portalStep2c: "اور ہم آپ کو ایک بار کا لنک ای میل کریں گے۔",
     portalStep3: "سائڈ بار میں، کھولیں",
-    portalStep3Tail: "— آپ کی رپورٹس نئے سے پرانے ترتیب میں چھانٹی گئی ہیں اور آپ کے کسٹمر حوالہ، آئٹم نمبر، یا FUZE نمبر سے قابل تلاش ہیں۔",
-    portalStep4: "اس ای میل میں ڈاؤن لوڈ لنک جس نے یہ رپورٹ پہنچائی 90 دنوں کے لیے زندہ رہتا ہے؛ اس کے بعد، تازہ کاپی نکالنے کے لیے سائن ان کریں جس میں کوئی نئے لیب نتائج شامل ہوں۔",
-    troubleLoggingIn: "لاگ ان کرنے میں دشواری؟ اس ای میل کا جواب دیں جس سے یہ رپورٹ آئی — یہ آپ کے FUZE اکاؤنٹ مینیجر کو روٹ کرتا ہے۔",
+    portalStep3Tail:
+      "— آپ کی رپورٹس نئے سے پرانے ترتیب میں چھانٹی گئی ہیں اور آپ کے کسٹمر حوالہ، آئٹم نمبر، یا FUZE نمبر سے قابل تلاش ہیں۔",
+    portalStep4:
+      "اس ای میل میں ڈاؤن لوڈ لنک جس نے یہ رپورٹ پہنچائی 90 دنوں کے لیے زندہ رہتا ہے؛ اس کے بعد، تازہ کاپی نکالنے کے لیے سائن ان کریں جس میں کوئی نئے لیب نتائج شامل ہوں۔",
+    troubleLoggingIn:
+      "لاگ ان کرنے میں دشواری؟ اس ای میل کا جواب دیں جس سے یہ رپورٹ آئی — یہ آپ کے FUZE اکاؤنٹ مینیجر کو روٹ کرتا ہے۔",
 
     appendixHeader: "ضمیمہ",
     fuzeCompliance: "FUZE تعمیل",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® منظور شدہ · EPA رجسٹرڈ (وفاقی) · California EPA منظور شدہ (Q1 2026) · PFAS سے پاک۔",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® منظور شدہ · EPA رجسٹرڈ (وفاقی) · California EPA منظور شدہ (Q1 2026) · PFAS سے پاک۔",
     testStandards: "ٹیسٹ معیارات",
-    testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES لیب کے طریقے کے مطابق۔",
+    testStandardsBody:
+      "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES لیب کے طریقے کے مطابق۔",
     issuedBy: "جاری کنندہ",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "دستاویز کا ورژن",
-    documentVersionTemplate: "لائیو رپورٹ — ہر ڈاؤن لوڈ پر Atlas ڈیٹابیس سے دوبارہ تیار۔ بینچ ٹیسٹ {testNum} · pickup {pickup}%.",
+    documentVersionTemplate:
+      "لائیو رپورٹ — ہر ڈاؤن لوڈ پر Atlas ڈیٹابیس سے دوبارہ تیار۔ بینچ ٹیسٹ {testNum} · pickup {pickup}%.",
     footerTemplate: "FUZE Atlas · اطلاق رپورٹ ·",
     printedTemplate: "پرنٹ شدہ {date}",
   },
@@ -4436,7 +4906,8 @@ const ur: Translations = {
     step8Title: "جائزہ & محفوظ → ICP",
     step8Desc: "ریسیپیز کی تصدیق کریں، محفوظ کریں، ICP کے لیے بیگ اور ٹیگ کریں",
 
-    step1Intro: "اس بینچ ٹیسٹ کو Atlas میں پہلے سے موجود کپڑے سے جوڑیں۔ اگر یہاں نہیں ہے تو فری ٹیکسٹ لیبل درج کریں۔",
+    step1Intro:
+      "اس بینچ ٹیسٹ کو Atlas میں پہلے سے موجود کپڑے سے جوڑیں۔ اگر یہاں نہیں ہے تو فری ٹیکسٹ لیبل درج کریں۔",
     linkedFabricLabel: "منسلک کپڑا",
     freeTextLabel: "یا فری ٹیکسٹ لیبل *",
     freeTextPlaceholder: "مثلاً 180 gsm French Terry · Cotton",
@@ -4460,14 +4931,16 @@ const ur: Translations = {
     liquorRatioLabel: "Liquor تناسب",
 
     pickupHeader: "💧 خشک سے گیلا pickup — triplicate میں چلائیں",
-    pickupRunHelp: "* Run 1 درکار۔ Run 2 & 3 پر زور دیا جاتا ہے — اوسط سے >10% رن نمونے کو نشان زد کرتا ہے۔",
+    pickupRunHelp:
+      "* Run 1 درکار۔ Run 2 & 3 پر زور دیا جاتا ہے — اوسط سے >10% رن نمونے کو نشان زد کرتا ہے۔",
     meanPickupTemplate: "اوسط pickup ({n} run)",
     meanPickupNote: "تمام باتھ ریسیپی کیلکولیشن کے لیے استعمال",
     maxDeviationLabel: "زیادہ سے زیادہ رن انحراف",
 
     bathPrepHeader: "🧪 بینچ ٹیسٹ باتھ تیار کریں",
     bathReservoirNote: "عام بینچ ٹیسٹ استعمال کرتا ہے",
-    bathReservoirNoteAfter: "ریزروائر کے لیے۔ چھوٹے 0.5 L بیچز ٹھیک ہیں اگر آپ نمونے کے مواد پر تنگ ہیں۔",
+    bathReservoirNoteAfter:
+      "ریزروائر کے لیے۔ چھوٹے 0.5 L بیچز ٹھیک ہیں اگر آپ نمونے کے مواد پر تنگ ہیں۔",
     targetTierLabel: "ہدف ٹیئر",
     bathVolumeLabel: "باتھ حجم (ریزروائر)",
     recipeMeasureLabel: "ریسیپی — ان کو درست ناپیں",
@@ -4513,12 +4986,14 @@ const ur: Translations = {
   bdWizard: {
     homeLink: "← گھر",
     pageTitle: "BD وزرڈ",
-    pageSubtitle: "رہنمائی شدہ آؤٹ باؤنڈ۔ آپ کے لیے اگلا سب سے زیادہ اعتماد والا برانڈ خودکار طور پر منتخب کیا گیا ہے۔",
+    pageSubtitle:
+      "رہنمائی شدہ آؤٹ باؤنڈ۔ آپ کے لیے اگلا سب سے زیادہ اعتماد والا برانڈ خودکار طور پر منتخب کیا گیا ہے۔",
     inQueueTemplate: "({n} قطار میں)",
     skipBrand: "یہ برانڈ چھوڑیں →",
 
     setFromAddressHeader: "بھیجنے سے پہلے اپنا آؤٹ باؤنڈ From: ایڈریس مقرر کریں",
-    setFromAddressBody: "اس کے بغیر، آؤٹ باؤنڈ عمومی FUZE Atlas نوٹیفکیشن ایڈریس سے جائے گا اور جوابات آپ کے ان باکس میں نہیں پہنچیں گے۔",
+    setFromAddressBody:
+      "اس کے بغیر، آؤٹ باؤنڈ عمومی FUZE Atlas نوٹیفکیشن ایڈریس سے جائے گا اور جوابات آپ کے ان باکس میں نہیں پہنچیں گے۔",
     currentlyLabel: "فی الحال:",
     openProfile: "پروفائل کھولیں",
   },
@@ -4528,7 +5003,8 @@ const ur: Translations = {
     printButton: "🖨 پرنٹ / PDF کے طور پر محفوظ کریں",
     eyebrow: "FUZE Biotech · لیب SOP",
     pageTitle: "ICP-MS سیمپل کی تیاری",
-    pageSubtitle: "کاٹیں → وزن کریں → ٹکڑے کریں → بیگ میں ڈالیں → ICP-MS تصدیق کے لیے CTLA (یوٹاہ) کو بھیجیں",
+    pageSubtitle:
+      "کاٹیں → وزن کریں → ٹکڑے کریں → بیگ میں ڈالیں → ICP-MS تصدیق کے لیے CTLA (یوٹاہ) کو بھیجیں",
     docLabel: "دستاویز: SOP-FUZE-LAB-002",
     revLabel: "نظرثانی: 1.0 ·",
 
@@ -4780,7 +5256,8 @@ const ur: Translations = {
     linkNone: "— کوئی نہیں —",
 
     step2Heading: "2. ڈیوائس سیٹ اپ اسنیپ شاٹ",
-    step2Help: "یہ پیمائشیں ٹیسٹ کے ساتھ کیپچر کی جاتی ہیں تاکہ ہم یونٹس میں دوبارہ پیدا یا موازنہ کر سکیں۔ ڈیفالٹس معیاری Solaris بینچ سے ہیں۔",
+    step2Help:
+      "یہ پیمائشیں ٹیسٹ کے ساتھ کیپچر کی جاتی ہیں تاکہ ہم یونٹس میں دوبارہ پیدا یا موازنہ کر سکیں۔ ڈیفالٹس معیاری Solaris بینچ سے ہیں۔",
     deviceNameLabel: "ڈیوائس کا نام",
     bulbWattsLabel: "بلب واٹیج (W)",
     bulbTypeLabel: "بلب کی قسم",
@@ -4797,9 +5274,11 @@ const ur: Translations = {
     sampleIntervalLabel: "سیمپل وقفہ (ms)",
 
     step3Heading: "3. بیس لائن رن (غیر علاج شدہ کنٹرول)",
-    step3Help: "ایک ہی تعمیر/رنگ کے غیر علاج شدہ فیبرک کے ساتھ یا کسی فیبرک کے بغیر ڈیوائس چلائیں۔ یہ ہماری موازنہ لائن ہے۔",
+    step3Help:
+      "ایک ہی تعمیر/رنگ کے غیر علاج شدہ فیبرک کے ساتھ یا کسی فیبرک کے بغیر ڈیوائس چلائیں۔ یہ ہماری موازنہ لائن ہے۔",
     step4Heading: "4. علاج شدہ رن (FUZE اپلائیڈ)",
-    step4Help: "منتخب ٹیئر پر FUZE علاج شدہ فیبرک کے ساتھ ڈیوائس چلائیں۔ سیریز فارمیٹ بیس لائن سے میل کھاتا ہے۔",
+    step4Help:
+      "منتخب ٹیئر پر FUZE علاج شدہ فیبرک کے ساتھ ڈیوائس چلائیں۔ سیریز فارمیٹ بیس لائن سے میل کھاتا ہے۔",
     csvFormatLine: "Pi سے CSV پیسٹ کریں یا دستی طور پر درج کریں۔ فارمیٹ:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "ہیڈر قطار اختیاری۔ Pi 1 Hz پر 10 منٹ کے لیے سیمپلنگ = 600 قطاریں۔",
@@ -4834,7 +5313,8 @@ const ur: Translations = {
     crumbDashboard: "ڈیش بورڈ",
     crumbHere: "ڈسٹریبیوٹر دستاویزات",
     pageTitle: "ڈسٹریبیوٹر دستاویز مینجمنٹ",
-    pageSubtitle: "ڈسٹریبیوٹرز کے لیے C of A، BOL، کسٹمز، اور لاجسٹکس دستاویزات بنائیں، اپلوڈ کریں، اور انتظام کریں",
+    pageSubtitle:
+      "ڈسٹریبیوٹرز کے لیے C of A، BOL، کسٹمز، اور لاجسٹکس دستاویزات بنائیں، اپلوڈ کریں، اور انتظام کریں",
 
     btnNewDocument: "+ نئی دستاویز",
     btnCancel: "منسوخ کریں",
@@ -4846,7 +5326,8 @@ const ur: Translations = {
     errorFailedCreate: "دستاویز بنانے میں ناکامی",
 
     formHeading: "دستاویز اندراج بنائیں",
-    formHelp: "دستاویز کی تفصیلات براہ راست درج کریں۔ یہ ایک ڈیٹا بیس ریکارڈ بناتا ہے جسے ڈسٹریبیوٹر دیکھ سکتا ہے۔ اپلوڈ شدہ فائل سے URL منسلک کریں، یا پرنٹنگ/ای میلنگ کی تفصیلات کے لیے خالی چھوڑیں۔",
+    formHelp:
+      "دستاویز کی تفصیلات براہ راست درج کریں۔ یہ ایک ڈیٹا بیس ریکارڈ بناتا ہے جسے ڈسٹریبیوٹر دیکھ سکتا ہے۔ اپلوڈ شدہ فائل سے URL منسلک کریں، یا پرنٹنگ/ای میلنگ کی تفصیلات کے لیے خالی چھوڑیں۔",
     labelDistributor: "ڈسٹریبیوٹر *",
     placeholderDistributor: "ڈسٹریبیوٹر منتخب کریں...",
     labelDocType: "دستاویز کی قسم *",
@@ -4916,7 +5397,8 @@ const ur: Translations = {
   consumptionAdmin: {
     loading: "کنزمپشن ڈیٹا لوڈ ہو رہا ہے...",
     pageTitle: "کنزمپشن اور ری آرڈر",
-    pageSubtitle: "فیکٹری FUZE استعمال، متوقع ختم ہونے کی تاریخیں، اور خودکار ری آرڈر ٹرگرز کو ٹریک کریں",
+    pageSubtitle:
+      "فیکٹری FUZE استعمال، متوقع ختم ہونے کی تاریخیں، اور خودکار ری آرڈر ٹرگرز کو ٹریک کریں",
 
     btnNewOrder: "+ نیا آرڈر",
     btnLogUsage: "+ استعمال لاگ کریں",
@@ -5074,7 +5556,8 @@ const ur: Translations = {
     crumbWizard: "BD وزرڈ",
     crumbHere: "برانڈ ڈسکوری",
     pageTitle: "🌎 عالمی برانڈ ڈسکوری",
-    pageSubtitle: "ملٹی-AI انجن — Anthropic، OpenAI، اور Grok میں ٹیکسٹائل برانڈز تلاش + تصدیق کرتا ہے، پھر ہر نئے برانڈ سے Apollo رابطے خودکار طور پر منسلک کرتا ہے تاکہ BD وزرڈ انہیں فوری استعمال کر سکے۔",
+    pageSubtitle:
+      "ملٹی-AI انجن — Anthropic، OpenAI، اور Grok میں ٹیکسٹائل برانڈز تلاش + تصدیق کرتا ہے، پھر ہر نئے برانڈ سے Apollo رابطے خودکار طور پر منسلک کرتا ہے تاکہ BD وزرڈ انہیں فوری استعمال کر سکے۔",
 
     statTotalLabel: "DB میں کل برانڈز",
     backToWizard: "← وزرڈ پر واپس",
@@ -5085,7 +5568,8 @@ const ur: Translations = {
     statsNetworkError: "ڈسکوری اسٹیٹس لوڈ کرتے وقت نیٹ ورک کی خرابی۔",
 
     autoEnrichTitle: "خودکار ای نرچمنٹ آن ہے",
-    autoEnrichBody: "یہاں بنائے گئے ہر نئے برانڈ کو Apollo people-search by domain کے ذریعے 8 سینئر رابطے (founder / C-suite / VP / head / director) منسلک ہوتے ہیں۔ BD وزرڈ کا فلٹر ان برانڈز کو فوری اجازت دیتا ہے — کوئی الگ ای نرچمنٹ پاس کی ضرورت نہیں۔",
+    autoEnrichBody:
+      "یہاں بنائے گئے ہر نئے برانڈ کو Apollo people-search by domain کے ذریعے 8 سینئر رابطے (founder / C-suite / VP / head / director) منسلک ہوتے ہیں۔ BD وزرڈ کا فلٹر ان برانڈز کو فوری اجازت دیتا ہے — کوئی الگ ای نرچمنٹ پاس کی ضرورت نہیں۔",
 
     settingsHeading: "ڈسکوری سیٹنگز",
     labelCategory: "زمرہ",
@@ -5096,7 +5580,8 @@ const ur: Translations = {
     btnRunning: "چل رہا ہے...",
     btnAllCategories: "🌍 تمام زمرے",
 
-    runningBanner: "⏳ Anthropic + OpenAI + Grok میں ملٹی-AI ڈسکوری چل رہی ہے... یہ فی زمرہ 30-60 سیکنڈ لیتا ہے۔",
+    runningBanner:
+      "⏳ Anthropic + OpenAI + Grok میں ملٹی-AI ڈسکوری چل رہی ہے... یہ فی زمرہ 30-60 سیکنڈ لیتا ہے۔",
     errorPrefix: "❌",
     errorDefault: "ڈسکوری ناکام",
 
@@ -5149,9 +5634,11 @@ const ur: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "درخواست شدہ ٹیسٹس",
-    requestedTestsBody: "علاج شدہ فیبرک پر Ag کا ICP-MS مقداری تعین۔ Microwave-assisted aqua regia digest۔ فی ڈائجیسٹ رن 0.5 g۔ فی فیبرک سبمیشن نمبر کے مطابق فیبرک وزن کی بنیاد پر mg/kg (ppm) میں Ag مواد رپورٹ کریں۔",
+    requestedTestsBody:
+      "علاج شدہ فیبرک پر Ag کا ICP-MS مقداری تعین۔ Microwave-assisted aqua regia digest۔ فی ڈائجیسٹ رن 0.5 g۔ فی فیبرک سبمیشن نمبر کے مطابق فیبرک وزن کی بنیاد پر mg/kg (ppm) میں Ag مواد رپورٹ کریں۔",
     billingLabel: "بلنگ:",
-    billingBody: "براہ کرم فی فیبرک سبمیشن نمبر انوائس کریں تاکہ ہم اوپر دی گئی Atlas PO لائن آئٹمز سے ملا سکیں۔",
+    billingBody:
+      "براہ کرم فی فیبرک سبمیشن نمبر انوائس کریں تاکہ ہم اوپر دی گئی Atlas PO لائن آئٹمز سے ملا سکیں۔",
 
     manifestHeading: "سیمپل مینفیسٹ",
     colIndex: "#",
@@ -5211,7 +5698,8 @@ const ur: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "عالمی انوینٹری",
-    pageSubtitle: "عالمی FUZE اسٹاک کی سطح، کنزمپشن رجحانات، ہینگ ٹیگ انوینٹری، اور شپمنٹ ٹریکنگ — CFO/ڈیش بورڈ کا منظر۔",
+    pageSubtitle:
+      "عالمی FUZE اسٹاک کی سطح، کنزمپشن رجحانات، ہینگ ٹیگ انوینٹری، اور شپمنٹ ٹریکنگ — CFO/ڈیش بورڈ کا منظر۔",
     sidelineLead: "اس کے بجائے دیکھنا چاہتے ہیں کہ کس کا اسٹاک ختم ہو رہا ہے؟",
     sidelineLink: "برن-ریٹ / ڈیز-آف-اسٹاک ویو کھولیں →",
     updatedPrefix: "اپ ڈیٹ شدہ:",
@@ -5538,7 +6026,8 @@ const ur: Translations = {
     crumbPartners: "برانڈ پارٹنرز",
     crumbHere: "فیبرک پورٹ فولیو",
     titleSuffix: "— فیبرک پورٹ فولیو",
-    subtitle: "اس برانڈ کے لیے تمام ملز میں تمام فیبرکس۔ {total} میں سے {shown} فیبرکس دکھائے گئے ہیں۔",
+    subtitle:
+      "اس برانڈ کے لیے تمام ملز میں تمام فیبرکس۔ {total} میں سے {shown} فیبرکس دکھائے گئے ہیں۔",
     btnExportCsv: "⬇ CSV ایکسپورٹ کریں",
 
     searchPlaceholder: "فیبرک #، گاہک کوڈ، مواد تلاش کریں…",
@@ -5579,7 +6068,8 @@ const ur: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · کوالٹی اور لیبز",
     headerTitle: "ICP سیمپل پریپ",
-    headerSubtitle: "ایک یا زیادہ FUZE علاج شدہ فیبرک سیمپلز کے ساتھ CTLA سبمیشن پیکٹ بنائیں۔ ایک PO پورے بیچ کا احاطہ کرتا ہے؛ CTLA فی فیبرک سبمیشن نمبر بل کرتا ہے۔",
+    headerSubtitle:
+      "ایک یا زیادہ FUZE علاج شدہ فیبرک سیمپلز کے ساتھ CTLA سبمیشن پیکٹ بنائیں۔ ایک PO پورے بیچ کا احاطہ کرتا ہے؛ CTLA فی فیبرک سبمیشن نمبر بل کرتا ہے۔",
     btnHowTo: "📋 طریقہ (SOP)",
 
     stepPick: "فیبرکس منتخب کریں",
@@ -5597,7 +6087,8 @@ const ur: Translations = {
     btnContinue: "جاری رکھیں →",
 
     step2Heading: "2. لائبریری سے کھینچی گئی فیبرک کی تفصیلات کی تصدیق کریں",
-    step2Sub: "یہ براہ راست Atlas فیبرک ریکارڈ سے آتی ہیں — دوبارہ ٹائپنگ نہیں۔ کوئی بھی قطار ہٹا دیں جو دراصل بیگ میں نہیں ہے، یا مزید شامل کرنے کے لیے واپس جائیں۔",
+    step2Sub:
+      "یہ براہ راست Atlas فیبرک ریکارڈ سے آتی ہیں — دوبارہ ٹائپنگ نہیں۔ کوئی بھی قطار ہٹا دیں جو دراصل بیگ میں نہیں ہے، یا مزید شامل کرنے کے لیے واپس جائیں۔",
     colFuze: "FUZE #",
     colCustomerCode: "گاہک کوڈ",
     colFactoryCode: "فیکٹری کوڈ",
@@ -5609,10 +6100,12 @@ const ur: Translations = {
     btnBack: "← واپس",
 
     step3Heading: "3. FUZE اپلائی کریں — باتھ بنائیں، پیڈ کریں، اور خشک کریں",
-    step3Sub: "اس فیبرک کے تازہ ترین Recipe Bench Test سے براہ راست ریسپی کھینچیں۔ FUZE ٹیئر اور باتھ والیوم منتخب کریں — ہم 30 ppm FUZE اسٹاک کے mL + DI پانی کے mL فوری طور پر کمپیوٹ کرتے ہیں۔ vertical micro-padder کے ذریعے محفوظ کردہ سیٹنگز پر پیڈ کریں، چیمبر میں خشک کریں، پھر SampleApplication ریکارڈ کرنے کے لیے Pad + dry complete دبائیں۔",
+    step3Sub:
+      "اس فیبرک کے تازہ ترین Recipe Bench Test سے براہ راست ریسپی کھینچیں۔ FUZE ٹیئر اور باتھ والیوم منتخب کریں — ہم 30 ppm FUZE اسٹاک کے mL + DI پانی کے mL فوری طور پر کمپیوٹ کرتے ہیں۔ vertical micro-padder کے ذریعے محفوظ کردہ سیٹنگز پر پیڈ کریں، چیمبر میں خشک کریں، پھر SampleApplication ریکارڈ کرنے کے لیے Pad + dry complete دبائیں۔",
     sampleFallback: "سیمپل",
     noRecipeTitle: "اس فیبرک سے کوئی Recipe Bench Test منسلک نہیں۔",
-    noRecipeBody: "آپ کو پہلے Recipe Calculator چلانا ہوگا — یہی وہ جگہ ہے جہاں ہم pickup % کی پیمائش کرتے ہیں اور فی ٹیئر ڈائلیوشن محفوظ کرتے ہیں۔ اس کے بغیر ہم باتھ نہیں بنا سکتے۔",
+    noRecipeBody:
+      "آپ کو پہلے Recipe Calculator چلانا ہوگا — یہی وہ جگہ ہے جہاں ہم pickup % کی پیمائش کرتے ہیں اور فی ٹیئر ڈائلیوشن محفوظ کرتے ہیں۔ اس کے بغیر ہم باتھ نہیں بنا سکتے۔",
     openRecipeCalc: "Recipe Calculator کھولیں →",
     labelRecipeBench: "Recipe Bench Test",
     pickupPrefix: "پک اپ:",
@@ -5646,7 +6139,8 @@ const ur: Translations = {
     errorBathVolume: "باتھ والیوم 0 L سے زیادہ ہونا چاہیے۔",
 
     step4Heading: "4. ہر سیمپل کا وزن کریں + ٹیئر کی تصدیق کریں",
-    step4SubTpl: "{wheel} cm² ویل سے کاٹیں، ~5 mm ٹکڑوں میں تقسیم کریں، اور پورے بیگ کا وزن کریں۔ ہمیں فی فیبرک {ship} g سے زیادہ کی ضرورت ہے — CTLA ایک وقت میں {digest} g ڈائجیسٹ کرتا ہے۔",
+    step4SubTpl:
+      "{wheel} cm² ویل سے کاٹیں، ~5 mm ٹکڑوں میں تقسیم کریں، اور پورے بیگ کا وزن کریں۔ ہمیں فی فیبرک {ship} g سے زیادہ کی ضرورت ہے — CTLA ایک وقت میں {digest} g ڈائجیسٹ کرتا ہے۔",
     labelSampleMass: "سیمپل ماس (g)",
     massBelow: "⚠ {ship} g شپ کم سے کم سے نیچے — مزید کاٹیں۔",
     labelTierLocked: "FUZE ٹیئر (مرحلہ 3 سے لاک شدہ)",
@@ -5658,7 +6152,8 @@ const ur: Translations = {
     underSummary: "نیچے",
 
     step5Heading: "5. جائزہ لیں اور CTLA کو جمع کرائیں",
-    step5Sub: "جمع کرانے سے FUZE PO بنتا ہے، فی فیبرک ایک لائن خودکار طور پر شامل ہوتی ہے (تاکہ CTLA فی سبمیشن نمبر انوائس کر سکے)، اور شپنگ بیگ میں ڈالنے کے لیے قابل پرنٹ پیکٹ کھلتا ہے۔",
+    step5Sub:
+      "جمع کرانے سے FUZE PO بنتا ہے، فی فیبرک ایک لائن خودکار طور پر شامل ہوتی ہے (تاکہ CTLA فی سبمیشن نمبر انوائس کر سکے)، اور شپنگ بیگ میں ڈالنے کے لیے قابل پرنٹ پیکٹ کھلتا ہے۔",
     labelPriority: "ترجیح",
     priorityNormal: "نارمل",
     priorityHigh: "زیادہ",
@@ -5673,7 +6168,8 @@ const ur: Translations = {
     colConstructionColor: "تعمیر / رنگ",
     totalRow: "کل",
     warningShort: "سیمپلز نیچے",
-    warningShortTail: "g۔ CTLA کو فی ڈائجیسٹ رن کم از کم {digest} g کی ضرورت ہے — اضافی بھیجیں تاکہ ضرورت پڑنے پر وہ دوبارہ چلا سکیں۔",
+    warningShortTail:
+      "g۔ CTLA کو فی ڈائجیسٹ رن کم از کم {digest} g کی ضرورت ہے — اضافی بھیجیں تاکہ ضرورت پڑنے پر وہ دوبارہ چلا سکیں۔",
     btnSubmitting: "جمع کیا جا رہا ہے…",
     btnCreatePo: "PO بنائیں اور قابل پرنٹ پیکٹ کھولیں →",
   },
@@ -5682,7 +6178,8 @@ const ur: Translations = {
     crumbAdmin: "ایڈمن",
     crumbHere: "کانٹیکٹ ہائجین",
     pageTitle: "کانٹیکٹ ہائجین",
-    pageSubtitle: "پلیس ہولڈر، رول-میل باکس، اور ناقص شکل والے رابطوں کو فلیگ کرتا ہے تاکہ نمائندے Jane Doe پر آؤٹ ریچ ضائع کرنا چھوڑ دیں۔ ریورس ایبل — رابطے کو واپس وزرڈ میں لانے کے لیے un-hide کریں۔",
+    pageSubtitle:
+      "پلیس ہولڈر، رول-میل باکس، اور ناقص شکل والے رابطوں کو فلیگ کرتا ہے تاکہ نمائندے Jane Doe پر آؤٹ ریچ ضائع کرنا چھوڑ دیں۔ ریورس ایبل — رابطے کو واپس وزرڈ میں لانے کے لیے un-hide کریں۔",
 
     btnPreviewScan: "🔍 پیش نظارہ اسکین",
     btnAutoHide: "🙈 اسکین + خودکار چھپائیں",
@@ -5690,7 +6187,8 @@ const ur: Translations = {
     btnHiding: "چھپایا جا رہا ہے…",
     titlePreviewScan: "ہر رابطے پر ہائجین اسنیپ شاٹ دوبارہ چلائیں، نمائش تبدیل کیے بغیر",
     titleAutoHide: "اسکین + BD وزرڈ سے پلیس ہولڈر رابطوں کو خودکار چھپائیں",
-    confirmAutoHide: "آٹو ہائیڈ ہر اس رابطے کے لیے hiddenFromWizard = true فلپ کر دے گا جسے اسکین پلیس ہولڈر یا غلط ای میل کے طور پر فلیگ کرتا ہے۔ یہ ریورس ایبل ہے (آپ اس صفحہ سے un-hide کر سکتے ہیں) لیکن ہر نمائندے کے BD وزرڈ پر فوری اثر ڈالتا ہے۔ جاری رکھیں؟",
+    confirmAutoHide:
+      "آٹو ہائیڈ ہر اس رابطے کے لیے hiddenFromWizard = true فلپ کر دے گا جسے اسکین پلیس ہولڈر یا غلط ای میل کے طور پر فلیگ کرتا ہے۔ یہ ریورس ایبل ہے (آپ اس صفحہ سے un-hide کر سکتے ہیں) لیکن ہر نمائندے کے BD وزرڈ پر فوری اثر ڈالتا ہے۔ جاری رکھیں؟",
     promptHide: "اس رابطے کو BD وزرڈ سے چھپائیں؟ وجہ (اختیاری):",
     promptUnhide: "اس رابطے کو un-hide کریں؟ وجہ (اختیاری، ان کے نوٹس میں لکھی جائے گی):",
     failedPrefix: "ناکام:",
@@ -5726,7 +6224,8 @@ const ur: Translations = {
     searchPlaceholder: "نام یا ای میل تلاش کریں…",
 
     emptyTitle: "موجودہ فلٹر سے کوئی رابطے میل نہیں کھاتے۔",
-    emptyUnscannedTpl: "{n} رابطے کبھی اسکین نہیں ہوئے — پاپولیٹ کرنے کے لیے \"پیش نظارہ اسکین\" دبائیں۔",
+    emptyUnscannedTpl:
+      '{n} رابطے کبھی اسکین نہیں ہوئے — پاپولیٹ کرنے کے لیے "پیش نظارہ اسکین" دبائیں۔',
 
     colContact: "رابطہ",
     colBrandFactory: "برانڈ / فیکٹری",
@@ -5745,7 +6244,8 @@ const ur: Translations = {
     actionHide: "چھپائیں",
     actionUnhide: "Un-hide",
 
-    helpFooter: "اسکین ہر رابطے پر چلتا ہے اور قطار پر فیصلہ + فلیگز کا اسنیپ شاٹ لیتا ہے۔ Preview صرف فیصلہ ریکارڈ کرتا ہے؛ Scan + auto-hide پلیس ہولڈرز اور غلط ای میل رابطوں کے لیے hiddenFromWizard بھی فلپ کرتا ہے۔ دونوں ریورس ایبل ہیں — رابطے کو بحال کرنے کے لیے \"Un-hide\" کلک کریں، جو اسنیپ شاٹ کو بھی دوبارہ چلاتا ہے اگر ڈیٹا ٹھیک ہو گیا ہو۔",
+    helpFooter:
+      'اسکین ہر رابطے پر چلتا ہے اور قطار پر فیصلہ + فلیگز کا اسنیپ شاٹ لیتا ہے۔ Preview صرف فیصلہ ریکارڈ کرتا ہے؛ Scan + auto-hide پلیس ہولڈرز اور غلط ای میل رابطوں کے لیے hiddenFromWizard بھی فلپ کرتا ہے۔ دونوں ریورس ایبل ہیں — رابطے کو بحال کرنے کے لیے "Un-hide" کلک کریں، جو اسنیپ شاٹ کو بھی دوبارہ چلاتا ہے اگر ڈیٹا ٹھیک ہو گیا ہو۔',
 
     verdictReal: "حقیقی",
     verdictSuspect: "مشکوک",
@@ -5757,12 +6257,13 @@ const ur: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← سیٹنگز",
     pageTitle: "ای میل ٹیمپلیٹس",
-    pageSubtitle: "آؤٹ ریچ کے لیے دوبارہ قابل استعمال ای میل اسکیفولڈز۔ {firstName}، {company}، وغیرہ استعمال کر کے فوری ذاتی نوعیت دیں۔",
+    pageSubtitle:
+      "آؤٹ ریچ کے لیے دوبارہ قابل استعمال ای میل اسکیفولڈز۔ {firstName}، {company}، وغیرہ استعمال کر کے فوری ذاتی نوعیت دیں۔",
     btnNew: "+ نیا ٹیمپلیٹ",
     errorRequired: "عنوان، موضوع، اور باڈی درکار ہیں۔",
     errorLoadUser: "صارف لوڈ کرنے میں ناکامی",
     errorLoadTemplates: "ٹیمپلیٹس لوڈ کرنے میں ناکامی",
-    confirmArchive: "\"{title}\" آرکائیو کریں؟ یہ پکر میں ظاہر نہیں ہوگا۔",
+    confirmArchive: '"{title}" آرکائیو کریں؟ یہ پکر میں ظاہر نہیں ہوگا۔',
 
     formHeadingEdit: "ٹیمپلیٹ میں ترمیم کریں",
     formHeadingNew: "نیا ٹیمپلیٹ",
@@ -5783,12 +6284,14 @@ const ur: Translations = {
     btnCancel: "منسوخ کریں",
 
     previewHeading: "پیش نظارہ",
-    previewHelp: "یہ دیکھنے کے لیے نیچے سیمپل اقدار میں ترمیم کریں کہ آپ کے ٹوکن کیسے رینڈر ہوتے ہیں۔",
+    previewHelp:
+      "یہ دیکھنے کے لیے نیچے سیمپل اقدار میں ترمیم کریں کہ آپ کے ٹوکن کیسے رینڈر ہوتے ہیں۔",
     previewSubjectLabel: "موضوع",
     previewBodyLabel: "باڈی",
 
     slotsHeading: "BD وزرڈ کوئک-پک سلاٹس",
-    slotsHelp: "اپنے 10 تک ٹیمپلیٹس کو نمبر والے سلاٹس پر پن کریں۔ وزرڈ Draft مرحلے پر، آپ کو 1–10 بٹن سٹرپ نظر آئے گی جو ایک کلک سے موضوع اور باڈی بھرتی ہے۔",
+    slotsHelp:
+      "اپنے 10 تک ٹیمپلیٹس کو نمبر والے سلاٹس پر پن کریں۔ وزرڈ Draft مرحلے پر، آپ کو 1–10 بٹن سٹرپ نظر آئے گی جو ایک کلک سے موضوع اور باڈی بھرتی ہے۔",
     openBdWizard: "BD وزرڈ کھولیں →",
     slotEmptyTitle: "خالی سلاٹ — نیچے تفویض کریں۔",
     slotEmpty: "خالی",
@@ -5852,7 +6355,8 @@ const ur: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE فیبرک لائبریری",
-    pageSubtitle: "ہمارے عالمی نیٹ ورک میں FUZE علاج شدہ فیبرکس اور تصدیق شدہ ٹیسٹ کے نتائج براؤز کریں۔ تمام ڈیٹا گمنام ہے — فیکٹری اور برانڈ کی شناخت خفیہ ہے۔",
+    pageSubtitle:
+      "ہمارے عالمی نیٹ ورک میں FUZE علاج شدہ فیبرکس اور تصدیق شدہ ٹیسٹ کے نتائج براؤز کریں۔ تمام ڈیٹا گمنام ہے — فیکٹری اور برانڈ کی شناخت خفیہ ہے۔",
 
     statFabrics: "ٹیسٹ شدہ فیبرکس",
     statTests: "کل ٹیسٹس",
@@ -5914,7 +6418,8 @@ const ur: Translations = {
     businessHoursTitle: "کاروباری اوقات",
     startHourLabel: "شروع کا گھنٹہ",
     endHourLabel: "اختتام کا گھنٹہ",
-    hoursHintTpl: "اوقات 24-گھنٹے کے فارمیٹ میں ہیں (0-23)۔ سلاٹس {start}:00 سے {end}:00 تک دستیاب۔",
+    hoursHintTpl:
+      "اوقات 24-گھنٹے کے فارمیٹ میں ہیں (0-23)۔ سلاٹس {start}:00 سے {end}:00 تک دستیاب۔",
     slotDurationLabel: "ٹائم سلاٹ دورانیہ",
     minSuffix: "منٹ",
     timezoneLabel: "ٹائم زون",
@@ -5975,25 +6480,37 @@ const ur: Translations = {
     backLink: "← FUZE بنیادی باتوں پر واپس",
     kicker: "اطلاق کے طریقے",
     heroTitle: "FUZE آپ کی موجودہ فنشنگ لائن میں کام کرتا ہے",
-    heroBody: "FUZE لگانے کے لیے آپ کو نئے ٹینک، نئے اوون یا نئے سامان کی ضرورت نہیں ہے۔ تین اطلاقی راستے آج کام کرنے والی ہر ٹیکسٹائل پروڈکشن سیٹ اپ کو احاطہ کرتے ہیں۔ F4 Essential Protection کو بہت سے سبسٹریٹس پر بالکل بھی کیورنگ اوون کی ضرورت نہیں ہوتی۔",
+    heroBody:
+      "FUZE لگانے کے لیے آپ کو نئے ٹینک، نئے اوون یا نئے سامان کی ضرورت نہیں ہے۔ تین اطلاقی راستے آج کام کرنے والی ہر ٹیکسٹائل پروڈکشن سیٹ اپ کو احاطہ کرتے ہیں۔ F4 Essential Protection کو بہت سے سبسٹریٹس پر بالکل بھی کیورنگ اوون کی ضرورت نہیں ہوتی۔",
     methodExhaustName: "Exhaust (dyebath)",
-    methodExhaustDesc: "FUZE کو ڈائی باتھ میں شامل کریں۔ میٹا میٹیریل موجودہ ڈائی ایگزاسٹ کے دوران بانڈ ہو جاتا ہے۔ کوئی نیا ٹینک، کوئی نیا برتن، کوئی نئی لائن نہیں۔",
-    methodExhaustWhen: "زیادہ حجم والی مسلسل ڈائینگ کے لیے بہترین۔ میٹا میٹیریل ڈائی فکسیشن مرحلے کے ساتھ ضم ہو جاتا ہے۔",
+    methodExhaustDesc:
+      "FUZE کو ڈائی باتھ میں شامل کریں۔ میٹا میٹیریل موجودہ ڈائی ایگزاسٹ کے دوران بانڈ ہو جاتا ہے۔ کوئی نیا ٹینک، کوئی نیا برتن، کوئی نئی لائن نہیں۔",
+    methodExhaustWhen:
+      "زیادہ حجم والی مسلسل ڈائینگ کے لیے بہترین۔ میٹا میٹیریل ڈائی فکسیشن مرحلے کے ساتھ ضم ہو جاتا ہے۔",
     methodPdcName: "Pad-Dry-Cure",
-    methodPdcDesc: "فیبرک کو معیاری پیڈر سے گزاریں جس میں ڈائلیوٹڈ FUZE باتھ ہو۔ نچوڑیں، خشک کریں، عام طریقے سے کیور کریں۔ کیور درجہ حرارت 150-170°C۔",
-    methodPdcWhen: "سب سے عام اطلاقی راستہ۔ آج کام کرنے والی ہر ٹیکسٹائل فنشنگ لائن کے ساتھ مطابقت رکھتا ہے۔",
+    methodPdcDesc:
+      "فیبرک کو معیاری پیڈر سے گزاریں جس میں ڈائلیوٹڈ FUZE باتھ ہو۔ نچوڑیں، خشک کریں، عام طریقے سے کیور کریں۔ کیور درجہ حرارت 150-170°C۔",
+    methodPdcWhen:
+      "سب سے عام اطلاقی راستہ۔ آج کام کرنے والی ہر ٹیکسٹائل فنشنگ لائن کے ساتھ مطابقت رکھتا ہے۔",
     methodSprayName: "Spray (head-spaced)",
-    methodSprayDesc: "6 انچ ہیڈ اسپیسنگ، 15 m/min لائن اسپیڈ۔ ڈائلیوٹڈ FUZE کو فیبرک کی سطح پر چھڑکتا ہے، پھر خشک/کیور۔ تیار شدہ کپڑوں یا نان وون سبسٹریٹس کے لیے مثالی۔",
+    methodSprayDesc:
+      "6 انچ ہیڈ اسپیسنگ، 15 m/min لائن اسپیڈ۔ ڈائلیوٹڈ FUZE کو فیبرک کی سطح پر چھڑکتا ہے، پھر خشک/کیور۔ تیار شدہ کپڑوں یا نان وون سبسٹریٹس کے لیے مثالی۔",
     methodSprayWhen: "پہلے سے کاٹے/سلے ہوئے کپڑے، یا خاص سبسٹریٹس جہاں exhaust/PDC لاگو نہیں ہوتے۔",
     whenToUseLabel: "کب استعمال کریں",
     operatorTitle: "یہ فیکٹری آپریٹر کے لیے کیوں اہم ہے",
-    operatorBullet1: "✓ کوئی نیا سرمایہ کاری کا سامان نہیں۔ FUZE آپ کی موجودہ pad/dye/spray لائن میں شامل ہو جاتا ہے۔",
-    operatorBullet2: "✓ کوئی بائنڈر، کوئی کراس لنکر، کوئی فارملڈہائڈ نہیں۔ انتظام کرنے کے لیے کم انوینٹری، کوئی سرطان پیدا کرنے والے مادے کے ہینڈلنگ پروٹوکول نہیں۔",
-    operatorBullet3: "✓ F4 پر کیورنگ اوون پر انحصار نہیں۔ نچلے درجے کے اطلاقات ہوا میں خشک ہو سکتے ہیں؛ F1-F3 150-170°C استعمال کرتے ہیں، معیاری PDC فنشنگ کی طرح کی حد۔",
-    operatorBullet4: "✓ ذخیرہ شدہ FUZE کی کوئی شیلف لائف نہیں۔ ڈرم اور کاربوئے آپ کے فنشنگ روم میں غیر معینہ مدت تک خراب ہوئے بغیر رکھے جا سکتے ہیں۔",
-    operatorBullet5: "✓ معیاری 19L کاربوئے سب سے چھوٹا آرڈر یونٹ ہے۔ جب آپ کو درست مطابقت کی ضرورت ہو تو حسب ضرورت حجم (47L، 285L، 1300L) آرڈر کریں۔",
+    operatorBullet1:
+      "✓ کوئی نیا سرمایہ کاری کا سامان نہیں۔ FUZE آپ کی موجودہ pad/dye/spray لائن میں شامل ہو جاتا ہے۔",
+    operatorBullet2:
+      "✓ کوئی بائنڈر، کوئی کراس لنکر، کوئی فارملڈہائڈ نہیں۔ انتظام کرنے کے لیے کم انوینٹری، کوئی سرطان پیدا کرنے والے مادے کے ہینڈلنگ پروٹوکول نہیں۔",
+    operatorBullet3:
+      "✓ F4 پر کیورنگ اوون پر انحصار نہیں۔ نچلے درجے کے اطلاقات ہوا میں خشک ہو سکتے ہیں؛ F1-F3 150-170°C استعمال کرتے ہیں، معیاری PDC فنشنگ کی طرح کی حد۔",
+    operatorBullet4:
+      "✓ ذخیرہ شدہ FUZE کی کوئی شیلف لائف نہیں۔ ڈرم اور کاربوئے آپ کے فنشنگ روم میں غیر معینہ مدت تک خراب ہوئے بغیر رکھے جا سکتے ہیں۔",
+    operatorBullet5:
+      "✓ معیاری 19L کاربوئے سب سے چھوٹا آرڈر یونٹ ہے۔ جب آپ کو درست مطابقت کی ضرورت ہو تو حسب ضرورت حجم (47L، 285L، 1300L) آرڈر کریں۔",
     runNumbersTitle: "اپنے اعداد و شمار چلائیں",
-    runNumbersBody: "ایپلیکیشن کیلکولیٹر آپ کے منتخب کردہ ٹیئر پر فیبرک کے فی مربع میٹر کے لیے مطلوبہ درست FUZE حجم کا حساب لگاتا ہے۔ فیبرک کا وزن (gsm)، چوڑائی، اور ہدف ٹیئر درج کریں — FUZE باتھ کے لیٹرز، اسٹاک کنسنٹریٹ کے mL، اور فی لینیئر میٹر ڈالر واپس حاصل کریں۔",
+    runNumbersBody:
+      "ایپلیکیشن کیلکولیٹر آپ کے منتخب کردہ ٹیئر پر فیبرک کے فی مربع میٹر کے لیے مطلوبہ درست FUZE حجم کا حساب لگاتا ہے۔ فیبرک کا وزن (gsm)، چوڑائی، اور ہدف ٹیئر درج کریں — FUZE باتھ کے لیٹرز، اسٹاک کنسنٹریٹ کے mL، اور فی لینیئر میٹر ڈالر واپس حاصل کریں۔",
     runNumbersCta: "ایپلیکیشن کیلکولیٹر کھولیں ←",
     backBasicsBtn: "FUZE بنیادی باتوں پر واپس",
     seePricingBtn: "قیمتوں اور ٹیئرز دیکھیں",
@@ -6004,8 +6521,10 @@ const ur: Translations = {
     crumbDistributors: "ڈسٹری بیوٹرز",
     crumbInventory: "انوینٹری",
     title: "ڈسٹری بیوٹر انوینٹری اور برن ریٹ",
-    subtitle: "موجودہ اسٹاک، 90 دن کا برن ریٹ، متوقع رن آؤٹ — ہر فعال ڈسٹری بیوٹر کے لیے ترتیب دی جانے والی اسپاٹ چیک ویو۔",
-    worldwideHintPrefix: "ہینگ ٹیگ انوینٹری، ہفتہ وار کھپت چارٹس، یا ٹرانزٹ شپمنٹ ٹریکنگ تلاش کر رہے ہیں؟ ",
+    subtitle:
+      "موجودہ اسٹاک، 90 دن کا برن ریٹ، متوقع رن آؤٹ — ہر فعال ڈسٹری بیوٹر کے لیے ترتیب دی جانے والی اسپاٹ چیک ویو۔",
+    worldwideHintPrefix:
+      "ہینگ ٹیگ انوینٹری، ہفتہ وار کھپت چارٹس، یا ٹرانزٹ شپمنٹ ٹریکنگ تلاش کر رہے ہیں؟ ",
     worldwideHintLink: "عالمی ڈیش بورڈ ویو کھولیں ←",
     sumDistributors: "ڈسٹری بیوٹرز",
     sumTotalStock: "کل اسٹاک",
@@ -6030,7 +6549,8 @@ const ur: Translations = {
     healthyBadge: "✓ صحت مند",
     neverLabel: "کبھی نہیں",
     burnSuffix: "L/day",
-    footerNote: "ترتیب: پہلے کم اسٹاک، پھر غیر فعال، پھر بقیہ اسٹاک کے دن کے لحاظ سے اوپر۔ \"یومیہ برن\" = فیکٹریوں کو بھیجے گئے لیٹرز کی 90 دن کی رولنگ اوسط۔ \"بقیہ دن\" = موجودہ اسٹاک ÷ یومیہ برن۔ \"غیر فعال\" = پچھلے 90 دنوں میں فیکٹری آرڈرز نہیں۔ \"قیمت نہیں\" کا مطلب ہے کہ FUZE ہول سیل ریٹ سیٹ نہیں ہے؛ ڈسٹری بیوٹر ری اسٹاک آرڈرز نہیں دے سکتا۔ فی ڈسٹری بیوٹر صفحے پر ترمیم کریں۔",
+    footerNote:
+      'ترتیب: پہلے کم اسٹاک، پھر غیر فعال، پھر بقیہ اسٹاک کے دن کے لحاظ سے اوپر۔ "یومیہ برن" = فیکٹریوں کو بھیجے گئے لیٹرز کی 90 دن کی رولنگ اوسط۔ "بقیہ دن" = موجودہ اسٹاک ÷ یومیہ برن۔ "غیر فعال" = پچھلے 90 دنوں میں فیکٹری آرڈرز نہیں۔ "قیمت نہیں" کا مطلب ہے کہ FUZE ہول سیل ریٹ سیٹ نہیں ہے؛ ڈسٹری بیوٹر ری اسٹاک آرڈرز نہیں دے سکتا۔ فی ڈسٹری بیوٹر صفحے پر ترمیم کریں۔',
   },
 
   conversionTracking: {
@@ -6060,7 +6580,8 @@ const ur: Translations = {
 
   testCatalogAdmin: {
     title: "ٹیسٹ کیٹلاگ اور قیمتوں کا تعین",
-    subtitle: "ٹیسٹ کی اقسام، قیمتوں، ٹرن اراؤنڈ اوقات، اور نمونے کی ضروریات کا انتظام کریں۔ تبدیلیاں فوری طور پر فیکٹری ٹیسٹ ریکویسٹ فارم پر ظاہر ہوتی ہیں۔",
+    subtitle:
+      "ٹیسٹ کی اقسام، قیمتوں، ٹرن اراؤنڈ اوقات، اور نمونے کی ضروریات کا انتظام کریں۔ تبدیلیاں فوری طور پر فیکٹری ٹیسٹ ریکویسٹ فارم پر ظاہر ہوتی ہیں۔",
     sourcePrefix: "ذریعہ:",
     sourceDb: "ڈیٹا بیس (ایڈمن کے زیر انتظام)",
     sourceStatic: "اسٹیٹک ڈیفالٹس",
@@ -6201,7 +6722,8 @@ const ur: Translations = {
     failLabel: "ناکام",
     emptyEmoji: "🔎",
     emptyTitle: "ان فلٹرز سے کوئی ٹیسٹ میچ نہیں ہوتا",
-    emptyBody: "تاریخ کی حد بڑھانے، ٹیئر/پاس فلٹر صاف کرنے، یا ٹیسٹ-قسم کی پابندی ہٹانے کی کوشش کریں۔",
+    emptyBody:
+      "تاریخ کی حد بڑھانے، ٹیئر/پاس فلٹر صاف کرنے، یا ٹیسٹ-قسم کی پابندی ہٹانے کی کوشش کریں۔",
     compareHeader: "موازنہ",
     rowTestType: "ٹیسٹ کی قسم",
     rowDate: "تاریخ",
@@ -6225,7 +6747,8 @@ const ur: Translations = {
 
   batchesAdmin: {
     title: "پروڈکشن بیچز",
-    subtitle: "ہر بیچ کو QR اسٹیکر ڈیزائن ملتا ہے جو اس بیچ کے ہر 19L کاربوئے پر یکساں طور پر پرنٹ اور لگایا جاتا ہے۔",
+    subtitle:
+      "ہر بیچ کو QR اسٹیکر ڈیزائن ملتا ہے جو اس بیچ کے ہر 19L کاربوئے پر یکساں طور پر پرنٹ اور لگایا جاتا ہے۔",
     newBatchBtn: "+ نیا بیچ",
     formTitle: "نیا پروڈکشن بیچ لاگ کریں",
     fProductionDate: "پروڈکشن کی تاریخ",
@@ -6261,7 +6784,8 @@ const ur: Translations = {
 
   competitorPricing: {
     title: "مارکیٹ لینڈ اسکیپ",
-    subtitle: "اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ مارکیٹ — فراہم کنندگان میں قیمتیں، کیمسٹری، اور پروڈکٹ کا موازنہ۔",
+    subtitle:
+      "اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ مارکیٹ — فراہم کنندگان میں قیمتیں، کیمسٹری، اور پروڈکٹ کا موازنہ۔",
     legendVerified: "تصدیق شدہ ڈیٹا",
     legendEstimated: "تخمینہ",
     loading: "لوڈ ہو رہا ہے...",
@@ -6303,9 +6827,10 @@ const ur: Translations = {
     crumbAdmin: "ایڈمن",
     crumbCurrent: "ڈیٹا انٹری",
     title: "ڈیٹا انٹری ہب",
-    subtitle: "عام سیٹ اپ کاموں کے لیے فوری منی فارمز۔ ہر ایک تیز راستہ ہے؛ گہری ترمیم فی-انٹٹی صفحے پر موجود ہے۔",
+    subtitle:
+      "عام سیٹ اپ کاموں کے لیے فوری منی فارمز۔ ہر ایک تیز راستہ ہے؛ گہری ترمیم فی-انٹٹی صفحے پر موجود ہے۔",
     toastSpecSavedTpl: "{name} کے لیے اسپیک محفوظ ہو گئی",
-    toastPricingSavedTpl: "قیمت ٹیئر \"{label}\" محفوظ ہو گیا",
+    toastPricingSavedTpl: 'قیمت ٹیئر "{label}" محفوظ ہو گیا',
     toastLinkedTpl: "{brand} ← {factory} منسلک ہو گیا",
     toastCatalogSavedTpl: "{test} کے لیے کیٹلاگ کی قطار محفوظ ہو گئی",
     cliHeader: "یا بلک سیڈنگ کے لیے CLI استعمال کریں:",
@@ -6313,7 +6838,8 @@ const ur: Translations = {
     fallbackFactory: "فیکٹری",
     errSave: "محفوظ ناکام",
     secSpecTitle: "برانڈ اسپیک سیٹ کریں",
-    secSpecHint: "ٹیئر + ICP کیڈینس + پروٹوکول ڈاک۔ کیڈینس کرون + سپلائی چین ڈیش بورڈ کو ٹرگر کرتا ہے۔",
+    secSpecHint:
+      "ٹیئر + ICP کیڈینس + پروٹوکول ڈاک۔ کیڈینس کرون + سپلائی چین ڈیش بورڈ کو ٹرگر کرتا ہے۔",
     secSpecDeepLinkPrefix: "یا گہرائی میں جائیں: ",
     pickBrand: "— برانڈ منتخب کریں —",
     cadenceBatchesPlaceholder: "کیڈینس (بیچز)",
@@ -6326,7 +6852,8 @@ const ur: Translations = {
     discountPlaceholder: "ڈسکاؤنٹ %",
     pricingLabelPlaceholder: "لیبل (Bronze / Steel / Gold)",
     secLinkTitle: "برانڈ کو فیکٹری سے منسلک کریں",
-    secLinkHint: "SupplyChainLink شامل کرتا ہے — برانڈ اپنے سپلائی چین ڈیش بورڈ میں اس فیکٹری کو دیکھتا ہے۔",
+    secLinkHint:
+      "SupplyChainLink شامل کرتا ہے — برانڈ اپنے سپلائی چین ڈیش بورڈ میں اس فیکٹری کو دیکھتا ہے۔",
     pickBrandShort: "— برانڈ —",
     pickFactory: "— فیکٹری —",
     linkBtn: "منسلک کریں",
@@ -6349,22 +6876,26 @@ const ur: Translations = {
     errDraftFailed: "ڈرافٹ ناکام",
     errSendFailed: "بھیجنا ناکام",
     sentTitle: "جواب بھیج دیا گیا",
-    sentBodyTpl: "{brand} پر {contact} کو آپ کا جواب بھیج دیا گیا اور رابطے کی ٹائم لائن میں لاگ کیا گیا۔",
+    sentBodyTpl:
+      "{brand} پر {contact} کو آپ کا جواب بھیج دیا گیا اور رابطے کی ٹائم لائن میں لاگ کیا گیا۔",
     openBrandTpl: "{brand} کھولیں",
     allSequences: "تمام سیکوئنسز",
     acmTasks: "ACM کام",
     kicker: "BD وزرڈ — جواب",
     draftTitleTpl: "{contact} کو جواب کا ڈرافٹ",
     exitedRepliedBadge: "✓ سیکوئنس سے باہر — جواب دیا",
-    stillActiveBadge: "سیکوئنس ابھی بھی فعال ہے — پہلے آٹو ڈیٹیکٹ پر یہ \"جواب دیا گیا\" کے طور پر خارج ہو جائے گا۔",
+    stillActiveBadge:
+      'سیکوئنس ابھی بھی فعال ہے — پہلے آٹو ڈیٹیکٹ پر یہ "جواب دیا گیا" کے طور پر خارج ہو جائے گا۔',
     originalColdLabel: "اصل کولڈ ای میل",
     subjectPrefix: "سبجیکٹ:",
     noSubject: "(کوئی سبجیکٹ نہیں)",
     sentAtTpl: "بھیجا گیا {when}",
     noPriorSent: "اس سیکوئنس میں کوئی پچھلی بھیجی گئی ای میل نہیں۔",
     summaryLabel: "انہوں نے کیا کہا؟ (جواب کا خلاصہ)",
-    summaryPlaceholder: "وہ دلچسپی رکھتے ہیں لیکن جاننا چاہتے ہیں کہ FUZE F1 ان کے موجودہ علاج سے کیسے موازنہ کرتا ہے۔ نمونہ رن کے لیے MOQ کے بارے میں بھی پوچھا۔",
-    summaryHint: "یہ ڈرافٹ جنریٹر کو فیڈ کرتا ہے — ڈرافٹ ان کے جواب کے ساتھ آغاز کرے گا، FUZE کے ساتھ نہیں۔ گفتگو کی شکل میں، 1-3 جملے۔",
+    summaryPlaceholder:
+      "وہ دلچسپی رکھتے ہیں لیکن جاننا چاہتے ہیں کہ FUZE F1 ان کے موجودہ علاج سے کیسے موازنہ کرتا ہے۔ نمونہ رن کے لیے MOQ کے بارے میں بھی پوچھا۔",
+    summaryHint:
+      "یہ ڈرافٹ جنریٹر کو فیڈ کرتا ہے — ڈرافٹ ان کے جواب کے ساتھ آغاز کرے گا، FUZE کے ساتھ نہیں۔ گفتگو کی شکل میں، 1-3 جملے۔",
     draftingBtn: "ڈرافٹ ہو رہا ہے…",
     regenerateBtn: "ڈرافٹ دوبارہ تخلیق",
     generateBtn: "ڈرافٹ تخلیق کریں",
@@ -6372,7 +6903,8 @@ const ur: Translations = {
     reviewTitle: "جائزہ اور بھیجیں",
     subjectFieldLabel: "سبجیکٹ",
     bodyFieldLabel: "باڈی",
-    scrubberFlagTpl: "اینٹی AI اسکربر نے جھنڈا لگایا: {list}۔ باڈی کو اسکین کریں اور کوئی بھی جملے جو ابھی بھی ڈبے میں بند محسوس ہوں دوبارہ لکھیں۔",
+    scrubberFlagTpl:
+      "اینٹی AI اسکربر نے جھنڈا لگایا: {list}۔ باڈی کو اسکین کریں اور کوئی بھی جملے جو ابھی بھی ڈبے میں بند محسوس ہوں دوبارہ لکھیں۔",
     sendingBtn: "بھیج رہا ہے…",
     sendBtnTpl: "{recipient} کو بھیجیں",
     clearDraft: "ڈرافٹ صاف کریں",
@@ -6382,7 +6914,8 @@ const ur: Translations = {
 
   productDocumentsAdmin: {
     title: "پروڈکٹ دستاویزات",
-    introPrefix: "پروڈکٹ وائڈ دستاویزات (TDS، SDS، ایپلیکیشن گائیڈ)۔ یہ مستحکم ہیں اور ہر بیچ پر لاگو ہوتی ہیں۔ بیچ کے لیے مخصوص COAs فی بیچ اپ لوڈ کی جاتی ہیں ",
+    introPrefix:
+      "پروڈکٹ وائڈ دستاویزات (TDS، SDS، ایپلیکیشن گائیڈ)۔ یہ مستحکم ہیں اور ہر بیچ پر لاگو ہوتی ہیں۔ بیچ کے لیے مخصوص COAs فی بیچ اپ لوڈ کی جاتی ہیں ",
     introLink: "پروڈکشن بیچز",
     introSuffix: " میں۔",
     docTypeTDSLabel: "ٹیکنیکل ڈیٹا شیٹ (TDS)",
@@ -6455,7 +6988,8 @@ const ur: Translations = {
     colPipeline: "پائپ لائن $",
     colRefs: "ریفز",
     colWon: "جیتا (90d)",
-    footerTpl: "ونڈو {date} سے شروع ہوتی ہے۔ ہر 5 منٹ میں ریفریش ہوتی ہے۔ \"ای میلز\" = ہر آؤٹ باؤنڈ ای میل جو نمائندے نے بھیجی (وزرڈ + برانڈ صفحہ + رابطہ صفحہ)۔ \"سیکوئنسز\" وہ ذیلی سیٹ ہے جو ملٹی اسٹیپ کیڈینس سے گزرا۔ \"رابطے\" وہ مخصوص افراد کی تعداد ہے جنہیں نمائندے نے ای میل یا LinkedIn کے ذریعے چھوا۔ \"تبدیل شدہ\" = برانڈز جو ونڈو میں PRESENTATION اسٹیج سے آگے بڑھے۔ ACM ہینڈ آف سورسنگ نمائندے کو اکاؤنٹ مینیجر کے طور پر رکھتا ہے — کمیشن اٹریبیوشن محفوظ رہتی ہے۔",
+    footerTpl:
+      'ونڈو {date} سے شروع ہوتی ہے۔ ہر 5 منٹ میں ریفریش ہوتی ہے۔ "ای میلز" = ہر آؤٹ باؤنڈ ای میل جو نمائندے نے بھیجی (وزرڈ + برانڈ صفحہ + رابطہ صفحہ)۔ "سیکوئنسز" وہ ذیلی سیٹ ہے جو ملٹی اسٹیپ کیڈینس سے گزرا۔ "رابطے" وہ مخصوص افراد کی تعداد ہے جنہیں نمائندے نے ای میل یا LinkedIn کے ذریعے چھوا۔ "تبدیل شدہ" = برانڈز جو ونڈو میں PRESENTATION اسٹیج سے آگے بڑھے۔ ACM ہینڈ آف سورسنگ نمائندے کو اکاؤنٹ مینیجر کے طور پر رکھتا ہے — کمیشن اٹریبیوشن محفوظ رہتی ہے۔',
   },
 
   brandPricingTiers: {
@@ -6465,9 +6999,11 @@ const ur: Translations = {
     backToBrandTpl: "← {name} پر واپس",
     titlePrefix: "حجم قیمتیں",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "مجموعی کھپت کی حدیں اور ڈسکاؤنٹ جس کے لیے برانڈ ہر سطح عبور کرنے کے بعد اہل ہو جاتا ہے۔ برانڈ کے ",
+    introPrefix:
+      "مجموعی کھپت کی حدیں اور ڈسکاؤنٹ جس کے لیے برانڈ ہر سطح عبور کرنے کے بعد اہل ہو جاتا ہے۔ برانڈ کے ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " ڈیش بورڈ پر ظاہر ہوتا ہے۔ قیمتوں کی تبدیلیاں معاہدہ شدہ ہیں — صرف ADMIN / EMPLOYEE / SALES_MANAGER ترمیم کر سکتے ہیں۔",
+    introSuffix:
+      " ڈیش بورڈ پر ظاہر ہوتا ہے۔ قیمتوں کی تبدیلیاں معاہدہ شدہ ہیں — صرف ADMIN / EMPLOYEE / SALES_MANAGER ترمیم کر سکتے ہیں۔",
     formAddTitle: "نئی قیمت سطح شامل کریں",
     formEditTitle: "قیمت سطح میں ترمیم",
     fieldThresholdLabel: "حد لیٹرز",
@@ -6501,7 +7037,8 @@ const ur: Translations = {
     configuredHintSuffix: " پر کلک کریں تاکہ اوپر کے فارم میں ایک قطار لوڈ ہو۔",
     emptyEmoji: "📊",
     emptyTitle: "ابھی تک کوئی حجم قیمت ترتیب نہیں دی گئی",
-    emptyBody: "اوپر پہلی سطح شامل کریں۔ کسی فعال قیمت کے بغیر برانڈز کو ان کے قیمت صفحے پر ایک دوستانہ معیاری قیمت کا پیغام نظر آتا ہے۔",
+    emptyBody:
+      "اوپر پہلی سطح شامل کریں۔ کسی فعال قیمت کے بغیر برانڈز کو ان کے قیمت صفحے پر ایک دوستانہ معیاری قیمت کا پیغام نظر آتا ہے۔",
     colThreshold: "حد",
     colDiscount: "ڈسکاؤنٹ",
     colLabel: "لیبل",
@@ -6523,7 +7060,8 @@ const ur: Translations = {
     backShort: "← واپس",
     printButton: "🖨 پرنٹ / PDF کے طور پر محفوظ کریں",
     unsafeBadge: "⚠ بیرونی طور پر شیئر کرنا محفوظ نہیں",
-    unsafeIntro: "اس رپورٹ میں صارف کا سیاق و سباق غائب ہے جس کی وصول کنندہ کو شناخت کرنے کی ضرورت ہے۔ بھیجنے سے پہلے فیبرک ریکارڈ پر درج ذیل پُر کریں:",
+    unsafeIntro:
+      "اس رپورٹ میں صارف کا سیاق و سباق غائب ہے جس کی وصول کنندہ کو شناخت کرنے کی ضرورت ہے۔ بھیجنے سے پہلے فیبرک ریکارڈ پر درج ذیل پُر کریں:",
     unsafeEditPrefix: "فیبرک میں ترمیم کریں ← ",
     unsafeOpenLink: "فیبرک صفحہ کھولیں",
     missingBrand: "برانڈ",
@@ -6563,7 +7101,8 @@ const ur: Translations = {
     preWetLabel: "پہلے سے گیلا نمونہ",
     wetFromPreWetLabel: "پیڈ کے بعد گیلا (پری ویٹ سے)",
     pickupWetWetLabel: "پک اپ (گیلا ← گیلا)",
-    pickupUsedTpl: "ڈائلیوشن کیلک کے لیے استعمال شدہ پک اپ: {kind} ({pct} %) · اسٹاک FUZE: {stock} mg/L",
+    pickupUsedTpl:
+      "ڈائلیوشن کیلک کے لیے استعمال شدہ پک اپ: {kind} ({pct} %) · اسٹاک FUZE: {stock} mg/L",
     pickupWetToWet: "گیلا تا گیلا",
     pickupDryToWet: "خشک تا گیلا",
     bathRecipeTitle: "باتھ ریسپی — تمام ٹیئرز",
@@ -6573,7 +7112,8 @@ const ur: Translations = {
     forKgPrefixTpl: "{kg} kg کے لیے",
     targetProdTpl: "ہدف پروڈکشن: {kg} kg فیبرک · کل باتھ حجم: {volume} L",
     quickBathTitle: "فوری باتھ حوالہ — فی باتھ FUZE اسٹاک",
-    quickBathFootTpl: "پک اپ {pickup}% · اسٹاک {stock} mg/L · باتھ حجم تک پہنچنے کے لیے پانی سے بھریں۔",
+    quickBathFootTpl:
+      "پک اپ {pickup}% · اسٹاک {stock} mg/L · باتھ حجم تک پہنچنے کے لیے پانی سے بھریں۔",
     notesTitle: "نوٹس",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "پرنٹ کیا گیا {when}",
@@ -6584,11 +7124,13 @@ const ur: Translations = {
     crumbAdmin: "ایڈمن",
     crumbCurrent: "HubSpot امپورٹ",
     title: "HubSpot ← Atlas منتقلی",
-    intro: "دن 1 — اپنے HubSpot اکاؤنٹ سے ہر کمپنی اور رابطہ کو Atlas میں کھینچیں۔ Idempotent: دوبارہ چلانے سے وہاں سے شروع ہوتا ہے جہاں چھوڑا تھا اور موجودہ قطاروں کو ڈپلیکیٹ کرنے کے بجائے اپ ڈیٹ کرتا ہے۔ دن 2 نوٹس + Engagements شامل کرے گا۔",
+    intro:
+      "دن 1 — اپنے HubSpot اکاؤنٹ سے ہر کمپنی اور رابطہ کو Atlas میں کھینچیں۔ Idempotent: دوبارہ چلانے سے وہاں سے شروع ہوتا ہے جہاں چھوڑا تھا اور موجودہ قطاروں کو ڈپلیکیٹ کرنے کے بجائے اپ ڈیٹ کرتا ہے۔ دن 2 نوٹس + Engagements شامل کرے گا۔",
     authChecking: "HubSpot کنکشن چیک ہو رہا ہے…",
     authReady: "✓ HubSpot کلید کام کر رہی ہے۔ امپورٹ کے لیے تیار۔",
     authFailed: "HubSpot کنکشن ناکام:",
-    authHint: "HUBSPOT_API_KEY کو Vercel Settings ← Environment Variables (Production scope) میں سیٹ کریں۔ ٹوکن ایک Private App access token ہے (HubSpot میں Settings ← Integrations ← Private Apps)۔ شامل کرنے کے بعد، دوبارہ ڈپلائے کریں یا ہارڈ ریفریش کریں۔",
+    authHint:
+      "HUBSPOT_API_KEY کو Vercel Settings ← Environment Variables (Production scope) میں سیٹ کریں۔ ٹوکن ایک Private App access token ہے (HubSpot میں Settings ← Integrations ← Private Apps)۔ شامل کرنے کے بعد، دوبارہ ڈپلائے کریں یا ہارڈ ریفریش کریں۔",
     previewTitle: "ذریعہ پیش نظارہ",
     previewRefresh: "↻ ریفریش",
     previewRefreshing: "ریفریش ہو رہا ہے…",
@@ -6600,13 +7142,17 @@ const ur: Translations = {
     previewNoCompanies: "کوئی کمپنی نہیں",
     previewMostRecent: "حالیہ ترین 5",
     previewNoName: "(کوئی نام نہیں)",
-    previewFooter: "یہ وہ کل تعداد ہیں جو آپ کو نیچے دونوں مراحل چلانے کے بعد Atlas میں ملنے کی توقع کرنی چاہیے۔ نمونہ قطاریں حالیہ ترین 5 ترمیم شدہ ہیں — فیلڈ ڈرفٹ کا پتہ لگانے کے لیے مفید (غائب ای میلز، بکواس ڈومینز، پرانے فارم سبمیشن رابطے)۔",
+    previewFooter:
+      "یہ وہ کل تعداد ہیں جو آپ کو نیچے دونوں مراحل چلانے کے بعد Atlas میں ملنے کی توقع کرنی چاہیے۔ نمونہ قطاریں حالیہ ترین 5 ترمیم شدہ ہیں — فیلڈ ڈرفٹ کا پتہ لگانے کے لیے مفید (غائب ای میلز، بکواس ڈومینز، پرانے فارم سبمیشن رابطے)۔",
     apiPathLabel: "API راستہ (لیگیسی — کام کرنے والے HubSpot ٹوکن کی ضرورت ہے)",
-    apiPathHint: "اسے استعمال کریں اگر آپ کے پاس HUBSPOT_API_KEY میں Private App access token ہے۔ آتھ ناکام ہونے پر اوپر CSV راستے سے گزر جاتا ہے۔",
+    apiPathHint:
+      "اسے استعمال کریں اگر آپ کے پاس HUBSPOT_API_KEY میں Private App access token ہے۔ آتھ ناکام ہونے پر اوپر CSV راستے سے گزر جاتا ہے۔",
     step1Title: "1. کمپنیاں ← برانڈز کھینچیں",
-    step1Description: "پہلے چلتا ہے۔ HubSpot کمپنیاں LEAD اسٹیج میں Atlas Brand قطاریں بنتی ہیں۔ hubspotId ← ویب سائٹ ڈومین ← نام کے ذریعے میچ۔ بعد کے رابطے اس میچ کے ذریعے برانڈز سے منسلک ہوں گے۔",
+    step1Description:
+      "پہلے چلتا ہے۔ HubSpot کمپنیاں LEAD اسٹیج میں Atlas Brand قطاریں بنتی ہیں۔ hubspotId ← ویب سائٹ ڈومین ← نام کے ذریعے میچ۔ بعد کے رابطے اس میچ کے ذریعے برانڈز سے منسلک ہوں گے۔",
     step2Title: "2. رابطے کھینچیں",
-    step2Description: "کمپنیوں کے بعد چلتا ہے تاکہ ہر رابطہ HubSpot کمپنی ایسوسی ایشن کے ذریعے اپنے برانڈ سے منسلک ہو سکے۔ hubspotId ← ای میل کے ذریعے میچ۔ وہ رابطے جن کی کمپنی امپورٹ نہیں ہوئی غیر منسلک ہو جائیں گے — درست کرنے کے لیے کمپنیاں پھر رابطے دوبارہ چلائیں۔",
+    step2Description:
+      "کمپنیوں کے بعد چلتا ہے تاکہ ہر رابطہ HubSpot کمپنی ایسوسی ایشن کے ذریعے اپنے برانڈ سے منسلک ہو سکے۔ hubspotId ← ای میل کے ذریعے میچ۔ وہ رابطے جن کی کمپنی امپورٹ نہیں ہوئی غیر منسلک ہو جائیں گے — درست کرنے کے لیے کمپنیاں پھر رابطے دوبارہ چلائیں۔",
     pullNext50: "اگلے 50 کھینچیں",
     pullUntilDone: "مکمل ہونے تک کھینچیں",
     pullingState: "⏳ کھینچ رہا ہے…",
@@ -6615,7 +7161,8 @@ const ur: Translations = {
     allPulled: "✓ تمام HubSpot قطاریں کھینچ لی گئیں",
     resumeNote: "ریزیوم کرسر محفوظ — اگلا کلک وہاں سے جاری رہے گا جہاں آپ نے چھوڑا تھا۔",
     requireCompaniesFirst: "پہلے کمپنیاں کھینچیں تاکہ رابطے اپنے برانڈ سے منسلک ہو سکیں۔",
-    day2Note: "دن 2 (اگلی ترسیل): نوٹس + Engagements (کالز، ای میلز، میٹنگز) ← اصل مصنف + ٹائم اسٹیمپ کے ساتھ صحیح brandId پر Atlas Note قطاریں بن جائیں گی۔",
+    day2Note:
+      "دن 2 (اگلی ترسیل): نوٹس + Engagements (کالز، ای میلز، میٹنگز) ← اصل مصنف + ٹائم اسٹیمپ کے ساتھ صحیح brandId پر Atlas Note قطاریں بن جائیں گی۔",
     statPulled: "کھینچا گیا",
     statBatches: "بیچز",
     statBrandsCreated: "بنائے گئے برانڈز",
@@ -6653,7 +7200,8 @@ const ur: Translations = {
     triageNotesLabel: "ٹریاج نوٹس (داخلی)",
     triageNotesPlaceholder: "صرف داخلی — کیوں یہ درست ہے / کیا کرنا ہے / کس کی ذمہ داری ہے",
     resolutionLabel: "حل (نوٹیفکیشن ای میل میں صارف کو دکھایا گیا)",
-    resolutionPlaceholder: 'مثلاً \"فیکٹری ڈراپ ڈاؤن اب تمام منظور شدہ فیکٹریاں دکھا رہا ہے۔ اسی صفحے پر دوبارہ کوشش کریں۔\"',
+    resolutionPlaceholder:
+      'مثلاً \"فیکٹری ڈراپ ڈاؤن اب تمام منظور شدہ فیکٹریاں دکھا رہا ہے۔ اسی صفحے پر دوبارہ کوشش کریں۔\"',
     changeStatusLabel: "حیثیت تبدیل کریں ←",
     fixPromptMessage: "ایک سطر کا حل نوٹ شامل کریں (ای میل میں صارف کو دکھایا گیا):",
     catBroken: "ٹوٹا ہوا",
@@ -6711,11 +7259,15 @@ const ur: Translations = {
     deleteIrrelevantTpl: "غیر متعلقہ ({count})",
     deleteUnknownTpl: "نامعلوم ({count})",
     deleteNote: "صرف صفر سرگرمی والے برانڈز حذف کیے جاتے ہیں",
-    confirmDeleteDead: "تمام مردہ/غیر موجود برانڈز کو بغیر سرگرمی کے حذف کریں؟ یہ کالعدم نہیں ہو سکتا۔",
-    confirmDeleteIrrelevant: "تمام غیر متعلقہ برانڈز کو بغیر سرگرمی کے حذف کریں؟ یہ کالعدم نہیں ہو سکتا۔",
+    confirmDeleteDead:
+      "تمام مردہ/غیر موجود برانڈز کو بغیر سرگرمی کے حذف کریں؟ یہ کالعدم نہیں ہو سکتا۔",
+    confirmDeleteIrrelevant:
+      "تمام غیر متعلقہ برانڈز کو بغیر سرگرمی کے حذف کریں؟ یہ کالعدم نہیں ہو سکتا۔",
     confirmDeleteUnknown: "تمام نامعلوم برانڈز کو بغیر سرگرمی کے حذف کریں؟ یہ کالعدم نہیں ہو سکتا۔",
-    confirmArchiveIrrelevant: "تمام غیر متعلقہ LEAD برانڈز کو آرکائیو کریں؟ انہیں Archive اسٹیج میں منتقل کیا جائے گا۔",
-    confirmArchiveUnknown: "تمام نامعلوم LEAD برانڈز کو آرکائیو کریں؟ انہیں Archive اسٹیج میں منتقل کیا جائے گا۔",
+    confirmArchiveIrrelevant:
+      "تمام غیر متعلقہ LEAD برانڈز کو آرکائیو کریں؟ انہیں Archive اسٹیج میں منتقل کیا جائے گا۔",
+    confirmArchiveUnknown:
+      "تمام نامعلوم LEAD برانڈز کو آرکائیو کریں؟ انہیں Archive اسٹیج میں منتقل کیا جائے گا۔",
     confirmGeneric: "صفائی کا اقدام چلائیں: {action}؟",
     validationLogTitle: "توثیق کا لاگ",
     validationLogClear: "صاف کریں",
@@ -6740,7 +7292,8 @@ const ur: Translations = {
     colReason: "وجہ",
     colStage: "اسٹیج",
     statusPending: "زیر التواء",
-    truncatedNotice: "کل {total} میں سے پہلے 100 برانڈز دکھائے جا رہے ہیں۔ تنگ کرنے کے لیے فلٹرز استعمال کریں۔",
+    truncatedNotice:
+      "کل {total} میں سے پہلے 100 برانڈز دکھائے جا رہے ہیں۔ تنگ کرنے کے لیے فلٹرز استعمال کریں۔",
   },
 
   shipmentTrackerPage: {
@@ -6775,7 +7328,8 @@ const ur: Translations = {
 
     sectionTimeline: "لائف سائیکل ٹائم لائن",
     viewDocument: "دستاویز دیکھیں ←",
-    timelineEmpty: "ابھی تک کوئی لائف سائیکل ایونٹس لاگ نہیں ہوئے۔ شپمنٹ کے حرکت کرنے پر ٹائم لائن بھر جائے گی۔",
+    timelineEmpty:
+      "ابھی تک کوئی لائف سائیکل ایونٹس لاگ نہیں ہوئے۔ شپمنٹ کے حرکت کرنے پر ٹائم لائن بھر جائے گی۔",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "سوالات؟",
@@ -6821,9 +7375,11 @@ const ur: Translations = {
     colPerLab: "فی لیب نتائج",
     emptyTitle: "ابھی تک کوئی ملٹی لیب فیبرکس نہیں",
     emptyBodyBefore: "انٹر لیب تغیر ان فیبرکس کا موازنہ کرتا ہے جنہیں پچھلے",
-    emptyBodyAfter: "دنوں میں ≥2 لیبز نے ٹیسٹ کیا۔ ایک بار جب آپ کے پاس وہی فیبرک پارٹنر لیب اور FUZE USA (یا کسی 2 لیب جوڑے) میں ٹیسٹ ہو، یہ یہاں ظاہر ہو گا۔",
+    emptyBodyAfter:
+      "دنوں میں ≥2 لیبز نے ٹیسٹ کیا۔ ایک بار جب آپ کے پاس وہی فیبرک پارٹنر لیب اور FUZE USA (یا کسی 2 لیب جوڑے) میں ٹیسٹ ہو، یہ یہاں ظاہر ہو گا۔",
     biasTitle: "فی لیب کیلیبریشن تعصب",
-    biasHint: "ہر شیئر کردہ فیبرک پر (اس لیب کا نتیجہ − گروپ اوسط) کی اوسط۔ مثبت = ہم منصب لیبز سے زیادہ چلتا ہے؛ منفی = کم چلتا ہے۔",
+    biasHint:
+      "ہر شیئر کردہ فیبرک پر (اس لیب کا نتیجہ − گروپ اوسط) کی اوسط۔ مثبت = ہم منصب لیبز سے زیادہ چلتا ہے؛ منفی = کم چلتا ہے۔",
     emptyBias: "ابھی تک کوئی تعصب کا ڈیٹا نہیں۔",
   },
 
@@ -6852,7 +7408,8 @@ const ur: Translations = {
     crumbSalesPipeline: "فروخت اور پائپ لائن",
     crumbBdFunnel: "BD فنل",
     title: "پائپ لائن فنل",
-    subtitle: "پچھلے 30 / 60 / 90 دنوں میں ان فلو / آؤٹ فلو، اور اسٹیج تا اسٹیج کنورژن کی شرح۔ ہر Brand.pipelineStage فلپ پر لکھی گئی BrandStageTransition قطاروں سے حاصل۔",
+    subtitle:
+      "پچھلے 30 / 60 / 90 دنوں میں ان فلو / آؤٹ فلو، اور اسٹیج تا اسٹیج کنورژن کی شرح۔ ہر Brand.pipelineStage فلپ پر لکھی گئی BrandStageTransition قطاروں سے حاصل۔",
     colStage: "اسٹیج",
     colCurrent: "موجودہ",
     colIn30: "30d میں",
@@ -6863,7 +7420,8 @@ const ur: Translations = {
     colOut90: "90d باہر",
     colAvgDwell: "اوسط قیام",
     colToNext: "← اگلا",
-    footerHint: "کنورژن = پچھلے 90 دنوں میں مشاہدہ کیے گئے کل اخراج میں سے کینونیکل اگلے اسٹیج پر اترنے والے۔ ونڈو میں کوئی اخراج نہ ہونے والے اسٹیجز n=0 دکھاتے ہیں — وہ سست یا مستحکم ہیں، خراب نہیں۔",
+    footerHint:
+      "کنورژن = پچھلے 90 دنوں میں مشاہدہ کیے گئے کل اخراج میں سے کینونیکل اگلے اسٹیج پر اترنے والے۔ ونڈو میں کوئی اخراج نہ ہونے والے اسٹیجز n=0 دکھاتے ہیں — وہ سست یا مستحکم ہیں، خراب نہیں۔",
     errLoadFailed: "فنل لوڈ کرنے میں ناکام",
   },
 
@@ -6903,7 +7461,8 @@ const ur: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "آرڈر",
     scanToVerifyTitle: "تصدیق کے لیے اسکین کریں",
-    scanToVerifyBody: "اس لیبل کو فون کیمرے پر کھولیں تاکہ شپمنٹ کی حیثیت، لائف سائیکل، SDS، اور COA لوڈ ہو۔",
+    scanToVerifyBody:
+      "اس لیبل کو فون کیمرے پر کھولیں تاکہ شپمنٹ کی حیثیت، لائف سائیکل، SDS، اور COA لوڈ ہو۔",
     tierLabel: "ٹیئر",
     volumeLabel: "حجم",
     bottlesSuffix: "بوتلیں",
@@ -6920,7 +7479,8 @@ const ur: Translations = {
 
   pressKitAdmin: {
     title: "پریس کٹ",
-    subtitle: "اس کا انتظام کریں جو عوامی /press صفحے پر ظاہر ہوتا ہے۔ فعال کو ٹوگل کرنا قطار کو حذف کیے بغیر چھپا دیتا ہے۔",
+    subtitle:
+      "اس کا انتظام کریں جو عوامی /press صفحے پر ظاہر ہوتا ہے۔ فعال کو ٹوگل کرنا قطار کو حذف کیے بغیر چھپا دیتا ہے۔",
     addItemTitle: "آئٹم شامل کریں",
     urlPlaceholder: "URL",
     captionPlaceholder: "کیپشن",
@@ -6943,7 +7503,8 @@ const ur: Translations = {
 
   accountsAdmin: {
     title: "اکاؤنٹس",
-    subtitleBefore: "وہ برانڈز جو لیڈ مرحلے سے آگے ہیں — پریزنٹیشن وصول کی، ٹیسٹنگ میں، پروڈکشن میں، یا پہلے سے کسٹمر ہیں۔ نئے امکانات کے لیے، یہاں جائیں",
+    subtitleBefore:
+      "وہ برانڈز جو لیڈ مرحلے سے آگے ہیں — پریزنٹیشن وصول کی، ٹیسٹنگ میں، پروڈکشن میں، یا پہلے سے کسٹمر ہیں۔ نئے امکانات کے لیے، یہاں جائیں",
     brandPipelineLink: "برانڈ پائپ لائن",
     allFilter: "تمام",
     stagePresentation: "پریزنٹیشن",
@@ -6955,7 +7516,8 @@ const ur: Translations = {
     stageCustomerWon: "کسٹمر جیتا گیا",
     searchPlaceholder: "نام یا رابطہ کے ذریعے اکاؤنٹس تلاش کریں...",
     emptyTitle: "اس منظر میں ابھی تک کوئی اکاؤنٹ نہیں ہے",
-    emptyBody: "اکاؤنٹس اس وقت ظاہر ہوتے ہیں جب برانڈز LEAD سے PRESENTATION یا بعد کی طرف منتقل ہوتے ہیں۔",
+    emptyBody:
+      "اکاؤنٹس اس وقت ظاہر ہوتے ہیں جب برانڈز LEAD سے PRESENTATION یا بعد کی طرف منتقل ہوتے ہیں۔",
     goToPipelineBtn: "برانڈ پائپ لائن پر جائیں",
     highRelevanceBadge: "🔥 اعلیٰ مطابقت",
     amPrefix: "AM:",
@@ -6969,7 +7531,8 @@ const ur: Translations = {
     title: "سپلائی چین گلوب",
     emptyTitle: "ابھی تک کوئی جیو کوڈڈ ادارہ نہیں",
     emptyHint: "ہر ادارے کے شہر + ملک سے lat/lng بھرنے کے لیے جیو کوڈر چلائیں:",
-    emptyFooter: "Nominatim کی شرح حد 1 درخواست/سیکنڈ ہے — مکمل گزرنے میں چند منٹ لگتے ہیں۔ دوبارہ چلانے پر وہ قطاریں چھوڑ دی جاتی ہیں جن کے پاس پہلے سے کوآرڈینیٹس ہیں۔",
+    emptyFooter:
+      "Nominatim کی شرح حد 1 درخواست/سیکنڈ ہے — مکمل گزرنے میں چند منٹ لگتے ہیں۔ دوبارہ چلانے پر وہ قطاریں چھوڑ دی جاتی ہیں جن کے پاس پہلے سے کوآرڈینیٹس ہیں۔",
     factoriesLabel: "فیکٹریاں",
     brandsLabel: "برانڈز",
     labsLabel: "لیبز",
@@ -6997,14 +7560,16 @@ const ur: Translations = {
     crumbDistributors: "ڈسٹری بیوٹرز",
     crumbTiers: "ٹیئرز",
     headerPrefix: "پرائسنگ ٹیئرز —",
-    subtitle: "اس ڈسٹری بیوٹر کے لیے 5 تک پرائسنگ ٹیئرز ترتیب دیں۔ ٹیئرز نام کے لحاظ سے عمومی ہیں (Tier 1…Tier 5)؛ ڈسٹری بیوٹر فیصلہ کرتا ہے کہ ہر ٹیئر کا کیا مطلب ہے — جغرافیہ، شپنگ/ٹیرف بینڈز، اینڈ-یوز مارجن، چین میں پوزیشن۔ اس ڈسٹری بیوٹر کو تفویض کردہ فیکٹریاں نیچے کسی ٹیئر میں رکھی جاتی ہیں۔",
+    subtitle:
+      "اس ڈسٹری بیوٹر کے لیے 5 تک پرائسنگ ٹیئرز ترتیب دیں۔ ٹیئرز نام کے لحاظ سے عمومی ہیں (Tier 1…Tier 5)؛ ڈسٹری بیوٹر فیصلہ کرتا ہے کہ ہر ٹیئر کا کیا مطلب ہے — جغرافیہ، شپنگ/ٹیرف بینڈز، اینڈ-یوز مارجن، چین میں پوزیشن۔ اس ڈسٹری بیوٹر کو تفویض کردہ فیکٹریاں نیچے کسی ٹیئر میں رکھی جاتی ہیں۔",
     subDistNoteBefore: "نوٹ: یہ ڈسٹری بیوٹر ذیلی ہے",
     subDistNoteAfter: "ان کے ری اسٹاکس ماسٹر سے آرڈر کرتے ہیں، FUZE سے نہیں۔",
     distributorNotFound: "ڈسٹری بیوٹر نہیں ملا۔",
     savedMsg: "محفوظ ہو گیا۔",
     saveBtn: "💾 ٹیئر ٹیبل محفوظ کریں",
     savingBtn: "محفوظ کیا جا رہا ہے...",
-    saveHint: "خالی $/L اس ٹیئر کو صاف کر دیتا ہے۔ صاف شدہ ٹیئر کو تفویض کردہ فیکٹریاں ڈیفالٹ پرائسنگ قطار پر واپس آ جائیں گی۔",
+    saveHint:
+      "خالی $/L اس ٹیئر کو صاف کر دیتا ہے۔ صاف شدہ ٹیئر کو تفویض کردہ فیکٹریاں ڈیفالٹ پرائسنگ قطار پر واپس آ جائیں گی۔",
     colTier: "ٹیئر",
     colName: "نام",
     colPricePerL: "$/L",
@@ -7016,7 +7581,8 @@ const ur: Translations = {
     colFactories: "فیکٹریاں",
     optionalPlaceholder: "اختیاری",
     assignTitle: "فیکٹریوں کو ٹیئرز میں تفویض کریں",
-    noFactoriesLinked: "ابھی تک کوئی فیکٹری اس ڈسٹری بیوٹر سے منسلک نہیں ہے — انہیں فیکٹری ایڈٹ صفحے پر تفویض کریں۔",
+    noFactoriesLinked:
+      "ابھی تک کوئی فیکٹری اس ڈسٹری بیوٹر سے منسلک نہیں ہے — انہیں فیکٹری ایڈٹ صفحے پر تفویض کریں۔",
     factorySingularPart: "فیکٹری ہے",
     factoryPluralPart: "فیکٹریاں ہیں",
     linkedToPrefix: "منسلک ہے",
@@ -7036,7 +7602,8 @@ const ur: Translations = {
     crumbAdmin: "ایڈمن",
     crumbSampleRequests: "نمونہ درخواستیں",
     title: "فیکٹری نمونہ درخواستیں",
-    subtitle: "فیکٹریوں سے آنے والی FUZE نمونہ / ٹرائل درخواستیں۔ ایکشن درکار قطاریں (SUBMITTED، UNDER_REVIEW، ICP_PENDING) اوپر آتی ہیں تاکہ وہ نظرانداز نہ ہوں۔",
+    subtitle:
+      "فیکٹریوں سے آنے والی FUZE نمونہ / ٹرائل درخواستیں۔ ایکشن درکار قطاریں (SUBMITTED، UNDER_REVIEW، ICP_PENDING) اوپر آتی ہیں تاکہ وہ نظرانداز نہ ہوں۔",
     tileTotal: "کل",
     tileSubmitted: "جمع کرائی گئی",
     tileUnderReview: "جائزہ میں",
@@ -7074,7 +7641,8 @@ const ur: Translations = {
     crumbSOWs: "SOWs",
     crumbDashboard: "ڈیش بورڈ",
     title: "SOW ڈیش بورڈ",
-    subtitle: "کسٹمر پورٹ فولیو میں ہر فعال SOW۔ پرانے اور دستخط شدہ-لیکن-کوئی-پیشرفت-نہیں مصروفیات اوپر آتی ہیں تاکہ وہ نظرانداز نہ ہوں۔ کارروائی کے لیے کسی برانڈ پر کلک کریں۔",
+    subtitle:
+      "کسٹمر پورٹ فولیو میں ہر فعال SOW۔ پرانے اور دستخط شدہ-لیکن-کوئی-پیشرفت-نہیں مصروفیات اوپر آتی ہیں تاکہ وہ نظرانداز نہ ہوں۔ کارروائی کے لیے کسی برانڈ پر کلک کریں۔",
     cardTotal: "کل SOWs",
     cardStale: "پرانے 14+ دن",
     cardSignedNoProgress: "دستخط شدہ، کوئی پیشرفت نہیں",
@@ -7100,12 +7668,14 @@ const ur: Translations = {
     duePrefix: "واجب الادا",
     daysAgoSuffix: "دن پہلے",
     healthyLabel: "✓ صحت مند",
-    footerHint: "پرانا = 14+ دن کوئی سرگرمی نہیں جبکہ ابھی DRAFT/SENT/SIGNED/ACTIVE میں ہے۔ دستخط شدہ-کوئی-پیشرفت-نہیں = 30+ دن SIGNED یا ACTIVE سنگ میل کے ساتھ متعین لیکن کوئی مکمل نہیں۔ آخری سرگرمی SOW ترمیم، سنگ میل کی تکمیل، یا ٹیسٹ درخواست جمع کرانے میں سب سے حالیہ ہے۔",
+    footerHint:
+      "پرانا = 14+ دن کوئی سرگرمی نہیں جبکہ ابھی DRAFT/SENT/SIGNED/ACTIVE میں ہے۔ دستخط شدہ-کوئی-پیشرفت-نہیں = 30+ دن SIGNED یا ACTIVE سنگ میل کے ساتھ متعین لیکن کوئی مکمل نہیں۔ آخری سرگرمی SOW ترمیم، سنگ میل کی تکمیل، یا ٹیسٹ درخواست جمع کرانے میں سب سے حالیہ ہے۔",
   },
 
   acmTasks: {
     title: "🗓️ ACM کام",
-    subtitle: "ہفتہ-پہلے + دن-پہلے یاد دہانیاں صبح 8 بجے تائپے بیل + ای میل کے ذریعے خودکار جاتی ہیں۔",
+    subtitle:
+      "ہفتہ-پہلے + دن-پہلے یاد دہانیاں صبح 8 بجے تائپے بیل + ای میل کے ذریعے خودکار جاتی ہیں۔",
     tabOpen: "کھلے",
     tabCompleted: "مکمل",
     onlyMine: "صرف میرے",
@@ -7150,9 +7720,11 @@ const ur: Translations = {
     pauseBtn: "روکیں",
     exitBtn: "باہر نکلیں",
     resumeBtn: "دوبارہ شروع",
-    exitPrompt: "باہر نکلنے کی وجہ (replied / meeting_booked / unqualified / manual_stop / replaced):",
+    exitPrompt:
+      "باہر نکلنے کی وجہ (replied / meeting_booked / unqualified / manual_stop / replaced):",
     replyPromptBefore: "کیا کہا",
-    replyPromptAfter: "؟ (مختصر خلاصہ — جواب وزرڈ اسے جواب کا مسودہ تیار کرنے کے لیے استعمال کرتا ہے)",
+    replyPromptAfter:
+      "؟ (مختصر خلاصہ — جواب وزرڈ اسے جواب کا مسودہ تیار کرنے کے لیے استعمال کرتا ہے)",
     statusLabel: "حیثیت:",
     progressLabel: "پیشرفت:",
     sentLabel: "بھیجا گیا",
@@ -7193,15 +7765,20 @@ const ur: Translations = {
     printBtn: "🖨 پرنٹ کریں",
     instructionsTitle: "دو 4×6 شیٹس پرنٹ ہوں گی:",
     page1TitleBold: "صفحہ 1 — کیریئر اسٹیکر شیٹ:",
-    page1Body: "5 الگ الگ لیبلز عمودی طور پر ترتیب دیے گئے۔ نقطہ دار لائنوں کے ساتھ کاٹیں اور ہر کٹے ہوئے نمونے پر ایک لگائیں۔",
+    page1Body:
+      "5 الگ الگ لیبلز عمودی طور پر ترتیب دیے گئے۔ نقطہ دار لائنوں کے ساتھ کاٹیں اور ہر کٹے ہوئے نمونے پر ایک لگائیں۔",
     page2TitleBold: "صفحہ 2 — بیگی اسٹیکر:",
-    page2Body: "ایک مکمل 4×6 فیبرک کی معلومات + ICP درخواست کا ڈیٹا (PO#، ٹیئر، لیب) کے ساتھ۔ کٹے ہوئے نمونے رکھنے والے پلاسٹک بیگی کے باہر چپکا دیں۔",
-    paperHint: "دونوں صفحات ایک ہی 4×6 پیپر سائز استعمال کرتے ہیں — اپنے لیبل پرنٹر کو 4 × 6 انچ + اصل سائز پر اسکیل سیٹ کریں اور انہیں ایک جاب کے طور پر چلائیں۔",
+    page2Body:
+      "ایک مکمل 4×6 فیبرک کی معلومات + ICP درخواست کا ڈیٹا (PO#، ٹیئر، لیب) کے ساتھ۔ کٹے ہوئے نمونے رکھنے والے پلاسٹک بیگی کے باہر چپکا دیں۔",
+    paperHint:
+      "دونوں صفحات ایک ہی 4×6 پیپر سائز استعمال کرتے ہیں — اپنے لیبل پرنٹر کو 4 × 6 انچ + اصل سائز پر اسکیل سیٹ کریں اور انہیں ایک جاب کے طور پر چلائیں۔",
     multiRequestsTitleBefore: "اس فیبرک کی",
     multiRequestsTitleAfter: "ٹیسٹ درخواستیں فائل پر ہیں",
-    multiRequestsBody: "بیگی اسٹیکر منتخب کردہ درخواست سے کھینچتا ہے۔ ڈیفالٹ سب سے حالیہ ہے۔ گزشتہ ICP رن کے لیے لیبلز دوبارہ پرنٹ کرنے کے لیے مختلف منتخب کریں:",
+    multiRequestsBody:
+      "بیگی اسٹیکر منتخب کردہ درخواست سے کھینچتا ہے۔ ڈیفالٹ سب سے حالیہ ہے۔ گزشتہ ICP رن کے لیے لیبلز دوبارہ پرنٹ کرنے کے لیے مختلف منتخب کریں:",
     noRequestWarn: "⚠ اس فیبرک سے ابھی تک کوئی ICP درخواست منسلک نہیں ہے۔",
-    noRequestBody: "بیگی اسٹیکر فیبرک کی شناخت پرنٹ کرے گا لیکن اس میں PO#، ٹیئر، یا لیب نہیں ہو گی۔ ICP نمونہ تیاری وزرڈ یہاں چلائیں",
+    noRequestBody:
+      "بیگی اسٹیکر فیبرک کی شناخت پرنٹ کرے گا لیکن اس میں PO#، ٹیئر، یا لیب نہیں ہو گی۔ ICP نمونہ تیاری وزرڈ یہاں چلائیں",
     noRequestSuffix: "اگر یہ کسی لیب کو جا رہا ہے تو پہلے۔",
     ofLabel: "میں سے",
     icpSampleSubmission: "ICP نمونہ جمع کرانا",
@@ -7210,7 +7787,8 @@ const ur: Translations = {
     appliedRecipePrefix: "لاگو ترکیب:",
     bathSuffix: "باتھ",
     driedPrefix: "خشک",
-    noIcpRequestBox: "کوئی ICP درخواست منسلک نہیں۔ شپنگ سے پہلے نمونہ تیاری وزرڈ چلائیں یا اس لیبل پر PO# ہاتھ سے لکھیں۔",
+    noIcpRequestBox:
+      "کوئی ICP درخواست منسلک نہیں۔ شپنگ سے پہلے نمونہ تیاری وزرڈ چلائیں یا اس لیبل پر PO# ہاتھ سے لکھیں۔",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "برانڈ",
     fieldFactory: "فیکٹری",
@@ -7263,7 +7841,8 @@ const ur: Translations = {
     resettingBtn: "ری سیٹ ہو رہا ہے...",
     backToSignIn: "سائن ان پر واپس جائیں",
     successTitle: "پاس ورڈ ری سیٹ کامیاب",
-    successBody: "آپ کا پاس ورڈ کامیابی سے ری سیٹ ہو گیا ہے۔ اب آپ اپنے نئے پاس ورڈ سے سائن ان کر سکتے ہیں۔",
+    successBody:
+      "آپ کا پاس ورڈ کامیابی سے ری سیٹ ہو گیا ہے۔ اب آپ اپنے نئے پاس ورڈ سے سائن ان کر سکتے ہیں۔",
     signInBtn: "سائن ان",
     invalidLinkTitle: "غلط ری سیٹ لنک",
     invalidLinkBody: "ری سیٹ لنک غلط ہے یا اس کی میعاد ختم ہو گئی ہے۔ براہ کرم نیا درخواست کریں۔",
@@ -7286,7 +7865,8 @@ const ur: Translations = {
     failedTitle: "تصدیق ناکام",
     resendVerificationBtn: "تصدیقی ای میل دوبارہ بھیجیں",
     checkEmailTitle: "اپنی ای میل چیک کریں",
-    checkEmailBody: "آپ کے ای میل پتے پر ایک تصدیقی لنک بھیجا گیا ہے۔ اپنے اکاؤنٹ کی تصدیق کے لیے لنک پر کلک کریں۔",
+    checkEmailBody:
+      "آپ کے ای میل پتے پر ایک تصدیقی لنک بھیجا گیا ہے۔ اپنے اکاؤنٹ کی تصدیق کے لیے لنک پر کلک کریں۔",
     resendEmailBtn: "ای میل دوبارہ بھیجیں",
     sendingBtn: "بھیج رہا ہے...",
     errVerifyFailed: "ای میل کی تصدیق کرنے میں ناکامی",
@@ -7298,7 +7878,8 @@ const ur: Translations = {
     crumbPublicDocs: "عوامی دستاویزات",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE کے لیے عوامی حوالہ دستاویزات",
-    headerLeadAfter: "پروڈکٹ لائن۔ نجی دستاویزات (مکمل TDS/SDS، اندرونی پرائسنگ، ایپلیکیشن گائیڈز) کے لیے، اپنے کردار کے لیے FUZE Atlas پورٹل میں لاگ ان کریں۔",
+    headerLeadAfter:
+      "پروڈکٹ لائن۔ نجی دستاویزات (مکمل TDS/SDS، اندرونی پرائسنگ، ایپلیکیشن گائیڈز) کے لیے، اپنے کردار کے لیے FUZE Atlas پورٹل میں لاگ ان کریں۔",
     catTdsSds: "TDS / SDS",
     catToxicology: "زہریات",
     catPricing: "پرائسنگ",
@@ -7348,21 +7929,31 @@ const ur: Translations = {
     backLink: "← FUZE بنیادیات کی طرف واپس",
     kicker: "FUZE کی کہانی",
     heroTitle: "ری سائیکل شدہ الیکٹرانکس سے مستقل اینٹی مائکروبیل تک",
-    heroBody: "FUZE metamaterial مائع لیزر ابلیشن کے ذریعے پیدا کیا جاتا ہے: 30 ایمپ لیزر، 1m² پروڈکشن ٹیبل، اور ری سائیکل شدہ الیکٹرانکس کا فیڈ اسٹاک۔ پورا پروڈکشن سیل سولر سے چلایا جا سکتا ہے۔ ہم صرف اینٹی مائکروبیل نہیں ہیں — ہم ای-ویسٹ اپ سائیکلنگ آپریشن ہیں جو آپ کے فیبرک پر ختم ہوتا ہے۔",
+    heroBody:
+      "FUZE metamaterial مائع لیزر ابلیشن کے ذریعے پیدا کیا جاتا ہے: 30 ایمپ لیزر، 1m² پروڈکشن ٹیبل، اور ری سائیکل شدہ الیکٹرانکس کا فیڈ اسٹاک۔ پورا پروڈکشن سیل سولر سے چلایا جا سکتا ہے۔ ہم صرف اینٹی مائکروبیل نہیں ہیں — ہم ای-ویسٹ اپ سائیکلنگ آپریشن ہیں جو آپ کے فیبرک پر ختم ہوتا ہے۔",
     card1Title: "ری سائیکل شدہ فیڈ اسٹاک",
-    card1Body: "FUZE فعال ایجنٹ کا ہر گرام لائف-اینڈ الیکٹرانکس سے بازیافت شدہ ایلیمنٹل قیمتی دھات سے نکلتا ہے۔ ہم کان کنی نہیں کرتے۔ ہم ورجن میٹیریل کو ریفائن نہیں کرتے۔ ہم وہ دھات نکالتے ہیں جو ورنہ لینڈ فل میں پڑی رہتی یا جلائی جاتی۔",
+    card1Body:
+      "FUZE فعال ایجنٹ کا ہر گرام لائف-اینڈ الیکٹرانکس سے بازیافت شدہ ایلیمنٹل قیمتی دھات سے نکلتا ہے۔ ہم کان کنی نہیں کرتے۔ ہم ورجن میٹیریل کو ریفائن نہیں کرتے۔ ہم وہ دھات نکالتے ہیں جو ورنہ لینڈ فل میں پڑی رہتی یا جلائی جاتی۔",
     card2Title: "مائع لیزر ابلیشن",
-    card2Body: "30 ایمپ لیزر پلس 99.998% الٹرا پیور 18-میگا اوہم DI پانی میں ڈوبی ہوئی دھات کے فیڈ اسٹاک کو بخارات بنا دیتا ہے۔ جو نکلتا ہے وہ FUZE metamaterial ہے — ایک ہائی-ڈینسٹی ایلیمنٹل آلوٹروپ، فراہم کردہ اسٹاک ارتکاز میں 20 ppm۔ کوئی سالوینٹس نہیں۔ کوئی پری کرسر کیمسٹری نہیں۔ کوئی سرفیکٹینٹس نہیں۔",
+    card2Body:
+      "30 ایمپ لیزر پلس 99.998% الٹرا پیور 18-میگا اوہم DI پانی میں ڈوبی ہوئی دھات کے فیڈ اسٹاک کو بخارات بنا دیتا ہے۔ جو نکلتا ہے وہ FUZE metamaterial ہے — ایک ہائی-ڈینسٹی ایلیمنٹل آلوٹروپ، فراہم کردہ اسٹاک ارتکاز میں 20 ppm۔ کوئی سالوینٹس نہیں۔ کوئی پری کرسر کیمسٹری نہیں۔ کوئی سرفیکٹینٹس نہیں۔",
     card3Title: "سولر-کیپیبل پروڈکشن",
-    card3Body: "1m² پروڈکشن سیل تقریباً اتنی بجلی پر چلتا ہے جتنی رہائشی سولر ارے ایک دھوپ والے دن میں پیدا کرتی ہے۔ FUZE کا انتخاب کرنے والے برانڈز ایک اینٹی مائکروبیل سپلائی چین کا انتخاب کر رہے ہیں جو پروڈکشن کے قدم پر نیٹ-زیرو ہو سکتی ہے — ایسا کچھ جس کا کوئی روایتی اینٹی مائکروبیل حریف دعویٰ نہیں کر سکتا۔",
+    card3Body:
+      "1m² پروڈکشن سیل تقریباً اتنی بجلی پر چلتا ہے جتنی رہائشی سولر ارے ایک دھوپ والے دن میں پیدا کرتی ہے۔ FUZE کا انتخاب کرنے والے برانڈز ایک اینٹی مائکروبیل سپلائی چین کا انتخاب کر رہے ہیں جو پروڈکشن کے قدم پر نیٹ-زیرو ہو سکتی ہے — ایسا کچھ جس کا کوئی روایتی اینٹی مائکروبیل حریف دعویٰ نہیں کر سکتا۔",
     esgTitle: "آپ کی ESG رپورٹ میں اس کا کیا مطلب ہے",
-    esgBullet1: "✓ سرکلر فیڈ اسٹاک دعویٰ — FUZE لائف-اینڈ الیکٹرانکس سے پیدا ہوتا ہے، آپ کے سرکلر-اکانومی وعدوں کی حمایت کرتا ہے۔",
-    esgBullet2: "✓ نیٹ-زیرو-کیپیبل پروڈکشن — پروڈکشن سیل سولر-کمپیٹیبل ہے۔ قابل تجدید سپلائی معاہدوں کے ساتھ جوڑیں اور اینٹی مائکروبیل قدم صفر اسکوپ-2 اخراج میں حصہ ڈالتا ہے۔",
-    esgBullet3: "✓ زیرو ورجن-مائننگ شراکت — کانفلکٹ-منرل یا کان کنی سے حاصل کردہ سپلائی چینز کے ساتھ کسی کوآرڈینیشن کی ضرورت نہیں۔",
-    esgBullet4: "✓ PFAS-free، فارملڈی ہائڈ-فری، بائنڈر-فری، کیورنگ-اوون-فری — ہر پیٹرو کیمیکل ان پٹ جس کی حریفوں کو ضرورت ہوتی ہے، FUZE اسے ختم کرتا ہے۔",
-    esgBullet5: "✓ دستاویزی پانی کی صفائی — FUZE واش پانی میں کچھ نہیں چھوڑتا۔ میونسپل واٹر ٹریٹمنٹ بوجھ پر آپ کا ڈاؤن اسٹریم حصہ = 0۔",
+    esgBullet1:
+      "✓ سرکلر فیڈ اسٹاک دعویٰ — FUZE لائف-اینڈ الیکٹرانکس سے پیدا ہوتا ہے، آپ کے سرکلر-اکانومی وعدوں کی حمایت کرتا ہے۔",
+    esgBullet2:
+      "✓ نیٹ-زیرو-کیپیبل پروڈکشن — پروڈکشن سیل سولر-کمپیٹیبل ہے۔ قابل تجدید سپلائی معاہدوں کے ساتھ جوڑیں اور اینٹی مائکروبیل قدم صفر اسکوپ-2 اخراج میں حصہ ڈالتا ہے۔",
+    esgBullet3:
+      "✓ زیرو ورجن-مائننگ شراکت — کانفلکٹ-منرل یا کان کنی سے حاصل کردہ سپلائی چینز کے ساتھ کسی کوآرڈینیشن کی ضرورت نہیں۔",
+    esgBullet4:
+      "✓ PFAS-free، فارملڈی ہائڈ-فری، بائنڈر-فری، کیورنگ-اوون-فری — ہر پیٹرو کیمیکل ان پٹ جس کی حریفوں کو ضرورت ہوتی ہے، FUZE اسے ختم کرتا ہے۔",
+    esgBullet5:
+      "✓ دستاویزی پانی کی صفائی — FUZE واش پانی میں کچھ نہیں چھوڑتا۔ میونسپل واٹر ٹریٹمنٹ بوجھ پر آپ کا ڈاؤن اسٹریم حصہ = 0۔",
     differentTitle: "ایک مختلف قسم کی اینٹی مائکروبیل کمپنی",
-    differentBody: "زیادہ تر اینٹی مائکروبیل ٹیکسٹائل کمپنیاں کیمیکل کمپنیاں ہیں۔ وہ مکس کرتی ہیں، ڈائیلیوٹ کرتی ہیں، فارمولیٹ کرتی ہیں، اور ملز کو سنتھیسائزڈ کیمسٹری کے ڈرم بھیجتی ہیں۔ ہم ایک میٹیریلز-سائنس آپریشن ہیں: ہم پانی میں دھات کو ابلیٹ کرتے ہیں اور نتیجہ بھیجتے ہیں۔ سادگی ہی فرق ہے۔ فیبرک پر کم کیمسٹری۔ واش پانی میں کم کیمسٹری۔ پروڈکشن لائن میں کم کیمسٹری۔ آپ کی ESG رپورٹ میں کم کیمسٹری۔",
+    differentBody:
+      "زیادہ تر اینٹی مائکروبیل ٹیکسٹائل کمپنیاں کیمیکل کمپنیاں ہیں۔ وہ مکس کرتی ہیں، ڈائیلیوٹ کرتی ہیں، فارمولیٹ کرتی ہیں، اور ملز کو سنتھیسائزڈ کیمسٹری کے ڈرم بھیجتی ہیں۔ ہم ایک میٹیریلز-سائنس آپریشن ہیں: ہم پانی میں دھات کو ابلیٹ کرتے ہیں اور نتیجہ بھیجتے ہیں۔ سادگی ہی فرق ہے۔ فیبرک پر کم کیمسٹری۔ واش پانی میں کم کیمسٹری۔ پروڈکشن لائن میں کم کیمسٹری۔ آپ کی ESG رپورٹ میں کم کیمسٹری۔",
     backBasicsBtn: "FUZE بنیادیات پر واپس جائیں",
     seeSustainabilityBtn: "پائیداری کا اثر دیکھیں",
   },
@@ -7371,8 +7962,10 @@ const ur: Translations = {
     heroTitle: "پریس کٹ",
     heroSubtitle: "FUZE Biotech کے لیے لوگو، تصاویر، ریلیزز، اور کمپنی کا پس منظر۔",
     aboutTitle: "FUZE Biotech کے بارے میں",
-    aboutBody1: "FUZE Biotech، صدر دفتر سالٹ لیک سٹی، یوٹا، ایک ملکیتی اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ تیار کرتا ہے جو FUZE metamaterial کے گرد بنایا گیا ہے۔ ٹریٹمنٹ معیاری ٹیکسٹائل فنشنگ کے دوران فائبرز سے مستقل طور پر بانڈ ہو جاتا ہے — کوئی PFAS نہیں، کوئی بائنڈرز نہیں، فیبرک کے ہینڈ یا سانس لینے کی صلاحیت میں کوئی کیمسٹری کی تبدیلی نہیں۔",
-    aboutBody2: "پروڈکٹ EPA رجسٹرڈ (وفاقی)، کیلیفورنیا EPA منظور شدہ (Q1 2026)، OEKO-TEX Standard 100 Class I، اور bluesign® منظور شدہ ہے۔ کارکردگی ASTM E2149، AATCC 100، AATCC 30، ISO 18184، اور ISO 20743 سے آزاد تھرڈ-پارٹی لیبز کی توثیق شدہ ہے۔",
+    aboutBody1:
+      "FUZE Biotech، صدر دفتر سالٹ لیک سٹی، یوٹا، ایک ملکیتی اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ تیار کرتا ہے جو FUZE metamaterial کے گرد بنایا گیا ہے۔ ٹریٹمنٹ معیاری ٹیکسٹائل فنشنگ کے دوران فائبرز سے مستقل طور پر بانڈ ہو جاتا ہے — کوئی PFAS نہیں، کوئی بائنڈرز نہیں، فیبرک کے ہینڈ یا سانس لینے کی صلاحیت میں کوئی کیمسٹری کی تبدیلی نہیں۔",
+    aboutBody2:
+      "پروڈکٹ EPA رجسٹرڈ (وفاقی)، کیلیفورنیا EPA منظور شدہ (Q1 2026)، OEKO-TEX Standard 100 Class I، اور bluesign® منظور شدہ ہے۔ کارکردگی ASTM E2149، AATCC 100، AATCC 30، ISO 18184، اور ISO 20743 سے آزاد تھرڈ-پارٹی لیبز کی توثیق شدہ ہے۔",
     foundedLabel: "قائم",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "پتہ",
@@ -7391,7 +7984,8 @@ const ur: Translations = {
   changePassword: {
     titleDefault: "پاس ورڈ تبدیل کریں",
     titleForced: "اپنا نیا پاس ورڈ سیٹ کریں",
-    forcedBanner: "آپ کو ایک عارضی پاس ورڈ تفویض کیا گیا تھا۔ جاری رکھنے کے لیے براہ کرم محفوظ پاس ورڈ بنائیں۔",
+    forcedBanner:
+      "آپ کو ایک عارضی پاس ورڈ تفویض کیا گیا تھا۔ جاری رکھنے کے لیے براہ کرم محفوظ پاس ورڈ بنائیں۔",
     currentPasswordLabel: "موجودہ پاس ورڈ",
     newPasswordLabel: "نیا پاس ورڈ",
     newPasswordPlaceholder: "کم از کم 8 حروف، 1 بڑا، 1 نمبر",
@@ -7415,29 +8009,41 @@ const ur: Translations = {
 
   claimsLandingPage: {
     heroTitle: "دعوے، سرٹیفکیشنز اور طریقہ کار",
-    heroSubtitle: "FUZE کیسے کام کرتا ہے، کس چیز کے لیے سرٹیفائیڈ ہے، اور ہم اس کی جانچ اس طرح کیوں کرتے ہیں۔",
+    heroSubtitle:
+      "FUZE کیسے کام کرتا ہے، کس چیز کے لیے سرٹیفائیڈ ہے، اور ہم اس کی جانچ اس طرح کیوں کرتے ہیں۔",
     techTitle: "FUZE ٹیکنالوجی",
-    techBody1: "FUZE ایک ملکیتی اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ ہے جو FUZE metamaterial کے گرد بنایا گیا ہے — جو ہماری سالٹ لیک سٹی سہولت میں ری سائیکل شدہ الیکٹرانکس سے مائع لیزر ابلیشن کے ذریعے پیدا کیا جاتا ہے۔ ٹریٹمنٹ معیاری ٹیکسٹائل فنشنگ (ایگزاسٹ، پیڈ-ڈرائی-کیور، یا اسپرے ایپلیکیشن) کے دوران فائبرز سے مستقل طور پر بانڈ ہو جاتا ہے بغیر فیبرک کے ہینڈ، ڈائی، ڈریپ، یا سانس لینے کی صلاحیت کو تبدیل کیے۔",
-    techBody2: "FUZE ڈیزائن کے لحاظ سے نان-لیچنگ ہے۔ بیکٹیریا کی کمی فائبر کی سطح پر بانڈڈ FUZE metamaterial اور بیکٹیریا کے خلیوں کے درمیان براہ راست جسمانی رابطے سے ہوتی ہے — واش پانی میں کوئی کیمسٹری نہیں چھوڑی جاتی، کوئی PFAS نہیں، کوئی بائنڈرز نہیں، کوئی کیورنگ کیمسٹری نہیں۔ یہ پوزیشن FUZE کو ہر ریگولیٹری ہوا (ٹیکساس AG PFAS تحقیقات، کیلیفورنیا SB-707) کے درست رخ پر رکھتی ہے۔",
-    techBody3: "ٹریٹمنٹ ٹیئرز: F1 Full Spectrum (1.0 mg/kg، 100 واش توثیق شدہ) · F2 Advanced (0.75 mg/kg، 75 واش) · F3 Core (0.5 mg/kg، 50 واش) · F4 Foundation (0.25 mg/kg، 25 واش)۔ واش گنتیاں آزاد-لیب AATCC 100 + ISO 20743 ٹیسٹنگ کے ذریعے دستاویزی ہیں، درخواست پر شائع کی جاتی ہیں۔",
+    techBody1:
+      "FUZE ایک ملکیتی اینٹی مائکروبیل ٹیکسٹائل ٹریٹمنٹ ہے جو FUZE metamaterial کے گرد بنایا گیا ہے — جو ہماری سالٹ لیک سٹی سہولت میں ری سائیکل شدہ الیکٹرانکس سے مائع لیزر ابلیشن کے ذریعے پیدا کیا جاتا ہے۔ ٹریٹمنٹ معیاری ٹیکسٹائل فنشنگ (ایگزاسٹ، پیڈ-ڈرائی-کیور، یا اسپرے ایپلیکیشن) کے دوران فائبرز سے مستقل طور پر بانڈ ہو جاتا ہے بغیر فیبرک کے ہینڈ، ڈائی، ڈریپ، یا سانس لینے کی صلاحیت کو تبدیل کیے۔",
+    techBody2:
+      "FUZE ڈیزائن کے لحاظ سے نان-لیچنگ ہے۔ بیکٹیریا کی کمی فائبر کی سطح پر بانڈڈ FUZE metamaterial اور بیکٹیریا کے خلیوں کے درمیان براہ راست جسمانی رابطے سے ہوتی ہے — واش پانی میں کوئی کیمسٹری نہیں چھوڑی جاتی، کوئی PFAS نہیں، کوئی بائنڈرز نہیں، کوئی کیورنگ کیمسٹری نہیں۔ یہ پوزیشن FUZE کو ہر ریگولیٹری ہوا (ٹیکساس AG PFAS تحقیقات، کیلیفورنیا SB-707) کے درست رخ پر رکھتی ہے۔",
+    techBody3:
+      "ٹریٹمنٹ ٹیئرز: F1 Full Spectrum (1.0 mg/kg) · F2 Advanced (0.75 mg/kg) · F3 Core (0.5 mg/kg) · F4 Foundation (0.25 mg/kg)۔ ہر ٹیئر فائبر سے مستقل طور پر جڑتا ہے؛ ٹیئر کپڑے پر لوڈنگ طے کرتا ہے، واش کی تعداد نہیں۔ دھلے ہوئے کپڑے پر آزاد لیب کی AATCC 100 اور ISO 20743 رپورٹس درخواست پر دستیاب ہیں۔",
     certsTitle: "سرٹیفکیشنز",
     certEpaTitle: "EPA رجسٹرڈ (وفاقی)",
-    certEpaBody: "FUZE کیمسٹری امریکی ماحولیاتی تحفظ ایجنسی کے ساتھ بطور اینٹی مائکروبیل کیڑے مار دوا رجسٹرڈ ہے۔",
+    certEpaBody:
+      "FUZE کیمسٹری امریکی ماحولیاتی تحفظ ایجنسی کے ساتھ بطور اینٹی مائکروبیل کیڑے مار دوا رجسٹرڈ ہے۔",
     certCaEpaTitle: "کیلیفورنیا EPA منظور شدہ (Q1 2026)",
-    certCaEpaBody: "کیلیفورنیا کے سخت تر نظام کے تحت ایکٹیو ویئر، بچوں کے ٹیکسٹائل، اور ہیلتھ کیئر یوز کیسز کے لیے منظور شدہ۔",
+    certCaEpaBody:
+      "کیلیفورنیا کے سخت تر نظام کے تحت ایکٹیو ویئر، بچوں کے ٹیکسٹائل، اور ہیلتھ کیئر یوز کیسز کے لیے منظور شدہ۔",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
     certOekoBody: "براہ راست جلد کے رابطے کے لیے محفوظ سرٹیفائیڈ — بچوں اور انٹی میٹ اپیئرل سمیت۔",
     certBluesignTitle: "bluesign® منظور شدہ",
-    certBluesignBody: "bluesign معیار کے تحت کیمسٹری کارکنوں، صارفین، اور ماحول کے لیے محفوظ تصدیق شدہ۔",
+    certBluesignBody:
+      "bluesign معیار کے تحت کیمسٹری کارکنوں، صارفین، اور ماحول کے لیے محفوظ تصدیق شدہ۔",
     certPfasTitle: "PFAS-free",
-    certPfasBody: "فارمولیشن میں کہیں بھی صفر پر- اور پولی فلورو الکائل مادے۔ کوئی بائنڈرز نہیں، کوئی کیورنگ ایڈز نہیں۔",
+    certPfasBody:
+      "فارمولیشن میں کہیں بھی صفر پر- اور پولی فلورو الکائل مادے۔ کوئی بائنڈرز نہیں، کوئی کیورنگ ایڈز نہیں۔",
     certStandardsTitle: "معیارات کی توثیق شدہ",
-    certStandardsBody: "AATCC 100، ASTM E2149، AATCC 30، ISO 18184، ISO 20743 — تھرڈ-پارٹی رپورٹس درخواست پر دستیاب۔",
+    certStandardsBody:
+      "AATCC 100، ASTM E2149، AATCC 30، ISO 18184، ISO 20743 — تھرڈ-پارٹی رپورٹس درخواست پر دستیاب۔",
     standardsTitle: "ٹیسٹ کے معیارات",
-    standardsBody: "ٹیکسٹائلز کے لیے اینٹی مائکروبیل کارکردگی ایک واحد نمبر نہیں ہے — یہ بہت زیادہ اس بات پر منحصر ہے کہ آپ نے کس معیار پر ٹیسٹ چلایا، اور آیا وہ معیار کیمسٹری کے مطابق ہے۔ یہاں یہ ہے کہ FUZE طریقوں پر کیسے میپ ہوتا ہے۔",
+    standardsBody:
+      "ٹیکسٹائلز کے لیے اینٹی مائکروبیل کارکردگی ایک واحد نمبر نہیں ہے — یہ بہت زیادہ اس بات پر منحصر ہے کہ آپ نے کس معیار پر ٹیسٹ چلایا، اور آیا وہ معیار کیمسٹری کے مطابق ہے۔ یہاں یہ ہے کہ FUZE طریقوں پر کیسے میپ ہوتا ہے۔",
     jabTitle: "ہم ASTM E2149 سے کیوں آغاز کرتے ہیں",
-    jabBody: "ہم ASTM E2149 پر ٹیسٹ کرتے ہیں کیونکہ یہ نان-لیچنگ اینٹی مائکروبیلز کے لیے ڈیزائن کردہ ٹیسٹ ہے۔ AATCC 100 پر انحصار کرنے والی حریف کیمسٹریز ایسا اس لیے کرتی ہیں کیونکہ AATCC 100 کی اسٹیکڈ-لیئر جیومیٹری لیچنگ آئنز کو انٹر-لیئر اسپیس کو سیر کرنے میں مدد دیتی ہے — یہ ٹیسٹ ساخت کے لحاظ سے لیچنگ کے حق میں ہے۔ FUZE ڈیزائن کے لحاظ سے لیچ نہیں کرتا۔ صحیح ٹیسٹ پر ہم سے ملیں۔",
-    jabFootnote: "(حریف انتساب: لیئرڈ-ٹیسٹ تنبیہ روایتی آئن-ریلیز اور کواٹ-بیسڈ فنشرز پر لاگو ہوتی ہے — FUZE پر نہیں۔)",
+    jabBody:
+      "ہم ASTM E2149 پر ٹیسٹ کرتے ہیں کیونکہ یہ نان-لیچنگ اینٹی مائکروبیلز کے لیے ڈیزائن کردہ ٹیسٹ ہے۔ AATCC 100 پر انحصار کرنے والی حریف کیمسٹریز ایسا اس لیے کرتی ہیں کیونکہ AATCC 100 کی اسٹیکڈ-لیئر جیومیٹری لیچنگ آئنز کو انٹر-لیئر اسپیس کو سیر کرنے میں مدد دیتی ہے — یہ ٹیسٹ ساخت کے لحاظ سے لیچنگ کے حق میں ہے۔ FUZE ڈیزائن کے لحاظ سے لیچ نہیں کرتا۔ صحیح ٹیسٹ پر ہم سے ملیں۔",
+    jabFootnote:
+      "(حریف انتساب: لیئرڈ-ٹیسٹ تنبیہ روایتی آئن-ریلیز اور کواٹ-بیسڈ فنشرز پر لاگو ہوتی ہے — FUZE پر نہیں۔)",
     documentsTitle: "دستاویزات",
     pressKitLink: "پریس کٹ",
   },
@@ -7446,10 +8052,12 @@ const ur: Translations = {
     backLink: "← FUZE بنیادیات کی طرف واپس",
     kicker: "تعمیل اور سرٹیفکیشنز",
     heroTitle: "ہر سرٹیفکیشن اسٹیک جو برانڈ مانگتا ہے",
-    heroBody: "آپ کی وینڈر سوالنامہ کے لیے ایک اسکرین شاٹ۔ EPA وفاقی + کیلیفورنیا، OEKO-TEX Standard 100 Class I، bluesign® منظور شدہ، PFAS-free، فارملڈی ہائڈ-فری، ZDHC-ہم آہنگ۔ چار ٹیئرز پر اینٹی بیکٹیریل / اینٹی وائرل / اینٹی فنگل ٹیسٹ ڈیٹا — رپورٹس درخواست پر دستیاب۔",
+    heroBody:
+      "آپ کی وینڈر سوالنامہ کے لیے ایک اسکرین شاٹ۔ EPA وفاقی + کیلیفورنیا، OEKO-TEX Standard 100 Class I، bluesign® منظور شدہ، PFAS-free، فارملڈی ہائڈ-فری، ZDHC-ہم آہنگ۔ چار ٹیئرز پر اینٹی بیکٹیریل / اینٹی وائرل / اینٹی فنگل ٹیسٹ ڈیٹا — رپورٹس درخواست پر دستیاب۔",
     activeBadge: "فعال ✓",
     docCopiesTitle: "حقیقی دستاویز کی کاپیاں چاہیں؟",
-    docCopiesBody: "دستاویزی مرکز ہر سرٹیفکیشن، SDS، TDS، اور COA کی لائیو PDF کاپیاں رکھتا ہے۔ تعمیل ٹیمیں انہیں وینڈر سوالناموں کے لیے براہ راست ڈاؤن لوڈ کر سکتی ہیں۔",
+    docCopiesBody:
+      "دستاویزی مرکز ہر سرٹیفکیشن، SDS، TDS، اور COA کی لائیو PDF کاپیاں رکھتا ہے۔ تعمیل ٹیمیں انہیں وینڈر سوالناموں کے لیے براہ راست ڈاؤن لوڈ کر سکتی ہیں۔",
     docCenterCta: "دستاویزی مرکز کھولیں ←",
     backBasicsBtn: "FUZE بنیادیات پر واپس",
     whatYouCanClaimBtn: "آپ کیا دعویٰ کر سکتے ہیں ←",
@@ -7465,7 +8073,8 @@ const ur: Translations = {
     lastPassedLabel: "آخری پاس",
     aboutSummaryTitle: "FUZE ٹیکنالوجی کے بارے میں",
     verifyCtaTitle: "کسی مخصوص پروڈکٹ کی تصدیق کریں",
-    verifyCtaBody: "ہر سرٹیفائیڈ پروڈکٹ میں ایک منفرد QR کوڈ ہوتا ہے جو اس کے پروڈکشن بیچ اور ٹیسٹ ہسٹری سے جڑا ہوتا ہے۔",
+    verifyCtaBody:
+      "ہر سرٹیفائیڈ پروڈکٹ میں ایک منفرد QR کوڈ ہوتا ہے جو اس کے پروڈکشن بیچ اور ٹیسٹ ہسٹری سے جڑا ہوتا ہے۔",
     verifyCtaBtn: "پروڈکٹ تلاش کریں ←",
     footerCertifiedBy: "FUZE Atlas سے سرٹیفائیڈ",
     brandSiteLink: "برانڈ سائٹ ←",
@@ -7485,7 +8094,8 @@ const ur: Translations = {
     batchPlaceholder: "بیچ کوڈ",
     mintBtn: "بنائیں",
     mintingBusy: "بنایا جا رہا ہے…",
-    mintFootnote: "زیادہ سے زیادہ 500 فی منٹ۔ نتیجے میں آنے والے ٹوکنز کو اپنے پسندیدہ QR جنریٹر کا استعمال کرتے ہوئے ہینگ ٹیگز پر QR کوڈز کے طور پر پرنٹ کریں (ہر URL بالکل وہ verify-page URL ہے)۔",
+    mintFootnote:
+      "زیادہ سے زیادہ 500 فی منٹ۔ نتیجے میں آنے والے ٹوکنز کو اپنے پسندیدہ QR جنریٹر کا استعمال کرتے ہوئے ہینگ ٹیگز پر QR کوڈز کے طور پر پرنٹ کریں (ہر URL بالکل وہ verify-page URL ہے)۔",
     mintFailedError: "بنانا ناکام",
     tokenSingular: "ٹوکن",
     tokenPlural: "ٹوکنز",
@@ -7529,7 +8139,8 @@ const ur: Translations = {
     adminCrumb: "ایڈمن",
     crumb: "آڈٹ لاگ",
     heading: "آڈٹ لاگ",
-    subtitle: "ہر ادارے میں مکمل آڈٹ ٹریل۔ ایکشن، ادارہ، یا تاریخ کے لحاظ سے فلٹر کریں۔ 90-دن کا ریٹینشن۔",
+    subtitle:
+      "ہر ادارے میں مکمل آڈٹ ٹریل۔ ایکشن، ادارہ، یا تاریخ کے لحاظ سے فلٹر کریں۔ 90-دن کا ریٹینشن۔",
     errorContext: "آڈٹ لاگ لوڈ کریں",
     couldntLoadPrefix: "آڈٹ لاگ لوڈ نہیں ہو سکا",
     networkError: "آڈٹ لاگ لوڈ کرتے وقت نیٹ ورک کی خرابی۔",
@@ -7552,17 +8163,20 @@ const ur: Translations = {
     loadingLabel: "ایڈمن لوڈ ہو رہا ہے",
     crumb: "ایڈمن",
     heading: "ایڈمن",
-    subtitle: "FUZE-Ops کنٹرول سرفیس۔ غوطہ لگانے کے لیے ماڈیول منتخب کریں، یا مکمل نیویگیشن کے لیے سائڈ بار استعمال کریں۔",
+    subtitle:
+      "FUZE-Ops کنٹرول سرفیس۔ غوطہ لگانے کے لیے ماڈیول منتخب کریں، یا مکمل نیویگیشن کے لیے سائڈ بار استعمال کریں۔",
     openPrefix: "کھولیں",
     fastPathLabel: "تیز راستہ",
     dataEntryHubTitle: "ڈیٹا اندراج ہب",
-    dataEntryHubBody: "برانڈ سپیک، پرائسنگ ٹیئر، سپلائی-چین لنک، لیب پرائسنگ سیٹ کریں — سب ایک صفحے میں۔",
+    dataEntryHubBody:
+      "برانڈ سپیک، پرائسنگ ٹیئر، سپلائی-چین لنک، لیب پرائسنگ سیٹ کریں — سب ایک صفحے میں۔",
     liveStateLabel: "لائیو حالت",
     commandCenterTitle: "کمانڈ سینٹر",
     commandCenterBody: "چھ میٹرک ٹائلز، برانڈ × فیکٹری تال میٹرکس، حالیہ سرگرمی، قطاریں۔",
     weeklyLabel: "ہفتہ وار",
     mondayReviewTitle: "پیر کا جائزہ قطار",
-    mondayReviewBody: "AI-فلیگڈ ٹیسٹ رنز + برانڈ مستردگیاں۔ اتوار 22:00 UTC ای میل ایجنڈا فراہم کرتی ہے۔",
+    mondayReviewBody:
+      "AI-فلیگڈ ٹیسٹ رنز + برانڈ مستردگیاں۔ اتوار 22:00 UTC ای میل ایجنڈا فراہم کرتی ہے۔",
   },
 
   brandEngagement: {
@@ -7596,7 +8210,8 @@ const ur: Translations = {
     sendFailedError: "بھیجنا ناکام ہوا",
     sentSuccessPrefix: "✓ رپورٹ بھیج دی گئی",
     directUrlLabel: "براہ راست ڈاؤن لوڈ URL:",
-    sentSuccessBody: "صارف FUZE Atlas میں سائن ان کرنے کے بعد میری رپورٹس کے تحت بھی اس تک رسائی حاصل کر سکتا ہے۔",
+    sentSuccessBody:
+      "صارف FUZE Atlas میں سائن ان کرنے کے بعد میری رپورٹس کے تحت بھی اس تک رسائی حاصل کر سکتا ہے۔",
     recipientEmailLabel: "وصول کنندہ کی ای میل",
     recipientNameLabel: "وصول کنندہ کا نام",
     optionalSuffix: "(اختیاری)",
@@ -7638,7 +8253,8 @@ const ur: Translations = {
 
   recipeSearch: {
     heading: "ریسپی تلاش",
-    subtitle: "نیٹ ورک بھر کی FUZE ریسپی لائبریری۔ Atlas میں ہر توثیق شدہ کپڑے میں تلاش کریں — جس چیز پر آپ کام کر رہے ہیں اسے ایک ثابت شدہ ریسپی سے ملائیں، چاہے کپڑا آپ کا نہ ہو۔ دائرہ کار سے باہر کی قطاریں گمنام ہیں لیکن ریسپی فزکس نظر آتی ہے۔",
+    subtitle:
+      "نیٹ ورک بھر کی FUZE ریسپی لائبریری۔ Atlas میں ہر توثیق شدہ کپڑے میں تلاش کریں — جس چیز پر آپ کام کر رہے ہیں اسے ایک ثابت شدہ ریسپی سے ملائیں، چاہے کپڑا آپ کا نہ ہو۔ دائرہ کار سے باہر کی قطاریں گمنام ہیں لیکن ریسپی فزکس نظر آتی ہے۔",
     keywordPlaceholder: "کلیدی لفظ (کاٹن، جرسی، ٹویل...)",
     anyCategory: "کوئی بھی زمرہ",
     knit: "بنا ہوا",
@@ -7652,12 +8268,14 @@ const ur: Translations = {
     searchingBtn: "تلاش جاری ہے...",
     searchBtn: "تلاش کریں",
     emptyTitle: "ابھی تک کوئی ملتی جلتی ریسپی نہیں۔",
-    emptyBody: "فلٹرز کو وسیع کرنے کی کوشش کریں — یا \"توثیق شدہ بینچ ٹیسٹ\" فلٹر کو ہٹا دیں اگر آپ ایسے کپڑے دیکھنا چاہتے ہیں جو ابھی ترقی کے مرحلے میں ہیں۔",
+    emptyBody:
+      'فلٹرز کو وسیع کرنے کی کوشش کریں — یا "توثیق شدہ بینچ ٹیسٹ" فلٹر کو ہٹا دیں اگر آپ ایسے کپڑے دیکھنا چاہتے ہیں جو ابھی ترقی کے مرحلے میں ہیں۔',
   },
 
   importBrands: {
     title: "بلک امپورٹ — برانڈز",
-    subtitle: "تجارتی شو، فہرست، یا ریسرچ ڈمپ سے برانڈ امیدواروں کا CSV پیسٹ یا اپ لوڈ کریں۔ ہم کالم میپ کریں گے، توثیق کا پیش منظر دکھائیں گے، اور CLI کے استعمال کردہ اسی سیڈ-برانڈ ہیلپر کے ذریعے idempotent طور پر لکھیں گے۔",
+    subtitle:
+      "تجارتی شو، فہرست، یا ریسرچ ڈمپ سے برانڈ امیدواروں کا CSV پیسٹ یا اپ لوڈ کریں۔ ہم کالم میپ کریں گے، توثیق کا پیش منظر دکھائیں گے، اور CLI کے استعمال کردہ اسی سیڈ-برانڈ ہیلپر کے ذریعے idempotent طور پر لکھیں گے۔",
     backLabel: "برانڈ پائپ لائن",
     brandNameLabel: "برانڈ کا نام",
     brandNameHint: "(قدرتی کلید — upsert یہاں کلیدی ہے)",
@@ -7675,7 +8293,8 @@ const ur: Translations = {
 
   importContacts: {
     title: "بلک امپورٹ — رابطے",
-    subtitle: "رابطوں کا CSV پیسٹ یا اپ لوڈ کریں۔ ای میل قدرتی کلید ہے — جب موجود ہو تو ہم ای میل کے ذریعے upsert کرتے ہیں۔ ای میل کے بغیر لیکن LinkedIn URL والی قطاریں 'ای میل غائب' کے طور پر امپورٹ کی جاتی ہیں تاکہ موجودہ Apollo enrichment جاب ان کا پیچھا کر سکے۔ دونوں کے بغیر قطاریں مسترد کر دی جاتی ہیں۔",
+    subtitle:
+      "رابطوں کا CSV پیسٹ یا اپ لوڈ کریں۔ ای میل قدرتی کلید ہے — جب موجود ہو تو ہم ای میل کے ذریعے upsert کرتے ہیں۔ ای میل کے بغیر لیکن LinkedIn URL والی قطاریں 'ای میل غائب' کے طور پر امپورٹ کی جاتی ہیں تاکہ موجودہ Apollo enrichment جاب ان کا پیچھا کر سکے۔ دونوں کے بغیر قطاریں مسترد کر دی جاتی ہیں۔",
     backLabel: "لیڈ مینجمنٹ",
     firstNameLabel: "پہلا نام",
     lastNameLabel: "آخری نام",
@@ -7693,7 +8312,8 @@ const ur: Translations = {
 
   importFactories: {
     title: "بلک امپورٹ — فیکٹریاں",
-    subtitle: "فیکٹریوں کا CSV پیسٹ یا اپ لوڈ کریں۔ ہم نام (قدرتی کلید) سے upsert کریں گے، اگر آپ ایک ڈسٹری بیوٹر فراہم کریں تو اس سے منسلک کریں گے، اور Atlas میں پہلے سے موجود ہر برانڈ کے لیے SupplyChainLink قطاروں پر مہر لگائیں گے۔ ایسے برانڈز جو ابھی موجود نہیں ہیں 'غائب' کے طور پر رپورٹ کیے جاتے ہیں تاکہ آپ پہلے برانڈ امپورٹ چلا سکیں۔",
+    subtitle:
+      "فیکٹریوں کا CSV پیسٹ یا اپ لوڈ کریں۔ ہم نام (قدرتی کلید) سے upsert کریں گے، اگر آپ ایک ڈسٹری بیوٹر فراہم کریں تو اس سے منسلک کریں گے، اور Atlas میں پہلے سے موجود ہر برانڈ کے لیے SupplyChainLink قطاروں پر مہر لگائیں گے۔ ایسے برانڈز جو ابھی موجود نہیں ہیں 'غائب' کے طور پر رپورٹ کیے جاتے ہیں تاکہ آپ پہلے برانڈ امپورٹ چلا سکیں۔",
     backLabel: "فیکٹریاں",
     factoryNameLabel: "فیکٹری کا نام",
     factoryNameHint: "(قدرتی کلید — upsert یہاں کلیدی ہے)",
@@ -7710,7 +8330,8 @@ const ur: Translations = {
     unavailableTitle: "رپورٹ دستیاب نہیں",
     unavailableBodyPrefix: "طویل مدتی رسائی کے لیے، یہاں سائن ان کریں",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "اور رپورٹ میری رپورٹس کے تحت تلاش کریں، یا جس ای میل سے یہ آئی ہے اس کا جواب دیں۔",
+    unavailableBodySuffix:
+      "اور رپورٹ میری رپورٹس کے تحت تلاش کریں، یا جس ای میل سے یہ آئی ہے اس کا جواب دیں۔",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · اطلاق و توثیق رپورٹ",
     heading: "FUZE علاج کی ریسپی اور توثیق",
@@ -7752,7 +8373,8 @@ const ur: Translations = {
   bdSequencesList: {
     kicker: "BD وزرڈ",
     heading: "سلسلے",
-    subtitlePrefix: "طویل-فنل آؤٹ باؤنڈ۔ Cron گھنٹہ وار قدم آگے بڑھاتا ہے۔ تیار قدم آپ کے جائزے کے لیے یہاں رکتے ہیں",
+    subtitlePrefix:
+      "طویل-فنل آؤٹ باؤنڈ۔ Cron گھنٹہ وار قدم آگے بڑھاتا ہے۔ تیار قدم آپ کے جائزے کے لیے یہاں رکتے ہیں",
     subtitleSuffix: "— کچھ بھی خود بخود نہیں بھیجا جاتا۔",
     openWizardBtn: "BD وزرڈ کھولیں →",
     stepAwaitingSingular: "قدم آپ کے جائزے کا منتظر",
@@ -7794,10 +8416,13 @@ const ur: Translations = {
     afterWashesPrefix: "بعد از",
     afterWashesSuffix: "دھلائیاں",
     whatDoesThisMean: "اس کا کیا مطلب ہے؟",
-    explainerP1: "FUZE ایک ملکیتی antimicrobial ٹیکسٹائل ٹریٹمنٹ ہے۔ FUZE metamaterial معیاری ٹیکسٹائل فنشنگ کے دوران ریشے کی سطح سے مستقل طور پر بندھ جاتا ہے — کوئی leaching نہیں، کوئی PFAS نہیں، کپڑے کی hand یا breathability میں کوئی کیمیائی تبدیلی نہیں۔",
-    explainerP2: "بیکٹیریا کی کمی بندھے ہوئے metamaterial کے ساتھ براہ راست رابطے سے ہوتی ہے — اسی لیے FUZE ASTM E2149 (غیر-leaching antimicrobials کے لیے ڈیزائن کیا گیا رابطہ-قتل ٹیسٹ) کے ساتھ آگے بڑھتا ہے، layered geometry کی توثیق کے لیے AATCC 100 کے ساتھ۔",
+    explainerP1:
+      "FUZE ایک ملکیتی antimicrobial ٹیکسٹائل ٹریٹمنٹ ہے۔ FUZE metamaterial معیاری ٹیکسٹائل فنشنگ کے دوران ریشے کی سطح سے مستقل طور پر بندھ جاتا ہے — کوئی leaching نہیں، کوئی PFAS نہیں، کپڑے کی hand یا breathability میں کوئی کیمیائی تبدیلی نہیں۔",
+    explainerP2:
+      "بیکٹیریا کی کمی بندھے ہوئے metamaterial کے ساتھ براہ راست رابطے سے ہوتی ہے — اسی لیے FUZE ASTM E2149 (غیر-leaching antimicrobials کے لیے ڈیزائن کیا گیا رابطہ-قتل ٹیسٹ) کے ساتھ آگے بڑھتا ہے، layered geometry کی توثیق کے لیے AATCC 100 کے ساتھ۔",
     certificationsLabel: "سرٹیفیکیشنز:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I، bluesign® approved، EPA registered، California EPA approved (Q1 2026)، PFAS-free۔",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I، bluesign® approved، EPA registered، California EPA approved (Q1 2026)، PFAS-free۔",
     sustainabilityTitle: "پائیداری",
     sustainabilityBody: "اب تک اس کپڑے میں استعمال شدہ FUZE۔",
     seeMorePrefix: "مزید دیکھیں",
@@ -7814,7 +8439,8 @@ const ur: Translations = {
     backArrowPrefix: "←",
     headingSuffix: "— ESG اثر",
     heroSubtitle: "FUZE-تصدیق شدہ کپڑے اور antimicrobial ٹیسٹ نتائج کے سہ ماہی اسنیپ شاٹس۔",
-    emptyBody: "ابھی تک کوئی شائع شدہ اسنیپ شاٹس نہیں۔ سہ ماہی رپورٹس اگلی سہ ماہی کے آغاز پر شائع ہوتی ہیں۔",
+    emptyBody:
+      "ابھی تک کوئی شائع شدہ اسنیپ شاٹس نہیں۔ سہ ماہی رپورٹس اگلی سہ ماہی کے آغاز پر شائع ہوتی ہیں۔",
     statFabricsCertified: "تصدیق شدہ کپڑے",
     statTestsPassed: "پاس شدہ ٹیسٹ",
     statFuzeLiters: "FUZE لیٹرز",
@@ -7837,7 +8463,8 @@ const ur: Translations = {
     failedFallback: "درخواست پر کارروائی ناکام رہی",
     networkError: "نیٹ ورک کی خرابی",
     checkEmailTitle: "اپنا ای میل چیک کریں",
-    checkEmailBody: "اگر اس ای میل کے ساتھ کوئی اکاؤنٹ موجود ہے، تو آپ کو جلد ہی پاس ورڈ ری سیٹ لنک موصول ہوگا۔",
+    checkEmailBody:
+      "اگر اس ای میل کے ساتھ کوئی اکاؤنٹ موجود ہے، تو آپ کو جلد ہی پاس ورڈ ری سیٹ لنک موصول ہوگا۔",
     backToSignIn: "سائن ان پر واپس",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -7849,8 +8476,10 @@ const ur: Translations = {
     chipLabel: "FUZE Atlas دعوت نامہ",
     headingMiddle: "نے مدعو کیا",
     headingSuffix: "اپنی FUZE سپلائی چین میں",
-    heroSubtitleFallbackPrefix: "اپنی سپلائی چین میں antimicrobial ٹیکسٹائل پروگراموں کو مربوط کرنے کے لیے FUZE Atlas استعمال کرتا ہے۔",
-    heroSubtitleFallbackSuffix: "شامل ہونے سے فیکٹری کو ٹیسٹنگ کے لیے کپڑے جمع کرنے، FUZE آرڈرز دینے، اور ICP نتائج کا سراغ لگانے کی اجازت ملتی ہے — سب کچھ براہ راست برانڈ سے منسلک۔",
+    heroSubtitleFallbackPrefix:
+      "اپنی سپلائی چین میں antimicrobial ٹیکسٹائل پروگراموں کو مربوط کرنے کے لیے FUZE Atlas استعمال کرتا ہے۔",
+    heroSubtitleFallbackSuffix:
+      "شامل ہونے سے فیکٹری کو ٹیسٹنگ کے لیے کپڑے جمع کرنے، FUZE آرڈرز دینے، اور ICP نتائج کا سراغ لگانے کی اجازت ملتی ہے — سب کچھ براہ راست برانڈ سے منسلک۔",
     notePrefix: "کی طرف سے نوٹ",
     closedPrefix: "یہ دعوت نامہ پہلے ہی ہو چکا ہے",
     closedReachOutPrefix: "رابطہ کریں",
@@ -7870,7 +8499,8 @@ const ur: Translations = {
     bdCrumb: "BD",
     crumb: "پلے بکس",
     heading: "BD پلے بکس",
-    subtitle: "زمرہ-ٹیگ شدہ آؤٹ ریچ رہنمائی۔ جو آپ استعمال کرتے ہیں ان کو پسندیدہ بنائیں؛ برانڈز Brand.textileCategory کی بنیاد پر تجویز کردہ پلے بک دکھاتے ہیں۔",
+    subtitle:
+      "زمرہ-ٹیگ شدہ آؤٹ ریچ رہنمائی۔ جو آپ استعمال کرتے ہیں ان کو پسندیدہ بنائیں؛ برانڈز Brand.textileCategory کی بنیاد پر تجویز کردہ پلے بک دکھاتے ہیں۔",
     failedFallback: "ناکام",
     emptyBody: "اس زمرے کے لیے ابھی تک کوئی پلے بک نہیں۔",
     emptySeedHint: "تین ابتدائی پلے بکس داخل کرنے کے لیے fzcron کے ذریعے",
@@ -7883,12 +8513,14 @@ const ur: Translations = {
     adminCrumb: "ایڈمن",
     crumb: "ICP correlation",
     heading: "ICP × AB correlation",
-    subtitle: "وہ چارٹ جس کے بارے میں Joseph (KUIU) نے پوچھا تھا۔ Atlas میں ہر برانڈ-نظر آنے والے ٹیسٹ رن میں antibacterial کِل ریٹ کے مقابلے میں کپڑے پر FUZE باقیات (ICP سے ماپا گیا) پلاٹ کیا گیا۔ بہترین-فٹ لائن + R² اوور لیئر۔",
+    subtitle:
+      "وہ چارٹ جس کے بارے میں Joseph (KUIU) نے پوچھا تھا۔ Atlas میں ہر برانڈ-نظر آنے والے ٹیسٹ رن میں antibacterial کِل ریٹ کے مقابلے میں کپڑے پر FUZE باقیات (ICP سے ماپا گیا) پلاٹ کیا گیا۔ بہترین-فٹ لائن + R² اوور لیئر۔",
     errorContext: "ICP correlation لوڈ کریں",
     couldntLoadPrefix: "correlation ڈیٹا لوڈ نہیں ہو سکا",
     networkError: "نیٹ ورک کی خرابی۔",
     loadingState: "correlation ڈیٹا لوڈ ہو رہا ہے…",
-    footnote: "صارف کا سامنا کرنے والی کاپی \"FUZE residual\" استعمال کرتی ہے — لیب کی ICP رپورٹ سے metamaterial کی پیمائش۔ صارف کی ترسیلات میں ہمیشہ FUZE / metamaterial کے طور پر لیبل لگایا جاتا ہے (CLAUDE.md برانڈ-وائس قاعدہ)۔",
+    footnote:
+      'صارف کا سامنا کرنے والی کاپی "FUZE residual" استعمال کرتی ہے — لیب کی ICP رپورٹ سے metamaterial کی پیمائش۔ صارف کی ترسیلات میں ہمیشہ FUZE / metamaterial کے طور پر لیبل لگایا جاتا ہے (CLAUDE.md برانڈ-وائس قاعدہ)۔',
   },
 
   engagementDebug: {
@@ -7910,7 +8542,6 @@ const ur: Translations = {
     loading: "لوڈ ہو رہا ہے…",
     failedToLoad: "لوڈ کرنے میں ناکام",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -7995,7 +8626,8 @@ const ur: Translations = {
     unknownHeaderTitle: "غیر نقشہ شدہ کالم",
     unknownHeaderBlurb: "یہ کالم پہچانے نہیں گئے۔ اقدار ہر فیبرک قطار میں نوٹ کے طور پر محفوظ ہیں۔",
     aliasesUnresolvedTitle: "ہر فیکٹری کو موجودہ فیکٹری سے میچ کریں",
-    aliasesUnresolvedBlurb: "ان فیکٹری ناموں سے میچ نہیں ہو سکا۔ کمٹ کرنے سے پہلے موجودہ منتخب کریں یا نئی بنائیں۔",
+    aliasesUnresolvedBlurb:
+      "ان فیکٹری ناموں سے میچ نہیں ہو سکا۔ کمٹ کرنے سے پہلے موجودہ منتخب کریں یا نئی بنائیں۔",
     aliasMillLabel: "CSV میں فیکٹری کا نام",
     aliasFactoryPlaceholder: "ایک فیکٹری منتخب کریں…",
     aliasFactorySearch: "فیکٹریاں تلاش کریں",
@@ -8007,7 +8639,8 @@ const ur: Translations = {
     successBlurb: "{n} فیبرکس پر کارروائی ہوئی۔ {created} بنائے، {updated} اپ ڈیٹ کیے۔",
     errorHeadline: "درآمد ناکام",
     errorBlurb: "نیچے کے مسائل ٹھیک کریں اور دوبارہ کوشش کریں۔",
-    fetchTemplateError: "ٹیمپلیٹ ڈاؤن لوڈ نہیں ہو سکا — دوبارہ کوشش کریں یا اوپر کا لنک استعمال کریں۔",
+    fetchTemplateError:
+      "ٹیمپلیٹ ڈاؤن لوڈ نہیں ہو سکا — دوبارہ کوشش کریں یا اوپر کا لنک استعمال کریں۔",
   },
 };
 

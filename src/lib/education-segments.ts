@@ -63,7 +63,7 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
     hero: "Antimicrobial bedding, sheets, towels, and table linens that survive industrial wash cycles.",
     body: [
       "Hospitality linens take more wash hits per year than any other textile category. A typical hotel sheet sees 200+ industrial laundry cycles before retirement. Most antimicrobial finishes are gone within 30 cycles.",
-      "FUZE bonds permanently into the fiber and runs on the contact-kill mechanism. Wash water stays clean, the metamaterial stays on the fabric, and the antimicrobial protection stays at spec for the rated wash life of the tier.",
+      "FUZE bonds permanently into the fiber and runs on the contact-kill mechanism. Wash water stays clean, the metamaterial stays on the fabric, and the protection stays with it.",
       "Hospitality groups using FUZE can hold a single durable spec across the entire linen pool — sheets, towels, robes, table linens — without the per-item retreatment programs every leaching-chemistry vendor requires.",
     ],
     recommendedTiers: [
@@ -91,8 +91,12 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
       },
     ],
     proofPoints: [
-      { label: "Wash life (F1)", value: "100 wash cycles", blurb: "Validated through internal AATCC 100 / ISO 20743 protocol." },
-      { label: "Wash life (F2)", value: "75 wash cycles" },
+      {
+        label: "Attachment",
+        value: "Permanent, at every level",
+        blurb:
+          "Independent lab reports on washed fabric, including after 100 launderings, available on request.",
+      },
       { label: "Active dose (F1)", value: "1.0 mg/kg" },
     ],
     primaryRegulatory: [
@@ -134,8 +138,12 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
       },
     ],
     proofPoints: [
-      { label: "Wash life (F2)", value: "75 wash cycles" },
-      { label: "OEKO-TEX", value: "Standard 100 Class I", blurb: "The strictest skin-contact category." },
+      { label: "Attachment", value: "Permanent, at every level" },
+      {
+        label: "OEKO-TEX",
+        value: "Standard 100 Class I",
+        blurb: "The strictest skin-contact category.",
+      },
       { label: "PFAS", value: "Zero" },
     ],
     primaryRegulatory: [
@@ -153,7 +161,8 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
   kids: {
     slug: "kids",
     title: "Kids & Baby",
-    audience: "Children's apparel brands, baby gear (sleep sacks, blankets, swaddles), nursery textiles",
+    audience:
+      "Children's apparel brands, baby gear (sleep sacks, blankets, swaddles), nursery textiles",
     hero: "EPA-registered + California-approved + PFAS-free — built for the most scrutinized category.",
     body: [
       "Kids and baby textiles get the sharpest regulatory and parental scrutiny of any apparel category. Anything migrating to a child's skin, anything classified as an aquatic toxin, and anything PFAS-related is a brand-killer once it hits press.",
@@ -195,7 +204,8 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
   workwear: {
     slug: "workwear",
     title: "Workwear & Uniforms",
-    audience: "Industrial workwear brands, healthcare uniforms, hospitality staff uniforms, FR-treated workwear",
+    audience:
+      "Industrial workwear brands, healthcare uniforms, hospitality staff uniforms, FR-treated workwear",
     hero: "Wash-cycle durability that survives the industrial laundry program.",
     body: [
       "Workwear and uniforms see industrial laundry — high-temp, high-pH detergent, alkaline rinse, oxidative bleach. Most antimicrobial finishes don't survive 50 cycles of that environment. Silver-ion finishes oxidize, AgCl converts to soluble silver salts in alkaline rinse, and zinc finishes wash off entirely.",
@@ -217,8 +227,7 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
       },
     ],
     proofPoints: [
-      { label: "Wash life (F1)", value: "100 industrial wash cycles" },
-      { label: "Wash life (F2)", value: "75 industrial wash cycles" },
+      { label: "Attachment", value: "Permanent, at every level" },
       { label: "FR compatibility", value: "Compatible with Proban / Pyrovatex / inherent-FR" },
     ],
     primaryRegulatory: [
@@ -239,7 +248,7 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
     hero: "Antimicrobial + odor + UV + microfiber control — every benefit stacked into one application.",
     body: [
       "Performance brands have to layer multiple finishes onto a single fabric: antimicrobial, moisture management, UV protection, color hold. Most chemistries do one job. FUZE F1 stacks all of them in one mill application.",
-      "F1 Full Spectrum delivers the antimicrobial baseline plus active fabric performance (faster drying, improved evaporation), color fastness improvement, UVA/UVB fiber protection, microfiber shielding (reduces wash-water shedding), and detergent chemistry catalysis. Every benefit is permanent for the rated wash life.",
+      "F1 Full Spectrum delivers the antimicrobial baseline plus active fabric performance (faster drying, improved evaporation), color fastness improvement, UVA/UVB fiber protection, microfiber shielding (reduces wash-water shedding), and detergent chemistry catalysis. Every benefit is permanent.",
       "It's also PFAS-free, formaldehyde-free, OEKO-TEX Class I, and EPA-registered — exactly the regulatory stack performance brands need as Texas AG / California SB 707 / EU REACH rules tighten on activewear.",
     ],
     recommendedTiers: [
@@ -261,7 +270,7 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
       },
     ],
     proofPoints: [
-      { label: "Wash life (F1)", value: "100 wash cycles" },
+      { label: "Attachment", value: "Permanent, at every level" },
       { label: "F1 benefits", value: "Antimicrobial + UV + color + microfiber" },
       { label: "PFAS", value: "Zero" },
     ],
@@ -280,7 +289,8 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
   medical: {
     slug: "medical",
     title: "Medical & Healthcare",
-    audience: "Hospital linen suppliers, scrubs brands, patient gown manufacturers, medical mask/PPE textiles",
+    audience:
+      "Hospital linen suppliers, scrubs brands, patient gown manufacturers, medical mask/PPE textiles",
     hero: "Antibacterial + antiviral + antifungal validation, on the right test stack.",
     body: [
       "Medical and healthcare textiles need a complete antimicrobial validation stack — antibacterial, antiviral, and antifungal — across the wash life of the textile. Most finishes only have antibacterial data; antiviral and antifungal are usually self-published or absent.",
@@ -313,7 +323,7 @@ const SEGMENTS: Record<SegmentSlug, SegmentConfig> = {
       { label: "Antibacterial", value: "AATCC 100 / E2149 third-party reports" },
       { label: "Antiviral", value: "ISO 18184 third-party reports" },
       { label: "Antifungal", value: "AATCC 30 third-party reports" },
-      { label: "Wash life (F1)", value: "100 wash cycles" },
+      { label: "Attachment", value: "Permanent, at every level" },
     ],
     primaryRegulatory: [
       "EPA federal registration",

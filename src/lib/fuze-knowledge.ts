@@ -8,12 +8,12 @@ export const FUZE_KNOWLEDGE = `
 FUZE is a proprietary antimicrobial textile treatment technology developed by FUZE Biotech. It provides durable antimicrobial protection to fabrics and textiles through a high density allotrope that bonds during the textile finishing process. FUZE treatments protect textiles against bacteria, fungi, mold, and odor-causing microorganisms while maintaining fabric hand feel, breathability, and performance characteristics.
 
 ## Product Tiers
-FUZE offers four antimicrobial treatment tiers, each engineered for different durability and performance requirements:
+FUZE offers four treatment levels. Every level attaches permanently to the fiber. The level sets the loading on the fabric, not a number of washes.
 
-- **F1 — Full Spectrum**: 1.0 mg/kg dose, rated for 100 wash cycles. Premium protection for healthcare, athletic, and high-performance textiles. Best for fabrics requiring the longest antimicrobial lifespan.
-- **F2 — Advanced**: 0.75 mg/kg dose, rated for 75 wash cycles. Ideal for workwear, hospitality linens, and durable consumer goods where extended protection is needed.
-- **F3 — Core**: 0.5 mg/kg dose, rated for 50 wash cycles. Standard protection suitable for everyday consumer apparel, bedding, and home textiles.
-- **F4 — Foundation**: 0.25 mg/kg dose, rated for 25 wash cycles. Entry-level treatment for seasonal or limited-use products where basic antimicrobial protection is sufficient.
+- **F1 — Full Spectrum**: 1.0 mg/kg loading. The full performance stack, for healthcare, athletic, and high-performance textiles.
+- **F2 — Advanced**: 0.75 mg/kg loading. For workwear, hospitality linens, and durable consumer goods.
+- **F3 — Core**: 0.5 mg/kg loading. For everyday consumer apparel, bedding, and home textiles.
+- **F4 — Foundation**: 0.25 mg/kg loading. The entry level, well suited to cotton and other natural fibers.
 
 ## How FUZE Works
 FUZE antimicrobial agents bond with the textile fibers during the finishing process. The high density allotrope active ingredient disrupts microbial cell membranes and metabolic processes. Key mechanism points:
@@ -105,7 +105,7 @@ Factory purchase is typically through the nearest regional distributor to minimi
 Yes. FUZE is OEKO-TEX Standard 100 Class I certified (safe for babies), bluesign® approved, and EPA registered. It has passed extensive dermatological and toxicological testing.
 
 ### How long does the treatment last?
-Depending on the tier selected: F1 lasts 100 washes, F2 lasts 75 washes, F3 lasts 50 washes, and F4 lasts 25 washes, all at standard 60°C laundering.
+FUZE attaches permanently to the fiber at every level. The level sets the loading on the fabric, not a number of washes. Wash durability is decided at application: the product has to reach the fiber, without softeners, other finishes, hard water or residues for it to attach to instead. Independent lab reports on washed fabric, including after 100 launderings, are available on request.
 
 ### Does FUZE change how the fabric feels?
 No. FUZE treatment is virtually undetectable by touch. It does not alter fabric softness, drape, hand feel, or breathability.

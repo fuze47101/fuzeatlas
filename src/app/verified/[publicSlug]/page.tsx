@@ -40,8 +40,7 @@ interface StorefrontPayload {
   activeTiers: ActiveTier[];
 }
 
-const APP_URL =
-  process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://fuzeatlas.com";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://fuzeatlas.com";
 
 async function loadStorefront(slug: string): Promise<StorefrontPayload | null> {
   try {
@@ -57,20 +56,16 @@ async function loadStorefront(slug: string): Promise<StorefrontPayload | null> {
   }
 }
 
-const TIER_DETAILS: Record<string, { name: string; washes: number; concentration: string }> = {
-  F1: { name: "Full Spectrum", washes: 100, concentration: "1.0 mg/kg" },
-  F2: { name: "Advanced", washes: 75, concentration: "0.75 mg/kg" },
-  F3: { name: "Core", washes: 50, concentration: "0.5 mg/kg" },
-  F4: { name: "Foundation", washes: 25, concentration: "0.25 mg/kg" },
+const TIER_DETAILS: Record<string, { name: string; concentration: string }> = {
+  F1: { name: "Full Spectrum", concentration: "1.0 mg/kg" },
+  F2: { name: "Advanced", concentration: "0.75 mg/kg" },
+  F3: { name: "Core", concentration: "0.5 mg/kg" },
+  F4: { name: "Foundation", concentration: "0.25 mg/kg" },
 };
 
 export const revalidate = 300;
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ publicSlug: string }>;
-}) {
+export async function generateMetadata({ params }: { params: Promise<{ publicSlug: string }> }) {
   const { publicSlug } = await params;
   const data = await loadStorefront(publicSlug);
   if (!data) return { title: "Verified — FUZE Atlas" };
@@ -122,12 +117,8 @@ export default async function VerifiedStorefrontPage({
               className="h-16 mb-4 bg-white/10 rounded-lg p-2"
             />
           )}
-          <h1 className="text-4xl sm:text-5xl font-black mb-3">
-            {data.profile.heroHeadline}
-          </h1>
-          <p className="text-lg text-white/90 max-w-2xl">
-            {data.profile.heroSubhead}
-          </p>
+          <h1 className="text-4xl sm:text-5xl font-black mb-3">{data.profile.heroHeadline}</h1>
+          <p className="text-lg text-white/90 max-w-2xl">{data.profile.heroSubhead}</p>
         </div>
       </section>
 
@@ -135,26 +126,16 @@ export default async function VerifiedStorefrontPage({
       <section className="max-w-5xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <StatCard label={T.statFabricsCertified} value={data.stats.fabricsCertified} />
-          <StatCard
-            label={T.statTestsPassed}
-            value={data.stats.testsPassed12mo}
-          />
-          <StatCard
-            label={T.statCountries}
-            value={data.stats.countriesShipping}
-          />
+          <StatCard label={T.statTestsPassed} value={data.stats.testsPassed12mo} />
+          <StatCard label={T.statCountries} value={data.stats.countriesShipping} />
         </div>
       </section>
 
       {/* Active tier badges */}
       {data.activeTiers.length > 0 && (
         <section className="max-w-5xl mx-auto px-6 pb-12">
-          <h2 className="text-2xl font-black text-slate-900 mb-1">
-            {T.activeTiersTitle}
-          </h2>
-          <p className="text-sm text-slate-600 mb-4">
-            {T.activeTiersBody}
-          </p>
+          <h2 className="text-2xl font-black text-slate-900 mb-1">{T.activeTiersTitle}</h2>
+          <p className="text-sm text-slate-600 mb-4">{T.activeTiersBody}</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {data.activeTiers.map((t) => {
               const meta = TIER_DETAILS[t.tier];
@@ -164,23 +145,13 @@ export default async function VerifiedStorefrontPage({
                   className="rounded-xl border-2 border-slate-200 bg-white p-5"
                   style={{ borderColor: `${primary}33` }}
                 >
-                  <div
-                    className="text-3xl font-black"
-                    style={{ color: primary }}
-                  >
+                  <div className="text-3xl font-black" style={{ color: primary }}>
                     {t.tier}
                   </div>
-                  <p className="text-sm font-bold text-slate-900 mt-1">
-                    {meta?.name || ""}
-                  </p>
-                  {meta && (
-                    <p className="text-xs text-slate-600 mt-1">
-                      {meta.washes} washes · {meta.concentration}
-                    </p>
-                  )}
+                  <p className="text-sm font-bold text-slate-900 mt-1">{meta?.name || ""}</p>
+                  {meta && <p className="text-xs text-slate-600 mt-1">{meta.concentration}</p>}
                   <p className="text-[11px] text-slate-400 mt-2">
-                    {T.lastPassedLabel}{" "}
-                    {new Date(t.lastPassedAt).toLocaleDateString()}
+                    {T.lastPassedLabel} {new Date(t.lastPassedAt).toLocaleDateString()}
                   </p>
                 </div>
               );
@@ -197,27 +168,23 @@ export default async function VerifiedStorefrontPage({
           </summary>
           <div className="mt-3 text-sm text-slate-700 space-y-3">
             <p>
-              FUZE is a proprietary antimicrobial textile treatment built around
-              FUZE metamaterial — produced via liquid laser ablation from recycled
-              electronics. The treatment bonds to fibers during standard textile
-              finishing (exhaust, pad-dry-cure, or spray) without changing dye,
-              hand, or breathability.
+              FUZE is a proprietary antimicrobial textile treatment built around FUZE metamaterial —
+              produced via liquid laser ablation from recycled electronics. The treatment bonds to
+              fibers during standard textile finishing (exhaust, pad-dry-cure, or spray) without
+              changing dye, hand, or breathability.
             </p>
             <p>
-              FUZE is non-leaching by design. Bacterial reduction happens through
-              physical contact with the bonded metamaterial — not through ions
-              released into wash water. That posture sits FUZE on the right side
-              of every PFAS-free regulatory tailwind.
+              FUZE is non-leaching by design. Bacterial reduction happens through physical contact
+              with the bonded metamaterial — not through ions released into wash water. That posture
+              sits FUZE on the right side of every PFAS-free regulatory tailwind.
             </p>
             <p>
-              <strong>Certifications:</strong> OEKO-TEX Standard 100 Class I,
-              bluesign® approved, EPA registered (federal), California EPA
-              approved (Q1 2026), PFAS-free.
+              <strong>Certifications:</strong> OEKO-TEX Standard 100 Class I, bluesign® approved,
+              EPA registered (federal), California EPA approved (Q1 2026), PFAS-free.
             </p>
             <p>
-              <strong>Validated standards:</strong> ASTM E2149 (the non-leaching
-              contact-kill test, primary for F3/F4 tiers), AATCC 100, AATCC 30,
-              ISO 18184, ISO 20743.
+              <strong>Validated standards:</strong> ASTM E2149 (the non-leaching contact-kill test,
+              primary for F3/F4 tiers), AATCC 100, AATCC 30, ISO 18184, ISO 20743.
             </p>
           </div>
         </details>
@@ -231,12 +198,8 @@ export default async function VerifiedStorefrontPage({
             background: `linear-gradient(135deg, ${primary} 0%, #009ba8 100%)`,
           }}
         >
-          <h2 className="text-2xl font-black mb-2">
-            {T.verifyCtaTitle}
-          </h2>
-          <p className="text-sm text-white/90 mb-4">
-            {T.verifyCtaBody}
-          </p>
+          <h2 className="text-2xl font-black mb-2">{T.verifyCtaTitle}</h2>
+          <p className="text-sm text-white/90 mb-4">{T.verifyCtaBody}</p>
           <Link
             href="/verified/qr"
             className="inline-block px-5 py-2 rounded-md bg-white text-slate-900 font-bold hover:bg-slate-100"
@@ -264,10 +227,7 @@ export default async function VerifiedStorefrontPage({
             {data.profile.supportEmail && (
               <>
                 {" · "}
-                <a
-                  href={`mailto:${data.profile.supportEmail}`}
-                  className="hover:underline"
-                >
+                <a href={`mailto:${data.profile.supportEmail}`} className="hover:underline">
                   {T.contactLink}
                 </a>
               </>
@@ -283,9 +243,7 @@ function StatCard({ label, value }: { label: string; value: number }) {
   return (
     <div className="rounded-xl border border-slate-200 bg-white p-6 text-center">
       <p className="text-4xl font-black text-slate-900 tabular-nums">{value}</p>
-      <p className="text-xs uppercase tracking-wider text-slate-500 mt-1 font-bold">
-        {label}
-      </p>
+      <p className="text-xs uppercase tracking-wider text-slate-500 mt-1 font-bold">{label}</p>
     </div>
   );
 }

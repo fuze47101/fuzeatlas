@@ -23,7 +23,7 @@ async function callOpenAI(messages: any[], userId?: string) {
         max_tokens: 1000,
       }),
     },
-    { provider: "openai", callerRoute: "chat", userId }
+    { provider: "openai", callerRoute: "chat", userId },
   );
 
   if (!res.ok) {
@@ -63,7 +63,7 @@ async function callAnthropic(messages: any[], userId?: string) {
         })),
       }),
     },
-    { provider: "anthropic", callerRoute: "chat", userId }
+    { provider: "anthropic", callerRoute: "chat", userId },
   );
 
   if (!res.ok) {
@@ -131,10 +131,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ reply, provider: "ai" });
   } catch (err) {
     console.error("Chat API error:", err);
-    return NextResponse.json(
-      { error: "Failed to process chat message" },
-      { status: 500 }
-    );
+    return NextResponse.json({ error: "Failed to process chat message" }, { status: 500 });
   }
 }
 
@@ -145,14 +142,21 @@ function getFallbackResponse(message: string): string {
   if (q.includes("safe") || q.includes("toxic") || q.includes("oeko") || q.includes("bluesign")) {
     return "FUZE is certified safe through multiple standards: **OEKO-TEX Standard 100 Class I** (safe for baby products), **bluesign® approved**, and **EPA registered**. It's non-toxic, non-irritating, and contains no formaldehyde or harmful heavy metals. It's safe for direct skin contact, including sensitive skin and infant applications.";
   }
-  if (q.includes("tier") || q.includes("f1") || q.includes("f2") || q.includes("f3") || q.includes("f4") || q.includes("level")) {
-    return "FUZE offers four tiers:\n- **F1 — Full Spectrum**: 1.0 mg/kg, 100 washes\n- **F2 — Advanced**: 0.75 mg/kg, 75 washes\n- **F3 — Core**: 0.5 mg/kg, 50 washes\n- **F4 — Foundation**: 0.25 mg/kg, 25 washes\n\nThe right tier depends on your product's durability requirements and wash expectations.";
+  if (
+    q.includes("tier") ||
+    q.includes("f1") ||
+    q.includes("f2") ||
+    q.includes("f3") ||
+    q.includes("f4") ||
+    q.includes("level")
+  ) {
+    return "FUZE offers four treatment levels:\n- **F1 — Full Spectrum**: 1.0 mg/kg\n- **F2 — Advanced**: 0.75 mg/kg\n- **F3 — Core**: 0.5 mg/kg\n- **F4 — Foundation**: 0.25 mg/kg\n\nEvery level attaches permanently to the fiber. The level sets the loading on the fabric, not a number of washes. The right level depends on the fabric and the performance you want from it.";
   }
   if (q.includes("price") || q.includes("cost") || q.includes("how much")) {
     return "FUZE pricing depends on your fabric specifications (GSM, width) and the tier selected. Typical treatment costs range from **$0.02–$0.15 per linear meter**. The base stock solution is $36/liter, with volume discounts available. For an accurate quote, I recommend using the Cost Calculator in your brand portal or contacting your FUZE sales representative.";
   }
   if (q.includes("wash") || q.includes("durability") || q.includes("last")) {
-    return "FUZE treatment durability depends on the tier: F1 lasts 100 washes, F2 lasts 75, F3 lasts 50, and F4 lasts 25 — all tested at 60°C standard laundering. The treatment bonds to the fiber structure and does not wash out under normal conditions.";
+    return "FUZE attaches permanently to the fiber at every level (F1 to F4). The level sets the loading on the fabric, not a number of washes. Wash durability is decided at application: the product has to reach the fiber, without softeners, other finishes, hard water or residues for it to attach to instead. Independent lab reports on washed fabric are available on request.";
   }
   if (q.includes("test") || q.includes("aatcc") || q.includes("iso")) {
     return "FUZE undergoes rigorous testing including **AATCC 100** (antibacterial), **AATCC 30** (antifungal), **ISO 20743** (antibacterial activity), and **ISO 18184** (antiviral, select tiers). All test reports are available in your brand portal under Test Results.";
@@ -160,13 +164,28 @@ function getFallbackResponse(message: string): string {
   if (q.includes("apply") || q.includes("factory") || q.includes("process") || q.includes("how")) {
     return "FUZE can be applied through three methods: **exhaust method** (in dye bath), **pad-dry-cure** (padder application), or **spray** (for specialized substrates). Standard textile finishing equipment works — no special machinery needed. The treatment requires curing at 150–170°C for 2–3 minutes.";
   }
-  if (q.includes("pfas") || q.includes("environment") || q.includes("sustain") || q.includes("green")) {
+  if (
+    q.includes("pfas") ||
+    q.includes("environment") ||
+    q.includes("sustain") ||
+    q.includes("green")
+  ) {
     return "FUZE is completely **PFAS-free** and has a low environmental impact. Trace element concentrations in wastewater are well below regulatory limits. The treatment extends garment life (reducing textile waste), doesn't affect recyclability, and supports ESG goals aligned with SDG 3 and SDG 12.";
   }
-  if (q.includes("start") || q.includes("begin") || q.includes("onboard") || q.includes("get going")) {
+  if (
+    q.includes("start") ||
+    q.includes("begin") ||
+    q.includes("onboard") ||
+    q.includes("get going")
+  ) {
     return "Getting started with FUZE is straightforward:\n1. **Consultation** — We discuss your fabric types and requirements\n2. **Sampling** — Treatment at a partner factory (2-4 weeks)\n3. **Testing** — Lab validation of treated samples (1-2 weeks)\n4. **Approval** — Review results and confirm production specs\n5. **Production** — Full-scale treatment begins\n\nYour FUZE sales representative can kick this off, or you can submit fabric specs through the brand portal.";
   }
-  if (q.includes("nano") || q.includes("silver") || q.includes("allotrope") || q.includes("meta-material")) {
+  if (
+    q.includes("nano") ||
+    q.includes("silver") ||
+    q.includes("allotrope") ||
+    q.includes("meta-material")
+  ) {
     return "FUZE is a **high density allotrope** — a proprietary meta-material created through laser synthesis from recycled metals. It is not a nanoparticle, not an ion, and not a salt. It is EPA registered and classified as a conventional antimicrobial. FUZE bonds permanently to textile fibers during the finishing process.";
   }
   if (q.includes("virus") || q.includes("antiviral") || q.includes("covid")) {

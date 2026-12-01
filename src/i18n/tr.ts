@@ -32,7 +32,8 @@ const tr: Translations = {
     groupLabPortal: "Laboratuvar Portalı",
     allModules: "Tüm Modüller (Ana Sayfa)",
     module: "Modül",
-    pickModuleHint: "Sağdaki kartlardan bir modül seçin. Kenar çubuğu yalnızca o modülün araçlarına odaklanacak. \"Ana Sayfa\"ya basarak istediğiniz zaman modülleri değiştirebilirsiniz.",
+    pickModuleHint:
+      'Sağdaki kartlardan bir modül seçin. Kenar çubuğu yalnızca o modülün araçlarına odaklanacak. "Ana Sayfa"ya basarak istediğiniz zaman modülleri değiştirebilirsiniz.',
     viewAs: "Olarak Görüntüle...",
     exitViewAs: "Görüntülemeyi Kapat",
     viewAsSwitching: "Değiştiriliyor...",
@@ -509,7 +510,8 @@ const tr: Translations = {
   // ─── Research ───
   research: {
     title: "AI Marka İstihbaratı",
-    subtitle: "{name} hakkında AI destekli araştırma — karar vericileri, şirket bilgilerini ve satış fırsatlarını bulur",
+    subtitle:
+      "{name} hakkında AI destekli araştırma — karar vericileri, şirket bilgilerini ve satış fırsatlarını bulur",
     lastResearched: "Son araştırma: {date} saat {time}",
     runResearch: "Araştırma Başlat",
     rerunResearch: "Araştırmayı Yeniden Başlat",
@@ -517,7 +519,8 @@ const tr: Translations = {
     saveContacts: "Kişileri Markaya Kaydet",
     dualAiResearching: "Dual-AI {name} araştırıyor...",
     readyToResearch: "{name} araştırmaya hazır",
-    readyDescription: "AI'ın bu markayı analiz etmesi ve anahtar kişiler, fırsatlar ve satış açıları bulması için 'Araştırma Başlat'a tıklayın.",
+    readyDescription:
+      "AI'ın bu markayı analiz etmesi ve anahtar kişiler, fırsatlar ve satış açıları bulması için 'Araştırma Başlat'a tıklayın.",
     companyOverview: "Şirket Genel Bakış",
     keyDecisionMakers: "Kilit Karar Vericiler",
     opportunityAnalysis: "Fırsat Analizi",
@@ -560,7 +563,8 @@ const tr: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "CSV İçe Aktar",
-    subtitle: "CSV dışa aktarımı yükleyin. Kumaşları oluşturacağız/güncelleyeceğiz, FUZE # varsa gönderim oluşturacağız ve izlenebilirlik için her satırı SourceRecord'a kaydedeceğiz.",
+    subtitle:
+      "CSV dışa aktarımı yükleyin. Kumaşları oluşturacağız/güncelleyeceğiz, FUZE # varsa gönderim oluşturacağız ve izlenebilirlik için her satırı SourceRecord'a kaydedeceğiz.",
     sourceLabel: "Kaynak tablo etiketi",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "CSV dosyası",
@@ -616,15 +620,19 @@ const tr: Translations = {
     pleaseWait: "Lütfen bekleyin...",
     createAdminBtn: "Yönetici Hesabı Oluştur",
     signInBtn: "Giriş Yap",
-    setupHelp: "Bu ilk yönetici hesabını oluşturur. Daha sonra Ayarlar'dan daha fazla kullanıcı ekleyebilirsiniz.",
+    setupHelp:
+      "Bu ilk yönetici hesabını oluşturur. Daha sonra Ayarlar'dan daha fazla kullanıcı ekleyebilirsiniz.",
     brandAccessTitle: "Marka Ortağı Erişimi",
-    brandAccessDesc: "Antimikrobiyal tekstil çözümleri arayan bir marka mısınız? Kumaşlarınızı, test sonuçlarınızı görüntülemek ve FUZE programınızı yönetmek için erişim talep edin.",
+    brandAccessDesc:
+      "Antimikrobiyal tekstil çözümleri arayan bir marka mısınız? Kumaşlarınızı, test sonuçlarınızı görüntülemek ve FUZE programınızı yönetmek için erişim talep edin.",
     requestBrandAccess: "Marka Erişimi Talep Et",
     factoryAccessTitle: "Fabrika / Dokuma Tezgahı Erişimi",
-    factoryAccessDesc: "Tekstil fabrikası veya üretim ortağı mısınız? Kumaş göndermek, FUZE testi talep etmek, sonuçları takip etmek ve üretimi yönetmek için kaydolun.",
+    factoryAccessDesc:
+      "Tekstil fabrikası veya üretim ortağı mısınız? Kumaş göndermek, FUZE testi talep etmek, sonuçları takip etmek ve üretimi yönetmek için kaydolun.",
     requestFactoryAccess: "Fabrika Erişimi Talep Et",
     faqTitle: "FUZE SSS & Bilgi Bankası",
-    faqDesc: "FUZE antimikrobiyal teknolojisi hakkında sorularınız mı var? Bilgi bankamızda arayın.",
+    faqDesc:
+      "FUZE antimikrobiyal teknolojisi hakkında sorularınız mı var? Bilgi bankamızda arayın.",
     faqPlaceholder: "Ör: FUZE metamateryali kumaş liflerine nasıl bağlanır?",
     faqSearch: "Ara",
     tagline: "Antimikrobiyal Tekstil İstihbarat Platformu",
@@ -646,7 +654,8 @@ const tr: Translations = {
     goodMorning: "Günaydın",
     goodAfternoon: "İyi günler",
     goodEvening: "İyi akşamlar",
-    subtitle: "Başlamak için bir modül seçin. Sol gezinme paneli seçtiğiniz modüle göre daralacaktır.",
+    subtitle:
+      "Başlamak için bir modül seçin. Sol gezinme paneli seçtiğiniz modüle göre daralacaktır.",
     quickJump: "Hızlı Geçiş",
     bizDev: "İş Geliştirme",
     bizDevBlurb: "Müşteri adayları, hesaplar, iletişim, gelir",
@@ -797,7 +806,8 @@ const tr: Translations = {
     submit: "Talebi gönder",
     submitting: "Gönderiliyor…",
     successTitle: "Talep alındı",
-    successBody: "FUZE Ops ekibi talebinizi inceleyecek ve 24 saat içinde e-posta ile dönüş yapacaktır.",
+    successBody:
+      "FUZE Ops ekibi talebinizi inceleyecek ve 24 saat içinde e-posta ile dönüş yapacaktır.",
     backToLogin: "Girişe dön",
     failureGeneric: "Talep gönderilemedi. Lütfen daha sonra tekrar deneyin.",
     duplicateEmail: "Bu e-posta için zaten bir talep var. Gelen kutunuzu kontrol edin.",
@@ -806,10 +816,12 @@ const tr: Translations = {
   // ─── HESAPLAR ──────────────────────────────
   accounts: {
     title: "Hesaplar",
-    subtitle: "Lead aşamasını geçmiş markalar — sunum yapılmış, test ediliyor, üretimde veya mevcut müşteri.",
+    subtitle:
+      "Lead aşamasını geçmiş markalar — sunum yapılmış, test ediliyor, üretimde veya mevcut müşteri.",
     searchPlaceholder: "Ada veya kişiye göre hesap ara…",
     empty: "Bu görünümde henüz hesap yok",
-    emptyBlurb: "Bir marka LEAD aşamasından PRESENTATION veya sonrasına geçtiğinde hesaplar burada görünür.",
+    emptyBlurb:
+      "Bir marka LEAD aşamasından PRESENTATION veya sonrasına geçtiğinde hesaplar burada görünür.",
     backToPipeline: "Marka Pipeline'ına git",
     backToLead: "← Lead'e dön",
     stagePresentation: "Sunum",
@@ -824,7 +836,8 @@ const tr: Translations = {
   // ─── SİPARİŞ PANOSU ────────────────────────
   ordersDashboard: {
     title: "Sipariş panosu",
-    subtitle: "FUZE sipariş pipeline'ının küresel görünümü — fabrika siparişleri, distribütör tamamlamaları, tüketim ve stok.",
+    subtitle:
+      "FUZE sipariş pipeline'ının küresel görünümü — fabrika siparişleri, distribütör tamamlamaları, tüketim ve stok.",
     activeOrders: "Aktif siparişler",
     pendingApproval: "onay bekleyen",
     shippedWeek: "Bu hafta sevk edilen",
@@ -1001,7 +1014,8 @@ const tr: Translations = {
     restock: {
       crumbCurrent: "Tamamlama",
       pageTitle: "FUZE'den tamamlama",
-      pageSubtitle: "Salt Lake City'deki FUZE Direct'ten bidon, Gaylord veya konteyner sipariş edin.",
+      pageSubtitle:
+        "Salt Lake City'deki FUZE Direct'ten bidon, Gaylord veya konteyner sipariş edin.",
     },
     restockNew: {
       crumbCurrent: "Yeni",
@@ -1023,12 +1037,14 @@ const tr: Translations = {
     fabricsList: {
       crumbCurrent: "Kumaşlar",
       pageTitle: "Değerlendirilen kumaşlar",
-      pageSubtitle: "Distribütör pipeline'ınızdan geçen her kumaş — sevkiyatlar, uygulamalar, testler.",
+      pageSubtitle:
+        "Distribütör pipeline'ınızdan geçen her kumaş — sevkiyatlar, uygulamalar, testler.",
     },
     inventoryView: {
       crumbCurrent: "Envanter",
       pageTitle: "Envanter ve fiyatlandırma",
-      pageSubtitle: "Eldeki FUZE stoğu, yeniden sipariş eşikleri ve fabrikalarınıza sunduğunuz fiyatlandırma merdiveni.",
+      pageSubtitle:
+        "Eldeki FUZE stoğu, yeniden sipariş eşikleri ve fabrikalarınıza sunduğunuz fiyatlandırma merdiveni.",
     },
     invoicesPage: {
       crumbCurrent: "Faturalar",
@@ -1043,12 +1059,14 @@ const tr: Translations = {
     testRequestPage: {
       crumbCurrent: "Test talep et",
       pageTitle: "Test talep et",
-      pageSubtitle: "Hizmet verdiğiniz markalar ve fabrikalar için ICP, antimikrobiyal ve diğer testleri gönderin.",
+      pageSubtitle:
+        "Hizmet verdiğiniz markalar ve fabrikalar için ICP, antimikrobiyal ve diğer testleri gönderin.",
     },
     testReportsPage: {
       crumbCurrent: "Test raporları",
       pageTitle: "Test raporları",
-      pageSubtitle: "Hizmet verdiğiniz markalar ve fabrikaların laboratuvar raporları. Marka görünürlüğü mühürlendiğinde yenilenir.",
+      pageSubtitle:
+        "Hizmet verdiğiniz markalar ve fabrikaların laboratuvar raporları. Marka görünürlüğü mühürlendiğinde yenilenir.",
     },
     uploadReportPage: {
       crumbCurrent: "Rapor yükle",
@@ -1078,7 +1096,8 @@ const tr: Translations = {
     teamPage: {
       crumbCurrent: "Ekip",
       pageTitle: "Ekip",
-      pageSubtitle: "Ekip arkadaşlarını davet edin, rolleri yönetin ve ayrılanların erişimini kaldırın.",
+      pageSubtitle:
+        "Ekip arkadaşlarını davet edin, rolleri yönetin ve ayrılanların erişimini kaldırın.",
     },
   },
 
@@ -1116,7 +1135,8 @@ const tr: Translations = {
   // ─── ÜRETİM PARTİLERİ ──────────────────────
   batches: {
     title: "Üretim partileri",
-    subtitle: "Her partiye basılı ve o partinin her 19 L bidonuna aynı şekilde uygulanan bir QR etiket tasarımı verilir.",
+    subtitle:
+      "Her partiye basılı ve o partinin her 19 L bidonuna aynı şekilde uygulanan bir QR etiket tasarımı verilir.",
     newBatch: "+ Yeni parti",
     logNew: "Yeni üretim partisini kaydet",
     productionDate: "Üretim tarihi",
@@ -1220,7 +1240,8 @@ const tr: Translations = {
       genericError: "Bir şeyler yanlış gitti",
       submitFailed: "Kumaş gönderilemedi",
       successTitle: "Kumaş gönderildi",
-      successMessage: "Kumaş kabulünüz başarıyla gönderildi. İlerlemeyi başvurular bölümünden takip edebilirsiniz.",
+      successMessage:
+        "Kumaş kabulünüz başarıyla gönderildi. İlerlemeyi başvurular bölümünden takip edebilirsiniz.",
       successAction: "Başvuruları görüntüle",
     },
     uploadReport: {
@@ -1237,13 +1258,14 @@ const tr: Translations = {
       uploadFailed: "Yükleme başarısız. Lütfen tekrar deneyin.",
       savedBanner: "✓ Dosya yüklendi ve kaydedildi",
       savedBlurb:
-        "Dosyanız sistemde. Ayrıştırıcı güveni, otomatik olarak ne kadar veri çıkarabildiğimizi gösterir — %0 olsa bile PDF kaydedilir ve bir yönetici inceler. Tabloda \"İnceleme bekliyor\" etiketiyle görünür.",
+        'Dosyanız sistemde. Ayrıştırıcı güveni, otomatik olarak ne kadar veri çıkarabildiğimizi gösterir — %0 olsa bile PDF kaydedilir ve bir yönetici inceler. Tabloda "İnceleme bekliyor" etiketiyle görünür.',
       parsedReport: "Ayrıştırılan rapor",
       aiVisionBadge: "🧠 AI Vision",
       aiVisionBlurb:
         "PDF'in metin katmanı çok az veya hiç yoktu (görüntü taraması). Claude AI vision belgeyi doğrudan okudu ve aşağıdaki alanları çıkardı. Dikkatle gözden geçirin — düşük kaliteli taramalarda çıkarım sayıları atlayabilir veya yanlış yorumlayabilir.",
       confidence: "{count}% güven",
-      lowConfidence: "Düşük güven ayrıştırması. Format henüz desteklenmiyor olabilir. Bir yönetici yüklenen dosyayı inceleyecek.",
+      lowConfidence:
+        "Düşük güven ayrıştırması. Format henüz desteklenmiyor olabilir. Bir yönetici yüklenen dosyayı inceleyecek.",
       fieldTestType: "Test türü",
       fieldReportNumber: "Rapor #",
       fieldLab: "Laboratuvar",
@@ -1260,19 +1282,22 @@ const tr: Translations = {
       colLab: "Laboratuvar · Tarih",
       colAction: "İşlem",
       statusPending: "⏳ İnceleme bekliyor",
-      statusPendingTitle: "Başarıyla kaydedildi ancak ayrıştırıcı veri çıkaramadı. Bir yönetici inceleyip bağlayacak.",
+      statusPendingTitle:
+        "Başarıyla kaydedildi ancak ayrıştırıcı veri çıkaramadı. Bir yönetici inceleyip bağlayacak.",
       statusConfirmed: "✓ Onaylı",
       unlinked: "bağlanmamış",
       washes: "{count} yıkama",
       factoryLabel: "fabrika: {code}",
       download: "↓ İndir",
       awaitingReview: "Yönetici incelemesi bekleniyor",
-      footerNote: "Raporlar, ayrıştırıcı otomatik bağlayana kadar \"bağlanmamış\" görünür. 24 saatten uzun süre bekliyorsa {email} adresine yazın, manuel olarak bağlarız.",
+      footerNote:
+        'Raporlar, ayrıştırıcı otomatik bağlayana kadar "bağlanmamış" görünür. 24 saatten uzun süre bekliyorsa {email} adresine yazın, manuel olarak bağlarız.',
     },
     network: {
       crumbCurrent: "Marka ağı",
       pageTitle: "Marka ağı",
-      pageSubtitle: "Atlas üzerinden tedarik ettiğiniz markalar artı bekleyen davetler. Bir markanın tedarik zincirine katılmak için daveti kabul edin.",
+      pageSubtitle:
+        "Atlas üzerinden tedarik ettiğiniz markalar artı bekleyen davetler. Bir markanın tedarik zincirine katılmak için daveti kabul edin.",
       loading: "Ağ yükleniyor…",
       statBrands: "Markalar",
       statPending: "Bekleyen",
@@ -1294,7 +1319,8 @@ const tr: Translations = {
     specs: {
       crumbCurrent: "Marka spesifikasyonları",
       pageTitle: "Marka spesifikasyonları",
-      pageSubtitle: "Fabrikanızdan kumaş alan her marka, FUZE kademesi ve ICP kadansı gereksinimleriyle birlikte. Her markanın neyi beklediğine dair referans olarak kullanın.",
+      pageSubtitle:
+        "Fabrikanızdan kumaş alan her marka, FUZE kademesi ve ICP kadansı gereksinimleriyle birlikte. Her markanın neyi beklediğine dair referans olarak kullanın.",
       loading: "Spesifikasyonlar yükleniyor…",
       noBrands: "Henüz spesifikasyon yok — şu anda bu fabrikaya bağlı marka yok.",
       tierLabel: "Gerekli kademe:",
@@ -1309,7 +1335,8 @@ const tr: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE envanteri",
       pageTitle: "FUZE envanteri",
-      pageSubtitle: "Bu fabrikadaki eldeki FUZE'niz, 30 günlük tüketim hızı ve öngörülen kalan günler. Eldeki = alınan siparişler − kaydedilen tüketim.",
+      pageSubtitle:
+        "Bu fabrikadaki eldeki FUZE'niz, 30 günlük tüketim hızı ve öngörülen kalan günler. Eldeki = alınan siparişler − kaydedilen tüketim.",
       loading: "Envanter yükleniyor…",
       onHandLabel: "Eldeki (L)",
       orderedLabel: "Toplam alınan (L)",
@@ -1327,7 +1354,8 @@ const tr: Translations = {
     },
     recipeRequests: {
       pageTitle: "Reçete talepleri",
-      pageSubtitle: "Markalar kumaşlarınız için FUZE reçete talebi gönderir. İşi başlatmak için tasdik edin; geliştirme tamamlandığında FUZE Ops doğrulanmış reçeteyi ekler.",
+      pageSubtitle:
+        "Markalar kumaşlarınız için FUZE reçete talebi gönderir. İşi başlatmak için tasdik edin; geliştirme tamamlandığında FUZE Ops doğrulanmış reçeteyi ekler.",
       loading: "Talepler yükleniyor…",
       empty: "Henüz reçete talebi yok.",
       emptyBlurb: "Bir marka kumaşlarınızdan biri için reçete talep ettiğinde burada görünür.",
@@ -1440,7 +1468,8 @@ const tr: Translations = {
       orderTypeProduction: "Üretim siparişi",
       orderTypeProductionDesc: "Tam ölçek FUZE uygulama hacmi",
       orderTypeSample: "Numune siparişi",
-      orderTypeSampleDesc: "Yeni müşteri geliştirme veya kumaş denemesi için numune — FUZE %50 sübvanse eder",
+      orderTypeSampleDesc:
+        "Yeni müşteri geliştirme veya kumaş denemesi için numune — FUZE %50 sübvanse eder",
       orderTypeHangtag: "Hangtag siparişi",
       orderTypeHangtagDesc: "İşlenmiş kumaşlar için sertifikalı FUZE hangtag",
       statusDraft: "Taslak",
@@ -1472,18 +1501,20 @@ const tr: Translations = {
       acceptQuote: "Teklifi kabul et ve gönder",
       acceptingQuote: "Kabul ediliyor…",
       reviewLater: "Daha sonra incele",
-      acceptInfoBlurb: "Kabul ettiğinizde bu sipariş onay ve karşılama için FUZE hesap yöneticinize gönderilir.",
+      acceptInfoBlurb:
+        "Kabul ettiğinizde bu sipariş onay ve karşılama için FUZE hesap yöneticinize gönderilir.",
       orderTypePrompt: "Ne sipariş etmek istiyorsunuz?",
       calcToggle: "Spesifikasyondan hesapla",
       calcRecommended: "(önerilen)",
-      calcIntro: "Kumaş spesifikasyonlarını girin, fire tamponunuz dahil tam FUZE hacmini hesaplayalım.",
+      calcIntro:
+        "Kumaş spesifikasyonlarını girin, fire tamponunuz dahil tam FUZE hacmini hesaplayalım.",
       calcMethodLabel: "Uygulama yöntemi",
       methodExhaustLabel: "Tüketme (boya banyosu)",
       methodExhaustDesc: "Banyo tüketme yöntemi",
       methodPadDryCureLabel: "Foulard-Kurutma-Kürleme",
       methodPadDryCureDesc: "Foulard + kurutma + kürleme",
       methodSprayLabel: "Sprey",
-      methodSprayDesc: "6\" başlık ayrımı, 15 m/dk",
+      methodSprayDesc: '6" başlık ayrımı, 15 m/dk',
       calcMassLabel: "Toplam kumaş kütlesi (kg)",
       calcMassPlaceholder: "Toplam kütleyi biliyorsanız buraya girin",
       calcOrCompute: "Veya boyutlardan hesaplayın",
@@ -1539,26 +1570,29 @@ const tr: Translations = {
       brandsAttributionLabel: "Bu siparişin hedef markası/markaları",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ Başka marka ekle",
-      brandsAttributionBlurb: "Her sipariş en az bir markaya bağlanmalıdır. Bu, hesap yönetimi, komisyon ve marka geri ödemeleri için kullanımı izler.",
+      brandsAttributionBlurb:
+        "Her sipariş en az bir markaya bağlanmalıdır. Bu, hesap yönetimi, komisyon ve marka geri ödemeleri için kullanımı izler.",
       brandsAttributionSplit: " Hacim yüzdesini markalar arasında paylaştırın.",
       brandSelectPlaceholder: "Marka seç…",
       brandNotListed: "Marka listede yok mu? Eklenmesini iste",
       requestNewBrand: "Yeni marka iste",
-      requestNewBrandBlurb: "Bir talep gönderin; FUZE markayla iletişime geçip sisteme ekler. Marka onaylandığında siparişinizle devam edebilirsiniz.",
+      requestNewBrandBlurb:
+        "Bir talep gönderin; FUZE markayla iletişime geçip sisteme ekler. Marka onaylandığında siparişinizle devam edebilirsiniz.",
       requestBrandNamePlaceholder: "Marka adı *",
       requestBrandWebsitePlaceholder: "Web sitesi (opsiyonel)",
       requestBrandContactPlaceholder: "Oradaki kontağınız (opsiyonel)",
       requestBrandSubmit: "Marka talebini gönder",
       requestBrandSubmitting: "Gönderiliyor…",
-      requestBrandSuccess: "\"{name}\" marka talebi gönderildi. FUZE inceleyip iletişime geçecek.",
+      requestBrandSuccess: '"{name}" marka talebi gönderildi. FUZE inceleyip iletişime geçecek.',
       requestBrandFailed: "Marka talebi gönderilemedi",
-      atLeastOneBrand: "En az bir hedef marka seçin. Listede yoksa \"Yeni marka iste\" ile ekleyin.",
+      atLeastOneBrand: 'En az bir hedef marka seçin. Listede yoksa "Yeni marka iste" ile ekleyin.',
       allocationsTotalError: "Markalar arası hacim dağılımı %100 olmalıdır. Şu an: %{pct}",
       fabricLabelOptional: "Kumaş (opsiyonel)",
       fabricSelectPlaceholder: "Kumaş seç…",
       fabricHint: "Hangi kumaş işleniyor?",
       purposeLabel: "Amaç / Notlar",
-      purposePlaceholderSample: "ör. Yeni hesap geliştirme — Rhone için polyester jersey üzerinde FUZE denemesi",
+      purposePlaceholderSample:
+        "ör. Yeni hesap geliştirme — Rhone için polyester jersey üzerinde FUZE denemesi",
       purposePlaceholderHangtag: "ör. Ç3 üretim koşusu için sertifikalı FUZE hangtag'leri",
       purposePlaceholderDefault: "ör. Marka X için üretim koşusu — Ç3 teslimat",
       shippingAddressHeader: "Sevkiyat adresi",
@@ -1568,7 +1602,8 @@ const tr: Translations = {
       additionalNotesLabel: "Ek notlar",
       additionalNotesPlaceholder: "Bu sipariş için özel talimatlar…",
       sampleSubsidyTitle: "FUZE numune desteği",
-      sampleSubsidyBlurb: "FUZE, hesap geliştirme ve yeni kumaş değerlendirmesini desteklemek için numune maliyetinin %50'sini sübvanse eder. Teklifiniz sübvansiyonu otomatik olarak yansıtır.",
+      sampleSubsidyBlurb:
+        "FUZE, hesap geliştirme ve yeni kumaş değerlendirmesini desteklemek için numune maliyetinin %50'sini sübvanse eder. Teklifiniz sübvansiyonu otomatik olarak yansıtır.",
       getQuote: "Teklif al",
       generatingQuote: "Teklif oluşturuluyor…",
       cancel: "İptal",
@@ -1604,7 +1639,8 @@ const tr: Translations = {
       cancelOrder: "Siparişi iptal et",
       close: "Kapat",
       validationHeader: "Uygulama doğrulaması",
-      validationDetail: "{tier} kademesinde {mass} kg için beklenen {expected} L. Gerçek: {actual} L.",
+      validationDetail:
+        "{tier} kademesinde {mass} kg için beklenen {expected} L. Gerçek: {actual} L.",
       validationOk: "Hacim uygulama ile eşleşiyor",
       validationInfo: "Hacim %10 içinde — uygun",
       validationWarn: "Hacim %10-25 sapma — incele",
@@ -1631,7 +1667,8 @@ const tr: Translations = {
     requestTestPage: {
       crumbCurrent: "FUZE testi talep et",
       pageTitle: "FUZE testi talep et",
-      pageSubtitle: "Bir kumaş ve gerekli FUZE testlerini seçin. Laboratuvarımız hazırlık, test ve raporlama ile ilgilenir.",
+      pageSubtitle:
+        "Bir kumaş ve gerekli FUZE testlerini seçin. Laboratuvarımız hazırlık, test ve raporlama ile ilgilenir.",
       sectionFabric: "Kumaş seç",
       sectionLab: "Laboratuvar seç",
       sectionTests: "Test seç",
@@ -1641,14 +1678,16 @@ const tr: Translations = {
       submitButton: "Talebi gönder",
       submittingButton: "Gönderiliyor…",
       successTitle: "Talep gönderildi",
-      successBody: "FUZE test talebiniz başarıyla gönderildi. Lütfen numuneleri sevkiyat talimatlarına göre hazırlayın.",
+      successBody:
+        "FUZE test talebiniz başarıyla gönderildi. Lütfen numuneleri sevkiyat talimatlarına göre hazırlayın.",
       submitAnother: "Başka talep gönder",
       noFabricsHint: "Kumaş bulunamadı. Önce bir kumaş gönderin.",
       labOptionalHint: "(opsiyonel — boş bırakılırsa FUZE atar)",
       letFuzeDecide: "FUZE karar versin (önerilen)",
       moqLabel: "Minimum numune:",
       controlRequiredTitle: "Kontrol kumaşı gereklidir",
-      controlRequiredBody: "Doğru sonuçlar için aynı partiden eşit miktarda işlenmemiş kontrol kumaşı sağlamalısınız.",
+      controlRequiredBody:
+        "Doğru sonuçlar için aynı partiden eşit miktarda işlenmemiş kontrol kumaşı sağlamalısınız.",
       testsSelectedLabel: "Seçilen testler:",
       estimatedCostLabel: "Tahmini maliyet:",
       shippingInstructions: "Sevkiyat talimatları",
@@ -1656,7 +1695,8 @@ const tr: Translations = {
       hideTrackingButton: "Takip numarasını gizle",
       trackingPlaceholder: "DHL/FedEx/UPS takibini girin…",
       otherTestLabel: "Diğer",
-      otherTestDesc: "Yukarıda listelenmeyen bir yöntem talep edin. Testi açıklayın, size teklif gönderelim.",
+      otherTestDesc:
+        "Yukarıda listelenmeyen bir yöntem talep edin. Testi açıklayın, size teklif gönderelim.",
       otherTestPlaceholder: "Yöntemi, standardı veya gereksinimleri açıklayın…",
     },
     fabricsList: {
@@ -1677,7 +1717,8 @@ const tr: Translations = {
     testsList: {
       crumbCurrent: "Test sonuçları",
       pageTitle: "Test sonuçları",
-      pageSubtitle: "Fabrikanız tarafından gönderilen kumaşların laboratuvar doğrulamalı sonuçları. Marka görünürlüğü mühürlendiğinde raporlar yenilenir.",
+      pageSubtitle:
+        "Fabrikanız tarafından gönderilen kumaşların laboratuvar doğrulamalı sonuçları. Marka görünürlüğü mühürlendiğinde raporlar yenilenir.",
       emptyTitle: "Henüz sonuç yok",
       emptyBody: "Kumaş gönderin ve test talep edin — sonuçlar burada görünecek.",
       colDate: "Tarih",
@@ -1692,7 +1733,8 @@ const tr: Translations = {
     sampleTrial: {
       crumbCurrent: "FUZE numunesi talep et",
       pageTitle: "FUZE numunesi talep et",
-      pageSubtitle: "Uygulama denemeleri için ürün numunesi isteyin. Hazırlar, sevk eder ve takip ederiz.",
+      pageSubtitle:
+        "Uygulama denemeleri için ürün numunesi isteyin. Hazırlar, sevk eder ve takip ederiz.",
       submitButton: "Numune talep et",
       submittingButton: "Talep ediliyor…",
       successTitle: "Numune talebi gönderildi",
@@ -1720,16 +1762,19 @@ const tr: Translations = {
     documentsPage: {
       crumbCurrent: "Belgeler",
       pageTitle: "Belgeler",
-      pageSubtitle: "FUZE uyum paketi, markalarınızdan protokoller, fabrikanızın test raporları ve distribütör fiyat kademeleri.",
+      pageSubtitle:
+        "FUZE uyum paketi, markalarınızdan protokoller, fabrikanızın test raporları ve distribütör fiyat kademeleri.",
     },
     ordersNew: {
       crumbCurrent: "Yeni sipariş",
       pageTitle: "Yeni FUZE siparişi",
-      pageSubtitle: "Bir üretim koşusu için FUZE sipariş edin. Spesifikasyondan hacmi otomatik hesaplar ve distribütörünüzün kademesinde fiyatlandırırız.",
+      pageSubtitle:
+        "Bir üretim koşusu için FUZE sipariş edin. Spesifikasyondan hacmi otomatik hesaplar ve distribütörünüzün kademesinde fiyatlandırırız.",
       section1Title: "1. Kumaş ve uygulama",
       section2Title: "2. Teklif",
       section3Title: "3. Marka dağılımı",
-      section3Subtitle: "Bu siparişi bir veya birden fazla marka arasında bölün. Toplam %100 olmalıdır.",
+      section3Subtitle:
+        "Bu siparişi bir veya birden fazla marka arasında bölün. Toplam %100 olmalıdır.",
       section4Title: "4. Satın alma siparişi ve sevkiyat",
       fabricLabel: "Kumaş",
       fabricSelectPlaceholder: "— kumaş seçin —",
@@ -1742,7 +1787,8 @@ const tr: Translations = {
       fuzeVolumeLabel: "FUZE hacmi",
       distributorTierLabel: "Distribütör kademesi",
       quotedPriceLabel: "Teklif fiyatı",
-      noPriceWarning: "Fiyat kademesi eşleşmedi — distribütörünüz onaylamadan önce fiyatı doğrulamalı.",
+      noPriceWarning:
+        "Fiyat kademesi eşleşmedi — distribütörünüz onaylamadan önce fiyatı doğrulamalı.",
       warningsHeader: "Uyarılar",
       addBrandButton: "+ Marka ekle",
       pickBrandPlaceholder: "— marka seç —",
@@ -1790,7 +1836,8 @@ const tr: Translations = {
     brandSpec: {
       crumbCurrent: "Marka spesifikasyonu",
       pageTitleFallback: "Marka gereksinimleri",
-      pageSubtitle: "Üretim öncesinde markanın belirlediği FUZE kademesini, ICP kadansını ve protokol belgelerini inceleyin.",
+      pageSubtitle:
+        "Üretim öncesinde markanın belirlediği FUZE kademesini, ICP kadansını ve protokol belgelerini inceleyin.",
       requiredTierLabel: "Gerekli FUZE kademesi",
       icpCadenceLabel: "ICP kadansı",
       cadenceEveryNBatches: "Her {n} siparişte",
@@ -1809,7 +1856,8 @@ const tr: Translations = {
     voiceIntake: {
       crumbCurrent: "Sesli kabul",
       pageTitle: "Sesli kabul",
-      pageSubtitle: "Kumaş ayrıntılarını mikrofona söyleyin. Transkribe edip kaydetmeden önce düzenleyebileceğiniz alanlara dönüştürürüz.",
+      pageSubtitle:
+        "Kumaş ayrıntılarını mikrofona söyleyin. Transkribe edip kaydetmeden önce düzenleyebileceğiniz alanlara dönüştürürüz.",
       startRecordingButton: "🎙 Kaydı başlat",
       stopRecordingButton: "⏹ Kaydı durdur",
       uploadingLabel: "Kayıt yükleniyor…",
@@ -1848,7 +1896,8 @@ const tr: Translations = {
       catTestRequest: "Test talepleri",
       catTestRequestDesc: "Bir test talebi durum değiştirdiğinde",
       catTestResultBrandVisible: "Markaya görünür sonuçlar",
-      catTestResultBrandVisibleDesc: "Bir sonuç markaya görünür mühürlendiğinde (KRİTİK — açık bırakın)",
+      catTestResultBrandVisibleDesc:
+        "Bir sonuç markaya görünür mühürlendiğinde (KRİTİK — açık bırakın)",
       catIcpValidated: "ICP doğrulaması",
       catIcpValidatedDesc: "Bir ICP belirlenen aralıkta döndüğünde",
       catIcpOverdue: "ICP kadansı gecikti",
@@ -1860,7 +1909,8 @@ const tr: Translations = {
       catOrderFlag: "Sipariş uygulama işareti",
       catOrderFlagDesc: "Bir sipariş hacmi uygulama hesabıyla eşleşmediğinde",
       catApprovalPending: "Bekleyen onaylar",
-      catApprovalPendingDesc: "Onayınızı bekleyen başvuru/sonuç/sipariş olduğunda (KRİTİK — açık bırakın)",
+      catApprovalPendingDesc:
+        "Onayınızı bekleyen başvuru/sonuç/sipariş olduğunda (KRİTİK — açık bırakın)",
       catApprovalOverdue: "Gecikmiş onaylar",
       catApprovalOverdueDesc: "Bir öğe > 5 gündür onayınızı beklediğinde",
       catCrmActivity: "CRM aktivitesi",
@@ -1869,8 +1919,10 @@ const tr: Translations = {
       catWeeklyDigestDesc: "Pazartesi sabahı özet e-postası",
       catMonthlyDigest: "Aylık özet",
       catMonthlyDigestDesc: "Ay sonu özet e-postası",
-      criticalWarning: "Bu kritik bir kategoridir. Devre dışı bırakmak uyum sinyallerini kaçırmanıza neden olabilir. Devam edilsin mi?",
-      adminInfo: "Yöneticisiniz — bu ayarlardan bağımsız olarak tüm bildirimleri alırsınız. Bu ayarlar ekip arkadaşlarınıza uygulanır.",
+      criticalWarning:
+        "Bu kritik bir kategoridir. Devre dışı bırakmak uyum sinyallerini kaçırmanıza neden olabilir. Devam edilsin mi?",
+      adminInfo:
+        "Yöneticisiniz — bu ayarlardan bağımsız olarak tüm bildirimleri alırsınız. Bu ayarlar ekip arkadaşlarınıza uygulanır.",
     },
   },
 
@@ -1905,7 +1957,8 @@ const tr: Translations = {
   library: {
     crumbCurrent: "Kütüphane",
     pageTitle: "Belge kütüphanesi",
-    pageSubtitle: "FUZE referans belgeleri — TDS, SDS, uygulama kılavuzları, sürdürülebilirlik verisi ve daha fazlası. Rolünüze göre filtrelenir.",
+    pageSubtitle:
+      "FUZE referans belgeleri — TDS, SDS, uygulama kılavuzları, sürdürülebilirlik verisi ve daha fazlası. Rolünüze göre filtrelenir.",
     loading: "Kütüphane yükleniyor…",
     catAll: "Tümü",
     catTdsSds: "TDS / SDS",
@@ -1986,16 +2039,18 @@ const tr: Translations = {
       edit: "Düzenle",
       del: "Sil",
       emptyTitle: "Henüz şablon yok",
-      emptyBlurb: "İlk şablonunuzu oluşturun — örneğin bir ICP kabul formu — ve sihirbaz, bu laboratuvar seçildiğinde otomatik olarak kullansın.",
+      emptyBlurb:
+        "İlk şablonunuzu oluşturun — örneğin bir ICP kabul formu — ve sihirbaz, bu laboratuvar seçildiğinde otomatik olarak kullansın.",
       save: "Kaydet",
       saving: "Kaydediliyor…",
       cancel: "İptal",
-      delConfirm: "\"{name}\" şablonu silinsin mi?",
+      delConfirm: '"{name}" şablonu silinsin mi?',
       saveFailed: "Kaydedilemedi",
     },
     inventory: {
       pageTitle: "FUZE HQ envanteri",
-      pageSubtitle: "Salt Lake City'deki FUZE merkez ofisindeki merkezi stok. Rezerve L'ler giden sevkiyatlarla birlikte hareket eder; eldeki manuel envanter sayımlarıyla güncellenir.",
+      pageSubtitle:
+        "Salt Lake City'deki FUZE merkez ofisindeki merkezi stok. Rezerve L'ler giden sevkiyatlarla birlikte hareket eder; eldeki manuel envanter sayımlarıyla güncellenir.",
       loading: "Envanter yükleniyor…",
       addSku: "+ SKU ekle",
       colSku: "SKU",
@@ -2007,7 +2062,8 @@ const tr: Translations = {
       colLastCount: "Son sayım",
       colActions: "İşlemler",
       emptyTitle: "Henüz SKU yok",
-      emptyBlurb: "Eldeki ve rezerve takibini başlatmak için bir envanter SKU'su ekleyin. Örnek: FUZE-30MGL-19L-CARBOY.",
+      emptyBlurb:
+        "Eldeki ve rezerve takibini başlatmak için bir envanter SKU'su ekleyin. Örnek: FUZE-30MGL-19L-CARBOY.",
       addModalTitle: "Yeni envanter SKU'su",
       skuPlaceholder: "ör. FUZE-30MGL-19L-CARBOY",
       descriptionPlaceholder: "ör. FUZE metamateryal · 19 L bidon · 30 mg/L",
@@ -2051,20 +2107,25 @@ const tr: Translations = {
       quickSubmissionsTitle: "Başvurular ve akış",
       quickSubmissionsBlurb: "Kumaşlarınızı FUZE uygulama pipeline'ında takip edin",
       quickSupplyChainTitle: "Tedarik zinciri",
-      quickSupplyChainBlurb: "Hesabınız için FUZE işlemli kumaş üreten her fabrika — sevkiyatlar, testler ve tüketim.",
+      quickSupplyChainBlurb:
+        "Hesabınız için FUZE işlemli kumaş üreten her fabrika — sevkiyatlar, testler ve tüketim.",
       quickPricingTitle: "Fiyatlandırma ve hacim",
-      quickPricingBlurb: "Zincirinizdeki tüm fabrikalarda kümülatif FUZE tüketimi — ve mevcut indiriminiz.",
+      quickPricingBlurb:
+        "Zincirinizdeki tüm fabrikalarda kümülatif FUZE tüketimi — ve mevcut indiriminiz.",
       quickFaqTitle: "FUZE SSS",
       quickFaqBlurb: "Uygulamalar, testler ve daha fazlası hakkında soru sorun",
       learnLabel: "FUZE'yi öğrenin",
       learnTitle: "FUZE temelleri — doz, mekanizma, testler",
-      learnBlurb: "FUZE'nin rakip kimyalarla karşılaştırması. Beş test ve hangisinin FUZE mekanizmasıyla eşleştiği.",
+      learnBlurb:
+        "FUZE'nin rakip kimyalarla karşılaştırması. Beş test ve hangisinin FUZE mekanizmasıyla eşleştiği.",
       learnAction: "Oku",
       gettingStartedTitle: "Başlarken",
       gettingStarted1Title: "Kumaşlarınızı ekleyin",
-      gettingStarted1Body: "Kumaşlar'a gidin ve \"+ Kumaş ekle\"yi tıklayarak kumaşları kompozisyon, ağırlık ve konstrüksiyonla kaydedin.",
+      gettingStarted1Body:
+        'Kumaşlar\'a gidin ve "+ Kumaş ekle"yi tıklayarak kumaşları kompozisyon, ağırlık ve konstrüksiyonla kaydedin.',
       gettingStarted2Title: "Test talep edin",
-      gettingStarted2Body: "Herhangi bir kumaşta \"Test talep et\"e tıklayarak testleri seçin ve talebi FUZE'ye veya partner laboratuvara gönderin.",
+      gettingStarted2Body:
+        'Herhangi bir kumaşta "Test talep et"e tıklayarak testleri seçin ve talebi FUZE\'ye veya partner laboratuvara gönderin.',
       gettingStarted3Title: "İlerlemeyi takip edin",
       gettingStarted3Body: "Başvurular sayfasından sevkiyatlarınızı pipeline'da izleyin.",
       yourFabricsHeader: "Kumaşlarınız",
@@ -2115,7 +2176,8 @@ const tr: Translations = {
       statusNoTests: "Henüz test yok",
       statusPassRateOk: "✓ %{pct} başarı",
       statusPassRate: "%{pct} başarı",
-      footerNote: "Fabrika başına kadans yapılandırmak veya yeni başvuruları onaylamak mı gerekiyor? Bu kontroller yakında — şimdilik veriyi görmek için herhangi bir fabrikaya tıklayabilirsiniz.",
+      footerNote:
+        "Fabrika başına kadans yapılandırmak veya yeni başvuruları onaylamak mı gerekiyor? Bu kontroller yakında — şimdilik veriyi görmek için herhangi bir fabrikaya tıklayabilirsiniz.",
     },
     approvals: {
       crumbCurrent: "Onaylar",
@@ -2150,7 +2212,8 @@ const tr: Translations = {
       approveFailed: "Onaylanamadı",
       rejectFailed: "Reddedilemedi",
       rejectTitle: "Reddet — gerekçe gerekli",
-      rejectHint: "Fabrikaya (ve FUZE Ops'a) neden reddettiğinizi söyleyin. Bunu olduğu gibi görecekler.",
+      rejectHint:
+        "Fabrikaya (ve FUZE Ops'a) neden reddettiğinizi söyleyin. Bunu olduğu gibi görecekler.",
       reasonPlaceholder: "Kısaca açıklayın — neyin eksik, neyin yanlış olduğu, vb.",
       submitReject: "Reddet",
       cancel: "İptal",
@@ -2175,7 +2238,8 @@ const tr: Translations = {
       adding: "Ekleniyor…",
       alreadyLinked: "Zaten ağınızda",
       inviteTitle: "Atlas'ta olmayan bir fabrikayı davet edin",
-      inviteHint: "Bir davet gönderin. Fabrika iki seçenekli bir bağlantı alır — kaydolma veya mevcut Atlas hesabını bağlama.",
+      inviteHint:
+        "Bir davet gönderin. Fabrika iki seçenekli bir bağlantı alır — kaydolma veya mevcut Atlas hesabını bağlama.",
       inviteFactoryName: "Fabrika adı",
       inviteContactName: "Kişi adı (opsiyonel)",
       inviteContactEmail: "Kişi e-postası",
@@ -2204,7 +2268,8 @@ const tr: Translations = {
     team: {
       crumbCurrent: "Ekip",
       pageTitle: "Ekip",
-      pageSubtitle: "Bu markadaki ekip arkadaşlarınız ve bekleyen davetler. Yöneticiler davet edebilir; kullanıcılar görüntüleyebilir.",
+      pageSubtitle:
+        "Bu markadaki ekip arkadaşlarınız ve bekleyen davetler. Yöneticiler davet edebilir; kullanıcılar görüntüleyebilir.",
       loading: "Ekip yükleniyor…",
       statTeammates: "Ekip arkadaşı",
       statPending: "Bekleyen davet",
@@ -2250,7 +2315,8 @@ const tr: Translations = {
     labPipeline: {
       crumbCurrent: "Laboratuvar pipeline'ı",
       pageTitle: "Laboratuvar pipeline'ı",
-      pageSubtitle: "Zincirinizdeki kumaşlar için her test talebi ve markaya görünür sonuç — tüm laboratuvarlar, tüm fabrikalar.",
+      pageSubtitle:
+        "Zincirinizdeki kumaşlar için her test talebi ve markaya görünür sonuç — tüm laboratuvarlar, tüm fabrikalar.",
       loading: "Pipeline yükleniyor…",
       tabPending: "Bekleyen ({n})",
       tabResults: "Sonuçlar ({n})",
@@ -2292,7 +2358,7 @@ const tr: Translations = {
       primaryColorHint: "Hex, ör. #0c8ea8. Açılış sayfasında vurgu şeridi olarak işlenir.",
       heroHeadlineLabel: "Hero başlık",
       heroHeadlinePlaceholder: "ör. KUIU FUZE programına hoş geldiniz",
-      heroHeadlineHint: "Varsayılan \"Hoş geldiniz\" karşılamasının yerini alır.",
+      heroHeadlineHint: 'Varsayılan "Hoş geldiniz" karşılamasının yerini alır.',
       heroSubheadLabel: "Hero alt başlık",
       heroSubheadPlaceholder: "ör. Tedarik zinciriniz tek bakışta",
       heroSubheadHint: "Başlığın altında opsiyonel ikinci satır.",
@@ -2302,7 +2368,8 @@ const tr: Translations = {
       supportPhonePlaceholder: "+1-555-0100",
       publicSlugLabel: "Genel slug",
       publicSlugPlaceholder: "kuiu",
-      publicSlugHint: "Küçük harf, boşluk yok. Gelecekteki herkese açık /b/<slug> sayfası için ayrılmıştır.",
+      publicSlugHint:
+        "Küçük harf, boşluk yok. Gelecekteki herkese açık /b/<slug> sayfası için ayrılmıştır.",
       save: "Profili kaydet",
       saving: "Kaydediliyor…",
     },
@@ -2317,7 +2384,8 @@ const tr: Translations = {
       crumbCurrent: "Marka spesifikasyonu",
       pageTitle: "Marka spesifikasyonu",
       pageTitleWithBrand: "Marka spesifikasyonu — {brand}",
-      pageSubtitle: "Hesabınız için belirlenen FUZE spesifikasyonu. Zincirinizdeki sipariş doğrulama toleranslarını ve ICP kadans kontrollerini belirler.",
+      pageSubtitle:
+        "Hesabınız için belirlenen FUZE spesifikasyonu. Zincirinizdeki sipariş doğrulama toleranslarını ve ICP kadans kontrollerini belirler.",
       lastUpdated: "Son güncelleme {date}",
       loading: "Spesifikasyon yükleniyor…",
       loadFailed: "Spesifikasyon yüklenemedi",
@@ -2325,14 +2393,16 @@ const tr: Translations = {
       unableToLoad: "Spesifikasyon yüklenemedi",
       savedAt: "{time} saatinde kaydedildi.",
       tierLabel: "Gerekli FUZE kademesi",
-      tierBlurb: "Zincirinizdeki bir fabrikanın verdiği her sipariş bu kademeyi kullanmalıdır. Kademe dışı siparişler inceleme için işaretlenir ve ekibinize bildirim gönderilir.",
+      tierBlurb:
+        "Zincirinizdeki bir fabrikanın verdiği her sipariş bu kademeyi kullanmalıdır. Kademe dışı siparişler inceleme için işaretlenir ve ekibinize bildirim gönderilir.",
       tierPlaceholder: "— Kademe gereksinimi yok —",
       tierF1: "F1 Full Spectrum (1.0 mg/kg)",
       tierF2: "F2 Advanced Performance (0.75 mg/kg)",
       tierF3: "F3 Core Performance (0.5 mg/kg)",
       tierF4: "F4 Essential Protection (0.25 mg/kg)",
       cadenceHeader: "ICP kadansı",
-      cadenceBlurb: "Birini veya ikisini de yapılandırın. Günlük cron, son testten bu yana eşiklerden biri aşıldığında bir fabrikayı gecikmiş olarak işaretler.",
+      cadenceBlurb:
+        "Birini veya ikisini de yapılandırın. Günlük cron, son testten bu yana eşiklerden biri aşıldığında bir fabrikayı gecikmiş olarak işaretler.",
       cadenceNBatchesLabel: "Her N üretim siparişinde",
       cadenceNBatchesPlaceholder: "ör. 5",
       cadenceNBatchesHint: "Son onaylı ICP'den bu yana her N FuzeOrder satırı için bir ICP.",
@@ -2354,7 +2424,8 @@ const tr: Translations = {
       newChat: "Yeni sohbet",
       onlineLabel: "Çevrimiçi",
       greetingTitle: "Merhaba! Ben FUZE AI",
-      greetingBlurb: "Tüm FUZE ürün belgeleri üzerinde eğitildim. Bana antimikrobiyal kademeler, test standartları, fiyatlandırma, güvenlik sertifikaları, uygulama yöntemleri ve daha fazlasını sorabilirsiniz.",
+      greetingBlurb:
+        "Tüm FUZE ürün belgeleri üzerinde eğitildim. Bana antimikrobiyal kademeler, test standartları, fiyatlandırma, güvenlik sertifikaları, uygulama yöntemleri ve daha fazlasını sorabilirsiniz.",
       qTiers: "Hangi FUZE kademeleri mevcut?",
       qBaby: "FUZE bebek ürünleri için güvenli mi?",
       qCost: "Metre başına uygulama ne kadar?",
@@ -2367,7 +2438,8 @@ const tr: Translations = {
       errorOffline: "Bağlanılamıyor. Bağlantınızı kontrol edin.",
       inputPlaceholder: "FUZE ürünleri hakkında sorunuzu yazın…",
       sendButton: "Gönder",
-      footerNote: "FUZE AI, ürün belgelerine dayanır. Sözleşmeye veya siparişe özgü sorular için satış temsilcinizle iletişime geçin.",
+      footerNote:
+        "FUZE AI, ürün belgelerine dayanır. Sözleşmeye veya siparişe özgü sorular için satış temsilcinizle iletişime geçin.",
       youLabel: "Siz",
     },
     recipeRequest: {
@@ -2482,7 +2554,8 @@ const tr: Translations = {
       youAreHere: "Buradasınız",
       thresholdSubtitle: "{liters} kümülatif tüketim",
       standardTitle: "Standart fiyat",
-      standardBlurb: "Sözleşme şartlarınız yapılandırıldığında hacim indirimleri burada görünür. Fiyat görüşmesi için hesap yöneticinizle iletişime geçin.",
+      standardBlurb:
+        "Sözleşme şartlarınız yapılandırıldığında hacim indirimleri burada görünür. Fiyat görüşmesi için hesap yöneticinizle iletişime geçin.",
       factoryHeader: "Fabrika başına tüketim",
       factoryHint: "{total} nereden geldi. En büyük katkıya göre sıralı.",
       colFactory: "Fabrika",
@@ -2499,12 +2572,14 @@ const tr: Translations = {
     fabricsList: {
       crumbCurrent: "Kumaşlar",
       pageTitle: "Kumaşlar",
-      pageSubtitle: "Markanızın FUZE uygulaması için gönderdiği her kumaş, mevcut uygulama + test durumuyla.",
+      pageSubtitle:
+        "Markanızın FUZE uygulaması için gönderdiği her kumaş, mevcut uygulama + test durumuyla.",
     },
     storefrontPage: {
       crumbCurrent: "Storefront",
       pageTitle: "Marka storefront'u",
-      pageSubtitle: "Müşterilerin QR kodlarınızı taradığında gördüğü genel storefront sayfasını yapılandırın.",
+      pageSubtitle:
+        "Müşterilerin QR kodlarınızı taradığında gördüğü genel storefront sayfasını yapılandırın.",
     },
     testsList: {
       crumbCurrent: "Testler",
@@ -2529,17 +2604,20 @@ const tr: Translations = {
     testRequestNew: {
       crumbCurrent: "Yeni test talebi",
       pageTitle: "Yeni test talebi",
-      pageSubtitle: "Zincirinizdeki bir kumaş için test talep edin. Laboratuvar atama, kademe doğrulama ve bildirimler otomatik dağıtılır.",
+      pageSubtitle:
+        "Zincirinizdeki bir kumaş için test talep edin. Laboratuvar atama, kademe doğrulama ve bildirimler otomatik dağıtılır.",
     },
     supplyChainMap: {
       crumbCurrent: "Tedarik zinciri haritası",
       pageTitle: "Tedarik zinciri haritası",
-      pageSubtitle: "Zincirinizdeki her fabrikanın coğrafi görünümü. İşaretçi boyutu FUZE tüketimine göre ölçeklenir.",
+      pageSubtitle:
+        "Zincirinizdeki her fabrikanın coğrafi görünümü. İşaretçi boyutu FUZE tüketimine göre ölçeklenir.",
     },
     icpCorrelation: {
       crumbCurrent: "ICP × Antimikrobiyal korelasyon",
       pageTitle: "ICP × Antimikrobiyal korelasyon",
-      pageSubtitle: "Kumaş ICP yüküne karşı ölçülen antimikrobiyal azalmanın dağılım grafiği. Doz-cevap eğiminin zincirinizde tutarlı kaldığını doğrular.",
+      pageSubtitle:
+        "Kumaş ICP yüküne karşı ölçülen antimikrobiyal azalmanın dağılım grafiği. Doz-cevap eğiminin zincirinizde tutarlı kaldığını doğrular.",
     },
   },
 
@@ -2572,9 +2650,11 @@ const tr: Translations = {
     specs: {
       crumbCurrent: "Marka spesifikasyonları",
       pageTitle: "Marka spesifikasyonları",
-      pageSubtitle: "Kumaşlarını değerlendirdiğiniz her markanın spesifikasyonu. Sonuçları doğru kademe ve kadansa göre değerlendirmek için kullanın.",
+      pageSubtitle:
+        "Kumaşlarını değerlendirdiğiniz her markanın spesifikasyonu. Sonuçları doğru kademe ve kadansa göre değerlendirmek için kullanın.",
       loading: "Spesifikasyonlar yükleniyor…",
-      noBrands: "Henüz spesifikasyon yok — yönettiğiniz hiçbir fabrika belirlenmiş spesifikasyonu olan bir markaya bağlı değil.",
+      noBrands:
+        "Henüz spesifikasyon yok — yönettiğiniz hiçbir fabrika belirlenmiş spesifikasyonu olan bir markaya bağlı değil.",
       tierLabel: "Gerekli kademe:",
       cadenceHeader: "ICP kadansı",
       cadenceEveryOrders: "Her {n} siparişte",
@@ -2632,12 +2712,14 @@ const tr: Translations = {
     catalogPage: {
       crumbCurrent: "Test kataloğu",
       pageTitle: "Test kataloğu",
-      pageSubtitle: "Bu laboratuvarın sunduğu testler, teslim süreleri, fiyatlandırma ve metodoloji notlarıyla.",
+      pageSubtitle:
+        "Bu laboratuvarın sunduğu testler, teslim süreleri, fiyatlandırma ve metodoloji notlarıyla.",
     },
     labTestsPage: {
       crumbCurrent: "Laboratuvar testleri",
       pageTitle: "Laboratuvar testleri",
-      pageSubtitle: "Bu laboratuvarın desteklediği testler, düzenleme/devre dışı bırakma kontrolleriyle.",
+      pageSubtitle:
+        "Bu laboratuvarın desteklediği testler, düzenleme/devre dışı bırakma kontrolleriyle.",
     },
     uploadsPage: {
       crumbCurrent: "Yüklemeler",
@@ -2647,12 +2729,14 @@ const tr: Translations = {
     uploadPage: {
       crumbCurrent: "Yükle",
       pageTitle: "Test raporu yükle",
-      pageSubtitle: "Bir laboratuvar PDF'i sürükleyin. Sonuçları ayrıştırır ve doğru kumaşa bağlarız.",
+      pageSubtitle:
+        "Bir laboratuvar PDF'i sürükleyin. Sonuçları ayrıştırır ve doğru kumaşa bağlarız.",
     },
     requestsPage: {
       crumbCurrent: "Talepler",
       pageTitle: "Test talepleri",
-      pageSubtitle: "Laboratuvarınıza atanmış aktif talepler. Almak için kabul edin, geri vermek için reddedin.",
+      pageSubtitle:
+        "Laboratuvarınıza atanmış aktif talepler. Almak için kabul edin, geri vermek için reddedin.",
     },
     libraryPage: {
       crumbCurrent: "Kütüphane",
@@ -2694,7 +2778,8 @@ const tr: Translations = {
   // ─── ÜRÜN BELGELERİ ────────────────────────
   productDocs: {
     title: "Ürün belgeleri",
-    subtitle: "Tüm ürün için ortak belgeler (TDS, SDS, uygulama kılavuzu). Statiktir ve her partiye uygulanır. Parti özelinde COA'lar Üretim Partileri'nde yüklenir.",
+    subtitle:
+      "Tüm ürün için ortak belgeler (TDS, SDS, uygulama kılavuzu). Statiktir ve her partiye uygulanır. Parti özelinde COA'lar Üretim Partileri'nde yüklenir.",
     upload: "Yükle",
     update: "Güncelle",
     cancel: "İptal",
@@ -2881,8 +2966,7 @@ const tr: Translations = {
   verifyBatch: {
     authRequired: "Atlas Girişi Gerekli",
     authBatchPrefix: "Batch",
-    authBlurb:
-      "ayrıntıları — COA, TDS, SDS dahil — yalnızca Atlas kullanıcılarına açıktır.",
+    authBlurb: "ayrıntıları — COA, TDS, SDS dahil — yalnızca Atlas kullanıcılarına açıktır.",
     loginCta: "Atlas'a Giriş Yap →",
     noAccountQuestion: "Hesabınız yok mu? İletişim:",
     notFoundTitle: "Batch Bulunamadı",
@@ -2962,8 +3046,10 @@ const tr: Translations = {
     invoiceMarkedAs: "Fatura {status} olarak işaretlendi",
     markPaidPrompt: "Bu fatura ödendi olarak işaretlensin mi?",
     cancelInvoicePrompt: "Bu fatura iptal edilsin mi?",
-    paidConfirmMsg: "Bu işlem faturayı ödenmiş olarak kaydedecek ve gelir hesaplamalarını güncelleyecektir. Emin misiniz?",
-    cancelConfirmMsg: "Bu işlem faturayı iptal edecektir. Gerekirse daha sonra durumunu değiştirebilirsiniz.",
+    paidConfirmMsg:
+      "Bu işlem faturayı ödenmiş olarak kaydedecek ve gelir hesaplamalarını güncelleyecektir. Emin misiniz?",
+    cancelConfirmMsg:
+      "Bu işlem faturayı iptal edecektir. Gerekirse daha sonra durumunu değiştirebilirsiniz.",
     markAsPaid: "Ödendi Olarak İşaretle",
     cancelInvoice: "Faturayı İptal Et",
     confirm: "Onayla",
@@ -2984,7 +3070,8 @@ const tr: Translations = {
     activity: "Aktivite",
     itemSingular: "öğe",
     itemPlural: "öğe",
-    noActivity: "Henüz aktivite yok. Zaman çizelgesini başlatmak için bir e-posta gönderin veya çağrı kaydedin.",
+    noActivity:
+      "Henüz aktivite yok. Zaman çizelgesini başlatmak için bir e-posta gönderin veya çağrı kaydedin.",
     logCallTitle: "Çağrı kaydet",
     logCallPlaceholder: "Neler konuştunuz? Sonuç, itirazlar, sonraki adımlar...",
     addNoteTitle: "Not ekle",
@@ -2992,7 +3079,8 @@ const tr: Translations = {
     moveBrandHint: "Bu iletişimi farklı bir markaya taşı (kariyer değişikliği, M&A, vb.)",
     moveBrandBtn: "↪ Farklı markaya taşı",
     moveContactTitle: "İletişimi başka markaya taşı",
-    moveContactDesc: "Denetim izinin temiz kalması için hem eski hem yeni marka zaman çizelgelerine bir not kaydedilir.",
+    moveContactDesc:
+      "Denetim izinin temiz kalması için hem eski hem yeni marka zaman çizelgelerine bir not kaydedilir.",
     searchBrands: "Markaları ara...",
     noMatches: "Eşleşme yok.",
     current: "(mevcut)",
@@ -3014,7 +3102,8 @@ const tr: Translations = {
     subject: "Konu",
     message: "Mesaj",
     attachments: "Ekler",
-    attachmentsHint: "Dosyaları buraya bırakın veya eklemek için tıklayın (PDF, DOCX, görseller vb. — toplam 25 MB)",
+    attachmentsHint:
+      "Dosyaları buraya bırakın veya eklemek için tıklayın (PDF, DOCX, görseller vb. — toplam 25 MB)",
     attachmentsExceed: "Ekler 25 MB sınırını aşıyor — Resend kabul etmeyecek.",
     removeFile: "{name} kaldır",
     sending: "Gönderiliyor…",
@@ -3086,7 +3175,8 @@ const tr: Translations = {
     sampleConditionPlaceholder: "İyi, Hasarlı, vb.",
     saveChanges: "Değişiklikleri Kaydet",
     advanceTo: "{status} durumuna geçilsin mi?",
-    advanceMessage: "Bu işlem sevkiyat durumunu güncelleyecek ve bir zincir takip olayı kaydedecektir. Bu işlem yönetici tarafından geri alınabilir.",
+    advanceMessage:
+      "Bu işlem sevkiyat durumunu güncelleyecek ve bir zincir takip olayı kaydedecektir. Bu işlem yönetici tarafından geri alınabilir.",
     updateTo: "{status} olarak güncelle",
     statusUpdated: "Sevkiyat durumu {status} olarak güncellendi",
     failedUpdateStatus: "Sevkiyat durumu güncellenemedi",
@@ -3185,7 +3275,7 @@ const tr: Translations = {
     days: "Gün",
     rush: "Acil",
     preferredLabel: "Tercihli",
-    deletePrompt: "\"{name}\" silinsin mi?",
+    deletePrompt: '"{name}" silinsin mi?',
     uploadedToast: "{name} yüklendi",
     deletedToast: "{name} silindi",
     labAdded: "Laboratuvar başarıyla eklendi",
@@ -3198,14 +3288,16 @@ const tr: Translations = {
   educationMain: {
     kicker: "FUZE Temelleri",
     pageTitle: "FUZE gerçekte nasıl çalışır — ve neden farklıdır",
-    pageIntro: "FUZE'nin kumaşa ne koyduğu, bakterileri nasıl öldürdüğü, hangi testlerin onu doğru ölçtüğü ve bir marka bizimle iyonik / çinko / QAC tabanlı rakipler arasında seçim yaparken bunun ne anlama geldiği hakkında dört bölümlü bir başlangıç rehberi.",
+    pageIntro:
+      "FUZE'nin kumaşa ne koyduğu, bakterileri nasıl öldürdüğü, hangi testlerin onu doğru ölçtüğü ve bir marka bizimle iyonik / çinko / QAC tabanlı rakipler arasında seçim yaparken bunun ne anlama geldiği hakkında dört bölümlü bir başlangıç rehberi.",
     forBrands: "Markalar için",
     forFactories: "Fabrikalar için",
     forDistributors: "Distribütörler için",
     forSalesReps: "Satış temsilcileri için",
     segmentKicker: "Segment bazlı sunum",
     segmentTitle: "Kendi sektörünüz için FUZE",
-    segmentIntro: "Yukarıdaki bilim evrenseldir. Aşağıdaki her segment, o hedef kitleye özel önerilen FUZE seviye merdiveni, test yığını, mevzuat onayları ve outreach hook'una sahiptir.",
+    segmentIntro:
+      "Yukarıdaki bilim evrenseldir. Aşağıdaki her segment, o hedef kitleye özel önerilen FUZE seviye merdiveni, test yığını, mevzuat onayları ve outreach hook'una sahiptir.",
     openSegment: "Segment sayfasını aç →",
     dosageKicker: "Bölüm 1 — Ayak İzi",
     mechanismKicker: "Bölüm 2 — Mekanizma",
@@ -3222,7 +3314,8 @@ const tr: Translations = {
 
   meetingsAdmin: {
     pageTitle: "Toplantılar ve Takvim",
-    pageSubtitle: "Toplantıları planlayın, hat kilometre taşlarını takip edin, Teams ve Takvim ile senkronize edin",
+    pageSubtitle:
+      "Toplantıları planlayın, hat kilometre taşlarını takip edin, Teams ve Takvim ile senkronize edin",
     newMeeting: "+ Yeni Toplantı",
     loadMeetingsContext: "Toplantıları yükle",
     networkLoadError: "Toplantılar yüklenirken ağ hatası.",
@@ -3277,7 +3370,8 @@ const tr: Translations = {
     deleteMeetingMsg: "Bu, toplantıyı kalıcı olarak silecektir. Bu işlem geri alınamaz.",
     deleteMeetingConfirm: "Toplantıyı Sil",
     cancelMeetingTitle: "Toplantı İptal Edilsin Mi?",
-    cancelMeetingMsg: "Bu, toplantıyı iptal edildi olarak işaretleyecektir. İptal filtresinde hâlâ görebilirsiniz.",
+    cancelMeetingMsg:
+      "Bu, toplantıyı iptal edildi olarak işaretleyecektir. İptal filtresinde hâlâ görebilirsiniz.",
     cancelMeetingConfirm: "Toplantıyı İptal Et",
     scheduleFromTpl: "Planla: {tpl}",
     newMeetingTitle: "Yeni Toplantı",
@@ -3356,7 +3450,7 @@ const tr: Translations = {
     failedUpdate: "Reçete güncellenemedi",
     recipeDeleted: "Reçete silindi",
     failedDelete: "Reçete silinemedi",
-    recipeCloned: "Reçete \"{name}\" olarak klonlandı",
+    recipeCloned: 'Reçete "{name}" olarak klonlandı',
     failedClone: "Reçete klonlanamadı",
     copySuffix: "(Kopya)",
   },
@@ -3417,7 +3511,7 @@ const tr: Translations = {
     estimatedTotal: "Tahmini Toplam:",
     cancelBtn: "İptal",
     createBtn: "PO Oluştur ve Taslak Kaydet",
-    noRequestsWithStatus: "\"{label}\" durumunda test talebi yok",
+    noRequestsWithStatus: '"{label}" durumunda test talebi yok',
     noRequestsYet: "Henüz test talebi yok",
     createFirst: "İlk test talebinizi oluşturun",
     returnedForRevision: "Revizyon için iade edildi",
@@ -3534,7 +3628,7 @@ const tr: Translations = {
     manageCategoryTooltip: "Kategoriyi yönet",
     noDocsThisCategory: "Bu kategoride belge yok.",
     noDocsYet: "Henüz uyum belgesi yüklenmedi.",
-    getStartedHint: "Başlamak için \"Belge Yükle\"ye tıklayın.",
+    getStartedHint: 'Başlamak için "Belge Yükle"ye tıklayın.',
     colDocument: "Belge",
     colCategory: "Kategori",
     colVersion: "Sürüm",
@@ -3572,7 +3666,8 @@ const tr: Translations = {
     saveChanges: "Değişiklikleri Kaydet",
     cancel: "İptal",
     deleteDocConfirmTitle: "Belge Silinsin Mi?",
-    deleteDocConfirmMsg: "Bu, uyum belgesini kütüphaneden kalıcı olarak kaldıracaktır. Bu işlem geri alınamaz.",
+    deleteDocConfirmMsg:
+      "Bu, uyum belgesini kütüphaneden kalıcı olarak kaldıracaktır. Bu işlem geri alınamaz.",
     deleteDocConfirmBtn: "Belgeyi Sil",
     manageHeaderTemplate: "Yönet: {icon} {label}",
     inCategoryCount: "Bu kategoride {count} {label}",
@@ -3623,20 +3718,26 @@ const tr: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE Sertifikalı Test Protokolü",
-    metaDescription: "FUZE ile işlenmiş kumaş için gerekli test protokolü. ICP önce doğrulama, yalnızca UV sterilizasyon, düşük sülfür büyüme ortamı, birincil test olarak ASTM E2149.",
+    metaDescription:
+      "FUZE ile işlenmiş kumaş için gerekli test protokolü. ICP önce doğrulama, yalnızca UV sterilizasyon, düşük sülfür büyüme ortamı, birincil test olarak ASTM E2149.",
     breadcrumbEducation: "Eğitim",
     breadcrumbCurrent: "Sertifikalı Test Protokolü",
     requiredReadingBadge: "Zorunlu okuma",
     pageTitle: "FUZE Sertifikalı Test Protokolü",
-    heroBlurb: "FUZE Technologies'in destekleyeceği tek test protokolü budur. Herhangi bir sapma — farklı sterilizasyon, farklı büyüme ortamı, farklı temas süresi veya ICP doğrulamasının atlanması — sonuçları geçersiz kılar ve herkesin zamanını ve parasını boşa harcar. Bir test talep etmeden, Atlas erişimi için başvurmadan veya herhangi bir laboratuvara numune göndermeden önce bu sayfayı eksiksiz okuyun.",
+    heroBlurb:
+      "FUZE Technologies'in destekleyeceği tek test protokolü budur. Herhangi bir sapma — farklı sterilizasyon, farklı büyüme ortamı, farklı temas süresi veya ICP doğrulamasının atlanması — sonuçları geçersiz kılar ve herkesin zamanını ve parasını boşa harcar. Bir test talep etmeden, Atlas erişimi için başvurmadan veya herhangi bir laboratuvara numune göndermeden önce bu sayfayı eksiksiz okuyun.",
     sevenRulesLabel: "Yedi kural",
-    rule1: "Önce ICP. Hiçbir antimikrobiyal test, mg/kg cinsinden kumaş yüklemesinin ICP onayı olmadan başlamaz.",
-    rule2: "Sterilizasyon YALNIZCA UV ile yapılır. 120°C'de otoklav naylonu, polyesteri ve sentetik karışımları açar — testi bozar.",
+    rule1:
+      "Önce ICP. Hiçbir antimikrobiyal test, mg/kg cinsinden kumaş yüklemesinin ICP onayı olmadan başlamaz.",
+    rule2:
+      "Sterilizasyon YALNIZCA UV ile yapılır. 120°C'de otoklav naylonu, polyesteri ve sentetik karışımları açar — testi bozar.",
     rule3: "Büyüme ortamı düşük sülfürlü olmalıdır. Mueller Hinton Broth tercih edilir.",
     rule4: "ASTM E2149 temas süresi minimum 24 saattir. Test organizması olarak E. coli kullanın.",
     rule5: "ASTM E2149, her FUZE seviyesi için önerilen birincil testtir.",
-    rule6: "AATCC 100, ISO 20743 ve JIS L 1902 YALNIZCA UV sterilizasyonu ile ICP ≥ 1.0 mg/kg (F1 Full Spectrum) seviyesinde desteklenir.",
-    rule7: "Yönteme göre doğru test organizmasını kullanın (§4b'deki tabloya bakın). Anti-koku / aktif giyim iddiaları için Moraxella osloensis çalıştırın.",
+    rule6:
+      "AATCC 100, ISO 20743 ve JIS L 1902 YALNIZCA UV sterilizasyonu ile ICP ≥ 1.0 mg/kg (F1 Full Spectrum) seviyesinde desteklenir.",
+    rule7:
+      "Yönteme göre doğru test organizmasını kullanın (§4b'deki tabloya bakın). Anti-koku / aktif giyim iddiaları için Moraxella osloensis çalıştırın.",
     section1Title: "Önce ICP — İstisnasız",
     section2Title: "Sterilizasyon — Yalnızca UV",
     section3Title: "Büyüme Ortamı — Düşük Sülfür",
@@ -3661,20 +3762,24 @@ const tr: Translations = {
     antiOdorBadge: "Anti-koku konumlandırması — Moraxella neden önemli",
     runItLabel: "Nasıl çalıştırılır:",
     questionsCardTitle: "Protokol hakkında sorularınız mı var?",
-    questionsCardBlurb: "FUZE AI FAQ sohbetinde sorun — bu protokol indekslenmiştir ve ICP eşikleri, laboratuvar seçimi, numune hazırlama, test sıralaması veya laboratuvarınızdan doğru koşulları nasıl isteyeceğiniz hakkında belirli soruları yanıtlayabilir.",
+    questionsCardBlurb:
+      "FUZE AI FAQ sohbetinde sorun — bu protokol indekslenmiştir ve ICP eşikleri, laboratuvar seçimi, numune hazırlama, test sıralaması veya laboratuvarınızdan doğru koşulları nasıl isteyeceğiniz hakkında belirli soruları yanıtlayabilir.",
     openFaqBtn: "FUZE AI FAQ'i Aç →",
-    versionFooter: "Protokol v1.0 · Yayım 2026-05-20 · BV Hong Kong doğrulama bataryasına (Mayıs 2026) ve CAI-Textile başarısızlık soruşturmasına dayanır. Güncellemeler üç ayda bir yayımlanır.",
+    versionFooter:
+      "Protokol v1.0 · Yayım 2026-05-20 · BV Hong Kong doğrulama bataryasına (Mayıs 2026) ve CAI-Textile başarısızlık soruşturmasına dayanır. Güncellemeler üç ayda bir yayımlanır.",
   },
 
   educationLifecycle: {
     metaTitle: "FUZE Yaşam Döngüsü Analizi",
-    metaDescription: "FUZE antimikrobiyal tekstil işlemi için beşikten mezara LCA — üretim, dağıtım, uygulama, kullanım fazı, kullanım ömrü sonu.",
+    metaDescription:
+      "FUZE antimikrobiyal tekstil işlemi için beşikten mezara LCA — üretim, dağıtım, uygulama, kullanım fazı, kullanım ömrü sonu.",
     backLink: "← FUZE Temellerine Geri Dön",
     heroEyebrow: "Yaşam Döngüsü Analizi",
     heroTitle: "FUZE — Beşikten Mezara",
     heroBlurbPrefix: "FUZE antimikrobiyal işleminin yapılandırılmış beş aşamalı çevresel profili,",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA çerçevesini takip eder. Fonksiyonel birim: bir metrekare F1 ile işlenmiş örme kumaş (200 g/m², 100 endüstriyel yıkama çevrimi). Sistem sınırı: beşikten mezara, hariç tutma yok.",
+    heroBlurbSuffix:
+      " LCA çerçevesini takip eder. Fonksiyonel birim: bir metrekare F1 ile işlenmiş örme kumaş (200 g/m², 100 endüstriyel yıkama çevrimi). Sistem sınırı: beşikten mezara, hariç tutma yok.",
     badgeBrandTeams: "Marka sürdürülebilirlik ekipleri için",
     badgeFramework: "ISO 14040 / 14044 çerçevesi",
     badgeCradle: "Beşikten mezara",
@@ -3683,43 +3788,54 @@ const tr: Translations = {
     stageOfTemplate: "Aşama {n} / 5 — {label}",
     compareEyebrow: "Karşılaştırmalı analiz",
     compareTitle: "FUZE'ye karşı mevcut antimikrobiyal kimyalar",
-    compareBlurb: "Hazır giyim ve ev tekstili finiş işlerinde kullanılan en yaygın üç mevcut kimyaya karşı yan yana karşılaştırma.",
+    compareBlurb:
+      "Hazır giyim ve ev tekstili finiş işlerinde kullanılan en yaygın üç mevcut kimyaya karşı yan yana karşılaştırma.",
     compareColAttribute: "Özellik",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "En önemli ayrım, kumaş üzerindeki aktif yüklemedir. FUZE, sızıntılı mevcut kimyalardan 50-500 kat daha düşük aktif yükleme ile eşdeğer veya üstün antimikrobiyal performans elde eder — bu, FUZE'nin tüm aşağı akış yaşam döngüsü aşamalarındaki çevresel profilinin temel itici gücüdür.",
+    compareFooter:
+      "En önemli ayrım, kumaş üzerindeki aktif yüklemedir. FUZE, sızıntılı mevcut kimyalardan 50-500 kat daha düşük aktif yükleme ile eşdeğer veya üstün antimikrobiyal performans elde eder — bu, FUZE'nin tüm aşağı akış yaşam döngüsü aşamalarındaki çevresel profilinin temel itici gücüdür.",
     headlineEyebrow: "Manşet",
     headlineNumber: "50–500×",
     headlineMid: " daha düşük aktif yükleme, ",
     headlineEquivalent: "eşdeğer veya üstün",
     headlineSuffix: " antimikrobiyal performansta",
-    headlineBlurb: "mevcut iyonik, klorür ve kuaterner amonyum finişlerine karşı. Daha az aktif madde, daha az hammadde, daha az yıkama atığı, daha az atık su arıtma yükü ve sonraki her yaşam döngüsü aşamasında daha az aşağı akış çevresel salınım anlamına gelir.",
+    headlineBlurb:
+      "mevcut iyonik, klorür ve kuaterner amonyum finişlerine karşı. Daha az aktif madde, daha az hammadde, daha az yıkama atığı, daha az atık su arıtma yükü ve sonraki her yaşam döngüsü aşamasında daha az aşağı akış çevresel salınım anlamına gelir.",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® onaylı",
     badgeEPA: "EPA federal kayıtlı",
     badgePFASfree: "PFAS içermez",
     esgTitle: "Bunun ESG / sürdürülebilirlik raporunuzdaki anlamı",
     esgBullet1Title: "Döngüsel hammadde iddiası",
-    esgBullet1Text: " — FUZE, kullanım ömrü sona ermiş elektroniklerden üretilir ve döngüsel ekonomi taahhütlerinizi destekler.",
+    esgBullet1Text:
+      " — FUZE, kullanım ömrü sona ermiş elektroniklerden üretilir ve döngüsel ekonomi taahhütlerinizi destekler.",
     esgBullet2Title: "Net-sıfır kapasiteli üretim",
-    esgBullet2Text: " — üretim hücresi güneşle çalışabilir ve tedarik zincirinizin yukarı akışındaki yenilenebilir enerji taahhütlerinizi destekler.",
+    esgBullet2Text:
+      " — üretim hücresi güneşle çalışabilir ve tedarik zincirinizin yukarı akışındaki yenilenebilir enerji taahhütlerinizi destekler.",
     esgBullet3Title: "Sıfır yıkama atığı metalik salınım",
-    esgBullet3Text: " — FUZE tasarım gereği sızıntısızdır. Bu finişin belediye su arıtma yüküne aşağı akış katkınız = 0.",
+    esgBullet3Text:
+      " — FUZE tasarım gereği sızıntısızdır. Bu finişin belediye su arıtma yüküne aşağı akış katkınız = 0.",
     esgBullet4Title: "PFAS içermez, formaldehit içermez, bağlayıcı içermez",
     esgBullet4Text: " — mevcutların gerektirdiği her petrokimyasal girdiyi FUZE ortadan kaldırır.",
     esgBullet5Title: "Mekanik ve kimyasal geri dönüşüm uyumlu",
-    esgBullet5Text: " — işlenmiş ürünler, geri kazanılmış lif akışlarını kirletmeden döngüsellik programlarınıza yeniden girebilir.",
+    esgBullet5Text:
+      " — işlenmiş ürünler, geri kazanılmış lif akışlarını kirletmeden döngüsellik programlarınıza yeniden girebilir.",
     esgBullet6Title: "ZDHC MRSL uyumlu",
     esgBullet6Text: " — işaretli madde yok. ZDHC Conformance Level 3 ile uyumlu.",
     methodologyEyebrow: "Metodoloji notu",
     methodologyTitle: "ASTM E2149 neden FUZE'nin birincil etkinlik testidir",
-    methodologyPara1: "Marka sürdürülebilirlik ekipleri sıkça sorar: F3 ve F4 seviyelerinde FUZE birincil etkinlik testi neden AATCC 100 yerine ASTM E2149 altında raporlanır? Kısa cevap: ASTM E2149, sızıntısız temas-öldürme kimyası için tasarlanmış dinamik temas testidir. Bakteri hücresi ile metamateryal-bağlı lif yüzeyi arasındaki doğrudan fiziksel teması ödüllendirir — bu tam olarak FUZE'nin mekanizmasıdır.",
-    methodologyPara2Lead: "AATCC 100, inoküle edilmiş kupon etrafında kumaş katmanları istifler ve hayatta kalan koloni oluşturan birimleri ölçer. ",
+    methodologyPara1:
+      "Marka sürdürülebilirlik ekipleri sıkça sorar: F3 ve F4 seviyelerinde FUZE birincil etkinlik testi neden AATCC 100 yerine ASTM E2149 altında raporlanır? Kısa cevap: ASTM E2149, sızıntısız temas-öldürme kimyası için tasarlanmış dinamik temas testidir. Bakteri hücresi ile metamateryal-bağlı lif yüzeyi arasındaki doğrudan fiziksel teması ödüllendirir — bu tam olarak FUZE'nin mekanizmasıdır.",
+    methodologyPara2Lead:
+      "AATCC 100, inoküle edilmiş kupon etrafında kumaş katmanları istifler ve hayatta kalan koloni oluşturan birimleri ölçer. ",
     methodologyPara2Em: "sızıntılı",
-    methodologyPara2Suffix: " antimikrobiyaller için tasarlandı — çevre nemine iyon salan ve bakterileri bu iyon alanı aracılığıyla öldüren kimyalar. Katmanlı geometri sızıntılı kimyalara yardımcı olur; salınan iyonlar katmanlar arası alanı doyurur.",
-    methodologyPara3: "FUZE, metamateryal yoğunluğunun test geometrisini aşmaya yeterli olduğu daha yüksek seviyelerde (F1 ve F2) AATCC 100'ü geçer. F3 ve F4 için uygun birincil etkinlik testi ASTM E2149'dur. Marka denetimleri, tüm dört seviyede ASTM E2149 ve tamamlayıcı bir görünüm olarak F1 ve F2'de AATCC 100 alır.",
+    methodologyPara2Suffix:
+      " antimikrobiyaller için tasarlandı — çevre nemine iyon salan ve bakterileri bu iyon alanı aracılığıyla öldüren kimyalar. Katmanlı geometri sızıntılı kimyalara yardımcı olur; salınan iyonlar katmanlar arası alanı doyurur.",
+    methodologyPara3:
+      "FUZE, metamateryal yoğunluğunun test geometrisini aşmaya yeterli olduğu daha yüksek seviyelerde (F1 ve F2) AATCC 100'ü geçer. F3 ve F4 için uygun birincil etkinlik testi ASTM E2149'dur. Marka denetimleri, tüm dört seviyede ASTM E2149 ve tamamlayıcı bir görünüm olarak F1 ve F2'de AATCC 100 alır.",
     ctaBack: "← FUZE Temellerine Geri Dön",
     ctaStory: "FUZE Hikayesi →",
     ctaApplication: "Uygulama yöntemleri →",
@@ -3729,7 +3845,8 @@ const tr: Translations = {
   shippingDocsPage: {
     lockedTitle: "Sevkiyat belgesi oluşturma yalnızca dahili kullanıcılara açıktır.",
     pageTitle: "Sevkiyat Belgeleri",
-    pageSubtitle: "Satış sözleşmeleri, faturalar, paketleme listeleri ve analiz sertifikaları oluşturun",
+    pageSubtitle:
+      "Satış sözleşmeleri, faturalar, paketleme listeleri ve analiz sertifikaları oluşturun",
     tabSalesContract: "Satış Sözleşmesi",
     tabInvoice: "Fatura",
     tabPackingList: "Paketleme Listesi",
@@ -3808,12 +3925,14 @@ const tr: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "Talep Gönderildi",
-    submittedBlurb: "FUZE partner fabrikası olmaya ilgi duyduğunuz için teşekkür ederiz. Ekibimiz başvurunuzu inceleyecek ve 2-3 iş günü içinde size ulaşacaktır.",
+    submittedBlurb:
+      "FUZE partner fabrikası olmaya ilgi duyduğunuz için teşekkür ederiz. Ekibimiz başvurunuzu inceleyecek ve 2-3 iş günü içinde size ulaşacaktır.",
     alreadyHaveAccount: "Hesabınız var mı?",
     signIn: "Giriş yap",
     pageEyebrow: "Fabrika Portalı Erişim Talebi",
     cardTitle: "Portal Erişimi Talep Et",
-    cardBlurb: "FUZE Fabrika Portalı erişimi talep etmek için aşağıdaki formu doldurun. Kumaş gönderimlerini yönetin, FUZE işlemlerini takip edin ve markalarla işbirliği yapın.",
+    cardBlurb:
+      "FUZE Fabrika Portalı erişimi talep etmek için aşağıdaki formu doldurun. Kumaş gönderimlerini yönetin, FUZE işlemlerini takip edin ve markalarla işbirliği yapın.",
     section1Title: "Bilgileriniz",
     section2Title: "Fabrika Detayları",
     section3Title: "Fabrika Kapasiteleri",
@@ -3854,7 +3973,8 @@ const tr: Translations = {
     productTypesPlaceholder: "örn. Spor giyim, Denim, Medikal tekstil",
     methodsLabel: "İlgilendiğiniz FUZE Uygulama Yöntemleri",
     notesLabel: "Ek Notlar",
-    notesPlaceholder: "Bize fabrikanızdan ve FUZE ile ortaklık kurmak istediğiniz nedenlerden bahsedin...",
+    notesPlaceholder:
+      "Bize fabrikanızdan ve FUZE ile ortaklık kurmak istediğiniz nedenlerden bahsedin...",
     submittingBtn: "Gönderiliyor...",
     submitBtn: "Erişim Talebini Gönder",
     pageFooter: "FUZE Biotech Inc. · Tekstil İstihbarat Platformu",
@@ -3921,7 +4041,8 @@ const tr: Translations = {
     modalTitle: "Erişim Talebini Onayla",
     modalFromTemplate: " - ",
     modalProvidedLabel: "Sağladıkları şirket adı:",
-    modalSaveAsLabel: "Şu şekilde kaydet (gerekirse düzenleyin — örn. şehir ekleyin \"BV Xiaoxing\"):",
+    modalSaveAsLabel:
+      'Şu şekilde kaydet (gerekirse düzenleyin — örn. şehir ekleyin "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "Resmi şirket adı",
     modalRequestSuffix: " talebi",
     modalTypeChangedTemplate: "(önceden {type} idi — değiştirdiniz)",
@@ -3940,18 +4061,20 @@ const tr: Translations = {
     modalRoleSalesManager: "Satış Müdürü",
     modalRoleEmployee: "Çalışan",
     modalRoleAdmin: "Yönetici",
-    modalInternalNote: "✓ Dahili kullanıcı — herhangi bir marka/fabrika/laboratuvar/distribütör oluşturmaz veya bağlamaz.",
+    modalInternalNote:
+      "✓ Dahili kullanıcı — herhangi bir marka/fabrika/laboratuvar/distribütör oluşturmaz veya bağlamaz.",
     modalLinkExisting: "Mevcut {entity} ile bağla:",
     modalSearchPlaceholder: "{entities} ara...",
     modalNoMatching: "Eşleşen {entities} bulunamadı",
-    modalCrossTypeHeader: "💡 Diğer varlık türlerinde eşleşmeler bulundu — bunlardan birini mi kastettiniz?",
+    modalCrossTypeHeader:
+      "💡 Diğer varlık türlerinde eşleşmeler bulundu — bunlardan birini mi kastettiniz?",
     modalSwitchToTemplate: "{type} olarak değiştir",
     modalCreateNew: "+ Yeni {entity} oluştur:",
     modalSelectOrCreate: "Lütfen mevcut bir {entity} seçin veya yeni bir tane oluşturun",
     modalCancelBtn: "İptal",
     modalApproveAsTemplate: "{role} olarak Onayla",
     modalApproveLinkTemplate: "Onayla ve {name} ile Bağla",
-    modalApproveCreateTemplate: "Onayla ve \"{name}\" Oluştur",
+    modalApproveCreateTemplate: 'Onayla ve "{name}" Oluştur',
     modalApproveCreateFallback: "Şirket",
     factoriesPlural: "fabrika",
     entityPluralSuffix: "lar",
@@ -3969,7 +4092,8 @@ const tr: Translations = {
     cancelBtn: "İptal",
     addUserBtn: "+ Kullanıcı Ekle",
     unassignedHeaderTemplate: "{count} aktif {label} varlık ataması eksik",
-    unassignedBlurb: "Bu kullanıcılar bir marka/fabrika/distribütör/laboratuvar bağlantısı gerektiren bir role sahip ancak hiçbiri ayarlanmamış. Giriş yapabilirler ancak siz onlara atama yapana kadar portalları boş olacaktır.",
+    unassignedBlurb:
+      "Bu kullanıcılar bir marka/fabrika/distribütör/laboratuvar bağlantısı gerektiren bir role sahip ancak hiçbiri ayarlanmamış. Giriş yapabilirler ancak siz onlara atama yapana kadar portalları boş olacaktır.",
     missingLabel: " — {entity} eksik",
     fixBtn: "Düzelt →",
     addFormTitle: "Yeni Kullanıcı Ekle",
@@ -3987,7 +4111,8 @@ const tr: Translations = {
     selectDistributor: "— Distribütör Seç —",
     assignLab: "Laboratuvara Ata",
     selectLab: "— Laboratuvar Seç —",
-    labHint: "Laboratuvar kullanıcıları test raporlarını yükleyebilir ve laboratuvarlarına atanmış testleri görüntüleyebilir",
+    labHint:
+      "Laboratuvar kullanıcıları test raporlarını yükleyebilir ve laboratuvarlarına atanmış testleri görüntüleyebilir",
     creating: "Oluşturuluyor...",
     createUser: "Kullanıcı Oluştur",
     youBadge: "Siz",
@@ -4039,7 +4164,8 @@ const tr: Translations = {
     deleteConfirmPre: "Bu işlem ",
     deleteConfirmEm: "kalıcı olarak silecek",
     deleteConfirmFromSystem: " sistemden.",
-    deleteIrreversible: "Bu işlem geri alınamaz. İlişkili tüm veriler (bildirimler, denetim günlükleri, notlar) de kaldırılacaktır.",
+    deleteIrreversible:
+      "Bu işlem geri alınamaz. İlişkili tüm veriler (bildirimler, denetim günlükleri, notlar) de kaldırılacaktır.",
     failedCreate: "Kullanıcı oluşturulamadı",
     failedUpdate: "Kullanıcı güncellenemedi",
     networkError: "Ağ hatası",
@@ -4052,7 +4178,8 @@ const tr: Translations = {
     couldNotLoad: "Profil yüklenemedi",
     backHome: "← Ana Sayfa",
     pageTitle: "Profil Ayarları",
-    pageBlurb: "Hesabınızı ve giden e-postalarınızın potansiyel müşterilere nasıl göründüğünü yapılandırın.",
+    pageBlurb:
+      "Hesabınızı ve giden e-postalarınızın potansiyel müşterilere nasıl göründüğünü yapılandırın.",
     quickEmailTemplates: "✉️ E-posta Şablonları",
     quickAvailability: "📅 Müsaitlik",
     identityHeader: "Kimlik",
@@ -4064,10 +4191,12 @@ const tr: Translations = {
     statusLabel: "Durum",
     timezoneLabel: "Saat dilimi (IANA, örn. Europe/Istanbul, Asia/Taipei)",
     timezonePlaceholder: "Europe/Istanbul",
-    timezoneHint: "Yerel saatle 22:00 ile 07:00 arasındaki acil olmayan bildirimler ertesi sabah 08:00'e ertelenir. Hatalar ve onay gerektiren sinyaller her durumda anında tetiklenir.",
+    timezoneHint:
+      "Yerel saatle 22:00 ile 07:00 arasındaki acil olmayan bildirimler ertesi sabah 08:00'e ertelenir. Hatalar ve onay gerektiren sinyaller her durumda anında tetiklenir.",
     outboundHeader: "Giden E-posta Kimliği",
     bdWizardBadge: "BD Sihirbazı",
-    outboundBlurb: "BD Sihirbazı üzerinden giden e-posta gönderdiğinizde, e-posta bu adresten geliyor gibi görünür. Yanıtlar normal şekilde gelen kutunuza yönlendirilir. Ayrıca her gönderimin BCC özetini alırsınız, böylece ne gönderildiğini tam olarak bilirsiniz.",
+    outboundBlurb:
+      "BD Sihirbazı üzerinden giden e-posta gönderdiğinizde, e-posta bu adresten geliyor gibi görünür. Yanıtlar normal şekilde gelen kutunuza yönlendirilir. Ayrıca her gönderimin BCC özetini alırsınız, böylece ne gönderildiğini tam olarak bilirsiniz.",
     fromEmailLabel: "Kimden: E-posta",
     allowedDomainsLabel: "İzin verilen alan adları: ",
     fromDisplayNameLabel: "Kimden: Görünen Ad",
@@ -4075,12 +4204,14 @@ const tr: Translations = {
     previewLabel: "Önizleme",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (varsayılan)",
     signatureHeader: "E-posta İmzası",
-    signatureBlurb: "BD Sihirbazı üzerinden gönderilen giden e-postalara eklenir. Düz metin uygundur — kısa tutun. Boş bırakırsanız imza eklenmez.",
+    signatureBlurb:
+      "BD Sihirbazı üzerinden gönderilen giden e-postalara eklenir. Düz metin uygundur — kısa tutun. Boş bırakırsanız imza eklenmez.",
     signaturePlaceholder: "Ali Yılmaz\nFUZE Industries\n+90-212-555-0123",
     charCountTemplate: "{count} / 4000 karakter",
     calendarHeader: "Takvim Aboneliği",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "Takvim uygulamanızı Atlas toplantılarınızın ve açık CRM görevlerinizin salt okunur bir katmanına abone yapın. Güncellemeler otomatik akar — IT izni gerekmez. URL özel bir token içerir, paylaşmayın.",
+    calendarBlurb:
+      "Takvim uygulamanızı Atlas toplantılarınızın ve açık CRM görevlerinizin salt okunur bir katmanına abone yapın. Güncellemeler otomatik akar — IT izni gerekmez. URL özel bir token içerir, paylaşmayın.",
     copyUrl: "URL'yi Kopyala",
     copiedCheck: "Kopyalandı ✓",
     subscribeBtn: "Abone Ol →",
@@ -4090,7 +4221,8 @@ const tr: Translations = {
     calendarGoogle: "Google Takvim:",
     calendarGoogleSteps: " Diğer takvimler + → URL'den → URL'yi yapıştır.",
     calendarApple: "Apple Takvim:",
-    calendarAppleSteps: " Dosya → Yeni Takvim Aboneliği → URL'yi yapıştır → otomatik yenilemeyi 1 saate ayarla.",
+    calendarAppleSteps:
+      " Dosya → Yeni Takvim Aboneliği → URL'yi yapıştır → otomatik yenilemeyi 1 saate ayarla.",
     loadingSubscriptionUrl: "Abonelik URL'si yükleniyor…",
     savedFlag: "Kaydedildi.",
     cancelBtn: "İptal",
@@ -4104,7 +4236,8 @@ const tr: Translations = {
     accessDenied: "Süper yönetici erişimi gereklidir",
     backLink: "← Kumaşlar",
     pageTitle: "FUZE Input (FI) Veri Zenginleştirme",
-    pageSubtitle: "Olasılık tabanlı sezgisellerle eksik kumaş verilerini tarayın, tahmin edin ve oluşturun",
+    pageSubtitle:
+      "Olasılık tabanlı sezgisellerle eksik kumaş verilerini tarayın, tahmin edin ve oluşturun",
     step1Title: "Adım 1: Veri Eksiksizlik Taraması",
     runScan: "Taramayı Çalıştır",
     scanning: "Taranıyor...",
@@ -4127,7 +4260,8 @@ const tr: Translations = {
     colContentAdded: "Eklenen İçerik",
     colReasons: "Nedenler",
     step3Title: "Adım 3: ICP Test Profili Üretimi",
-    step3Subtitle: "Olası ICP antimikrobiyal test sonuçları + destekleyici antibakteriyel tahminler üretin",
+    step3Subtitle:
+      "Olası ICP antimikrobiyal test sonuçları + destekleyici antibakteriyel tahminler üretin",
     previewIcp: "ICP Profillerini Önizle",
     generateIcpTemplate: "{n} ICP Profili Üret",
     creating: "Oluşturuluyor...",
@@ -4150,16 +4284,20 @@ const tr: Translations = {
     noteHeader: "Not:",
     noteBody: " Tüm otomatik üretilen veriler ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) işaretleyicileri ile etiketlenir ve müşteriye yönelik raporlarda kullanılmadan önce gözden geçirilmelidir. Zenginleştirme geri alınabilir — tüm otomatik doldurulan kayıtları bulmak için notlarda \"[FI]\" filtresi uygulayın.",
-    confirmEnrichApply: "Bu, kumaş kayıtlarını FI-tahminli verilerle güncelleyecektir. Devam edilsin mi?",
-    confirmIcpApply: "Bu, ICP verisi olmayan kumaşlar için FI-tahminli ICP test profilleri oluşturacaktır. Devam edilsin mi?",
+    noteAfterCode:
+      ' (FUZE Input) işaretleyicileri ile etiketlenir ve müşteriye yönelik raporlarda kullanılmadan önce gözden geçirilmelidir. Zenginleştirme geri alınabilir — tüm otomatik doldurulan kayıtları bulmak için notlarda "[FI]" filtresi uygulayın.',
+    confirmEnrichApply:
+      "Bu, kumaş kayıtlarını FI-tahminli verilerle güncelleyecektir. Devam edilsin mi?",
+    confirmIcpApply:
+      "Bu, ICP verisi olmayan kumaşlar için FI-tahminli ICP test profilleri oluşturacaktır. Devam edilsin mi?",
   },
 
   pricingPage: {
     crumbDashboard: "Gösterge Paneli",
     crumbCurrent: "Fiyatlandırma ve Çevresel Karşılaştırma",
     pageTitle: "FUZE Fiyatlandırma ve Çevresel Skor",
-    pageSubtitle: "FUZE uygulama maliyetini hesaplayın, rakiplerle karşılaştırın ve çevresel etki skorları oluşturun.",
+    pageSubtitle:
+      "FUZE uygulama maliyetini hesaplayın, rakiplerle karşılaştırın ve çevresel etki skorları oluşturun.",
 
     calculatorTitle: "FUZE Teklif Hesaplayıcı",
     currencyLabel: "Para Birimi",
@@ -4196,7 +4334,8 @@ const tr: Translations = {
 
     comparisonTitle: "Rakip Yer Değiştirme Analizi",
     editCompetitorPricing: "Rakip Fiyatlandırmasını Düzenle →",
-    comparisonSubtitle: "Çevresel ve maliyet tasarruflarını görmek için müşterinizin şu anda kullandığı antimikrobiyal ürünü seçin.",
+    comparisonSubtitle:
+      "Çevresel ve maliyet tasarruflarını görmek için müşterinizin şu anda kullandığı antimikrobiyal ürünü seçin.",
     realIntelTemplate: "({n} gerçek istihbaratla)",
     competitorProductLabel: "Mevcut Rakip Ürün",
     competitorSelectPlaceholder: "Rakip seçin...",
@@ -4204,13 +4343,16 @@ const tr: Translations = {
     benchmarkValueTemplate: "FUZE {id} — Kalıcı entegrasyon vs rakip yeniden uygulama döngüleri",
 
     tierLadderTitle: "FUZE seviye merdiveni — her seviye kalıcıdır",
-    tierLadderSubtitle: "Her adım antimikrobiyal taban çizgisinin üstüne yeni bir FUZE performans katmanı ekler",
+    tierLadderSubtitle:
+      "Her adım antimikrobiyal taban çizgisinin üstüne yeni bir FUZE performans katmanı ekler",
     validatedByLabel: "Doğrulayan",
     selectedBadge: "Seçildi",
-    tierLadderFooter: "Aşağıdaki aktif karşılaştırma haline getirmek için herhangi bir seviyeye tıklayın. Hangi seviyeyi seçerseniz seçin, metre başı maliyet tüm yıkama ömrü boyunca sabit kalır — FUZE'de yıkama başı veya döngü başı fiyatlandırma yoktur.",
+    tierLadderFooter:
+      "Aşağıdaki aktif karşılaştırma haline getirmek için herhangi bir seviyeye tıklayın. Hangi seviyeyi seçerseniz seçin, metre başı maliyet tüm yıkama ömrü boyunca sabit kalır — FUZE'de yıkama başı veya döngü başı fiyatlandırma yoktur.",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
-    millAppliedNote: "Her iki ürün de fabrikada uygulanır. Müşteriye sevk edilmiş bir giysiye yeniden uygulanamazlar. Onları ayıran şey",
+    millAppliedNote:
+      "Her iki ürün de fabrikada uygulanır. Müşteriye sevk edilmiş bir giysiye yeniden uygulanamazlar. Onları ayıran şey",
     millAppliedNoteEmphasis: "yıkama iddiasının üçüncü taraf doğrulamalı olup olmaması",
     costPerMeterLabel: "Metre başına maliyet",
     washClaimLabel: "Yıkama iddiası",
@@ -4222,7 +4364,8 @@ const tr: Translations = {
     costDifferenceLabel: "FUZE {id} maliyet farkı:",
     cheaperThanTemplate: "{competitor}'a göre {delta}/m daha ucuz",
     premiumForTemplate: "{washes}-yıkama üçüncü taraf doğrulaması için +{delta}/m prim",
-    priceMatchText: "fiyat eşleşmesi — sohbeti kimyaya, sızıntıya ve doğrulanmış yıkama verilerine yönlendirin",
+    priceMatchText:
+      "fiyat eşleşmesi — sohbeti kimyaya, sızıntıya ve doğrulanmış yıkama verilerine yönlendirin",
     defendHeader: "Marka görüşmesinde gerçekten savunabilecekleriniz",
 
     meetUsTitle: "Bizimle doğru testte buluşun",
@@ -4278,7 +4421,8 @@ const tr: Translations = {
     binderKeptFromWater: "Suya gitmeyen bağlayıcı",
     totalDischargeEliminated: "Elenen toplam deşarj",
     carbonReductionLabel: "Tahmini karbon ayak izi azalması",
-    carbonReductionNote: "Elenen bağlayıcı üretimi, kürleme enerjisi ve azaltılmış kimya üretiminden",
+    carbonReductionNote:
+      "Elenen bağlayıcı üretimi, kürleme enerjisi ve azaltılmış kimya üretiminden",
     compositeScoreLabel: "Çevresel Bileşik Skor",
     competitorToxicityHeader: "Rakip Sucul ve Çevresel Toksisite",
 
@@ -4287,7 +4431,8 @@ const tr: Translations = {
     competitorAppsTemplate: "{product} — {n} Uygulama Gerekli{s}",
     appLabel: "Uyg.",
     lifetimeProtection: "Ömür Boyu EPA Koruması — Tek Uygulama",
-    retreatmentNote: "Her yeniden işlem soyma, kimya + bağlayıcı yeniden uygulama ve yeniden kürleme gerektirir — fabrika maliyetini, atığı ve çevresel deşarjı artırır",
+    retreatmentNote:
+      "Her yeniden işlem soyma, kimya + bağlayıcı yeniden uygulama ve yeniden kürleme gerektirir — fabrika maliyetini, atığı ve çevresel deşarjı artırır",
 
     saveTemplate: "{amount}/m tasarruf",
     trueCostWinner: "Gerçek Maliyet Kazananı",
@@ -4296,7 +4441,8 @@ const tr: Translations = {
     lifetimeApprovalLabel: "Tek Ömür Boyu Onay",
 
     epaComparisonTitle: "EPA Kayıt Karşılaştırması",
-    epaComparisonSubtitle: "Birçok rakip ürün, on yıllar önce çok daha az katı etkinlik ve toksisite standartları altında kaydedildi.",
+    epaComparisonSubtitle:
+      "Birçok rakip ürün, on yıllar önce çok daha az katı etkinlik ve toksisite standartları altında kaydedildi.",
     epaRegNumLabel: "EPA Reg #:",
     epaFirstRegLabel: "İlk kayıt:",
     epaYearsAgoTemplate: "({n} yıl önce)",
@@ -4313,7 +4459,8 @@ const tr: Translations = {
     curingRequiredLabel: "Kürleme Gerekli:",
     heavyMetalLeachLabel: "Ağır Metal Sızıntısı:",
     zeroValue: "Sıfır",
-    fuzeEpaNote: "FUZE, EPA-doğrulamalı ömür boyu dayanıklılığa sahip tek antimikrobiyal tekstil işlemidir. Tek uygulama, bağlayıcı yok, kürleme yok, çevresel deşarj yok.",
+    fuzeEpaNote:
+      "FUZE, EPA-doğrulamalı ömür boyu dayanıklılığa sahip tek antimikrobiyal tekstil işlemidir. Tek uygulama, bağlayıcı yok, kürleme yok, çevresel deşarj yok.",
     regContextHeader: "Mevzuat Bağlamı",
 
     fullCompetitorTitle: "Tam Rakip EPA Sicili",
@@ -4327,12 +4474,14 @@ const tr: Translations = {
     colLink: "Bağlantı",
     viewLink: "Görüntüle",
 
-    selectCompetitorPlaceholder: "Çevresel yer değiştirme analizini oluşturmak için yukarıdan bir rakip ürün seçin",
+    selectCompetitorPlaceholder:
+      "Çevresel yer değiştirme analizini oluşturmak için yukarıdan bir rakip ürün seçin",
   },
 
   sustainabilityPage: {
     heroTitle: "FUZE Sürdürülebilirlik Etki Hesaplayıcı",
-    heroSubtitle: "FUZE'ye geçişin çevresel faydasını ölçün — ESG raporları, marka pazarlaması ve hangtag iddiaları için.",
+    heroSubtitle:
+      "FUZE'ye geçişin çevresel faydasını ölçün — ESG raporları, marka pazarlaması ve hangtag iddiaları için.",
 
     configTitle: "Karşılaştırmanızı Yapılandırın",
     currentAntimicrobial: "Mevcut Antimikrobiyal",
@@ -4343,7 +4492,8 @@ const tr: Translations = {
     annualProduction: "Yıllık Üretim (m)",
 
     exportTitle: "Sürdürülebilirlik + Rekabet İstihbarat Raporunu Dışa Aktar",
-    exportSubtitle: "Tam rakip incelemeleri, EPA verileri ve çevresel etki analiziyle markalı, PDF'e hazır rapor oluşturun.",
+    exportSubtitle:
+      "Tam rakip incelemeleri, EPA verileri ve çevresel etki analiziyle markalı, PDF'e hazır rapor oluşturun.",
     generating: "Oluşturuluyor...",
     exportSingleTemplate: "{product} vs FUZE Dışa Aktar",
     exportAll: "Tüm Rakipleri Dışa Aktar",
@@ -4361,7 +4511,8 @@ const tr: Translations = {
     sustainabilityScore: "Sürdürülebilirlik Skoru",
     versusTemplate: "vs {product}",
     co2SavedLabel: "Metre Başına Tasarruf Edilen CO₂",
-    co2BreakdownTemplate: "Elenen bağlayıcı üretiminden ({binder}g), kürleme enerjisinden ({curing}g), kimyadan ({chem}g)",
+    co2BreakdownTemplate:
+      "Elenen bağlayıcı üretiminden ({binder}g), kürleme enerjisinden ({curing}g), kimyadan ({chem}g)",
     waterSavedLabel: "Metre Başına Tasarruf Edilen Su",
     waterSavedNote: "Kirli atık su üretilmedi — FUZE üretimi ve uygulaması sıfır atık su yaratır",
     energySavedLabel: "Metre Başına Fabrika Enerji Tasarrufu",
@@ -4382,7 +4533,8 @@ const tr: Translations = {
     recyclableLabel: "Geri Dönüştürülebilir",
     notRecyclableLabel: "Geri Dönüştürülemez",
     sb707Header: "California SB 707 — Sorumlu Tekstil Geri Kazanım Yasası",
-    sb707Body: "Tekstil üreticilerinin toplama ve geri dönüşüm programlarını finanse etmesini ve uygulamasını gerektirir. Temiz lif geri kazanımını engelleyen kimyasal bağlayıcılar ve kürleme maddeleri uyum riski ve artan üretici sorumluluğu ücretleri yaratır. FUZE ile işlenmiş tekstiller tamamen geri dönüştürülebilir kalır.",
+    sb707Body:
+      "Tekstil üreticilerinin toplama ve geri dönüşüm programlarını finanse etmesini ve uygulamasını gerektirir. Temiz lif geri kazanımını engelleyen kimyasal bağlayıcılar ve kürleme maddeleri uyum riski ve artan üretici sorumluluğu ücretleri yaratır. FUZE ile işlenmiş tekstiller tamamen geri dönüştürülebilir kalır.",
 
     stage1Nav: "Kimya Tesisi",
     stage2Nav: "Fabrika Uygulaması",
@@ -4404,7 +4556,8 @@ const tr: Translations = {
     synthesisLabel: "kg CO₂ — Sentez",
     synthesisNote: "Ürün formülasyonu, harmanlama",
     fuzeMfgHeader: "FUZE Üretim Profili",
-    fuzeMfgBody: "1m² masada 30 amperlik sıvı lazer ablasyon. Geri dönüştürülmüş elektronik hammadde. Güneş kapasiteli.",
+    fuzeMfgBody:
+      "1m² masada 30 amperlik sıvı lazer ablasyon. Geri dönüştürülmüş elektronik hammadde. Güneş kapasiteli.",
     fuzeMfgEmph: "Sıfır kimyasal. Sıfır atık. Sıfır VOC. Sıfır proses suyu.",
 
     stage2Title: "Aşama 2: Tekstil Fabrikası Uygulaması",
@@ -4422,7 +4575,8 @@ const tr: Translations = {
     offGassingRequired: "Gaz çıkışı gerekli",
     zeroOffGassing: "Sıfır gaz çıkışı",
     fuzeAppHeader: "FUZE Uygulama Profili",
-    fuzeAppBody: "Mevcut boyahane, çektirme veya sprey ekipmanına entegre olur. Sıfır ek adım. Ortam sıcaklığında bağlanır.",
+    fuzeAppBody:
+      "Mevcut boyahane, çektirme veya sprey ekipmanına entegre olur. Sıfır ek adım. Ortam sıcaklığında bağlanır.",
     noBinder: "Bağlayıcı yok.",
     noCuring: "Kürleme yok.",
     noEnergy: "Enerji yok.",
@@ -4439,9 +4593,11 @@ const tr: Translations = {
     treatmentEnergyNote: "Pompalar, reaktörler, filtrasyon",
     whatThisCovers: "Bu neyi kapsıyor:",
     aboutWashTemplate: "Şu {n}-yıkama rakamı hakkında:",
-    epaRegistersBody: "EPA aktif maddeyi pestisit olarak kaydeder. EPA herhangi bir yıkama sayısını doğrulamaz veya sertifikalamaz. {product} için {n}-yıkama iddiası {company} tarafından kendi yayımıdır —",
+    epaRegistersBody:
+      "EPA aktif maddeyi pestisit olarak kaydeder. EPA herhangi bir yıkama sayısını doğrulamaz veya sertifikalamaz. {product} için {n}-yıkama iddiası {company} tarafından kendi yayımıdır —",
     noEpaRegHeader: "EPA kaydı yok.",
-    noEpaRegBody: "antimikrobiyal olarak federal düzeyde kayıtlı değildir. Bu ürünü pazarlamada \"antimikrobiyal\" olarak tanımlayan markalar FIFRA riskine maruz kalır.",
+    noEpaRegBody:
+      'antimikrobiyal olarak federal düzeyde kayıtlı değildir. Bu ürünü pazarlamada "antimikrobiyal" olarak tanımlayan markalar FIFRA riskine maruz kalır.',
     competitorTrueCost: "{product} Gerçek Maliyet/Metre",
     antimicrobialLine: "Antimikrobiyal:",
     wastewaterLine: "+ Atık su arıtma:",
@@ -4468,7 +4624,8 @@ const tr: Translations = {
     zeroLeaching: "Sıfır sızıntı.",
     zeroMicroplastic: "Sıfır mikroplastik.",
     zeroMunicipalBurden: "Sıfır belediye yükü.",
-    fuzeConsumerBody: "FUZE metamateryali ev yıkama suyuna sızmaz. Bağlayıcı yok = polimer dökülmesi yok. Belediye su tesislerinde sıfır arıtma maliyeti.",
+    fuzeConsumerBody:
+      "FUZE metamateryali ev yıkama suyuna sızmaz. Bağlayıcı yok = polimer dökülmesi yok. Belediye su tesislerinde sıfır arıtma maliyeti.",
 
     per10kHeaderTemplate: "10.000 Giysi Başına — {product}'tan FUZE'ye Geçiş",
     kgCo2: "kg CO₂",
@@ -4483,22 +4640,28 @@ const tr: Translations = {
     totalTrueCostSavings: "Toplam gerçek maliyet tasarrufu",
 
     annualImpactTemplate: "Yılda {n} Metre Üretimde Yıllık Marka Etkisi",
-    annualImpactSubtitle: "Markanızın ESG raporlarında, sürdürülebilirlik beyanlarında ve pazarlama materyallerinde kullanabileceği rakamlar.",
+    annualImpactSubtitle:
+      "Markanızın ESG raporlarında, sürdürülebilirlik beyanlarında ve pazarlama materyallerinde kullanabileceği rakamlar.",
 
     productionProfileTitle: "FUZE Üretim Sürdürülebilirlik Profili",
     productionProfileSubtitle: "FUZE nasıl üretilir — ve bu markanız için neden önemlidir.",
     recycledMetalSource: "Geri Dönüşüm Metal Kaynağı",
-    recycledMetalNote: "Elektronik atık akışlarından geri kazanılan metallerden sentezlenen yüksek yoğunluklu allotrop. Yeni madencilik gerekmez.",
+    recycledMetalNote:
+      "Elektronik atık akışlarından geri kazanılan metallerden sentezlenen yüksek yoğunluklu allotrop. Yeni madencilik gerekmez.",
     laserSynthesis: "Lazer Sentezi",
-    laserSynthesisNote: "30 amperlik lazer, metamateryal üretimi için tek enerji kaynağıdır. Isı yok, basınç yok, kimyasal reaksiyon yok. Sadece fizik.",
+    laserSynthesisNote:
+      "30 amperlik lazer, metamateryal üretimi için tek enerji kaynağıdır. Isı yok, basınç yok, kimyasal reaksiyon yok. Sadece fizik.",
     pureWater: "%99.98 Saf Su",
-    pureWaterNote: "Ürün, FUZE metamateryal süspansiyonlu %99.98 deiyonize sudur. Bağlayıcı yok, yüzey aktif madde yok, stabilizatör yok, hiçbir katkı maddesi yok.",
+    pureWaterNote:
+      "Ürün, FUZE metamateryal süspansiyonlu %99.98 deiyonize sudur. Bağlayıcı yok, yüzey aktif madde yok, stabilizatör yok, hiçbir katkı maddesi yok.",
     closedLoopPackaging: "Kapalı Döngü Ambalaj",
-    closedLoopNote: "PET-1 geri dönüştürülebilir şişeler yeniden kullanım için iade edilir. Tek üretim atığı: periyodik DI su filtresi değişimi (tehlikesiz).",
+    closedLoopNote:
+      "PET-1 geri dönüştürülebilir şişeler yeniden kullanım için iade edilir. Tek üretim atığı: periyodik DI su filtresi değişimi (tehlikesiz).",
     producesZeroHeader: "FUZE Neyin Sıfırını Üretir:",
 
     appFlexTitle: "Fabrika Uygulama Esnekliği",
-    appFlexSubtitle: "FUZE mevcut sürecinize entegre olur — ekipman değişikliği yok, ek adım yok, ek enerji yok.",
+    appFlexSubtitle:
+      "FUZE mevcut sürecinize entegre olur — ekipman değişikliği yok, ek adım yok, ek enerji yok.",
 
     pricingLink: "Fiyatlandırma ve Çevresel Karşılaştırma Aracı →",
     exportReportTemplate: "{product} vs FUZE Raporu Dışa Aktar",
@@ -4508,7 +4671,8 @@ const tr: Translations = {
     backLink: "← FUZE Temellerine Geri Dön",
     eyebrow: "Neleri iddia edebilirsiniz",
     pageTitle: "FUZE ile işlenmiş kumaş için savunulabilir marka iddiaları",
-    pageIntro: "Uyum ekipleri, marka pazarlaması ve hangtag metni için referans. Üç kategori: ürün iddiaları, sürdürülebilirlik iddiaları ve sertifikasyon iddiaları. Her satır şu şekilde derecelendirilir:",
+    pageIntro:
+      "Uyum ekipleri, marka pazarlaması ve hangtag metni için referans. Üç kategori: ürün iddiaları, sürdürülebilirlik iddiaları ve sertifikasyon iddiaları. Her satır şu şekilde derecelendirilir:",
     introCiteFreely: "serbestçe alıntıla",
     introWithData: "seviyeye özel veriyle alıntıla",
     introAvoid: "kaçın",
@@ -4520,7 +4684,8 @@ const tr: Translations = {
     badgeWithData: "Veriyle",
     badgeAvoid: "Kaçın",
     fifraTitle: "FIFRA hakkında bir not",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) Birleşik Devletler'de antimikrobiyal iddiaları yönetir. İşlenmiş ürün muafiyeti, ayrı bir ürün düzeyi EPA kaydı olmadan \"antimikrobiyal ile işlenmiş\" gibi tanımlayıcı iddialara izin verir, ancak belirli patojen iddiaları (\"E. coli'nin %99.9'unu öldürür\") aktif maddenin kaydına bağlı test verileri gerektirir. Bu sayfa rehberdir, hukuki danışmanlık değildir — önerilen pazarlama metnini yayınlanmadan önce kendi uyum ekibinizle gözden geçirin.",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) Birleşik Devletler\'de antimikrobiyal iddiaları yönetir. İşlenmiş ürün muafiyeti, ayrı bir ürün düzeyi EPA kaydı olmadan "antimikrobiyal ile işlenmiş" gibi tanımlayıcı iddialara izin verir, ancak belirli patojen iddiaları ("E. coli\'nin %99.9\'unu öldürür") aktif maddenin kaydına bağlı test verileri gerektirir. Bu sayfa rehberdir, hukuki danışmanlık değildir — önerilen pazarlama metnini yayınlanmadan önce kendi uyum ekibinizle gözden geçirin.',
     backToBasics: "FUZE Temellerine Geri Dön",
     seeCerts: "Sertifikasyon yığınını gör",
   },
@@ -4529,12 +4694,14 @@ const tr: Translations = {
     backToFabric: "← Kumaşa Geri Dön",
     emailToCustomer: "Müşteriye E-posta",
     notSafeExternal: "⚠ Harici Olarak Gönderilmesi Güvenli Değil",
-    notSafeBody: "Bu rapor, müşterinin gönderimi tanıyabilmesi için gereken tanımlama bilgilerini içermiyor. E-postadan önce kumaş kaydında bunları doldurun:",
+    notSafeBody:
+      "Bu rapor, müşterinin gönderimi tanıyabilmesi için gereken tanımlama bilgilerini içermiyor. E-postadan önce kumaş kaydında bunları doldurun:",
     editFabricRecord: "→ Kumaş kaydını düzenle",
 
     coverEyebrow: "FUZE Biotech · Uygulama ve Doğrulama Raporu",
     coverTitle: "FUZE İşlem Reçetesi ve Doğrulaması",
-    issuedTemplate: "Yayım {date} · Belge önerilen banyo reçetesini, kurum içi pad/dry doğrulamasını ve bağımsız laboratuvar ICP doğrulamasını kapsar.",
+    issuedTemplate:
+      "Yayım {date} · Belge önerilen banyo reçetesini, kurum içi pad/dry doğrulamasını ve bağımsız laboratuvar ICP doğrulamasını kapsar.",
 
     preparedForHeader: "Hazırlanan",
     brandLabel: "Marka",
@@ -4553,19 +4720,25 @@ const tr: Translations = {
     executiveSummaryHeader: "Yönetici Özeti",
     summaryValidatedPrefix: "FUZE Biotech şunu doğruladı:",
     summaryFuzeTier: "FUZE",
-    summaryTreatmentSuffix: "işlemiyle uyumluluk için, tescilli metamateryal antimikrobiyal finiş sistemi kullanılarak. Aşağıdaki reçete, ölçülen likör pickup'ından türetildi:",
+    summaryTreatmentSuffix:
+      "işlemiyle uyumluluk için, tescilli metamateryal antimikrobiyal finiş sistemi kullanılarak. Aşağıdaki reçete, ölçülen likör pickup'ından türetildi:",
     summaryOnBenchTest: "bench testte",
-    summaryApplicationDetails: "ve oda sıcaklığında standart tekstil finiş ekipmanı (pad-dry-cure) ile uygulanır, yardımcı madde, bağlayıcı veya durulama adımı gerekmez.",
+    summaryApplicationDetails:
+      "ve oda sıcaklığında standart tekstil finiş ekipmanı (pad-dry-cure) ile uygulanır, yardımcı madde, bağlayıcı veya durulama adımı gerekmez.",
     summaryBenchDepositPrefix: "Kurum içi bench doğrulaması depozit etti:",
     summaryBenchExpectedPrefix: "şu beklenen hedefe karşı:",
-    summaryBenchAffinityTemplate: "kumaş üzerinde (%{n} afinite), reçetenin standart operasyonel toleransta seviyeyi tutturduğunu doğrular.",
-    summaryThirdPartyLab: "Üçüncü taraf bir laboratuvar, işlenmiş numune üzerindeki FUZE depozitini bağımsız olarak ölçtü ve reçetenin üretime hazır olduğunu doğruladı (bkz. Bölüm 5).",
-    summaryComplianceLine: "FUZE; OEKO-TEX Standard 100 Class I, bluesign® onaylı, EPA kayıtlı ve PFAS içermez. FUZE metamateryali standart tekstil finiş sürecinde liflere elementel olarak bağlanır.",
+    summaryBenchAffinityTemplate:
+      "kumaş üzerinde (%{n} afinite), reçetenin standart operasyonel toleransta seviyeyi tutturduğunu doğrular.",
+    summaryThirdPartyLab:
+      "Üçüncü taraf bir laboratuvar, işlenmiş numune üzerindeki FUZE depozitini bağımsız olarak ölçtü ve reçetenin üretime hazır olduğunu doğruladı (bkz. Bölüm 5).",
+    summaryComplianceLine:
+      "FUZE; OEKO-TEX Standard 100 Class I, bluesign® onaylı, EPA kayıtlı ve PFAS içermez. FUZE metamateryali standart tekstil finiş sürecinde liflere elementel olarak bağlanır.",
 
     recommendedRecipeHeader: "Önerilen Reçete",
     recipeFor100L: "Her",
     recipeMixIn: "banyo için, karıştırın:",
-    recipeOfFuzeStockTemplate: "FUZE stoğu ({stock} mg/L) ile DI suyu, hacme. Bu, şu banyo konsantrasyonunu verir:",
+    recipeOfFuzeStockTemplate:
+      "FUZE stoğu ({stock} mg/L) ile DI suyu, hacme. Bu, şu banyo konsantrasyonunu verir:",
     recipeYieldTemplate: "ki bu şunu depozit eder:",
     recipeOnFabricTemplate: "kumaşta — Seviye",
     methodLabel: "Yöntem:",
@@ -4581,18 +4754,23 @@ const tr: Translations = {
     derivedFromBenchTemplate: "Doğrulanmış bench testinden türetildi",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "Bu kumaş için dosyada doğrulanmış bench test yok.",
-    noBenchTestBody: "Bu bölümün doldurulabilmesi için ölçülmüş pickup % değeri elde etmek üzere Reçete Hesaplayıcı'yı çalıştırın.",
+    noBenchTestBody:
+      "Bu bölümün doldurulabilmesi için ölçülmüş pickup % değeri elde etmek üzere Reçete Hesaplayıcı'yı çalıştırın.",
 
     productionScaleHeader: "Gerekli FUZE (Üretim Banyo Boyutları)",
-    productionScaleNoteTemplate: "FUZE stoğu {stock} mg/L. Rakamlar %{pickup} ölçülmüş pickup için kesindir — hat koşullarınız pickup'ı ±2 yüzde puanından fazla değiştirirse yeniden çalıştırın.",
+    productionScaleNoteTemplate:
+      "FUZE stoğu {stock} mg/L. Rakamlar %{pickup} ölçülmüş pickup için kesindir — hat koşullarınız pickup'ı ±2 yüzde puanından fazla değiştirirse yeniden çalıştırın.",
     colBathSize: "Banyo Boyutu",
     fuzeStockLabel: "FUZE stoğu",
     bathPpmLabel: "banyo:",
     fabricPpmLabel: "kumaş:",
-    bathTopupNote: "Banyoyu, banyo boyutu sütun başlığına ulaşmak için DI suyu ile takviye edin. Örnek: F1'de 200 L banyo için, listelenen mL FUZE stoğunu DI suyu ile toplam hacim 200 L olana kadar karıştırın.",
+    bathTopupNote:
+      "Banyoyu, banyo boyutu sütun başlığına ulaşmak için DI suyu ile takviye edin. Örnek: F1'de 200 L banyo için, listelenen mL FUZE stoğunu DI suyu ile toplam hacim 200 L olana kadar karıştırın.",
     unitReference: "Birim referansı:",
-    unitReferenceBody: "banyo ppm = banyo suyunun L'si başına mg FUZE metamateryal. Kumaş ppm = kuru kumaşın kg'ı başına mg (OWF, kumaş ağırlığı üzerine). 1 ppm = 1 mg/kg = %0.0001.",
-    matrixUnavailable: "Gerekli FUZE matrisi mevcut değil — doğrulanmış bench testten ölçülmüş pickup % gerektirir.",
+    unitReferenceBody:
+      "banyo ppm = banyo suyunun L'si başına mg FUZE metamateryal. Kumaş ppm = kuru kumaşın kg'ı başına mg (OWF, kumaş ağırlığı üzerine). 1 ppm = 1 mg/kg = %0.0001.",
+    matrixUnavailable:
+      "Gerekli FUZE matrisi mevcut değil — doğrulanmış bench testten ölçülmüş pickup % gerektirir.",
 
     inHouseValidationHeader: "Kurum İçi Doğrulama",
     benchTestLabel: "Bench Testi",
@@ -4616,8 +4794,10 @@ const tr: Translations = {
     colFuzeOnFabric: "Kumaşta FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "Yöntem",
-    icpExplainer: "ICP-OES sonuçları elementel FUZE metamateryal olarak ifade edilir. Katı kumaşta, ppm ve mg/kg sayısal olarak eşdeğerdir (1 ppm = 1 kg kumaş başına 1 mg).",
-    noLabResults: "Bu kumaş için henüz dosyada üçüncü taraf laboratuvar ICP sonucu yok. Bench doğrulaması (Bölüm 5) reçetenin mevcut kanıtıdır.",
+    icpExplainer:
+      "ICP-OES sonuçları elementel FUZE metamateryal olarak ifade edilir. Katı kumaşta, ppm ve mg/kg sayısal olarak eşdeğerdir (1 ppm = 1 kg kumaş başına 1 mg).",
+    noLabResults:
+      "Bu kumaş için henüz dosyada üçüncü taraf laboratuvar ICP sonucu yok. Bench doğrulaması (Bölüm 5) reçetenin mevcut kanıtıdır.",
     antibacterialHeader: "Antibakteriyel etkinlik (üçüncü taraf)",
     reductionLabel: "azalma",
     activityLabel: "A =",
@@ -4630,22 +4810,29 @@ const tr: Translations = {
     portalStepsIntro: "Önümüzdeki ay bulmak için:",
     portalStep1: "Açın:",
     portalStep2a: "Bu raporun gönderildiği e-postayla giriş yapın. Henüz şifreniz yoksa tıklayın:",
-    portalStep2b: "\"Şifremi unuttum / Şifre belirle\"",
+    portalStep2b: '"Şifremi unuttum / Şifre belirle"',
     portalStep2c: "ve size tek kullanımlık bir bağlantı göndereceğiz.",
     portalStep3: "Kenar çubuğunda açın:",
-    portalStep3Tail: "— raporlarınız en yeniden en eskiye sıralanır ve müşteri referansınız, ürün numaranız veya FUZE numaranızla aranabilir.",
-    portalStep4: "Bu raporu ileten e-postadaki indirme bağlantısı 90 gün boyunca aktif kalır; sonrasında, yeni laboratuvar sonuçlarını da içeren güncel bir kopya almak için giriş yapın.",
-    troubleLoggingIn: "Giriş sorunu mu? Bu raporun geldiği e-postaya yanıt verin — FUZE hesap yöneticinize iletilir.",
+    portalStep3Tail:
+      "— raporlarınız en yeniden en eskiye sıralanır ve müşteri referansınız, ürün numaranız veya FUZE numaranızla aranabilir.",
+    portalStep4:
+      "Bu raporu ileten e-postadaki indirme bağlantısı 90 gün boyunca aktif kalır; sonrasında, yeni laboratuvar sonuçlarını da içeren güncel bir kopya almak için giriş yapın.",
+    troubleLoggingIn:
+      "Giriş sorunu mu? Bu raporun geldiği e-postaya yanıt verin — FUZE hesap yöneticinize iletilir.",
 
     appendixHeader: "Ek",
     fuzeCompliance: "FUZE uyumu",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® onaylı · EPA kayıtlı (federal) · California EPA onaylı (Q1 2026) · PFAS içermez.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® onaylı · EPA kayıtlı (federal) · California EPA onaylı (Q1 2026) · PFAS içermez.",
     testStandards: "Test standartları",
-    testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES laboratuvar yöntemine göre.",
+    testStandardsBody:
+      "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES laboratuvar yöntemine göre.",
     issuedBy: "Yayımlayan",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "Belge sürümü",
-    documentVersionTemplate: "Canlı rapor — her indirmede Atlas veritabanından yeniden oluşturulur. Bench testi {testNum} · pickup %{pickup}.",
+    documentVersionTemplate:
+      "Canlı rapor — her indirmede Atlas veritabanından yeniden oluşturulur. Bench testi {testNum} · pickup %{pickup}.",
     footerTemplate: "FUZE Atlas · Uygulama Raporu ·",
     printedTemplate: "Yazdırıldı {date}",
   },
@@ -4672,7 +4859,8 @@ const tr: Translations = {
     step8Title: "Gözden Geçir ve Kaydet → ICP",
     step8Desc: "Reçeteleri onayla, kaydet, ICP için torbala ve etiketle",
 
-    step1Intro: "Bu bench testini Atlas'ta zaten bulunan bir kumaşa bağlayın. Burada değilse, serbest metin etiketi girin.",
+    step1Intro:
+      "Bu bench testini Atlas'ta zaten bulunan bir kumaşa bağlayın. Burada değilse, serbest metin etiketi girin.",
     linkedFabricLabel: "Bağlı kumaş",
     freeTextLabel: "Veya serbest metin etiketi *",
     freeTextPlaceholder: "örn. 180 gsm French Terry · Pamuk",
@@ -4696,14 +4884,16 @@ const tr: Translations = {
     liquorRatioLabel: "Likör oranı",
 
     pickupHeader: "💧 Kuru-ıslak pickup — üçlü çalıştırın",
-    pickupRunHelp: "* Çalıştırma 1 gerekli. Çalıştırma 2 ve 3 şiddetle önerilir — ortalamadan >10% sapan herhangi bir çalıştırma numuneyi işaretler.",
+    pickupRunHelp:
+      "* Çalıştırma 1 gerekli. Çalıştırma 2 ve 3 şiddetle önerilir — ortalamadan >10% sapan herhangi bir çalıştırma numuneyi işaretler.",
     meanPickupTemplate: "Ortalama pickup ({n} çalıştırma{s})",
     meanPickupNote: "Tüm banyo reçete hesaplamaları için kullanılır",
     maxDeviationLabel: "Maks. çalıştırma sapması",
 
     bathPrepHeader: "🧪 Bench test banyosunu hazırlayın",
     bathReservoirNote: "Tipik bench testi kullanır:",
-    bathReservoirNoteAfter: "rezervuar için. Numune malzemeniz azsa, daha küçük 0.5 L partiler uygundur.",
+    bathReservoirNoteAfter:
+      "rezervuar için. Numune malzemeniz azsa, daha küçük 0.5 L partiler uygundur.",
     targetTierLabel: "Hedef seviye",
     bathVolumeLabel: "Banyo hacmi (rezervuar)",
     recipeMeasureLabel: "Reçete — bunları tam olarak ölçün",
@@ -4754,7 +4944,8 @@ const tr: Translations = {
     skipBrand: "Bu markayı atla →",
 
     setFromAddressHeader: "Göndermeden önce giden Kimden: adresinizi ayarlayın",
-    setFromAddressBody: "Bu yapılmadan, giden e-posta jenerik FUZE Atlas bildirim adresinden gönderilir ve yanıtlar gelen kutunuza gelmez.",
+    setFromAddressBody:
+      "Bu yapılmadan, giden e-posta jenerik FUZE Atlas bildirim adresinden gönderilir ve yanıtlar gelen kutunuza gelmez.",
     currentlyLabel: "Şu anda:",
     openProfile: "Profili Aç",
   },
@@ -5016,7 +5207,8 @@ const tr: Translations = {
     linkNone: "— yok —",
 
     step2Heading: "2. Cihaz kurulum anlık görüntüsü",
-    step2Help: "Bu ölçümler testle birlikte kaydedilir, böylece çoğaltabilir veya birimler arasında karşılaştırabiliriz. Varsayılanlar standart Solaris bench'ten alınır.",
+    step2Help:
+      "Bu ölçümler testle birlikte kaydedilir, böylece çoğaltabilir veya birimler arasında karşılaştırabiliriz. Varsayılanlar standart Solaris bench'ten alınır.",
     deviceNameLabel: "Cihaz adı",
     bulbWattsLabel: "Ampul gücü (W)",
     bulbTypeLabel: "Ampul türü",
@@ -5033,9 +5225,11 @@ const tr: Translations = {
     sampleIntervalLabel: "Örnekleme aralığı (ms)",
 
     step3Heading: "3. Temel çalıştırma (işlenmemiş kontrol)",
-    step3Help: "Cihazı aynı yapı/renkte İŞLENMEMİŞ bir kumaşla veya kumaşsız çalıştırın. Bu bizim karşılaştırma çizgimizdir.",
+    step3Help:
+      "Cihazı aynı yapı/renkte İŞLENMEMİŞ bir kumaşla veya kumaşsız çalıştırın. Bu bizim karşılaştırma çizgimizdir.",
     step4Heading: "4. İşlenmiş çalıştırma (FUZE uygulanmış)",
-    step4Help: "Cihazı seçilen seviyede FUZE ile işlenmiş kumaşla çalıştırın. Seri formatı temelle eşleşir.",
+    step4Help:
+      "Cihazı seçilen seviyede FUZE ile işlenmiş kumaşla çalıştırın. Seri formatı temelle eşleşir.",
     csvFormatLine: "Pi'den CSV yapıştırın VEYA manuel girin. Format:",
     csvFormatExample: "t_sn, plakaA_C, plakaB_C, hava_C, nem_yuzde",
     csvFormatHint: "Başlık satırı opsiyonel. 10 dk için 1 Hz'de Pi örneklemesi = 600 satır.",
@@ -5070,7 +5264,8 @@ const tr: Translations = {
     crumbDashboard: "Gösterge Paneli",
     crumbHere: "Distribütör Belgeleri",
     pageTitle: "Distribütör Belge Yönetimi",
-    pageSubtitle: "Distribütörler için C of A, BOL, gümrük ve lojistik belgeleri oluşturun, yükleyin ve yönetin",
+    pageSubtitle:
+      "Distribütörler için C of A, BOL, gümrük ve lojistik belgeleri oluşturun, yükleyin ve yönetin",
 
     btnNewDocument: "+ Yeni Belge",
     btnCancel: "İptal",
@@ -5082,7 +5277,8 @@ const tr: Translations = {
     errorFailedCreate: "Belge oluşturulamadı",
 
     formHeading: "Belge Kaydı Oluştur",
-    formHelp: "Belge ayrıntılarını doğrudan girin. Bu, distribütörün görebileceği bir veritabanı kaydı oluşturur. Yüklenmiş bir dosyanın URL'sini ekleyin veya yazdırma/e-posta için ayrıntıları doldurmak üzere boş bırakın.",
+    formHelp:
+      "Belge ayrıntılarını doğrudan girin. Bu, distribütörün görebileceği bir veritabanı kaydı oluşturur. Yüklenmiş bir dosyanın URL'sini ekleyin veya yazdırma/e-posta için ayrıntıları doldurmak üzere boş bırakın.",
     labelDistributor: "Distribütör *",
     placeholderDistributor: "Distribütör seçin...",
     labelDocType: "Belge Türü *",
@@ -5152,7 +5348,8 @@ const tr: Translations = {
   consumptionAdmin: {
     loading: "Tüketim verileri yükleniyor...",
     pageTitle: "Tüketim ve Yeniden Sipariş",
-    pageSubtitle: "Fabrika FUZE kullanımını, öngörülen tükenme tarihlerini ve otomatik yeniden sipariş tetikleyicilerini takip edin",
+    pageSubtitle:
+      "Fabrika FUZE kullanımını, öngörülen tükenme tarihlerini ve otomatik yeniden sipariş tetikleyicilerini takip edin",
 
     btnNewOrder: "+ Yeni Sipariş",
     btnLogUsage: "+ Kullanım Kaydet",
@@ -5310,7 +5507,8 @@ const tr: Translations = {
     crumbWizard: "BD Sihirbazı",
     crumbHere: "Marka Keşfi",
     pageTitle: "🌎 Dünya Çapında Marka Keşfi",
-    pageSubtitle: "Çoklu yapay zekâ motoru — Anthropic, OpenAI ve Grok üzerinden tekstil markalarını bulur ve doğrular, ardından her yeni markaya Apollo kişilerini otomatik olarak ekler; böylece BD Sihirbazı onları hemen kullanabilir.",
+    pageSubtitle:
+      "Çoklu yapay zekâ motoru — Anthropic, OpenAI ve Grok üzerinden tekstil markalarını bulur ve doğrular, ardından her yeni markaya Apollo kişilerini otomatik olarak ekler; böylece BD Sihirbazı onları hemen kullanabilir.",
 
     statTotalLabel: "Veritabanındaki Toplam Marka",
     backToWizard: "← Sihirbaza Dön",
@@ -5321,7 +5519,8 @@ const tr: Translations = {
     statsNetworkError: "Keşif istatistikleri yüklenirken ağ hatası oluştu.",
 
     autoEnrichTitle: "Otomatik zenginleştirme açık",
-    autoEnrichBody: "Burada oluşturulan her yeni markaya, alan adına göre Apollo kişi araması yoluyla 8'e kadar üst düzey kişi (kurucu / C-seviye / Başkan Yardımcısı / başkan / direktör) eklenir. BD Sihirbazı filtresi bu markaların hemen geçişine izin verir — ayrı bir zenginleştirme adımı gerekmez.",
+    autoEnrichBody:
+      "Burada oluşturulan her yeni markaya, alan adına göre Apollo kişi araması yoluyla 8'e kadar üst düzey kişi (kurucu / C-seviye / Başkan Yardımcısı / başkan / direktör) eklenir. BD Sihirbazı filtresi bu markaların hemen geçişine izin verir — ayrı bir zenginleştirme adımı gerekmez.",
 
     settingsHeading: "Keşif Ayarları",
     labelCategory: "Kategori",
@@ -5332,7 +5531,8 @@ const tr: Translations = {
     btnRunning: "Çalışıyor...",
     btnAllCategories: "🌍 Tüm Kategoriler",
 
-    runningBanner: "⏳ Anthropic + OpenAI + Grok üzerinden çoklu yapay zekâ keşfi çalışıyor... Kategori başına 30-60 saniye sürer.",
+    runningBanner:
+      "⏳ Anthropic + OpenAI + Grok üzerinden çoklu yapay zekâ keşfi çalışıyor... Kategori başına 30-60 saniye sürer.",
     errorPrefix: "❌",
     errorDefault: "Keşif başarısız",
 
@@ -5385,9 +5585,11 @@ const tr: Translations = {
     labFallback: "CTLA Laboratuvarları",
 
     requestedTestsLabel: "Talep Edilen Testler",
-    requestedTestsBody: "İşlem görmüş kumaş üzerinde Ag için ICP-MS niceliksel tayini. Mikrodalga destekli kral suyu çözündürmesi. Çözündürme başına 0,5 g. Kumaş gönderim numarası başına kumaş ağırlık bazında Ag içeriğini mg/kg (ppm) olarak raporlayın.",
+    requestedTestsBody:
+      "İşlem görmüş kumaş üzerinde Ag için ICP-MS niceliksel tayini. Mikrodalga destekli kral suyu çözündürmesi. Çözündürme başına 0,5 g. Kumaş gönderim numarası başına kumaş ağırlık bazında Ag içeriğini mg/kg (ppm) olarak raporlayın.",
     billingLabel: "Faturalama:",
-    billingBody: "Yukarıdaki Atlas PO kalemleriyle mutabakat sağlayabilmemiz için lütfen kumaş gönderim numarası başına fatura kesin.",
+    billingBody:
+      "Yukarıdaki Atlas PO kalemleriyle mutabakat sağlayabilmemiz için lütfen kumaş gönderim numarası başına fatura kesin.",
 
     manifestHeading: "Numune Manifestosu",
     colIndex: "#",
@@ -5447,7 +5649,8 @@ const tr: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "Dünya Çapında Envanter",
-    pageSubtitle: "Küresel FUZE stok seviyeleri, tüketim trendleri, etiket envanteri ve sevkiyat takibi — CFO/gösterge paneli görünümü.",
+    pageSubtitle:
+      "Küresel FUZE stok seviyeleri, tüketim trendleri, etiket envanteri ve sevkiyat takibi — CFO/gösterge paneli görünümü.",
     sidelineLead: "Kimin biteceğini hızlıca kontrol etmek mi istiyorsunuz?",
     sidelineLink: "Tüketim hızı / stok günü görünümünü aç →",
     updatedPrefix: "Güncellendi:",
@@ -5493,7 +5696,8 @@ const tr: Translations = {
     mobileBottlesCol: "Şişe",
 
     weeklyHeading: "Haftalık Tüketim (Son 12 Hafta)",
-    weeklySubtitle: "Teslim edilen siparişlerden haftalık sevk edilen litre, dünya envanterini azaltır",
+    weeklySubtitle:
+      "Teslim edilen siparişlerden haftalık sevk edilen litre, dünya envanterini azaltır",
     weeklyEmpty: "Son 12 haftada teslim edilmiş sipariş yok",
     weeklyOrders: "sipariş",
     weeklyAverage: "Haftalık Ortalama",
@@ -5505,7 +5709,8 @@ const tr: Translations = {
     summaryProjectedSub: "Haftalık ortalamaya dayalı",
 
     sourcesHeading: "Sevkiyat Kaynakları (Tüm Zamanlar)",
-    sourcesSubtitle: "FUZE siparişlerinin nereden gönderildiği — distribütörler ve doğrudan teslimat",
+    sourcesSubtitle:
+      "FUZE siparişlerinin nereden gönderildiği — distribütörler ve doğrudan teslimat",
     sourcesEmpty: "Henüz sevk edilmiş sipariş yok",
     sourcesOrders: "sipariş",
 
@@ -5704,7 +5909,8 @@ const tr: Translations = {
     crumbDashboard: "Gösterge Paneli",
     crumbHere: "Numune Denemeleri",
     pageTitle: "Numune Denemesi Yönetimi",
-    pageSubtitle: "Tüm fabrika numune denemesi taleplerini inceleyin, onaylayın, sevk edin ve takip edin",
+    pageSubtitle:
+      "Tüm fabrika numune denemesi taleplerini inceleyin, onaylayın, sevk edin ve takip edin",
 
     statTotal: "Toplam",
     statNeedsAction: "Aksiyon Gerekli",
@@ -5774,7 +5980,8 @@ const tr: Translations = {
     crumbPartners: "Marka Ortakları",
     crumbHere: "Kumaş Portföyü",
     titleSuffix: "— Kumaş Portföyü",
-    subtitle: "Bu marka için tüm fabrikalardaki tüm kumaşlar. {total} kumaştan {shown} tanesi gösteriliyor.",
+    subtitle:
+      "Bu marka için tüm fabrikalardaki tüm kumaşlar. {total} kumaştan {shown} tanesi gösteriliyor.",
     btnExportCsv: "⬇ CSV Dışa Aktar",
 
     searchPlaceholder: "Kumaş #, müşteri kodu, içerik ara…",
@@ -5815,7 +6022,8 @@ const tr: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · Kalite ve Laboratuvarlar",
     headerTitle: "ICP Numune Hazırlığı",
-    headerSubtitle: "Bir veya daha fazla FUZE ile işlem görmüş kumaş numunesi içeren bir CTLA gönderim paketi oluşturun. Tek PO tüm grubu kapsar; CTLA kumaş gönderim numarası başına fatura keser.",
+    headerSubtitle:
+      "Bir veya daha fazla FUZE ile işlem görmüş kumaş numunesi içeren bir CTLA gönderim paketi oluşturun. Tek PO tüm grubu kapsar; CTLA kumaş gönderim numarası başına fatura keser.",
     btnHowTo: "📋 Nasıl Yapılır (SOP)",
 
     stepPick: "Kumaşları seç",
@@ -5833,7 +6041,8 @@ const tr: Translations = {
     btnContinue: "Devam et →",
 
     step2Heading: "2. Kütüphaneden çektiğimiz kumaş detaylarını onaylayın",
-    step2Sub: "Bunlar doğrudan Atlas kumaş kaydından geliyor — yeniden yazmaya gerek yok. Aslında poşette olmayan satırları kaldırın veya daha fazla eklemek için geri dönün.",
+    step2Sub:
+      "Bunlar doğrudan Atlas kumaş kaydından geliyor — yeniden yazmaya gerek yok. Aslında poşette olmayan satırları kaldırın veya daha fazla eklemek için geri dönün.",
     colFuze: "FUZE #",
     colCustomerCode: "Müşteri kodu",
     colFactoryCode: "Fabrika kodu",
@@ -5845,10 +6054,12 @@ const tr: Translations = {
     btnBack: "← Geri",
 
     step3Heading: "3. FUZE uygulayın — banyoyu oluşturun, emdirin ve kurutun",
-    step3Sub: "Reçeteyi doğrudan bu kumaşın en son Reçete Tezgah Testinden çekin. FUZE kademesini ve banyo hacmini seçin — 30 ppm FUZE stok mL'sini + DI su mL'sini anında hesaplarız. Kayıtlı ayarlarda dikey mikro fulardan emdirin, odada kurutun, ardından SampleApplication'ı kaydetmek için Emdirme + kurutma tamamlandı'ya basın.",
+    step3Sub:
+      "Reçeteyi doğrudan bu kumaşın en son Reçete Tezgah Testinden çekin. FUZE kademesini ve banyo hacmini seçin — 30 ppm FUZE stok mL'sini + DI su mL'sini anında hesaplarız. Kayıtlı ayarlarda dikey mikro fulardan emdirin, odada kurutun, ardından SampleApplication'ı kaydetmek için Emdirme + kurutma tamamlandı'ya basın.",
     sampleFallback: "Numune",
     noRecipeTitle: "Bu kumaşa bağlı Reçete Tezgah Testi yok.",
-    noRecipeBody: "Önce Reçete Hesaplayıcıyı çalıştırmanız gerekir — pickup % değerini ölçtüğümüz ve kademe başına seyreltmeyi kaydettiğimiz yer orası. Onsuz banyo oluşturamayız.",
+    noRecipeBody:
+      "Önce Reçete Hesaplayıcıyı çalıştırmanız gerekir — pickup % değerini ölçtüğümüz ve kademe başına seyreltmeyi kaydettiğimiz yer orası. Onsuz banyo oluşturamayız.",
     openRecipeCalc: "Reçete Hesaplayıcıyı Aç →",
     labelRecipeBench: "Reçete Tezgah Testi",
     pickupPrefix: "Pickup:",
@@ -5882,7 +6093,8 @@ const tr: Translations = {
     errorBathVolume: "Banyo hacmi 0 L'den büyük olmalıdır.",
 
     step4Heading: "4. Her numuneyi tartın + kademeyi onaylayın",
-    step4SubTpl: "{wheel} cm² tekerlekle kesin, ~5 mm parçalara ayırın ve tüm poşeti tartın. Kumaş başına {ship} g'dan fazlasına ihtiyacımız var — CTLA seferinde {digest} g çözündürür.",
+    step4SubTpl:
+      "{wheel} cm² tekerlekle kesin, ~5 mm parçalara ayırın ve tüm poşeti tartın. Kumaş başına {ship} g'dan fazlasına ihtiyacımız var — CTLA seferinde {digest} g çözündürür.",
     labelSampleMass: "Numune kütlesi (g)",
     massBelow: "⚠ {ship} g sevkiyat minimumunun altında — daha fazla kesin.",
     labelTierLocked: "FUZE kademesi (Adım 3'ten kilitli)",
@@ -5894,7 +6106,8 @@ const tr: Translations = {
     underSummary: "altında",
 
     step5Heading: "5. İnceleyin ve CTLA'ya gönderin",
-    step5Sub: "Gönderme bir FUZE PO oluşturur, kumaş başına otomatik olarak satır ekler (CTLA gönderim numarası başına fatura kesebilsin diye) ve sevkiyat poşetine koymak için yazdırılabilir paketi açar.",
+    step5Sub:
+      "Gönderme bir FUZE PO oluşturur, kumaş başına otomatik olarak satır ekler (CTLA gönderim numarası başına fatura kesebilsin diye) ve sevkiyat poşetine koymak için yazdırılabilir paketi açar.",
     labelPriority: "Öncelik",
     priorityNormal: "Normal",
     priorityHigh: "Yüksek",
@@ -5909,7 +6122,8 @@ const tr: Translations = {
     colConstructionColor: "Konstrüksiyon / renk",
     totalRow: "Toplam",
     warningShort: "numune aşağıda",
-    warningShortTail: "g. CTLA çözündürme çalışması başına en az {digest} g'a ihtiyaç duyar — gerekirse yeniden çalıştırabilmeleri için ekstra gönderin.",
+    warningShortTail:
+      "g. CTLA çözündürme çalışması başına en az {digest} g'a ihtiyaç duyar — gerekirse yeniden çalıştırabilmeleri için ekstra gönderin.",
     btnSubmitting: "Gönderiliyor…",
     btnCreatePo: "PO Oluştur ve Yazdırılabilir Paketi Aç →",
   },
@@ -5918,15 +6132,18 @@ const tr: Translations = {
     crumbAdmin: "Yönetici",
     crumbHere: "Kişi Hijyeni",
     pageTitle: "Kişi Hijyeni",
-    pageSubtitle: "Yer tutucu, rol-posta kutusu ve hatalı biçimli kişileri işaretler; böylece temsilciler John Doe'ya iletişim çabası harcamayı bırakır. Geri alınabilir — bir kişiyi sihirbaza geri getirmek için gizliliği kaldırın.",
+    pageSubtitle:
+      "Yer tutucu, rol-posta kutusu ve hatalı biçimli kişileri işaretler; böylece temsilciler John Doe'ya iletişim çabası harcamayı bırakır. Geri alınabilir — bir kişiyi sihirbaza geri getirmek için gizliliği kaldırın.",
 
     btnPreviewScan: "🔍 Önizleme tara",
     btnAutoHide: "🙈 Tara + otomatik gizle",
     btnScanning: "Taranıyor…",
     btnHiding: "Gizleniyor…",
-    titlePreviewScan: "Görünürlüğü değiştirmeden her kişide hijyen anlık görüntüsünü yeniden çalıştır",
+    titlePreviewScan:
+      "Görünürlüğü değiştirmeden her kişide hijyen anlık görüntüsünü yeniden çalıştır",
     titleAutoHide: "BD Sihirbazından yer tutucu kişileri tara + otomatik gizle",
-    confirmAutoHide: "Otomatik gizleme, taramanın yer tutucu veya geçersiz e-posta olarak işaretlediği her kişi için hiddenFromWizard = true değerini ayarlar. Bu geri alınabilir (bu sayfadan gizliliği kaldırabilirsiniz) ancak her temsilcinin BD Sihirbazını anında etkiler. Devam edilsin mi?",
+    confirmAutoHide:
+      "Otomatik gizleme, taramanın yer tutucu veya geçersiz e-posta olarak işaretlediği her kişi için hiddenFromWizard = true değerini ayarlar. Bu geri alınabilir (bu sayfadan gizliliği kaldırabilirsiniz) ancak her temsilcinin BD Sihirbazını anında etkiler. Devam edilsin mi?",
     promptHide: "Bu kişi BD Sihirbazından gizlensin mi? Neden (isteğe bağlı):",
     promptUnhide: "Bu kişinin gizliliği kaldırılsın mı? Neden (isteğe bağlı, notlarına yazılır):",
     failedPrefix: "Başarısız:",
@@ -5962,7 +6179,7 @@ const tr: Translations = {
     searchPlaceholder: "İsim veya e-posta ara…",
 
     emptyTitle: "Mevcut filtreye uyan kişi yok.",
-    emptyUnscannedTpl: "{n} kişi hiç taranmadı — doldurmak için \"Önizleme tara\"ya basın.",
+    emptyUnscannedTpl: '{n} kişi hiç taranmadı — doldurmak için "Önizleme tara"ya basın.',
 
     colContact: "Kişi",
     colBrandFactory: "Marka / Fabrika",
@@ -5981,7 +6198,8 @@ const tr: Translations = {
     actionHide: "Gizle",
     actionUnhide: "Gizliliği Kaldır",
 
-    helpFooter: "Tarama her kişiyi dolaşır ve karar + bayrakları satıra anlık görüntü olarak kaydeder. Önizleme yalnızca kararı kaydeder; Tara + otomatik gizle ayrıca yer tutucular ve geçersiz e-posta kişileri için hiddenFromWizard'ı değiştirir. Her ikisi de geri alınabilir — bir kişiyi geri getirmek için \"Gizliliği Kaldır\"a tıklayın, bu da veriler düzeltilmiş olabileceğinden anlık görüntüyü yeniden çalıştırır.",
+    helpFooter:
+      'Tarama her kişiyi dolaşır ve karar + bayrakları satıra anlık görüntü olarak kaydeder. Önizleme yalnızca kararı kaydeder; Tara + otomatik gizle ayrıca yer tutucular ve geçersiz e-posta kişileri için hiddenFromWizard\'ı değiştirir. Her ikisi de geri alınabilir — bir kişiyi geri getirmek için "Gizliliği Kaldır"a tıklayın, bu da veriler düzeltilmiş olabileceğinden anlık görüntüyü yeniden çalıştırır.',
 
     verdictReal: "gerçek",
     verdictSuspect: "şüpheli",
@@ -5993,12 +6211,13 @@ const tr: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← Ayarlar",
     pageTitle: "E-posta Şablonları",
-    pageSubtitle: "İletişim için yeniden kullanılabilir e-posta iskeletleri. Anında kişiselleştirmek için {firstName}, {company}, vb. kullanın.",
+    pageSubtitle:
+      "İletişim için yeniden kullanılabilir e-posta iskeletleri. Anında kişiselleştirmek için {firstName}, {company}, vb. kullanın.",
     btnNew: "+ Yeni Şablon",
     errorRequired: "Başlık, konu ve gövde zorunludur.",
     errorLoadUser: "Kullanıcı yüklenemedi",
     errorLoadTemplates: "Şablonlar yüklenemedi",
-    confirmArchive: "\"{title}\" arşivlensin mi? Artık seçicide görünmeyecek.",
+    confirmArchive: '"{title}" arşivlensin mi? Artık seçicide görünmeyecek.',
 
     formHeadingEdit: "Şablonu düzenle",
     formHeadingNew: "Yeni şablon",
@@ -6019,12 +6238,14 @@ const tr: Translations = {
     btnCancel: "İptal",
 
     previewHeading: "Önizleme",
-    previewHelp: "Token'larınızın nasıl göründüğünü görmek için aşağıdaki örnek değerleri düzenleyin.",
+    previewHelp:
+      "Token'larınızın nasıl göründüğünü görmek için aşağıdaki örnek değerleri düzenleyin.",
     previewSubjectLabel: "Konu",
     previewBodyLabel: "Gövde",
 
     slotsHeading: "BD Sihirbazı hızlı seçim yuvaları",
-    slotsHelp: "10'a kadar şablonunuzu numaralı yuvalara sabitleyin. Sihirbaz Taslak adımında, konuyu ve gövdeyi tek tıkla dolduran 1-10 düğme şeridi görürsünüz.",
+    slotsHelp:
+      "10'a kadar şablonunuzu numaralı yuvalara sabitleyin. Sihirbaz Taslak adımında, konuyu ve gövdeyi tek tıkla dolduran 1-10 düğme şeridi görürsünüz.",
     openBdWizard: "BD Sihirbazını Aç →",
     slotEmptyTitle: "Boş yuva — aşağıdan atayın.",
     slotEmpty: "boş",
@@ -6088,7 +6309,8 @@ const tr: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE Kumaş Kütüphanesi",
-    pageSubtitle: "Küresel ağımızda FUZE ile işlenmiş kumaşları ve doğrulanmış test sonuçlarını inceleyin. Tüm veriler anonimleştirilmiştir — fabrika ve marka kimlikleri gizlidir.",
+    pageSubtitle:
+      "Küresel ağımızda FUZE ile işlenmiş kumaşları ve doğrulanmış test sonuçlarını inceleyin. Tüm veriler anonimleştirilmiştir — fabrika ve marka kimlikleri gizlidir.",
 
     statFabrics: "Test Edilen Kumaşlar",
     statTests: "Toplam Test",
@@ -6150,7 +6372,8 @@ const tr: Translations = {
     businessHoursTitle: "Çalışma Saatleri",
     startHourLabel: "Başlangıç Saati",
     endHourLabel: "Bitiş Saati",
-    hoursHintTpl: "Saatler 24 saat formatındadır (0-23). Slotlar {start}:00'dan {end}:00'a kadar müsaittir.",
+    hoursHintTpl:
+      "Saatler 24 saat formatındadır (0-23). Slotlar {start}:00'dan {end}:00'a kadar müsaittir.",
     slotDurationLabel: "Zaman Slotu Süresi",
     minSuffix: "dk",
     timezoneLabel: "Saat Dilimi",
@@ -6211,25 +6434,38 @@ const tr: Translations = {
     backLink: "← FUZE Temellerine Geri Dön",
     kicker: "Uygulama Yöntemleri",
     heroTitle: "FUZE mevcut terbiye hattınızda çalışır",
-    heroBody: "FUZE'u uygulamak için yeni bir tank, yeni bir fırın veya yeni bir ekipmana ihtiyacınız yok. Üç uygulama yolu bugün faaliyette olan her tekstil üretim kurulumunu kapsar. F4 Essential Protection birçok substratta hiç fiksaj fırını gerektirmez.",
+    heroBody:
+      "FUZE'u uygulamak için yeni bir tank, yeni bir fırın veya yeni bir ekipmana ihtiyacınız yok. Üç uygulama yolu bugün faaliyette olan her tekstil üretim kurulumunu kapsar. F4 Essential Protection birçok substratta hiç fiksaj fırını gerektirmez.",
     methodExhaustName: "Çektirme (boya banyosu)",
-    methodExhaustDesc: "Boya banyosuna FUZE ekleyin. Metamateryal mevcut boya çektirme süreci sırasında bağlanır. Yeni tank yok, yeni kazan yok, yeni hat yok.",
-    methodExhaustWhen: "Yüksek hacimli sürekli boyama için en uygun. Metamateryal boya fiksaj adımıyla entegre olur.",
+    methodExhaustDesc:
+      "Boya banyosuna FUZE ekleyin. Metamateryal mevcut boya çektirme süreci sırasında bağlanır. Yeni tank yok, yeni kazan yok, yeni hat yok.",
+    methodExhaustWhen:
+      "Yüksek hacimli sürekli boyama için en uygun. Metamateryal boya fiksaj adımıyla entegre olur.",
     methodPdcName: "Emdirme-Kurutma-Fiksaj",
-    methodPdcDesc: "Kumaşı, seyreltilmiş FUZE banyosu ile yüklenmiş standart bir fulardan geçirin. Her zamanki gibi sıkın, kurutun, fikse edin. Fiksaj sıcaklığı 150-170°C.",
-    methodPdcWhen: "En yaygın uygulama yolu. Bugün faaliyette olan her tekstil terbiye hattıyla uyumlu.",
+    methodPdcDesc:
+      "Kumaşı, seyreltilmiş FUZE banyosu ile yüklenmiş standart bir fulardan geçirin. Her zamanki gibi sıkın, kurutun, fikse edin. Fiksaj sıcaklığı 150-170°C.",
+    methodPdcWhen:
+      "En yaygın uygulama yolu. Bugün faaliyette olan her tekstil terbiye hattıyla uyumlu.",
     methodSprayName: "Püskürtme (kafa boşluklu)",
-    methodSprayDesc: "6 inç kafa boşluğu, 15 m/dk hat hızı. Seyreltilmiş FUZE'u kumaş yüzeyine atomize eder, ardından kurut/fikse et. Tamamlanmış giysiler veya dokunmamış substratlar için idealdir.",
-    methodSprayWhen: "Zaten kesilmiş/dikilmiş giysiler veya çektirme/PDC'nin uygulanmadığı özel substratlar.",
+    methodSprayDesc:
+      "6 inç kafa boşluğu, 15 m/dk hat hızı. Seyreltilmiş FUZE'u kumaş yüzeyine atomize eder, ardından kurut/fikse et. Tamamlanmış giysiler veya dokunmamış substratlar için idealdir.",
+    methodSprayWhen:
+      "Zaten kesilmiş/dikilmiş giysiler veya çektirme/PDC'nin uygulanmadığı özel substratlar.",
     whenToUseLabel: "Ne zaman kullanılır",
     operatorTitle: "Bunun bir fabrika operatörü için neden önemli olduğu",
-    operatorBullet1: "✓ Yeni sermaye ekipmanı yok. FUZE mevcut emdirme/boyama/püskürtme hattınıza eklenir.",
-    operatorBullet2: "✓ Bağlayıcı yok, çapraz bağlayıcı yok, formaldehit yok. Yönetilecek daha az envanter, kanserojen-madde işleme protokolleri yok.",
-    operatorBullet3: "✓ F4'te fiksaj fırını bağımlılığı yok. Düşük kademeli uygulamalar havayla kuruyabilir; F1-F3 standart PDC terbiyesiyle aynı aralık olan 150-170°C kullanır.",
-    operatorBullet4: "✓ Saklanan FUZE'da raf ömrü yok. Variller ve karboylar bozulmadan terbiye odanızda süresiz olarak durabilir.",
-    operatorBullet5: "✓ Standart 19L karboy en küçük sipariş birimidir. Tam eşleşme gerektiğinde özel hacimler (47L, 285L, 1300L) sipariş edin.",
+    operatorBullet1:
+      "✓ Yeni sermaye ekipmanı yok. FUZE mevcut emdirme/boyama/püskürtme hattınıza eklenir.",
+    operatorBullet2:
+      "✓ Bağlayıcı yok, çapraz bağlayıcı yok, formaldehit yok. Yönetilecek daha az envanter, kanserojen-madde işleme protokolleri yok.",
+    operatorBullet3:
+      "✓ F4'te fiksaj fırını bağımlılığı yok. Düşük kademeli uygulamalar havayla kuruyabilir; F1-F3 standart PDC terbiyesiyle aynı aralık olan 150-170°C kullanır.",
+    operatorBullet4:
+      "✓ Saklanan FUZE'da raf ömrü yok. Variller ve karboylar bozulmadan terbiye odanızda süresiz olarak durabilir.",
+    operatorBullet5:
+      "✓ Standart 19L karboy en küçük sipariş birimidir. Tam eşleşme gerektiğinde özel hacimler (47L, 285L, 1300L) sipariş edin.",
     runNumbersTitle: "Sayılarınızı çalıştırın",
-    runNumbersBody: "Uygulama hesaplayıcı, seçtiğiniz kademede kumaşın metrekaresi başına ihtiyaç duyulan tam FUZE hacmini hesaplar. Kumaş ağırlığını (gsm), genişliği ve hedef kademeyi girin — FUZE banyosu litresini, stok konsantresinin mL'sini ve doğrusal metre başına dolarını alın.",
+    runNumbersBody:
+      "Uygulama hesaplayıcı, seçtiğiniz kademede kumaşın metrekaresi başına ihtiyaç duyulan tam FUZE hacmini hesaplar. Kumaş ağırlığını (gsm), genişliği ve hedef kademeyi girin — FUZE banyosu litresini, stok konsantresinin mL'sini ve doğrusal metre başına dolarını alın.",
     runNumbersCta: "Uygulama hesaplayıcıyı aç →",
     backBasicsBtn: "FUZE Temellerine Geri Dön",
     seePricingBtn: "Fiyatlandırma ve kademeleri gör",
@@ -6240,8 +6476,10 @@ const tr: Translations = {
     crumbDistributors: "Distribütörler",
     crumbInventory: "Envanter",
     title: "Distribütör Envanteri ve Tüketim Hızı",
-    subtitle: "Eldeki stok, 90 günlük tüketim hızı, öngörülen tükenme — her aktif distribütör için sıralanabilir hızlı kontrol görünümü.",
-    worldwideHintPrefix: "Etiket envanteri, haftalık tüketim grafikleri veya yoldaki sevkiyat takibi mi arıyorsunuz? ",
+    subtitle:
+      "Eldeki stok, 90 günlük tüketim hızı, öngörülen tükenme — her aktif distribütör için sıralanabilir hızlı kontrol görünümü.",
+    worldwideHintPrefix:
+      "Etiket envanteri, haftalık tüketim grafikleri veya yoldaki sevkiyat takibi mi arıyorsunuz? ",
     worldwideHintLink: "Dünya çapında gösterge paneli görünümünü aç →",
     sumDistributors: "Distribütörler",
     sumTotalStock: "Toplam Stok",
@@ -6266,7 +6504,8 @@ const tr: Translations = {
     healthyBadge: "✓ sağlıklı",
     neverLabel: "hiç",
     burnSuffix: "L/gün",
-    footerNote: "Sıralama: önce düşük stok, sonra atıl, sonra kalan stok günü artan. \"Günlük tüketim\" = fabrikalara sevk edilen litrelerin 90 günlük yuvarlanan ortalaması. \"Kalan gün\" = mevcut stok ÷ günlük tüketim. \"Atıl\" = son 90 günde fabrika siparişi yok. \"Fiyat yok\" FUZE toptan fiyatının ayarlanmadığı anlamına gelir; distribütör yeniden stoklama siparişi veremez. Distribütör başına sayfada düzenleyin.",
+    footerNote:
+      'Sıralama: önce düşük stok, sonra atıl, sonra kalan stok günü artan. "Günlük tüketim" = fabrikalara sevk edilen litrelerin 90 günlük yuvarlanan ortalaması. "Kalan gün" = mevcut stok ÷ günlük tüketim. "Atıl" = son 90 günde fabrika siparişi yok. "Fiyat yok" FUZE toptan fiyatının ayarlanmadığı anlamına gelir; distribütör yeniden stoklama siparişi veremez. Distribütör başına sayfada düzenleyin.',
   },
 
   conversionTracking: {
@@ -6296,7 +6535,8 @@ const tr: Translations = {
 
   testCatalogAdmin: {
     title: "Test Kataloğu ve Fiyatlandırma",
-    subtitle: "Test türlerini, fiyatlandırmayı, geri dönüş sürelerini ve numune gereksinimlerini yönetin. Değişiklikler fabrika test talebi formunda anında yansıtılır.",
+    subtitle:
+      "Test türlerini, fiyatlandırmayı, geri dönüş sürelerini ve numune gereksinimlerini yönetin. Değişiklikler fabrika test talebi formunda anında yansıtılır.",
     sourcePrefix: "Kaynak:",
     sourceDb: "Veritabanı (yönetici tarafından yönetilen)",
     sourceStatic: "Statik varsayılanlar",
@@ -6437,7 +6677,8 @@ const tr: Translations = {
     failLabel: "BAŞARISIZ",
     emptyEmoji: "🔎",
     emptyTitle: "Bu filtrelere uyan test yok",
-    emptyBody: "Tarih aralığını genişletmeyi, kademe/geçti filtresini temizlemeyi veya test türü kısıtlamasını kaldırmayı deneyin.",
+    emptyBody:
+      "Tarih aralığını genişletmeyi, kademe/geçti filtresini temizlemeyi veya test türü kısıtlamasını kaldırmayı deneyin.",
     compareHeader: "Karşılaştır",
     rowTestType: "Test türü",
     rowDate: "Tarih",
@@ -6461,7 +6702,8 @@ const tr: Translations = {
 
   batchesAdmin: {
     title: "Üretim Partileri",
-    subtitle: "Her parti, bir QR etiketi tasarımı basılır ve o partideki her 19L karboya aynı şekilde uygulanır.",
+    subtitle:
+      "Her parti, bir QR etiketi tasarımı basılır ve o partideki her 19L karboya aynı şekilde uygulanır.",
     newBatchBtn: "+ Yeni Parti",
     formTitle: "Yeni Üretim Partisi Kaydet",
     fProductionDate: "Üretim Tarihi",
@@ -6497,7 +6739,8 @@ const tr: Translations = {
 
   competitorPricing: {
     title: "Pazar Görünümü",
-    subtitle: "Antimikrobiyal tekstil işlem pazarı — sağlayıcılar arasında fiyatlandırma, kimya ve ürün karşılaştırması.",
+    subtitle:
+      "Antimikrobiyal tekstil işlem pazarı — sağlayıcılar arasında fiyatlandırma, kimya ve ürün karşılaştırması.",
     legendVerified: "Doğrulanmış veri",
     legendEstimated: "Tahmini",
     loading: "Yükleniyor...",
@@ -6539,9 +6782,10 @@ const tr: Translations = {
     crumbAdmin: "Yönetici",
     crumbCurrent: "Veri girişi",
     title: "Veri girişi merkezi",
-    subtitle: "Yaygın kurulum görevleri için hızlı mini formlar. Her biri kestirme yoldur; daha kapsamlı düzenleme entite başına sayfada yapılır.",
+    subtitle:
+      "Yaygın kurulum görevleri için hızlı mini formlar. Her biri kestirme yoldur; daha kapsamlı düzenleme entite başına sayfada yapılır.",
     toastSpecSavedTpl: "{name} için spesifikasyon kaydedildi",
-    toastPricingSavedTpl: "\"{label}\" fiyatlandırma kademesi kaydedildi",
+    toastPricingSavedTpl: '"{label}" fiyatlandırma kademesi kaydedildi',
     toastLinkedTpl: "{brand} → {factory} bağlantısı kuruldu",
     toastCatalogSavedTpl: "{test} için katalog satırı kaydedildi",
     cliHeader: "Veya toplu tohumlama için CLI kullanın:",
@@ -6549,7 +6793,8 @@ const tr: Translations = {
     fallbackFactory: "fabrika",
     errSave: "Kaydetme başarısız",
     secSpecTitle: "Marka spesifikasyonunu ayarla",
-    secSpecHint: "Kademe + ICP kadansı + protokol belgesi. Kadans cron'u + tedarik zinciri panosunu tetikler.",
+    secSpecHint:
+      "Kademe + ICP kadansı + protokol belgesi. Kadans cron'u + tedarik zinciri panosunu tetikler.",
     secSpecDeepLinkPrefix: "Veya ayrıntıya gidin: ",
     pickBrand: "— marka seçin —",
     cadenceBatchesPlaceholder: "kadans (partiler)",
@@ -6585,22 +6830,26 @@ const tr: Translations = {
     errDraftFailed: "Taslak hazırlanamadı",
     errSendFailed: "Gönderim başarısız",
     sentTitle: "Yanıt gönderildi",
-    sentBodyTpl: "{brand} markasındaki {contact} kişisine yanıtınız gönderildi ve kişi zaman çizelgesine kaydedildi.",
+    sentBodyTpl:
+      "{brand} markasındaki {contact} kişisine yanıtınız gönderildi ve kişi zaman çizelgesine kaydedildi.",
     openBrandTpl: "{brand} markasını aç",
     allSequences: "Tüm sekanslar",
     acmTasks: "ACM görevleri",
     kicker: "BD Sihirbazı — Yanıt",
     draftTitleTpl: "{contact} kişisine yanıt taslağı hazırla",
     exitedRepliedBadge: "✓ Sekanstan çıkıldı — yanıtlandı",
-    stillActiveBadge: "Sekans hâlâ aktif — ilk otomatik algılamada \"yanıtlandı\" olarak çıkış yapılacak.",
+    stillActiveBadge:
+      'Sekans hâlâ aktif — ilk otomatik algılamada "yanıtlandı" olarak çıkış yapılacak.',
     originalColdLabel: "Orijinal soğuk e-posta",
     subjectPrefix: "Konu:",
     noSubject: "(konu yok)",
     sentAtTpl: "{when} gönderildi",
     noPriorSent: "Bu sekansta önceden gönderilmiş e-posta yok.",
     summaryLabel: "Ne dediler? (yanıtın özeti)",
-    summaryPlaceholder: "İlgileniyorlar ama FUZE F1'in mevcut işlemleriyle nasıl karşılaştırıldığını öğrenmek istiyorlar. Ayrıca numune üretimi için MOQ'yu sordular.",
-    summaryHint: "Bu, taslak oluşturucuyu besler — taslak FUZE ile değil, onların yanıtıyla başlayacak. Konuşma diline yakın tutun, 1-3 cümle.",
+    summaryPlaceholder:
+      "İlgileniyorlar ama FUZE F1'in mevcut işlemleriyle nasıl karşılaştırıldığını öğrenmek istiyorlar. Ayrıca numune üretimi için MOQ'yu sordular.",
+    summaryHint:
+      "Bu, taslak oluşturucuyu besler — taslak FUZE ile değil, onların yanıtıyla başlayacak. Konuşma diline yakın tutun, 1-3 cümle.",
     draftingBtn: "Taslak hazırlanıyor…",
     regenerateBtn: "Taslağı yeniden oluştur",
     generateBtn: "Taslak oluştur",
@@ -6608,7 +6857,8 @@ const tr: Translations = {
     reviewTitle: "İncele ve gönder",
     subjectFieldLabel: "Konu",
     bodyFieldLabel: "Gövde",
-    scrubberFlagTpl: "Anti-AI tarayıcı işaretledi: {list}. Gövdeyi tarayın ve hâlâ klişe görünen ifadeleri yeniden yazın.",
+    scrubberFlagTpl:
+      "Anti-AI tarayıcı işaretledi: {list}. Gövdeyi tarayın ve hâlâ klişe görünen ifadeleri yeniden yazın.",
     sendingBtn: "Gönderiliyor…",
     sendBtnTpl: "{recipient} kişisine gönder",
     clearDraft: "Taslağı temizle",
@@ -6618,7 +6868,8 @@ const tr: Translations = {
 
   productDocumentsAdmin: {
     title: "Ürün Belgeleri",
-    introPrefix: "Ürün geneli belgeler (TDS, SDS, Uygulama Kılavuzu). Bunlar statiktir ve her parti için geçerlidir. Partiye özgü COA'lar şu sayfada parti başına yüklenir: ",
+    introPrefix:
+      "Ürün geneli belgeler (TDS, SDS, Uygulama Kılavuzu). Bunlar statiktir ve her parti için geçerlidir. Partiye özgü COA'lar şu sayfada parti başına yüklenir: ",
     introLink: "Üretim Partileri",
     introSuffix: ".",
     docTypeTDSLabel: "Teknik Bilgi Föyü (TDS)",
@@ -6691,7 +6942,8 @@ const tr: Translations = {
     colPipeline: "Pipeline $",
     colRefs: "Refs",
     colWon: "Kazanılan (90g)",
-    footerTpl: "Pencere {date} tarihinde başlar. Her 5 dakikada bir yenilenir. \"E-postalar\" = temsilcinin gönderdiği her giden e-posta (sihirbaz + marka sayfası + kişi sayfası). \"Sekanslar\", çok adımlı kadanstan geçen alt kümedir. \"Kişiler\" = temsilcinin e-posta veya LinkedIn ile temas ettiği farklı insan sayısı. \"Dönüştürülen\" = pencerede PRESENTATION aşamasını geçen markalar. ACM devri kaynak temsilciyi hesap yöneticisi olarak korur — komisyon atfı korunur.",
+    footerTpl:
+      'Pencere {date} tarihinde başlar. Her 5 dakikada bir yenilenir. "E-postalar" = temsilcinin gönderdiği her giden e-posta (sihirbaz + marka sayfası + kişi sayfası). "Sekanslar", çok adımlı kadanstan geçen alt kümedir. "Kişiler" = temsilcinin e-posta veya LinkedIn ile temas ettiği farklı insan sayısı. "Dönüştürülen" = pencerede PRESENTATION aşamasını geçen markalar. ACM devri kaynak temsilciyi hesap yöneticisi olarak korur — komisyon atfı korunur.',
   },
 
   brandPricingTiers: {
@@ -6701,9 +6953,11 @@ const tr: Translations = {
     backToBrandTpl: "← {name} markasına geri dön",
     titlePrefix: "Hacim Fiyatlandırması",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "Kümülatif tüketim eşikleri ve her seviyeyi geçtiklerinde markanın hak kazandığı indirim. Markanın şu panosunda görünür: ",
+    introPrefix:
+      "Kümülatif tüketim eşikleri ve her seviyeyi geçtiklerinde markanın hak kazandığı indirim. Markanın şu panosunda görünür: ",
     introLink: "/brand-portal/pricing",
-    introSuffix: ". Fiyatlandırma değişiklikleri sözleşmeseldir — yalnızca ADMIN / EMPLOYEE / SALES_MANAGER düzenleyebilir.",
+    introSuffix:
+      ". Fiyatlandırma değişiklikleri sözleşmeseldir — yalnızca ADMIN / EMPLOYEE / SALES_MANAGER düzenleyebilir.",
     formAddTitle: "Yeni bir fiyatlandırma seviyesi ekle",
     formEditTitle: "Fiyatlandırma seviyesini düzenle",
     fieldThresholdLabel: "Eşik litre",
@@ -6730,14 +6984,16 @@ const tr: Translations = {
     errDelete: "Silme başarısız",
     errUpdate: "Güncelleme başarısız",
     errLoad: "Kademeler yüklenemedi",
-    confirmDeleteTpl: "{threshold} eşiğindeki %{pct} indirimli fiyatlandırma seviyesi silinsin mi? Bu geri alınamaz.",
+    confirmDeleteTpl:
+      "{threshold} eşiğindeki %{pct} indirimli fiyatlandırma seviyesi silinsin mi? Bu geri alınamaz.",
     configuredTitle: "Yapılandırılmış fiyatlandırma",
     configuredHintPrefix: "Eşiğe göre artan sırayla. Bir satırı yukarıdaki forma yüklemek için ",
     configuredHintEdit: "Düzenle",
     configuredHintSuffix: " düğmesine tıklayın.",
     emptyEmoji: "📊",
     emptyTitle: "Henüz yapılandırılmış hacim fiyatlandırması yok",
-    emptyBody: "Yukarıya ilk seviyeyi ekleyin. Aktif fiyatlandırması olmayan markalar, fiyatlandırma sayfalarında dostça bir standart fiyatlandırma mesajı görür.",
+    emptyBody:
+      "Yukarıya ilk seviyeyi ekleyin. Aktif fiyatlandırması olmayan markalar, fiyatlandırma sayfalarında dostça bir standart fiyatlandırma mesajı görür.",
     colThreshold: "Eşik",
     colDiscount: "İndirim",
     colLabel: "Etiket",
@@ -6759,7 +7015,8 @@ const tr: Translations = {
     backShort: "← Geri",
     printButton: "🖨 Yazdır / PDF olarak kaydet",
     unsafeBadge: "⚠ Dışarıyla paylaşmak güvenli değil",
-    unsafeIntro: "Bu raporda alıcının tanımlamak için gereksinim duyduğu müşteri bağlamı eksik. Göndermeden önce kumaş kaydında şunları doldurun:",
+    unsafeIntro:
+      "Bu raporda alıcının tanımlamak için gereksinim duyduğu müşteri bağlamı eksik. Göndermeden önce kumaş kaydında şunları doldurun:",
     unsafeEditPrefix: "Kumaşı düzenleyin → ",
     unsafeOpenLink: "kumaş sayfasını aç",
     missingBrand: "Marka",
@@ -6799,7 +7056,8 @@ const tr: Translations = {
     preWetLabel: "Ön ıslak numune",
     wetFromPreWetLabel: "Pad sonrası ıslak (ön ıslaktan)",
     pickupWetWetLabel: "Alım (ıslak → ıslak)",
-    pickupUsedTpl: "Seyreltme hesabı için kullanılan alım: {kind} (%{pct}) · Stok FUZE: {stock} mg/L",
+    pickupUsedTpl:
+      "Seyreltme hesabı için kullanılan alım: {kind} (%{pct}) · Stok FUZE: {stock} mg/L",
     pickupWetToWet: "Islak-ıslak",
     pickupDryToWet: "Kuru-ıslak",
     bathRecipeTitle: "Banyo Reçetesi — Tüm Kademeler",
@@ -6809,7 +7067,8 @@ const tr: Translations = {
     forKgPrefixTpl: "{kg} kg için",
     targetProdTpl: "Hedef üretim: {kg} kg kumaş · Toplam banyo hacmi: {volume} L",
     quickBathTitle: "Hızlı banyo referansı — banyo başına FUZE stok",
-    quickBathFootTpl: "Alım %{pickup} · Stok {stock} mg/L · Banyo hacmine ulaşmak için suyla tamamlayın.",
+    quickBathFootTpl:
+      "Alım %{pickup} · Stok {stock} mg/L · Banyo hacmine ulaşmak için suyla tamamlayın.",
     notesTitle: "Notlar",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "{when} yazdırıldı",
@@ -6820,11 +7079,13 @@ const tr: Translations = {
     crumbAdmin: "Yönetici",
     crumbCurrent: "HubSpot İçe Aktarma",
     title: "HubSpot → Atlas Taşıma",
-    intro: "1. Gün — HubSpot hesabınızdaki tüm Şirketleri ve Kişileri Atlas'a çekin. İdempotent: yeniden çalıştırma kaldığı yerden devam eder ve kopyalamak yerine mevcut satırları günceller. 2. Gün, Notlar + Etkileşimler ekleyecek.",
+    intro:
+      "1. Gün — HubSpot hesabınızdaki tüm Şirketleri ve Kişileri Atlas'a çekin. İdempotent: yeniden çalıştırma kaldığı yerden devam eder ve kopyalamak yerine mevcut satırları günceller. 2. Gün, Notlar + Etkileşimler ekleyecek.",
     authChecking: "HubSpot bağlantısı kontrol ediliyor…",
     authReady: "✓ HubSpot anahtarı çalışıyor. İçe aktarmaya hazır.",
     authFailed: "HubSpot bağlantısı başarısız:",
-    authHint: "HUBSPOT_API_KEY'i Vercel Ayarları → Ortam Değişkenleri (Production kapsamı) bölümünde ayarlayın. Token, bir Özel Uygulama erişim tokenıdır (HubSpot'ta Ayarlar → Entegrasyonlar → Özel Uygulamalar). Ekledikten sonra yeniden dağıtın veya sayfayı yenileyin.",
+    authHint:
+      "HUBSPOT_API_KEY'i Vercel Ayarları → Ortam Değişkenleri (Production kapsamı) bölümünde ayarlayın. Token, bir Özel Uygulama erişim tokenıdır (HubSpot'ta Ayarlar → Entegrasyonlar → Özel Uygulamalar). Ekledikten sonra yeniden dağıtın veya sayfayı yenileyin.",
     previewTitle: "Kaynak önizlemesi",
     previewRefresh: "↻ Yenile",
     previewRefreshing: "Yenileniyor…",
@@ -6836,13 +7097,17 @@ const tr: Translations = {
     previewNoCompanies: "Şirket yok",
     previewMostRecent: "En son 5",
     previewNoName: "(ad yok)",
-    previewFooter: "Bunlar, aşağıdaki iki aşamayı çalıştırdıktan sonra Atlas'a düşmesini beklemeniz gereken toplamlardır. Örnek satırlar, en son değiştirilen 5 satırdır — alan kayması (eksik e-postalar, çöp alan adları, eski form-gönderim kişileri) tespit etmek için kullanışlıdır.",
+    previewFooter:
+      "Bunlar, aşağıdaki iki aşamayı çalıştırdıktan sonra Atlas'a düşmesini beklemeniz gereken toplamlardır. Örnek satırlar, en son değiştirilen 5 satırdır — alan kayması (eksik e-postalar, çöp alan adları, eski form-gönderim kişileri) tespit etmek için kullanışlıdır.",
     apiPathLabel: "API yolu (eski — çalışan HubSpot tokenı gerekir)",
-    apiPathHint: "HUBSPOT_API_KEY'de Özel Uygulama erişim tokenınız varsa bunu kullanın. Kimlik doğrulama başarısız olursa yukarıdaki CSV yoluna düşer.",
+    apiPathHint:
+      "HUBSPOT_API_KEY'de Özel Uygulama erişim tokenınız varsa bunu kullanın. Kimlik doğrulama başarısız olursa yukarıdaki CSV yoluna düşer.",
     step1Title: "1. Şirketleri Çek → Markalar",
-    step1Description: "Önce çalışır. HubSpot Şirketleri, LEAD aşamasında Atlas Marka satırı olur. hubspotId → web sitesi alan adı → ad ile eşleştirilir. Sonraki kişiler bu eşleşme aracılığıyla markalara bağlanacak.",
+    step1Description:
+      "Önce çalışır. HubSpot Şirketleri, LEAD aşamasında Atlas Marka satırı olur. hubspotId → web sitesi alan adı → ad ile eşleştirilir. Sonraki kişiler bu eşleşme aracılığıyla markalara bağlanacak.",
     step2Title: "2. Kişileri Çek",
-    step2Description: "Her kişi HubSpot şirket ilişkisi aracılığıyla Markasına bağlanabilsin diye şirketlerden sonra çalışır. hubspotId → e-posta ile eşleştirilir. Şirketi içe aktarılmamış kişiler bağlantısız iner — düzeltmek için önce şirketleri sonra kişileri yeniden çalıştırın.",
+    step2Description:
+      "Her kişi HubSpot şirket ilişkisi aracılığıyla Markasına bağlanabilsin diye şirketlerden sonra çalışır. hubspotId → e-posta ile eşleştirilir. Şirketi içe aktarılmamış kişiler bağlantısız iner — düzeltmek için önce şirketleri sonra kişileri yeniden çalıştırın.",
     pullNext50: "Sonraki 50'yi çek",
     pullUntilDone: "Bitene kadar çek",
     pullingState: "⏳ Çekiliyor…",
@@ -6851,7 +7116,8 @@ const tr: Translations = {
     allPulled: "✓ Tüm HubSpot satırları çekildi",
     resumeNote: "Devam etme imleci kaydedildi — sonraki tıklama, bıraktığınız yerden devam eder.",
     requireCompaniesFirst: "Kişilerin markalarına bağlanabilmesi için önce şirketleri çekin.",
-    day2Note: "2. Gün (sonraki sürüm): Notlar + Etkileşimler (aramalar, e-postalar, toplantılar) → orijinal yazar + zaman damgası korunarak doğru brandId üzerinde Atlas Not satırlarına dönüşür.",
+    day2Note:
+      "2. Gün (sonraki sürüm): Notlar + Etkileşimler (aramalar, e-postalar, toplantılar) → orijinal yazar + zaman damgası korunarak doğru brandId üzerinde Atlas Not satırlarına dönüşür.",
     statPulled: "Çekildi",
     statBatches: "Partiler",
     statBrandsCreated: "Oluşturulan markalar",
@@ -6887,9 +7153,11 @@ const tr: Translations = {
     screenshotLabel: "Ekran görüntüsü",
     screenshotAlt: "Rapor ekran görüntüsü",
     triageNotesLabel: "Triyaj notları (dahili)",
-    triageNotesPlaceholder: "Yalnızca dahili — bunun neden geçerli olduğu / ne yapılacağı / sahibinin kim olduğu",
+    triageNotesPlaceholder:
+      "Yalnızca dahili — bunun neden geçerli olduğu / ne yapılacağı / sahibinin kim olduğu",
     resolutionLabel: "Çözüm (bildirim e-postasında kullanıcıya gösterilir)",
-    resolutionPlaceholder: 'Örneğin "Fabrika açılır menüsü artık tüm onaylı fabrikaları gösteriyor. Aynı sayfada tekrar deneyin."',
+    resolutionPlaceholder:
+      'Örneğin "Fabrika açılır menüsü artık tüm onaylı fabrikaları gösteriyor. Aynı sayfada tekrar deneyin."',
     changeStatusLabel: "Durumu değiştir →",
     fixPromptMessage: "Tek satırlık bir çözüm notu ekleyin (kullanıcıya e-postada gösterilir):",
     catBroken: "Bozuk",
@@ -6947,11 +7215,16 @@ const tr: Translations = {
     deleteIrrelevantTpl: "İlgisiz ({count})",
     deleteUnknownTpl: "Bilinmeyen ({count})",
     deleteNote: "Yalnızca etkinliği sıfır olan markalar silinir",
-    confirmDeleteDead: "Etkinliği olmayan tüm ölü/var olmayan markalar SİLİNSİN mi? Bu geri alınamaz.",
-    confirmDeleteIrrelevant: "Etkinliği olmayan tüm ilgisiz markalar SİLİNSİN mi? Bu geri alınamaz.",
-    confirmDeleteUnknown: "Etkinliği olmayan tüm bilinmeyen markalar SİLİNSİN mi? Bu geri alınamaz.",
-    confirmArchiveIrrelevant: "Tüm ilgisiz LEAD markalar ARŞİVLENSİN mi? Arşiv aşamasına taşınacaklar.",
-    confirmArchiveUnknown: "Tüm bilinmeyen LEAD markalar ARŞİVLENSİN mi? Arşiv aşamasına taşınacaklar.",
+    confirmDeleteDead:
+      "Etkinliği olmayan tüm ölü/var olmayan markalar SİLİNSİN mi? Bu geri alınamaz.",
+    confirmDeleteIrrelevant:
+      "Etkinliği olmayan tüm ilgisiz markalar SİLİNSİN mi? Bu geri alınamaz.",
+    confirmDeleteUnknown:
+      "Etkinliği olmayan tüm bilinmeyen markalar SİLİNSİN mi? Bu geri alınamaz.",
+    confirmArchiveIrrelevant:
+      "Tüm ilgisiz LEAD markalar ARŞİVLENSİN mi? Arşiv aşamasına taşınacaklar.",
+    confirmArchiveUnknown:
+      "Tüm bilinmeyen LEAD markalar ARŞİVLENSİN mi? Arşiv aşamasına taşınacaklar.",
     confirmGeneric: "Temizleme eylemi çalıştırılsın: {action}?",
     validationLogTitle: "Doğrulama Günlüğü",
     validationLogClear: "Temizle",
@@ -6976,13 +7249,15 @@ const tr: Translations = {
     colReason: "Neden",
     colStage: "Aşama",
     statusPending: "BEKLEMEDE",
-    truncatedNotice: "{total} markanın ilk 100 tanesi gösteriliyor. Daraltmak için filtreleri kullanın.",
+    truncatedNotice:
+      "{total} markanın ilk 100 tanesi gösteriliyor. Daraltmak için filtreleri kullanın.",
   },
 
   shipmentTrackerPage: {
     notFoundTitle: "Sevkiyat Bulunamadı",
     notFoundBodyTpl: "{order} siparişini bulamadık.",
-    notFoundFooter: "Bu QR kodunu bir FUZE sevkiyatında aldıysanız, andrew@fuze47.com ile iletişime geçin.",
+    notFoundFooter:
+      "Bu QR kodunu bir FUZE sevkiyatında aldıysanız, andrew@fuze47.com ile iletişime geçin.",
 
     headerBadge: "FUZE Biotech · Salt Lake City",
     headerSubtitle: "Sevkiyat Doğrulama",
@@ -7011,7 +7286,8 @@ const tr: Translations = {
 
     sectionTimeline: "Yaşam Döngüsü Zaman Çizelgesi",
     viewDocument: "Belgeyi görüntüle →",
-    timelineEmpty: "Henüz yaşam döngüsü olayı kaydedilmedi. Sevkiyat ilerledikçe zaman çizelgesi dolacaktır.",
+    timelineEmpty:
+      "Henüz yaşam döngüsü olayı kaydedilmedi. Sevkiyat ilerledikçe zaman çizelgesi dolacaktır.",
 
     footerCompany: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, Utah 84119 USA",
     footerQuestions: "Sorular?",
@@ -7049,7 +7325,8 @@ const tr: Translations = {
     crumbInterLabVariance: "Laboratuvarlar arası varyans",
     title: "Laboratuvarlar arası varyans",
     subtitleBefore: "Aynı kumaşın son",
-    subtitleAfter: "gün içinde ≥2 laboratuvar tarafından test edildiği yerler. Aralığa göre azalan (maks − min) sıralanır.",
+    subtitleAfter:
+      "gün içinde ≥2 laboratuvar tarafından test edildiği yerler. Aralığa göre azalan (maks − min) sıralanır.",
     colFabric: "Kumaş",
     colMethod: "Yöntem",
     colRange: "Aralık",
@@ -7057,9 +7334,11 @@ const tr: Translations = {
     colPerLab: "Laboratuvar başına sonuçlar",
     emptyTitle: "Henüz çoklu laboratuvar kumaşı yok",
     emptyBodyBefore: "Laboratuvarlar arası varyans, son",
-    emptyBodyAfter: "gün içinde ≥2 laboratuvar tarafından test edilen kumaşları karşılaştırır. Aynı kumaş bir partner laboratuvarda VE FUZE USA'da (veya herhangi bir 2-laboratuvar çiftinde) test edildiğinde burada görünür.",
+    emptyBodyAfter:
+      "gün içinde ≥2 laboratuvar tarafından test edilen kumaşları karşılaştırır. Aynı kumaş bir partner laboratuvarda VE FUZE USA'da (veya herhangi bir 2-laboratuvar çiftinde) test edildiğinde burada görünür.",
     biasTitle: "Laboratuvar başına kalibrasyon sapması",
-    biasHint: "(bu laboratuvarın sonucu − grup ortalaması) tüm paylaşılan kumaşlarda ortalama. Pozitif = akran laboratuvarlardan daha yüksek; negatif = daha düşük.",
+    biasHint:
+      "(bu laboratuvarın sonucu − grup ortalaması) tüm paylaşılan kumaşlarda ortalama. Pozitif = akran laboratuvarlardan daha yüksek; negatif = daha düşük.",
     emptyBias: "Henüz sapma verisi yok.",
   },
 
@@ -7088,7 +7367,8 @@ const tr: Translations = {
     crumbSalesPipeline: "Satış ve Pipeline",
     crumbBdFunnel: "BD hunisi",
     title: "Pipeline hunisi",
-    subtitle: "Son 30 / 60 / 90 günde giriş / çıkış, ayrıca aşamadan aşamaya dönüşüm oranı. Her Brand.pipelineStage değişikliğinde yazılan BrandStageTransition satırlarından alınır.",
+    subtitle:
+      "Son 30 / 60 / 90 günde giriş / çıkış, ayrıca aşamadan aşamaya dönüşüm oranı. Her Brand.pipelineStage değişikliğinde yazılan BrandStageTransition satırlarından alınır.",
     colStage: "Aşama",
     colCurrent: "Mevcut",
     colIn30: "30g İçeri",
@@ -7099,7 +7379,8 @@ const tr: Translations = {
     colOut90: "90g Dışarı",
     colAvgDwell: "Ort. bekleme",
     colToNext: "→ sonraki",
-    footerHint: "Dönüşüm = kanonik sonraki aşamaya inen çıkışlar / son 90 günde gözlemlenen toplam çıkışlar. Penceredeki çıkışı olmayan aşamalar n=0 gösterir — yavaş veya kararlıdırlar, kötü değil.",
+    footerHint:
+      "Dönüşüm = kanonik sonraki aşamaya inen çıkışlar / son 90 günde gözlemlenen toplam çıkışlar. Penceredeki çıkışı olmayan aşamalar n=0 gösterir — yavaş veya kararlıdırlar, kötü değil.",
     errLoadFailed: "Huni yüklenemedi",
   },
 
@@ -7139,7 +7420,8 @@ const tr: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "Sipariş",
     scanToVerifyTitle: "Doğrulamak için tarayın",
-    scanToVerifyBody: "Sevkiyat durumunu, yaşam döngüsünü, SDS'yi ve COA'yı yüklemek için bu etiketi telefon kamerasında açın.",
+    scanToVerifyBody:
+      "Sevkiyat durumunu, yaşam döngüsünü, SDS'yi ve COA'yı yüklemek için bu etiketi telefon kamerasında açın.",
     tierLabel: "Kademe",
     volumeLabel: "Hacim",
     bottlesSuffix: "şişe",
@@ -7156,7 +7438,8 @@ const tr: Translations = {
 
   pressKitAdmin: {
     title: "Basın kiti",
-    subtitle: "Genel /press sayfasında neyin görüneceğini yönetin. Aktifliği kapatmak bir satırı silmeden gizler.",
+    subtitle:
+      "Genel /press sayfasında neyin görüneceğini yönetin. Aktifliği kapatmak bir satırı silmeden gizler.",
     addItemTitle: "Öğe ekle",
     urlPlaceholder: "URL",
     captionPlaceholder: "başlık",
@@ -7179,7 +7462,8 @@ const tr: Translations = {
 
   accountsAdmin: {
     title: "Hesaplar",
-    subtitleBefore: "Lead aşamasını geçmiş markalar — sunum almış, test aşamasında, üretimde veya zaten müşteri olanlar. Yeni müşteri adayları için şu sayfaya gidin:",
+    subtitleBefore:
+      "Lead aşamasını geçmiş markalar — sunum almış, test aşamasında, üretimde veya zaten müşteri olanlar. Yeni müşteri adayları için şu sayfaya gidin:",
     brandPipelineLink: "Marka Pipeline'ı",
     allFilter: "Tümü",
     stagePresentation: "Sunum",
@@ -7205,7 +7489,8 @@ const tr: Translations = {
     title: "Tedarik zinciri küresi",
     emptyTitle: "Henüz coğrafi kodlanmış varlık yok",
     emptyHint: "Her varlığın şehir + ülkesinden enlem/boylam doldurmak için geocoder'ı çalıştırın:",
-    emptyFooter: "Nominatim'in 1 istek/sn hız sınırı vardır — tam bir tarama birkaç dakika sürer. Yeniden çalıştırmalar zaten koordinatları olan satırları atlar.",
+    emptyFooter:
+      "Nominatim'in 1 istek/sn hız sınırı vardır — tam bir tarama birkaç dakika sürer. Yeniden çalıştırmalar zaten koordinatları olan satırları atlar.",
     factoriesLabel: "fabrika",
     brandsLabel: "marka",
     labsLabel: "laboratuvar",
@@ -7233,14 +7518,16 @@ const tr: Translations = {
     crumbDistributors: "Distribütörler",
     crumbTiers: "Kademeler",
     headerPrefix: "Fiyatlandırma Kademeleri —",
-    subtitle: "Bu distribütör için en fazla 5 fiyatlandırma kademesi ayarlayın. Kademeler isim olarak geneldir (Kademe 1…Kademe 5); her kademenin ne anlama geldiğine distribütör karar verir — coğrafya, nakliye/tarife bantları, son kullanım marjı, zincirdeki konum. Bu distribütöre atanan fabrikalar aşağıdaki bir kademeye yerleştirilir.",
+    subtitle:
+      "Bu distribütör için en fazla 5 fiyatlandırma kademesi ayarlayın. Kademeler isim olarak geneldir (Kademe 1…Kademe 5); her kademenin ne anlama geldiğine distribütör karar verir — coğrafya, nakliye/tarife bantları, son kullanım marjı, zincirdeki konum. Bu distribütöre atanan fabrikalar aşağıdaki bir kademeye yerleştirilir.",
     subDistNoteBefore: "Not: bu distribütör şunun alt distribütörüdür:",
     subDistNoteAfter: "Yeniden stoklamaları ana distribütörden sipariş eder, FUZE'dan değil.",
     distributorNotFound: "Distribütör bulunamadı.",
     savedMsg: "Kaydedildi.",
     saveBtn: "💾 Kademe Tablosunu Kaydet",
     savingBtn: "Kaydediliyor...",
-    saveHint: "Boş $/L o kademeyi temizler. Temizlenmiş bir kademeye atanmış fabrikalar varsayılan fiyatlandırma satırına geri döner.",
+    saveHint:
+      "Boş $/L o kademeyi temizler. Temizlenmiş bir kademeye atanmış fabrikalar varsayılan fiyatlandırma satırına geri döner.",
     colTier: "Kademe",
     colName: "Ad",
     colPricePerL: "$/L",
@@ -7252,7 +7539,8 @@ const tr: Translations = {
     colFactories: "Fabrikalar",
     optionalPlaceholder: "isteğe bağlı",
     assignTitle: "Fabrikaları Kademelere Ata",
-    noFactoriesLinked: "Henüz bu distribütöre bağlı fabrika yok — onları fabrika düzenleme sayfasından atayın.",
+    noFactoriesLinked:
+      "Henüz bu distribütöre bağlı fabrika yok — onları fabrika düzenleme sayfasından atayın.",
     factorySingularPart: "fabrika",
     factoryPluralPart: "fabrika",
     linkedToPrefix: "şuna bağlı:",
@@ -7272,7 +7560,8 @@ const tr: Translations = {
     crumbAdmin: "Yönetici",
     crumbSampleRequests: "Numune Talepleri",
     title: "Fabrika Numune Talepleri",
-    subtitle: "Fabrikalardan gelen FUZE numune / deneme talepleri. Eylem gerektiren satırlar (SUBMITTED, UNDER_REVIEW, ICP_PENDING) gözden kaçmasınlar diye en üste çıkar.",
+    subtitle:
+      "Fabrikalardan gelen FUZE numune / deneme talepleri. Eylem gerektiren satırlar (SUBMITTED, UNDER_REVIEW, ICP_PENDING) gözden kaçmasınlar diye en üste çıkar.",
     tileTotal: "Toplam",
     tileSubmitted: "Gönderildi",
     tileUnderReview: "İnceleniyor",
@@ -7310,7 +7599,8 @@ const tr: Translations = {
     crumbSOWs: "SOW'lar",
     crumbDashboard: "Pano",
     title: "SOW Panosu",
-    subtitle: "Müşteri portföyünde her aktif SOW. Eski ve imzalı-fakat-ilerleme-yok angajmanlar atlanmasınlar diye en üste çıkar. Eylem için bir markaya tıklayın.",
+    subtitle:
+      "Müşteri portföyünde her aktif SOW. Eski ve imzalı-fakat-ilerleme-yok angajmanlar atlanmasınlar diye en üste çıkar. Eylem için bir markaya tıklayın.",
     cardTotal: "Toplam SOW",
     cardStale: "14+g eski",
     cardSignedNoProgress: "İmzalı, ilerleme yok",
@@ -7336,12 +7626,14 @@ const tr: Translations = {
     duePrefix: "vade",
     daysAgoSuffix: "g önce",
     healthyLabel: "✓ sağlıklı",
-    footerHint: "Eski = DRAFT/SENT/SIGNED/ACTIVE'de iken 14+ gün etkinlik yok. İmzalı-ilerleme-yok = kilometre taşları tanımlı ama hiçbiri tamamlanmamış olarak 30+ gündür SIGNED veya ACTIVE. Son etkinlik, SOW düzenleme, kilometre taşı tamamlama veya test talebi gönderiminin en yenisidir.",
+    footerHint:
+      "Eski = DRAFT/SENT/SIGNED/ACTIVE'de iken 14+ gün etkinlik yok. İmzalı-ilerleme-yok = kilometre taşları tanımlı ama hiçbiri tamamlanmamış olarak 30+ gündür SIGNED veya ACTIVE. Son etkinlik, SOW düzenleme, kilometre taşı tamamlama veya test talebi gönderiminin en yenisidir.",
   },
 
   acmTasks: {
     title: "🗓️ ACM Görevleri",
-    subtitle: "Bir hafta önceden + bir gün önceden hatırlatmalar Taipei saatiyle sabah 8'de zil + e-posta yoluyla otomatik gönderilir.",
+    subtitle:
+      "Bir hafta önceden + bir gün önceden hatırlatmalar Taipei saatiyle sabah 8'de zil + e-posta yoluyla otomatik gönderilir.",
     tabOpen: "Açık",
     tabCompleted: "Tamamlanan",
     onlyMine: "Yalnızca benimkiler",
@@ -7429,15 +7721,20 @@ const tr: Translations = {
     printBtn: "🖨 Yazdır",
     instructionsTitle: "İki 4×6 sayfa yazdırılacak:",
     page1TitleBold: "Sayfa 1 — taşıyıcı çıkartma sayfası:",
-    page1Body: "Dikey olarak istiflenmiş 5 farklı etiket. Kesik çizgileri boyunca kesin ve her kesilmiş numuneye birer tane uygulayın.",
+    page1Body:
+      "Dikey olarak istiflenmiş 5 farklı etiket. Kesik çizgileri boyunca kesin ve her kesilmiş numuneye birer tane uygulayın.",
     page2TitleBold: "Sayfa 2 — torba çıkartması:",
-    page2Body: "kumaş bilgileri + ICP talep verileri (PO#, kademe, laboratuvar) içeren tek tam 4×6. Kesilmiş numuneleri tutan plastik torbanın dışına yapıştırın.",
-    paperHint: "Her iki sayfa da aynı 4×6 kağıt boyutunu kullanır — etiket yazıcınızı 4 × 6 inç + gerçek boyuta ayarlayın ve tek iş olarak çalıştırın.",
+    page2Body:
+      "kumaş bilgileri + ICP talep verileri (PO#, kademe, laboratuvar) içeren tek tam 4×6. Kesilmiş numuneleri tutan plastik torbanın dışına yapıştırın.",
+    paperHint:
+      "Her iki sayfa da aynı 4×6 kağıt boyutunu kullanır — etiket yazıcınızı 4 × 6 inç + gerçek boyuta ayarlayın ve tek iş olarak çalıştırın.",
     multiRequestsTitleBefore: "Bu kumaşın",
     multiRequestsTitleAfter: "test talebi kayıtlı",
-    multiRequestsBody: "Torba çıkartması seçilen talepten alınır. Varsayılan en yenisidir. Geçmiş bir ICP çalıştırması için etiketleri yeniden yazdırmak üzere farklı birini seçin:",
+    multiRequestsBody:
+      "Torba çıkartması seçilen talepten alınır. Varsayılan en yenisidir. Geçmiş bir ICP çalıştırması için etiketleri yeniden yazdırmak üzere farklı birini seçin:",
     noRequestWarn: "⚠ Bu kumaşa henüz bağlı ICP talebi yok.",
-    noRequestBody: "Torba çıkartması kumaş kimliğini yazdıracak ama PO#, kademe veya laboratuvar olmayacak. Bu bir laboratuvara gidiyorsa önce şu sayfada ICP Numune Hazırlama sihirbazını çalıştırın:",
+    noRequestBody:
+      "Torba çıkartması kumaş kimliğini yazdıracak ama PO#, kademe veya laboratuvar olmayacak. Bu bir laboratuvara gidiyorsa önce şu sayfada ICP Numune Hazırlama sihirbazını çalıştırın:",
     noRequestSuffix: "önce.",
     ofLabel: "/",
     icpSampleSubmission: "ICP Numune Gönderimi",
@@ -7446,7 +7743,8 @@ const tr: Translations = {
     appliedRecipePrefix: "Uygulanan reçete:",
     bathSuffix: "banyo",
     driedPrefix: "kurutuldu",
-    noIcpRequestBox: "Bağlı ICP talebi yok. Sevkiyattan önce Numune Hazırlama sihirbazını çalıştırın veya bu etikete PO#'yu elle yazın.",
+    noIcpRequestBox:
+      "Bağlı ICP talebi yok. Sevkiyattan önce Numune Hazırlama sihirbazını çalıştırın veya bu etikete PO#'yu elle yazın.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "Marka",
     fieldFactory: "Fabrika",
@@ -7502,7 +7800,8 @@ const tr: Translations = {
     successBody: "Parolanız başarıyla sıfırlandı. Yeni parolanızla şimdi giriş yapabilirsiniz.",
     signInBtn: "Giriş Yap",
     invalidLinkTitle: "Geçersiz Sıfırlama Bağlantısı",
-    invalidLinkBody: "Sıfırlama bağlantısı geçersiz veya süresi dolmuş. Lütfen yenisini talep edin.",
+    invalidLinkBody:
+      "Sıfırlama bağlantısı geçersiz veya süresi dolmuş. Lütfen yenisini talep edin.",
     requestNewLinkBtn: "Yeni Bağlantı Talep Et",
     footerCompany: "FUZE Biotech Inc. · v0.5.0",
     loading: "Yükleniyor...",
@@ -7522,7 +7821,8 @@ const tr: Translations = {
     failedTitle: "Doğrulama Başarısız",
     resendVerificationBtn: "Doğrulama E-postasını Yeniden Gönder",
     checkEmailTitle: "E-postanızı Kontrol Edin",
-    checkEmailBody: "E-posta adresinize bir doğrulama bağlantısı gönderildi. Hesabınızı doğrulamak için bağlantıya tıklayın.",
+    checkEmailBody:
+      "E-posta adresinize bir doğrulama bağlantısı gönderildi. Hesabınızı doğrulamak için bağlantıya tıklayın.",
     resendEmailBtn: "E-postayı Yeniden Gönder",
     sendingBtn: "Gönderiliyor...",
     errVerifyFailed: "E-posta doğrulanamadı",
@@ -7534,7 +7834,8 @@ const tr: Translations = {
     crumbPublicDocs: "Genel Belgeler",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE için genel referans belgeleri",
-    headerLeadAfter: "ürün hattı. Özel belgeler (tam TDS/SDS, dahili fiyatlandırma, uygulama kılavuzları) için rolünüze uygun FUZE Atlas portalında oturum açın.",
+    headerLeadAfter:
+      "ürün hattı. Özel belgeler (tam TDS/SDS, dahili fiyatlandırma, uygulama kılavuzları) için rolünüze uygun FUZE Atlas portalında oturum açın.",
     catTdsSds: "TDS / SDS",
     catToxicology: "Toksikoloji",
     catPricing: "Fiyatlandırma",
@@ -7584,21 +7885,31 @@ const tr: Translations = {
     backLink: "← FUZE Temellerine Dön",
     kicker: "FUZE Hikâyesi",
     heroTitle: "Geri dönüştürülmüş elektronikten kalıcı antimikrobiyale",
-    heroBody: "FUZE metamateryali sıvı lazer ablasyonuyla üretilir: 30 amperlik lazer, 1m² üretim masası ve geri dönüştürülmüş elektronikten oluşan hammadde. Tüm üretim hücresi güneş enerjisiyle çalışabilir. Sadece antimikrobiyal değiliz — kumaşınızda son bulan bir e-atık geri kazanım operasyonuyuz.",
+    heroBody:
+      "FUZE metamateryali sıvı lazer ablasyonuyla üretilir: 30 amperlik lazer, 1m² üretim masası ve geri dönüştürülmüş elektronikten oluşan hammadde. Tüm üretim hücresi güneş enerjisiyle çalışabilir. Sadece antimikrobiyal değiliz — kumaşınızda son bulan bir e-atık geri kazanım operasyonuyuz.",
     card1Title: "Geri dönüştürülmüş hammadde",
-    card1Body: "FUZE aktif maddesinin her gramı, ömrünü tamamlamış elektroniklerden geri kazanılan elementer değerli metalden gelir. Madencilik yapmıyoruz. Birincil malzeme rafine etmiyoruz. Aksi takdirde çöplükte duracak veya yakılacak metali çekiyoruz.",
+    card1Body:
+      "FUZE aktif maddesinin her gramı, ömrünü tamamlamış elektroniklerden geri kazanılan elementer değerli metalden gelir. Madencilik yapmıyoruz. Birincil malzeme rafine etmiyoruz. Aksi takdirde çöplükte duracak veya yakılacak metali çekiyoruz.",
     card2Title: "Sıvı lazer ablasyonu",
-    card2Body: "30 amperlik bir lazer atımı, %99,998 ultra saf 18 megaohm DI suya batırılmış metal hammaddeyi buharlaştırır. Yoğuşan şey FUZE metamateryalidir — yüksek yoğunluklu elementer alotrop, teslim edilen stok konsantrasyonunda 20 ppm. Çözücü yok. Öncül kimya yok. Yüzey aktif madde yok.",
+    card2Body:
+      "30 amperlik bir lazer atımı, %99,998 ultra saf 18 megaohm DI suya batırılmış metal hammaddeyi buharlaştırır. Yoğuşan şey FUZE metamateryalidir — yüksek yoğunluklu elementer alotrop, teslim edilen stok konsantrasyonunda 20 ppm. Çözücü yok. Öncül kimya yok. Yüzey aktif madde yok.",
     card3Title: "Güneş enerjisiyle çalışabilen üretim",
-    card3Body: "1m² üretim hücresi, kabaca güneşli bir günde bir konut güneş panelinin ürettiği elektrikle çalışır. FUZE'ye bağlanan markalar, üretim adımında net-sıfır olabilen bir antimikrobiyal tedarik zincirine bağlanıyor — hiçbir rakip kimyasal bunu iddia edemez.",
+    card3Body:
+      "1m² üretim hücresi, kabaca güneşli bir günde bir konut güneş panelinin ürettiği elektrikle çalışır. FUZE'ye bağlanan markalar, üretim adımında net-sıfır olabilen bir antimikrobiyal tedarik zincirine bağlanıyor — hiçbir rakip kimyasal bunu iddia edemez.",
     esgTitle: "Bunun ESG raporunuzdaki anlamı",
-    esgBullet1: "✓ Döngüsel hammadde iddiası — FUZE, ömrünü tamamlamış elektronikten üretilir, döngüsel ekonomi taahhütlerinizi destekler.",
-    esgBullet2: "✓ Net-sıfır kapasiteli üretim — üretim hücresi güneş uyumludur. Yenilenebilir enerji sözleşmeleriyle eşleştirildiğinde, antimikrobiyal adım sıfır kapsam-2 emisyona katkı sağlar.",
-    esgBullet3: "✓ Birincil madencilik katkısı sıfır — çatışma mineralleri veya madencilik kaynaklı tedarik zincirleriyle koordinasyon gerektirmez.",
-    esgBullet4: "✓ PFAS içermez, formaldehit içermez, bağlayıcı içermez, kürleme fırını gerektirmez — rakiplerin gerektirdiği her petrokimyasal girdiyi FUZE ortadan kaldırır.",
-    esgBullet5: "✓ Belgelenmiş su temizliği — FUZE yıkama suyuna hiçbir şey salmaz. Belediye su arıtma yüküne aşağı akış katkınız = 0.",
+    esgBullet1:
+      "✓ Döngüsel hammadde iddiası — FUZE, ömrünü tamamlamış elektronikten üretilir, döngüsel ekonomi taahhütlerinizi destekler.",
+    esgBullet2:
+      "✓ Net-sıfır kapasiteli üretim — üretim hücresi güneş uyumludur. Yenilenebilir enerji sözleşmeleriyle eşleştirildiğinde, antimikrobiyal adım sıfır kapsam-2 emisyona katkı sağlar.",
+    esgBullet3:
+      "✓ Birincil madencilik katkısı sıfır — çatışma mineralleri veya madencilik kaynaklı tedarik zincirleriyle koordinasyon gerektirmez.",
+    esgBullet4:
+      "✓ PFAS içermez, formaldehit içermez, bağlayıcı içermez, kürleme fırını gerektirmez — rakiplerin gerektirdiği her petrokimyasal girdiyi FUZE ortadan kaldırır.",
+    esgBullet5:
+      "✓ Belgelenmiş su temizliği — FUZE yıkama suyuna hiçbir şey salmaz. Belediye su arıtma yüküne aşağı akış katkınız = 0.",
     differentTitle: "Farklı türde bir antimikrobiyal şirket",
-    differentBody: "Çoğu antimikrobiyal tekstil şirketi bir kimya şirketidir. Karıştırırlar, seyreltirler, formüle ederler ve sentezlenmiş kimya varilleri sevk ederler. Biz bir malzeme bilimi operasyonuyuz: suda metal ablate eder ve sonucu sevk ederiz. Sadelik, farkımızdır. Kumaşta daha az kimya. Yıkama suyunda daha az kimya. Üretim hattında daha az kimya. ESG raporunuzda daha az kimya.",
+    differentBody:
+      "Çoğu antimikrobiyal tekstil şirketi bir kimya şirketidir. Karıştırırlar, seyreltirler, formüle ederler ve sentezlenmiş kimya varilleri sevk ederler. Biz bir malzeme bilimi operasyonuyuz: suda metal ablate eder ve sonucu sevk ederiz. Sadelik, farkımızdır. Kumaşta daha az kimya. Yıkama suyunda daha az kimya. Üretim hattında daha az kimya. ESG raporunuzda daha az kimya.",
     backBasicsBtn: "FUZE Temellerine Dön",
     seeSustainabilityBtn: "Sürdürülebilirlik etkisini gör",
   },
@@ -7607,8 +7918,10 @@ const tr: Translations = {
     heroTitle: "Basın kiti",
     heroSubtitle: "FUZE Biotech için logolar, görseller, basın bültenleri ve şirket arka planı.",
     aboutTitle: "FUZE Biotech Hakkında",
-    aboutBody1: "Salt Lake City, Utah merkezli FUZE Biotech, FUZE metamateryali etrafında geliştirilmiş tescilli bir antimikrobiyal tekstil işlem ürünü üretir. İşlem, standart tekstil terbiyesi sırasında elyaflara kalıcı olarak bağlanır — PFAS yok, bağlayıcı yok, kumaşın tutuşunda veya nefes alabilirliğinde kimyasal değişiklik yok.",
-    aboutBody2: "Ürün, EPA kayıtlıdır (federal), California EPA onaylıdır (2026 Ç1), OEKO-TEX Standard 100 Class I ve bluesign® onaylıdır. Performans, bağımsız üçüncü taraf laboratuvarlar tarafından ASTM E2149, AATCC 100, AATCC 30, ISO 18184 ve ISO 20743 standartlarına göre doğrulanmıştır.",
+    aboutBody1:
+      "Salt Lake City, Utah merkezli FUZE Biotech, FUZE metamateryali etrafında geliştirilmiş tescilli bir antimikrobiyal tekstil işlem ürünü üretir. İşlem, standart tekstil terbiyesi sırasında elyaflara kalıcı olarak bağlanır — PFAS yok, bağlayıcı yok, kumaşın tutuşunda veya nefes alabilirliğinde kimyasal değişiklik yok.",
+    aboutBody2:
+      "Ürün, EPA kayıtlıdır (federal), California EPA onaylıdır (2026 Ç1), OEKO-TEX Standard 100 Class I ve bluesign® onaylıdır. Performans, bağımsız üçüncü taraf laboratuvarlar tarafından ASTM E2149, AATCC 100, AATCC 30, ISO 18184 ve ISO 20743 standartlarına göre doğrulanmıştır.",
     foundedLabel: "Kuruluş",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "Adres",
@@ -7627,7 +7940,8 @@ const tr: Translations = {
   changePassword: {
     titleDefault: "Parolayı Değiştir",
     titleForced: "Yeni Parolanızı Belirleyin",
-    forcedBanner: "Size geçici bir parola atandı. Devam etmek için lütfen güvenli bir parola oluşturun.",
+    forcedBanner:
+      "Size geçici bir parola atandı. Devam etmek için lütfen güvenli bir parola oluşturun.",
     currentPasswordLabel: "Mevcut Parola",
     newPasswordLabel: "Yeni Parola",
     newPasswordPlaceholder: "Min. 8 karakter, 1 büyük harf, 1 rakam",
@@ -7653,27 +7967,39 @@ const tr: Translations = {
     heroTitle: "İddialar, sertifikalar ve metodoloji",
     heroSubtitle: "FUZE nasıl çalışır, neye sertifikalıdır ve neden bu şekilde test ediyoruz.",
     techTitle: "FUZE teknolojisi",
-    techBody1: "FUZE, FUZE metamateryali etrafında inşa edilmiş tescilli bir antimikrobiyal tekstil işlemidir — Salt Lake City tesisimizde geri dönüştürülmüş elektronikten sıvı lazer ablasyonu ile üretilir. İşlem, standart tekstil terbiyesi (çektirme, pad-dry-cure veya sprey uygulaması) sırasında elyaflara kalıcı olarak bağlanır; kumaşın tutuşunu, boyasını, dökümünü veya nefes alabilirliğini değiştirmez.",
-    techBody2: "FUZE tasarımı gereği sızdırma yapmaz. Bakteriyel azalma, bakteri hücreleri ile elyaf yüzeyindeki bağlı FUZE metamateryali arasındaki doğrudan fiziksel temas yoluyla gerçekleşir — yıkama suyuna salınan kimya yok, PFAS yok, bağlayıcı yok, kürleme kimyası yok. Bu duruş, FUZE'yi her düzenleyici rüzgârın (Teksas Başsavcısı PFAS soruşturmaları, California SB-707) doğru tarafına yerleştirir.",
-    techBody3: "İşlem kademeleri: F1 Tam Spektrum (1.0 mg/kg, 100 yıkama doğrulanmış) · F2 İleri (0.75 mg/kg, 75 yıkama) · F3 Çekirdek (0.5 mg/kg, 50 yıkama) · F4 Temel (0.25 mg/kg, 25 yıkama). Yıkama sayıları bağımsız laboratuvar AATCC 100 + ISO 20743 testleriyle belgelenir, talep üzerine yayımlanır.",
+    techBody1:
+      "FUZE, FUZE metamateryali etrafında inşa edilmiş tescilli bir antimikrobiyal tekstil işlemidir — Salt Lake City tesisimizde geri dönüştürülmüş elektronikten sıvı lazer ablasyonu ile üretilir. İşlem, standart tekstil terbiyesi (çektirme, pad-dry-cure veya sprey uygulaması) sırasında elyaflara kalıcı olarak bağlanır; kumaşın tutuşunu, boyasını, dökümünü veya nefes alabilirliğini değiştirmez.",
+    techBody2:
+      "FUZE tasarımı gereği sızdırma yapmaz. Bakteriyel azalma, bakteri hücreleri ile elyaf yüzeyindeki bağlı FUZE metamateryali arasındaki doğrudan fiziksel temas yoluyla gerçekleşir — yıkama suyuna salınan kimya yok, PFAS yok, bağlayıcı yok, kürleme kimyası yok. Bu duruş, FUZE'yi her düzenleyici rüzgârın (Teksas Başsavcısı PFAS soruşturmaları, California SB-707) doğru tarafına yerleştirir.",
+    techBody3:
+      "İşlem kademeleri: F1 Tam Spektrum (1.0 mg/kg) · F2 İleri (0.75 mg/kg) · F3 Çekirdek (0.5 mg/kg) · F4 Temel (0.25 mg/kg). Her kademe elyafa kalıcı olarak bağlanır; kademe yıkama sayısını değil, kumaş üzerindeki yüklemeyi belirler. Yıkanmış kumaş üzerinde bağımsız laboratuvarların AATCC 100 ve ISO 20743 raporları talep üzerine sunulur.",
     certsTitle: "Sertifikalar",
     certEpaTitle: "EPA kayıtlı (federal)",
-    certEpaBody: "FUZE kimyası, ABD Çevre Koruma Ajansı'na antimikrobiyal pestisit olarak kayıtlıdır.",
+    certEpaBody:
+      "FUZE kimyası, ABD Çevre Koruma Ajansı'na antimikrobiyal pestisit olarak kayıtlıdır.",
     certCaEpaTitle: "California EPA onaylı (2026 Ç1)",
-    certCaEpaBody: "California'nın daha katı rejimi altında aktif giyim, bebek/çocuk tekstilleri ve sağlık kullanım senaryoları için onaylanmıştır.",
+    certCaEpaBody:
+      "California'nın daha katı rejimi altında aktif giyim, bebek/çocuk tekstilleri ve sağlık kullanım senaryoları için onaylanmıştır.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
-    certOekoBody: "Doğrudan cilt teması için güvenli olarak sertifikalanmıştır — bebek ve iç giyim dahil.",
+    certOekoBody:
+      "Doğrudan cilt teması için güvenli olarak sertifikalanmıştır — bebek ve iç giyim dahil.",
     certBluesignTitle: "bluesign® onaylı",
-    certBluesignBody: "Kimya, bluesign kriterleri altında çalışanlar, tüketiciler ve çevre için güvenli olarak doğrulanmıştır.",
+    certBluesignBody:
+      "Kimya, bluesign kriterleri altında çalışanlar, tüketiciler ve çevre için güvenli olarak doğrulanmıştır.",
     certPfasTitle: "PFAS içermez",
-    certPfasBody: "Formülasyonun hiçbir yerinde per- ve poliflorlu alkil madde yoktur. Bağlayıcı yok, kürleme yardımcısı yok.",
+    certPfasBody:
+      "Formülasyonun hiçbir yerinde per- ve poliflorlu alkil madde yoktur. Bağlayıcı yok, kürleme yardımcısı yok.",
     certStandardsTitle: "Standartlara göre doğrulanmış",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — üçüncü taraf raporları talep üzerine.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — üçüncü taraf raporları talep üzerine.",
     standardsTitle: "Test standartları",
-    standardsBody: "Tekstiller için antimikrobiyal performans tek bir sayı değildir — testi hangi standartta çalıştırdığınıza ve o standardın kimyaya uygun olup olmadığına büyük ölçüde bağlıdır. FUZE'nin yöntemlere nasıl uyduğunu burada bulabilirsiniz.",
+    standardsBody:
+      "Tekstiller için antimikrobiyal performans tek bir sayı değildir — testi hangi standartta çalıştırdığınıza ve o standardın kimyaya uygun olup olmadığına büyük ölçüde bağlıdır. FUZE'nin yöntemlere nasıl uyduğunu burada bulabilirsiniz.",
     jabTitle: "Neden ASTM E2149 ile öne çıkıyoruz",
-    jabBody: "ASTM E2149 ile test ediyoruz çünkü sızdırma yapmayan antimikrobiyaller için tasarlanmış test budur. AATCC 100'e güvenen rakip kimyalar bunu yapar çünkü AATCC 100'ün katmanlı geometrisi, sızdıran iyonların katmanlar arası alanı doyurmasına yardımcı olur — test, yapısı gereği sızdırmayı tercih eder. FUZE tasarımı gereği sızdırma yapmaz. Bizi doğru testte karşılayın.",
-    jabFootnote: "(Rakip atfı: katmanlı test uyarısı FUZE için değil, klasik rakip kimyalar gibi iyon salınımına dayalı işlemlere uygulanır.)",
+    jabBody:
+      "ASTM E2149 ile test ediyoruz çünkü sızdırma yapmayan antimikrobiyaller için tasarlanmış test budur. AATCC 100'e güvenen rakip kimyalar bunu yapar çünkü AATCC 100'ün katmanlı geometrisi, sızdıran iyonların katmanlar arası alanı doyurmasına yardımcı olur — test, yapısı gereği sızdırmayı tercih eder. FUZE tasarımı gereği sızdırma yapmaz. Bizi doğru testte karşılayın.",
+    jabFootnote:
+      "(Rakip atfı: katmanlı test uyarısı FUZE için değil, klasik rakip kimyalar gibi iyon salınımına dayalı işlemlere uygulanır.)",
     documentsTitle: "Belgeler",
     pressKitLink: "Basın kiti",
   },
@@ -7682,10 +8008,12 @@ const tr: Translations = {
     backLink: "← FUZE Temellerine Dön",
     kicker: "Uyumluluk ve Sertifikalar",
     heroTitle: "Bir markanın istediği her sertifika yığını",
-    heroBody: "Tedarikçi anketiniz için tek bir ekran görüntüsü. EPA federal + California, OEKO-TEX Standard 100 Class I, bluesign® onaylı, PFAS içermez, formaldehit içermez, ZDHC uyumlu. Dört kademede antibakteriyel / antiviral / antifungal test verileri — raporlar talep üzerine.",
+    heroBody:
+      "Tedarikçi anketiniz için tek bir ekran görüntüsü. EPA federal + California, OEKO-TEX Standard 100 Class I, bluesign® onaylı, PFAS içermez, formaldehit içermez, ZDHC uyumlu. Dört kademede antibakteriyel / antiviral / antifungal test verileri — raporlar talep üzerine.",
     activeBadge: "Aktif ✓",
     docCopiesTitle: "Gerçek belge kopyaları gerekiyor mu?",
-    docCopiesBody: "Belge Merkezi, her sertifikanın, SDS, TDS ve COA'nın canlı PDF kopyalarını barındırır. Uyumluluk ekipleri, tedarikçi anketleri için bunları doğrudan indirebilir.",
+    docCopiesBody:
+      "Belge Merkezi, her sertifikanın, SDS, TDS ve COA'nın canlı PDF kopyalarını barındırır. Uyumluluk ekipleri, tedarikçi anketleri için bunları doğrudan indirebilir.",
     docCenterCta: "Belge Merkezini Aç →",
     backBasicsBtn: "FUZE Temellerine Dön",
     whatYouCanClaimBtn: "Neyi iddia edebilirsiniz →",
@@ -7701,7 +8029,8 @@ const tr: Translations = {
     lastPassedLabel: "Son geçilen",
     aboutSummaryTitle: "FUZE teknolojisi hakkında",
     verifyCtaTitle: "Belirli bir ürünü doğrula",
-    verifyCtaBody: "Her sertifikalı ürün, üretim partisine ve test geçmişine bağlı benzersiz bir QR kodu taşır.",
+    verifyCtaBody:
+      "Her sertifikalı ürün, üretim partisine ve test geçmişine bağlı benzersiz bir QR kodu taşır.",
     verifyCtaBtn: "Ürünü ara →",
     footerCertifiedBy: "FUZE Atlas tarafından sertifikalı",
     brandSiteLink: "Marka sitesi →",
@@ -7721,7 +8050,8 @@ const tr: Translations = {
     batchPlaceholder: "parti kodu",
     mintBtn: "Oluştur",
     mintingBusy: "Oluşturuluyor…",
-    mintFootnote: "Her seferde en fazla 500. Oluşan belirteçleri tercih ettiğiniz QR üreticisi ile etiketlerde QR kod olarak yazdırın (her URL tam olarak doğrulama sayfası URL'sidir).",
+    mintFootnote:
+      "Her seferde en fazla 500. Oluşan belirteçleri tercih ettiğiniz QR üreticisi ile etiketlerde QR kod olarak yazdırın (her URL tam olarak doğrulama sayfası URL'sidir).",
     mintFailedError: "Oluşturma başarısız",
     tokenSingular: "belirteç",
     tokenPlural: "belirteç",
@@ -7765,7 +8095,8 @@ const tr: Translations = {
     adminCrumb: "Yönetici",
     crumb: "Denetim günlüğü",
     heading: "Denetim günlüğü",
-    subtitle: "Her varlık için tam denetim izi. Eylem, varlık veya tarihe göre filtreleyin. 90 günlük saklama.",
+    subtitle:
+      "Her varlık için tam denetim izi. Eylem, varlık veya tarihe göre filtreleyin. 90 günlük saklama.",
     errorContext: "Denetim günlüğünü yükle",
     couldntLoadPrefix: "Denetim günlüğü yüklenemedi",
     networkError: "Denetim günlüğü yüklenirken ağ hatası.",
@@ -7788,17 +8119,21 @@ const tr: Translations = {
     loadingLabel: "Yönetici yükleniyor",
     crumb: "Yönetici",
     heading: "Yönetici",
-    subtitle: "FUZE-Ops kontrol yüzeyleri. Detaya inmek için bir modül seçin veya tam gezinme için kenar çubuğunu kullanın.",
+    subtitle:
+      "FUZE-Ops kontrol yüzeyleri. Detaya inmek için bir modül seçin veya tam gezinme için kenar çubuğunu kullanın.",
     openPrefix: "Aç:",
     fastPathLabel: "Hızlı yol",
     dataEntryHubTitle: "Veri giriş merkezi",
-    dataEntryHubBody: "Marka spesifikasyonu, fiyatlandırma kademesi, tedarik zinciri bağlantısı, laboratuvar fiyatlandırması — hepsi tek sayfada.",
+    dataEntryHubBody:
+      "Marka spesifikasyonu, fiyatlandırma kademesi, tedarik zinciri bağlantısı, laboratuvar fiyatlandırması — hepsi tek sayfada.",
     liveStateLabel: "Canlı durum",
     commandCenterTitle: "Komuta Merkezi",
-    commandCenterBody: "Altı metrik kutusu, marka × fabrika kadans matrisi, son etkinlik, kuyruklar.",
+    commandCenterBody:
+      "Altı metrik kutusu, marka × fabrika kadans matrisi, son etkinlik, kuyruklar.",
     weeklyLabel: "Haftalık",
     mondayReviewTitle: "Pazartesi inceleme kuyruğu",
-    mondayReviewBody: "AI tarafından işaretlenen test çalıştırmaları + marka redleri. Pazar 22:00 UTC e-postası gündemi besler.",
+    mondayReviewBody:
+      "AI tarafından işaretlenen test çalıştırmaları + marka redleri. Pazar 22:00 UTC e-postası gündemi besler.",
   },
 
   brandEngagement: {
@@ -7832,7 +8167,8 @@ const tr: Translations = {
     sendFailedError: "Gönderim başarısız",
     sentSuccessPrefix: "✓ Rapor şu adrese gönderildi:",
     directUrlLabel: "Doğrudan indirme URL'si:",
-    sentSuccessBody: "Müşteri ayrıca FUZE Atlas'a giriş yaptıktan sonra Raporlarım altından buna erişebilir.",
+    sentSuccessBody:
+      "Müşteri ayrıca FUZE Atlas'a giriş yaptıktan sonra Raporlarım altından buna erişebilir.",
     recipientEmailLabel: "Alıcı e-postası",
     recipientNameLabel: "Alıcı adı",
     optionalSuffix: "(opsiyonel)",
@@ -7874,7 +8210,8 @@ const tr: Translations = {
 
   recipeSearch: {
     heading: "Reçete Arama",
-    subtitle: "Ağ genelinde FUZE reçete kütüphanesi. Atlas'taki her doğrulanmış kumaşta arama yapın — kumaş size ait olmasa bile üzerinde çalıştığınız şeyi kanıtlanmış bir reçeteyle eşleştirin. Kapsam dışı satırlar anonimleştirilir ancak reçete fiziği görünürdür.",
+    subtitle:
+      "Ağ genelinde FUZE reçete kütüphanesi. Atlas'taki her doğrulanmış kumaşta arama yapın — kumaş size ait olmasa bile üzerinde çalıştığınız şeyi kanıtlanmış bir reçeteyle eşleştirin. Kapsam dışı satırlar anonimleştirilir ancak reçete fiziği görünürdür.",
     keywordPlaceholder: "Anahtar kelime (pamuk, jersey, dimi...)",
     anyCategory: "Herhangi bir kategori",
     knit: "Örme",
@@ -7888,12 +8225,14 @@ const tr: Translations = {
     searchingBtn: "Aranıyor...",
     searchBtn: "Ara",
     emptyTitle: "Henüz eşleşen reçete yok.",
-    emptyBody: "Filtreleri genişletmeyi deneyin — veya gelişim aşamasındaki kumaşları görmek isterseniz \"doğrulanmış tezgah testi\" filtresini kaldırın.",
+    emptyBody:
+      'Filtreleri genişletmeyi deneyin — veya gelişim aşamasındaki kumaşları görmek isterseniz "doğrulanmış tezgah testi" filtresini kaldırın.',
   },
 
   importBrands: {
     title: "Toplu içe aktarma — Markalar",
-    subtitle: "Bir fuardan, listeden veya araştırma dökümünden marka adaylarının CSV dosyasını yapıştırın veya yükleyin. Sütunları eşleştireceğiz, doğrulama önizlemesi yapacağız ve CLI'nin kullandığı aynı seed-brand yardımcı işlevi üzerinden idempotent olarak yazacağız.",
+    subtitle:
+      "Bir fuardan, listeden veya araştırma dökümünden marka adaylarının CSV dosyasını yapıştırın veya yükleyin. Sütunları eşleştireceğiz, doğrulama önizlemesi yapacağız ve CLI'nin kullandığı aynı seed-brand yardımcı işlevi üzerinden idempotent olarak yazacağız.",
     backLabel: "Marka Boru Hattı",
     brandNameLabel: "Marka adı",
     brandNameHint: "(doğal anahtar — upsert burada anahtarlanır)",
@@ -7911,7 +8250,8 @@ const tr: Translations = {
 
   importContacts: {
     title: "Toplu içe aktarma — Kişiler",
-    subtitle: "Kişilerin CSV dosyasını yapıştırın veya yükleyin. E-posta doğal anahtardır — mevcut olduğunda e-postaya göre upsert yaparız. E-postası olmayan ancak LinkedIn URL'si bulunan satırlar 'e-posta eksik' olarak içe aktarılır; mevcut Apollo zenginleştirme işi onları kovalayabilir. Hiçbiri olmayan satırlar reddedilir.",
+    subtitle:
+      "Kişilerin CSV dosyasını yapıştırın veya yükleyin. E-posta doğal anahtardır — mevcut olduğunda e-postaya göre upsert yaparız. E-postası olmayan ancak LinkedIn URL'si bulunan satırlar 'e-posta eksik' olarak içe aktarılır; mevcut Apollo zenginleştirme işi onları kovalayabilir. Hiçbiri olmayan satırlar reddedilir.",
     backLabel: "Lead Yönetimi",
     firstNameLabel: "Ad",
     lastNameLabel: "Soyad",
@@ -7929,7 +8269,8 @@ const tr: Translations = {
 
   importFactories: {
     title: "Toplu içe aktarma — Fabrikalar",
-    subtitle: "Fabrikaların CSV dosyasını yapıştırın veya yükleyin. İsme göre upsert yaparız (doğal anahtar), eğer verilmişse bir distribütöre bağlarız ve Atlas'ta zaten var olan her marka için SupplyChainLink satırlarını damgalarız. Henüz var olmayan markalar 'eksik' olarak raporlanır; önce bir marka içe aktarımı çalıştırabilirsiniz.",
+    subtitle:
+      "Fabrikaların CSV dosyasını yapıştırın veya yükleyin. İsme göre upsert yaparız (doğal anahtar), eğer verilmişse bir distribütöre bağlarız ve Atlas'ta zaten var olan her marka için SupplyChainLink satırlarını damgalarız. Henüz var olmayan markalar 'eksik' olarak raporlanır; önce bir marka içe aktarımı çalıştırabilirsiniz.",
     backLabel: "Fabrikalar",
     factoryNameLabel: "Fabrika adı",
     factoryNameHint: "(doğal anahtar — upsert burada anahtarlanır)",
@@ -7988,7 +8329,8 @@ const tr: Translations = {
   bdSequencesList: {
     kicker: "BD Sihirbazı",
     heading: "Sekanslar",
-    subtitlePrefix: "Uzun huni giden iletişim. Cron adımları saatlik ilerletir. Hazır adımlar şurada park eder:",
+    subtitlePrefix:
+      "Uzun huni giden iletişim. Cron adımları saatlik ilerletir. Hazır adımlar şurada park eder:",
     subtitleSuffix: "incelemeniz için — hiçbir şey otomatik gönderilmez.",
     openWizardBtn: "BD Sihirbazını Aç →",
     stepAwaitingSingular: "incelemenizi bekleyen adım",
@@ -8030,10 +8372,13 @@ const tr: Translations = {
     afterWashesPrefix: "—",
     afterWashesSuffix: "yıkama sonrası",
     whatDoesThisMean: "Bu ne anlama geliyor?",
-    explainerP1: "FUZE, tescilli bir antimikrobiyal tekstil işlemidir. FUZE metamateryali, standart tekstil terbiyesi sırasında fiber yüzeyine kalıcı olarak bağlanır — sızıntı yok, PFAS yok, kumaşın tutuşu veya nefes alabilirliği değişmez.",
-    explainerP2: "Bakteri azaltımı, bağlanmış metamateryalle doğrudan temas yoluyla gerçekleşir — bu nedenle FUZE, sızdırmayan antimikrobiyaller için tasarlanmış temas-öldürme testi ASTM E2149 ile öncülük eder; katmanlı geometri doğrulaması için ise AATCC 100 kullanılır.",
+    explainerP1:
+      "FUZE, tescilli bir antimikrobiyal tekstil işlemidir. FUZE metamateryali, standart tekstil terbiyesi sırasında fiber yüzeyine kalıcı olarak bağlanır — sızıntı yok, PFAS yok, kumaşın tutuşu veya nefes alabilirliği değişmez.",
+    explainerP2:
+      "Bakteri azaltımı, bağlanmış metamateryalle doğrudan temas yoluyla gerçekleşir — bu nedenle FUZE, sızdırmayan antimikrobiyaller için tasarlanmış temas-öldürme testi ASTM E2149 ile öncülük eder; katmanlı geometri doğrulaması için ise AATCC 100 kullanılır.",
     certificationsLabel: "Sertifikalar:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® onaylı, EPA tescilli, California EPA onaylı (Q1 2026), PFAS içermez.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® onaylı, EPA tescilli, California EPA onaylı (Q1 2026), PFAS içermez.",
     sustainabilityTitle: "Sürdürülebilirlik",
     sustainabilityBody: "Bugüne kadar bu kumaşta tüketilen FUZE.",
     seeMorePrefix: "Daha fazla",
@@ -8049,8 +8394,10 @@ const tr: Translations = {
     metaDescSuffix: "FUZE Atlas tarafından sertifikalı.",
     backArrowPrefix: "←",
     headingSuffix: "— ESG etkisi",
-    heroSubtitle: "FUZE sertifikalı kumaş ve antimikrobiyal test sonuçlarının üç aylık anlık görünümleri.",
-    emptyBody: "Henüz yayımlanmış anlık görünüm yok. Üç aylık raporlar bir sonraki çeyreğin başında yayımlanır.",
+    heroSubtitle:
+      "FUZE sertifikalı kumaş ve antimikrobiyal test sonuçlarının üç aylık anlık görünümleri.",
+    emptyBody:
+      "Henüz yayımlanmış anlık görünüm yok. Üç aylık raporlar bir sonraki çeyreğin başında yayımlanır.",
     statFabricsCertified: "Sertifikalı kumaşlar",
     statTestsPassed: "Başarılı testler",
     statFuzeLiters: "FUZE litre",
@@ -8073,7 +8420,8 @@ const tr: Translations = {
     failedFallback: "İstek işlenemedi",
     networkError: "Ağ hatası",
     checkEmailTitle: "E-postanızı Kontrol Edin",
-    checkEmailBody: "Bu e-posta ile bir hesap varsa, kısa süre içinde şifre sıfırlama bağlantısı alacaksınız.",
+    checkEmailBody:
+      "Bu e-posta ile bir hesap varsa, kısa süre içinde şifre sıfırlama bağlantısı alacaksınız.",
     backToSignIn: "Girişe Dön",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -8085,8 +8433,10 @@ const tr: Translations = {
     chipLabel: "FUZE Atlas daveti",
     headingMiddle: "sizi davet etti",
     headingSuffix: "FUZE tedarik zincirine",
-    heroSubtitleFallbackPrefix: "tedarik zinciri genelinde antimikrobiyal tekstil programlarını koordine etmek için FUZE Atlas kullanır.",
-    heroSubtitleFallbackSuffix: "Katılmak, fabrikanın test için kumaş göndermesine, FUZE siparişi vermesine ve ICP sonuçlarını takip etmesine olanak tanır — hepsi doğrudan markaya bağlı.",
+    heroSubtitleFallbackPrefix:
+      "tedarik zinciri genelinde antimikrobiyal tekstil programlarını koordine etmek için FUZE Atlas kullanır.",
+    heroSubtitleFallbackSuffix:
+      "Katılmak, fabrikanın test için kumaş göndermesine, FUZE siparişi vermesine ve ICP sonuçlarını takip etmesine olanak tanır — hepsi doğrudan markaya bağlı.",
     notePrefix: "Not —",
     closedPrefix: "Bu davet zaten",
     closedReachOutPrefix: "Ulaşın —",
@@ -8106,7 +8456,8 @@ const tr: Translations = {
     bdCrumb: "BD",
     crumb: "Oyun Kitapları",
     heading: "BD oyun kitapları",
-    subtitle: "Kategori etiketli iletişim rehberi. Kullandıklarınızı favorilere ekleyin; markalar, Brand.textileCategory üzerinden önerilen bir oyun kitabı gösterir.",
+    subtitle:
+      "Kategori etiketli iletişim rehberi. Kullandıklarınızı favorilere ekleyin; markalar, Brand.textileCategory üzerinden önerilen bir oyun kitabı gösterir.",
     failedFallback: "Başarısız",
     emptyBody: "Bu kategori için henüz oyun kitabı yok.",
     emptySeedHint: "Tetikleyin —",
@@ -8119,12 +8470,14 @@ const tr: Translations = {
     adminCrumb: "Yönetim",
     crumb: "ICP korelasyonu",
     heading: "ICP × AB korelasyonu",
-    subtitle: "Joseph'in (KUIU) sorduğu grafik. Atlas'taki marka tarafından görüntülenebilir her test çalıştırmasında, kumaş üzerindeki FUZE kalıntısı (ICP ile ölçülen) antibakteriyel öldürme oranına karşı çizilir. En iyi uyum çizgisi + R² üst üste bindirilmiştir.",
+    subtitle:
+      "Joseph'in (KUIU) sorduğu grafik. Atlas'taki marka tarafından görüntülenebilir her test çalıştırmasında, kumaş üzerindeki FUZE kalıntısı (ICP ile ölçülen) antibakteriyel öldürme oranına karşı çizilir. En iyi uyum çizgisi + R² üst üste bindirilmiştir.",
     errorContext: "ICP korelasyonu yüklenirken",
     couldntLoadPrefix: "Korelasyon verisi yüklenemedi",
     networkError: "Ağ hatası.",
     loadingState: "Korelasyon verisi yükleniyor…",
-    footnote: "Müşteriye yönelik metin \"FUZE kalıntısı\" terimini kullanır — laboratuvarın ICP raporundaki metamateryal ölçümü. Müşteri çıktılarında her zaman FUZE / metamateryal olarak etiketlenir (CLAUDE.md marka sesi kuralı).",
+    footnote:
+      'Müşteriye yönelik metin "FUZE kalıntısı" terimini kullanır — laboratuvarın ICP raporundaki metamateryal ölçümü. Müşteri çıktılarında her zaman FUZE / metamateryal olarak etiketlenir (CLAUDE.md marka sesi kuralı).',
   },
 
   engagementDebug: {
@@ -8146,7 +8499,6 @@ const tr: Translations = {
     loading: "Yükleniyor…",
     failedToLoad: "Yüklenemedi",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -8231,7 +8583,8 @@ const tr: Translations = {
     unknownHeaderTitle: "Eşlenmeyen sütunlar",
     unknownHeaderBlurb: "Bu sütunlar tanınmadı. Değerler her kumaş satırında not olarak saklanır.",
     aliasesUnresolvedTitle: "Her fabrikayı mevcut bir fabrikaya eşle",
-    aliasesUnresolvedBlurb: "Bu fabrika adları eşleştirilemedi. Devam etmeden önce mevcut birini seçin veya yeni oluşturun.",
+    aliasesUnresolvedBlurb:
+      "Bu fabrika adları eşleştirilemedi. Devam etmeden önce mevcut birini seçin veya yeni oluşturun.",
     aliasMillLabel: "CSV'deki fabrika adı",
     aliasFactoryPlaceholder: "Bir fabrika seçin…",
     aliasFactorySearch: "Fabrika ara",

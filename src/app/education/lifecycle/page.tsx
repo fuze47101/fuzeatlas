@@ -71,9 +71,9 @@ const STAGES: Stage[] = [
     number: "04",
     label: "Use Phase",
     icon: "👕",
-    headline: "Non-leaching contact-kill — durability through 100 washes",
+    headline: "Non-leaching, permanently attached to the fiber",
     bullets: [
-      "F1 Full Spectrum (1.0 mg/kg, 100 washes), F2 Advanced (0.75 mg/kg, 75 washes), F3 Core (0.5 mg/kg, 50 washes), F4 Foundation (0.25 mg/kg, 25 washes).",
+      "F1 Full Spectrum (1.0 mg/kg), F2 Advanced (0.75 mg/kg), F3 Core (0.5 mg/kg), F4 Foundation (0.25 mg/kg). Every level is permanent; the level sets the loading on the fabric, not a number of washes.",
       "Active mechanism is contact-kill: bacteria are physically dismantled when they touch the metamaterial-bonded fiber surface — not by released ions in the wash water.",
       "Zero wash-effluent metallic release. Eliminates the municipal-wastewater contribution pathway that incumbent silver-ion and silver-chloride finishes impose.",
       "Third-party validated under AATCC 100, ASTM E2149 (dynamic-contact), AATCC 30 (antifungal), and ISO 20743 / ISO 18184 protocols. Reports shared with brand partners on request.",
@@ -181,7 +181,11 @@ const COMPARE: CompareRow[] = [
   },
 ];
 
-export default async function FuzeLifecyclePage({ searchParams }: { searchParams?: Promise<{ lang?: string }> }) {
+export default async function FuzeLifecyclePage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ lang?: string }>;
+}) {
   const sp = (await searchParams) || {};
   const T = (await getServerTranslations(sp.lang)).educationLifecycle;
   return (
@@ -194,11 +198,10 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
         <div className="text-xs font-bold uppercase tracking-wider text-emerald-300 mt-2 mb-1">
           {T.heroEyebrow}
         </div>
-        <h1 className="text-3xl md:text-4xl font-black tracking-tight">
-          {T.heroTitle}
-        </h1>
+        <h1 className="text-3xl md:text-4xl font-black tracking-tight">{T.heroTitle}</h1>
         <p className="mt-3 text-sm md:text-base text-slate-300 max-w-3xl leading-relaxed">
-          {T.heroBlurbPrefix} <strong className="text-white">{T.heroBlurbStandard}</strong>{T.heroBlurbSuffix}
+          {T.heroBlurbPrefix} <strong className="text-white">{T.heroBlurbStandard}</strong>
+          {T.heroBlurbSuffix}
         </p>
         <div className="mt-5 flex flex-wrap gap-2">
           <span className="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-200 text-xs font-bold border border-emerald-400/30">
@@ -219,9 +222,7 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
           <div className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">
             {T.atAGlanceLabel}
           </div>
-          <h2 className="text-2xl md:text-3xl font-black text-slate-900">
-            {T.fiveStagesTitle}
-          </h2>
+          <h2 className="text-2xl md:text-3xl font-black text-slate-900">{T.fiveStagesTitle}</h2>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
           {STAGES.map((s) => (
@@ -232,9 +233,7 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
             >
               <div className="bg-[#00b4c3] text-white px-3 py-1.5 flex items-center justify-between">
                 <span className="text-[11px] font-black tracking-wider">{s.number}</span>
-                <span className="text-[10px] font-bold uppercase tracking-widest">
-                  {s.label}
-                </span>
+                <span className="text-[10px] font-bold uppercase tracking-widest">{s.label}</span>
               </div>
               <div className="p-4 flex-1 flex flex-col">
                 <div className="text-3xl mb-2 text-[#00b4c3]">{s.icon}</div>
@@ -262,9 +261,7 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
               <div className="text-[11px] font-bold uppercase tracking-widest text-[#00b4c3] mb-1">
                 {T.stageOfTemplate.replace("{n}", String(idx + 1)).replace("{label}", s.label)}
               </div>
-              <h2 className="text-xl md:text-2xl font-black text-slate-900">
-                {s.headline}
-              </h2>
+              <h2 className="text-xl md:text-2xl font-black text-slate-900">{s.headline}</h2>
             </div>
             <div className="text-4xl text-slate-300">{s.icon}</div>
           </div>
@@ -285,12 +282,8 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
           <div className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">
             {T.compareEyebrow}
           </div>
-          <h2 className="text-2xl md:text-3xl font-black text-slate-900">
-            {T.compareTitle}
-          </h2>
-          <p className="text-sm text-slate-600 mt-2 max-w-3xl leading-relaxed">
-            {T.compareBlurb}
-          </p>
+          <h2 className="text-2xl md:text-3xl font-black text-slate-900">{T.compareTitle}</h2>
+          <p className="text-sm text-slate-600 mt-2 max-w-3xl leading-relaxed">{T.compareBlurb}</p>
         </div>
         <div className="overflow-x-auto -mx-2">
           <table className="w-full text-xs md:text-sm border-collapse min-w-[700px]">
@@ -315,10 +308,7 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
             </thead>
             <tbody>
               {COMPARE.map((row, i) => (
-                <tr
-                  key={row.attribute}
-                  className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}
-                >
+                <tr key={row.attribute} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                   <td className="px-3 py-2.5 font-semibold text-slate-900 border-b border-slate-200">
                     {row.attribute}
                   </td>
@@ -339,9 +329,7 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-xs text-slate-500 italic leading-relaxed">
-          {T.compareFooter}
-        </p>
+        <p className="mt-4 text-xs text-slate-500 italic leading-relaxed">{T.compareFooter}</p>
       </section>
 
       {/* ── Headline claim band ────────────────────────────────── */}
@@ -352,11 +340,12 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
               {T.headlineEyebrow}
             </div>
             <p className="text-2xl md:text-3xl font-black leading-tight">
-              <span className="text-emerald-300">{T.headlineNumber}</span>{T.headlineMid}<span className="text-emerald-300">{T.headlineEquivalent}</span>{T.headlineSuffix}
+              <span className="text-emerald-300">{T.headlineNumber}</span>
+              {T.headlineMid}
+              <span className="text-emerald-300">{T.headlineEquivalent}</span>
+              {T.headlineSuffix}
             </p>
-            <p className="mt-3 text-sm text-slate-300 leading-relaxed">
-              {T.headlineBlurb}
-            </p>
+            <p className="mt-3 text-sm text-slate-300 leading-relaxed">{T.headlineBlurb}</p>
           </div>
           <div className="space-y-2">
             <ComplianceBadge label={T.badgeOekoTex} />
@@ -369,44 +358,48 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
 
       {/* ── ESG framing ────────────────────────────────────────── */}
       <section className="bg-emerald-50 border border-emerald-200 rounded-2xl p-6 md:p-8">
-        <h2 className="text-xl md:text-2xl font-black text-emerald-900 mb-3">
-          {T.esgTitle}
-        </h2>
+        <h2 className="text-xl md:text-2xl font-black text-emerald-900 mb-3">{T.esgTitle}</h2>
         <ul className="space-y-2.5 text-sm text-emerald-900">
           <li className="flex gap-2.5">
             <span className="text-emerald-700 font-black shrink-0">✓</span>
             <span>
-              <strong>{T.esgBullet1Title}</strong>{T.esgBullet1Text}
+              <strong>{T.esgBullet1Title}</strong>
+              {T.esgBullet1Text}
             </span>
           </li>
           <li className="flex gap-2.5">
             <span className="text-emerald-700 font-black shrink-0">✓</span>
             <span>
-              <strong>{T.esgBullet2Title}</strong>{T.esgBullet2Text}
+              <strong>{T.esgBullet2Title}</strong>
+              {T.esgBullet2Text}
             </span>
           </li>
           <li className="flex gap-2.5">
             <span className="text-emerald-700 font-black shrink-0">✓</span>
             <span>
-              <strong>{T.esgBullet3Title}</strong>{T.esgBullet3Text}
+              <strong>{T.esgBullet3Title}</strong>
+              {T.esgBullet3Text}
             </span>
           </li>
           <li className="flex gap-2.5">
             <span className="text-emerald-700 font-black shrink-0">✓</span>
             <span>
-              <strong>{T.esgBullet4Title}</strong>{T.esgBullet4Text}
+              <strong>{T.esgBullet4Title}</strong>
+              {T.esgBullet4Text}
             </span>
           </li>
           <li className="flex gap-2.5">
             <span className="text-emerald-700 font-black shrink-0">✓</span>
             <span>
-              <strong>{T.esgBullet5Title}</strong>{T.esgBullet5Text}
+              <strong>{T.esgBullet5Title}</strong>
+              {T.esgBullet5Text}
             </span>
           </li>
           <li className="flex gap-2.5">
             <span className="text-emerald-700 font-black shrink-0">✓</span>
             <span>
-              <strong>{T.esgBullet6Title}</strong>{T.esgBullet6Text}
+              <strong>{T.esgBullet6Title}</strong>
+              {T.esgBullet6Text}
             </span>
           </li>
         </ul>
@@ -417,18 +410,14 @@ export default async function FuzeLifecyclePage({ searchParams }: { searchParams
         <div className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">
           {T.methodologyEyebrow}
         </div>
-        <h2 className="text-xl md:text-2xl font-black text-slate-900 mb-3">
-          {T.methodologyTitle}
-        </h2>
+        <h2 className="text-xl md:text-2xl font-black text-slate-900 mb-3">{T.methodologyTitle}</h2>
+        <p className="text-sm text-slate-700 leading-relaxed mb-3">{T.methodologyPara1}</p>
         <p className="text-sm text-slate-700 leading-relaxed mb-3">
-          {T.methodologyPara1}
+          {T.methodologyPara2Lead}
+          <em>{T.methodologyPara2Em}</em>
+          {T.methodologyPara2Suffix}
         </p>
-        <p className="text-sm text-slate-700 leading-relaxed mb-3">
-          {T.methodologyPara2Lead}<em>{T.methodologyPara2Em}</em>{T.methodologyPara2Suffix}
-        </p>
-        <p className="text-sm text-slate-700 leading-relaxed">
-          {T.methodologyPara3}
-        </p>
+        <p className="text-sm text-slate-700 leading-relaxed">{T.methodologyPara3}</p>
       </section>
 
       {/* ── CTAs ───────────────────────────────────────────────── */}

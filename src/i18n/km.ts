@@ -88,7 +88,8 @@ const km: Translations = {
     groupLabPortal: "ច្រកមន្ទីរពិសោធន៍",
     allModules: "ម៉ូឌុលទាំងអស់ (ទំព័រដើម)",
     module: "ម៉ូឌុល",
-    pickModuleHint: "ជ្រើសរើសម៉ូឌុលពីកាតនៅខាងស្ដាំ។ របារចំហៀងនឹងផ្ដោតលើតែឧបករណ៍នៃម៉ូឌុលនោះ។ ចុច \"ទំព័រដើម\" នៅពេលណាក៏បាន ដើម្បីប្ដូរម៉ូឌុល។",
+    pickModuleHint:
+      'ជ្រើសរើសម៉ូឌុលពីកាតនៅខាងស្ដាំ។ របារចំហៀងនឹងផ្ដោតលើតែឧបករណ៍នៃម៉ូឌុលនោះ។ ចុច "ទំព័រដើម" នៅពេលណាក៏បាន ដើម្បីប្ដូរម៉ូឌុល។',
     viewAs: "មើលជា...",
     exitViewAs: "ចាកចេញពីការមើល",
     viewAsSwitching: "កំពុងប្ដូរ...",
@@ -573,7 +574,8 @@ const km: Translations = {
     saveContacts: "រក្សាទុកទំនាក់ទំនងក្នុងម៉ាក",
     dualAiResearching: "Dual-AI កំពុងស្រាវជ្រាវ {name}...",
     readyToResearch: "រួចរាល់ស្រាវជ្រាវ {name}",
-    readyDescription: "ចុច 'ចាប់ផ្តើមស្រាវជ្រាវ' ដើម្បីឱ្យ AI វិភាគម៉ាកនេះ និងរកទំនាក់ទំនងសំខាន់ ឱកាស និងមុំលក់។",
+    readyDescription:
+      "ចុច 'ចាប់ផ្តើមស្រាវជ្រាវ' ដើម្បីឱ្យ AI វិភាគម៉ាកនេះ និងរកទំនាក់ទំនងសំខាន់ ឱកាស និងមុំលក់។",
     companyOverview: "ទិដ្ឋភាពទូទៅក្រុមហ៊ុន",
     keyDecisionMakers: "អ្នកសម្រេចចិត្តសំខាន់",
     opportunityAnalysis: "វិភាគឱកាស",
@@ -616,7 +618,8 @@ const km: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "នាំចូល CSV",
-    subtitle: "ផ្ទុកឡើង CSV នាំចេញ។ យើងនឹងបង្កើត/ធ្វើបច្ចុប្បន្នភាពក្រណាត់ បង្កើតការដាក់ស្នើនៅពេល FUZE # មាន ហើយរក្សាទុកជួរដេកនីមួយៗក្នុង SourceRecord សម្រាប់ការតាមដាន។",
+    subtitle:
+      "ផ្ទុកឡើង CSV នាំចេញ។ យើងនឹងបង្កើត/ធ្វើបច្ចុប្បន្នភាពក្រណាត់ បង្កើតការដាក់ស្នើនៅពេល FUZE # មាន ហើយរក្សាទុកជួរដេកនីមួយៗក្នុង SourceRecord សម្រាប់ការតាមដាន។",
     sourceLabel: "ស្លាកតារាងប្រភព",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "ឯកសារ CSV",
@@ -672,15 +675,19 @@ const km: Translations = {
     pleaseWait: "សូមរង់ចាំ...",
     createAdminBtn: "បង្កើតគណនីអ្នកគ្រប់គ្រង",
     signInBtn: "ចូលប្រើ",
-    setupHelp: "នេះបង្កើតគណនីអ្នកគ្រប់គ្រងដំបូង។ អ្នកអាចបន្ថែមអ្នកប្រើប្រាស់ជាច្រើនទៀតនៅពេលក្រោយពីការកំណត់។",
+    setupHelp:
+      "នេះបង្កើតគណនីអ្នកគ្រប់គ្រងដំបូង។ អ្នកអាចបន្ថែមអ្នកប្រើប្រាស់ជាច្រើនទៀតនៅពេលក្រោយពីការកំណត់។",
     brandAccessTitle: "ការចូលប្រើដៃគូម៉ាក",
-    brandAccessDesc: "តើអ្នកជាម៉ាកដែលកំពុងស្វែងរកដំណោះស្រាយវាយនភ័ណ្ឌប្រឆាំងមេរោគ? ស្នើសុំការចូលប្រើដើម្បីមើលក្រណាត់ លទ្ធផលតេស្ត និងគ្រប់គ្រងកម្មវិធី FUZE។",
+    brandAccessDesc:
+      "តើអ្នកជាម៉ាកដែលកំពុងស្វែងរកដំណោះស្រាយវាយនភ័ណ្ឌប្រឆាំងមេរោគ? ស្នើសុំការចូលប្រើដើម្បីមើលក្រណាត់ លទ្ធផលតេស្ត និងគ្រប់គ្រងកម្មវិធី FUZE។",
     requestBrandAccess: "ស្នើសុំការចូលប្រើម៉ាក",
     factoryAccessTitle: "ការចូលប្រើរោងចក្រ / រោងត្បាញ",
-    factoryAccessDesc: "តើអ្នកជារោងត្បាញ ឬដៃគូរោងចក្រ? ចុះឈ្មោះដើម្បីដាក់ស្នើក្រណាត់ ស្នើសុំតេស្ត FUZE តាមដានលទ្ធផល និងគ្រប់គ្រងការផលិត។",
+    factoryAccessDesc:
+      "តើអ្នកជារោងត្បាញ ឬដៃគូរោងចក្រ? ចុះឈ្មោះដើម្បីដាក់ស្នើក្រណាត់ ស្នើសុំតេស្ត FUZE តាមដានលទ្ធផល និងគ្រប់គ្រងការផលិត។",
     requestFactoryAccess: "ស្នើសុំការចូលប្រើរោងចក្រ",
     labAccessTitle: "ការចូលប្រើមន្ទីរពិសោធន៍",
-    labAccessDesc: "តើអ្នកជាមន្ទីរពិសោធន៍សាកល្បង? ចុះឈ្មោះដើម្បីគ្រប់គ្រងកាតាឡុកតេស្ត តម្លៃ និងទទួលសំណើតេស្តពីអតិថិជន FUZE។",
+    labAccessDesc:
+      "តើអ្នកជាមន្ទីរពិសោធន៍សាកល្បង? ចុះឈ្មោះដើម្បីគ្រប់គ្រងកាតាឡុកតេស្ត តម្លៃ និងទទួលសំណើតេស្តពីអតិថិជន FUZE។",
     requestLabAccess: "ស្នើសុំការចូលប្រើមន្ទីរពិសោធន៍",
     faqTitle: "FUZE សំណួរញឹកញាប់ & មូលដ្ឋានចំណេះដឹង",
     faqDesc: "មានសំណួរអំពីបច្ចេកវិទ្យាប្រឆាំងមេរោគ FUZE? ស្វែងរកក្នុងមូលដ្ឋានចំណេះដឹងរបស់យើង។",
@@ -749,11 +756,239 @@ const km: Translations = {
     notesPlaceholder: "អ្វីផ្សេងទៀតដែលអ្នកចង់ឱ្យយើងដឹងអំពីតម្រូវការកម្មវិធីរបស់អ្នក...",
     footer: "FUZE Biotech Inc. · វេទិកាបញ្ញាវឌ្ឍក្រណាត់",
   },
-  home: { goodMorning: "អរុណសួស្ដី", goodAfternoon: "ទិវាសួស្ដី", goodEvening: "សាយ័ណ្ហសួស្ដី", subtitle: "ជ្រើសម៉ូឌុលដើម្បីចាប់ផ្ដើម។", quickJump: "លោតរហ័ស", bizDev: "ការអភិវឌ្ឍន៍អាជីវកម្ម", bizDevBlurb: "Lead, អតិថិជន, outreach, ចំណូល", salesPipeline: "លក់ & Pipeline", salesPipelineBlurb: "BD Wizard, លំដាប់, តម្លៃ", operations: "ប្រតិបត្តិការ", operationsBlurb: "ការបញ្ជាទិញ, ស្តុក, ការដឹកជញ្ជូន", qualityLabs: "គុណភាព & មន្ទីរពិសោធន៍", qualityLabsBlurb: "ក្រណាត់, រូបមន្ត, ការសាកល្បង, វិញ្ញាបនបត្រ", partners: "ដៃគូ", partnersBlurb: "ម៉ាក, រោងចក្រ, អ្នកចែកចាយ", resources: "ធនធាន & ឯកសារ", resourcesBlurb: "បណ្ណាល័យឯកសារ, SDS/TDS/COA, តម្លៃ", admin: "អ្នកគ្រប់គ្រង", adminBlurb: "អ្នកប្រើ, ការកំណត់, កំណត់ហេតុ" },
-  modules: { bdWizard: "BD Wizard", bdSequences: "លំដាប់ BD", bdScoreboard: "BD scoreboard", bdFunnel: "BD funnel", bdCalendar: "ប្រតិទិន BD", bdPlaybooks: "BD playbook", brandPipeline: "Pipeline ម៉ាក", brandDiscovery: "ការរកឃើញម៉ាក", contactHygiene: "សុខភាពទំនាក់ទំនង", conversionTracking: "តាមដានការប្ដូរ", pricingVolume: "តម្លៃ & បរិមាណ", invoices: "វិក្កយបត្រ", myTasks: "កិច្ចការរបស់ខ្ញុំ", meetings: "ការប្រជុំ", kpiDashboard: "KPI dashboard", submissions: "ការដាក់ស្នើ", tests: "ការសាកល្បង", ordersDashboard: "Dashboard ការបញ្ជាទិញ", productionBatches: "បាច់ផលិត", worldwideInventory: "ស្តុកសកល", consumptionReorder: "ការប្រើប្រាស់ & បញ្ជាទិញឡើងវិញ", distributorRestocks: "ការបន្ថែមស្តុកអ្នកចែកចាយ", sampleTracking: "តាមដានគំរូ", shippingDocs: "ឯកសារដឹកជញ្ជូន", commandCenter: "មជ្ឈមណ្ឌលបញ្ជា", supplyChainGlobe: "Globe ច្រវាក់ផ្គត់ផ្គង់", fabrics: "ក្រណាត់", fabricIntake: "ការទទួលក្រណាត់", fuzeFabricLibrary: "បណ្ណាល័យក្រណាត់ FUZE", recipeLibrary: "បណ្ណាល័យរូបមន្ត", recipeCalculator: "ម៉ាស៊ីនគណនារូបមន្ត", recipeBenchSop: "SOP bench រូបមន្ត", icpSamplePrep: "ការរៀបចំគំរូ ICP", icpPrepSop: "SOP រៀបចំ ICP", testRequests: "ការស្នើសុំសាកល្បង", ongoingTests: "ការសាកល្បងកំពុងដំណើរការ", sampleTrials: "ការសាកល្បងគំរូ", testRepository: "ឃ្លាំងសាកល្បង", interLabVariance: "ភាពខុសគ្នារវាងមន្ទីរពិសោធន៍", labReviewQueue: "ជួរពិនិត្យមន្ទីរពិសោធន៍", testCatalogPricing: "កាតាឡុក & តម្លៃសាកល្បង", solarisIrTest: "ការសាកល្បង Solaris IR (FZ-500)", brandPartners: "ដៃគូម៉ាក", factories: "រោងចក្រ", distributors: "អ្នកចែកចាយ", distributorDocuments: "ឯកសារអ្នកចែកចាយ", labs: "មន្ទីរពិសោធន៍", documentLibrary: "បណ្ណាល័យឯកសារ", productDocuments: "ឯកសារផលិតផល (TDS/SDS/COA)", sows: "SOW", pricingCalculator: "ម៉ាស៊ីនគណនាតម្លៃ", applicationCalculator: "ម៉ាស៊ីនគណនាការអនុវត្ត", fuzeBasics: "មូលដ្ឋាន FUZE", howFuzeWorks: "របៀប FUZE ដំណើរការ", lifeCycleAnalysis: "ការវិភាគវដ្តជីវិត", testingValidation: "ការសាកល្បង & ការផ្ទៀងផ្ទាត់", performanceStack: "ដំណើរការ (F1–F4)", fuzeStory: "រឿង FUZE", applicationMethods: "វិធីសាស្ត្រអនុវត្ត", sustainabilityReport: "របាយការណ៍និរន្តរភាព", pressKit: "ឧបករណ៍សារព័ត៌មាន (admin)", publicClaims: "ការអះអាងសាធារណៈ", complianceCertifications: "ការអនុលោម & វិញ្ញាបនបត្រ", marketLandscape: "ទេសភាពទីផ្សារ", weeklySummary: "សង្ខេបប្រចាំសប្តាហ៍", weeklyExecReview: "ការពិនិត្យឡើងវិញរបស់នាយកប្រតិបត្តិប្រចាំសប្តាហ៍", fuzeAiFaq: "FUZE AI FAQ", myProfile: "ប្រវត្តិរូបរបស់ខ្ញុំ", notifications: "ការជូនដំណឹង", userManagement: "ការគ្រប់គ្រងអ្នកប្រើ", accessRequests: "ការស្នើសុំចូលប្រើ", availabilitySettings: "ការកំណត់ភាពអាចរក", exchangeRates: "អត្រាប្តូរប្រាក់", emailTemplates: "ទម្រង់អ៊ីមែល", auditLog: "កំណត់ហេតុសវនកម្ម", orders: "ការបញ្ជាទិញ", pipeline: "Pipeline", documents: "ឯកសារ", education: "ការអប់រំ", testResults: "លទ្ធផលសាកល្បង", contacts: "ទំនាក់ទំនង", documentCenter: "មជ្ឈមណ្ឌលឯកសារ", bookMeeting: "កក់ប្រជុំ", factorySearch: "ស្វែងរករោងចក្រ", pricingEnvironment: "តម្លៃ & បរិស្ថាន", sustainability: "និរន្តរភាព", esgImpactReport: "របាយការណ៍ផលប៉ះពាល់ ESG", submitFabric: "ដាក់ស្នើក្រណាត់", fabricsAndSubmissions: "ក្រណាត់ & ការដាក់ស្នើ", uploadTestReport: "បង្ហោះរបាយការណ៍សាកល្បង", requestTest: "ស្នើសុំសាកល្បង", myRequests: "ការស្នើសុំរបស់ខ្ញុំ", orderFuze: "បញ្ជាទិញ FUZE", pricing: "តម្លៃ", restockFromFuze: "បន្ថែមស្តុកពី FUZE", factoryOrders: "ការបញ្ជាទិញរោងចក្រ", subDistributorOrders: "ការបញ្ជាទិញអ្នកចែកចាយរង", inventoryPricing: "ស្តុក & តម្លៃ", fabricPortfolio: "Portfolio ក្រណាត់", applyForTest: "ដាក់ពាក្យសុំសាកល្បង", testReports: "របាយការណ៍សាកល្បង", brandPipelineLeads: "Pipeline ម៉ាក (Lead)", recipeSearch: "ស្វែងរករូបមន្ត", testCatalog: "កាតាឡុកសាកល្បង", uploadReports: "បង្ហោះរបាយការណ៍", uploadHistory: "ប្រវត្តិបង្ហោះ", formsAndDocuments: "ទម្រង់ & ឯកសារ", labProfile: "ប្រវត្តិមន្ទីរពិសោធន៍" },
-  accounts: { title: "គណនី", subtitle: "ម៉ាកដែលហួសដំណាក់កាល Lead។", searchPlaceholder: "ស្វែងរកគណនី…", empty: "មិនទាន់មានគណនី", emptyBlurb: "គណនីលេចឡើងនៅពេលម៉ាករំកិលពី LEAD ទៅ PRESENTATION។", backToPipeline: "ទៅ Pipeline ម៉ាក", backToLead: "← ត្រឡប់ទៅ Lead", stagePresentation: "បទបង្ហាញ", stageBrandTesting: "ការសាកល្បងម៉ាក", stageFactoryOnboarding: "ការចូលរោងចក្រ", stageFactoryTesting: "ការសាកល្បងរោងចក្រ", stageProduction: "ផលិត", stageBrandExpansion: "ភ្ជាប់ឡើងវិញ", stageCustomerWon: "ឈ្នះអតិថិជន" },
-  ordersDashboard: { title: "Dashboard ការបញ្ជាទិញ", subtitle: "ទិដ្ឋភាពសកលនៃ pipeline ការបញ្ជាទិញ FUZE។", activeOrders: "ការបញ្ជាទិញសកម្ម", pendingApproval: "កំពុងរង់ចាំការអនុម័ត", shippedWeek: "បានដឹកក្នុងសប្តាហ៍នេះ", shippedMonth: "បានដឹក (30 ថ្ងៃ)", consumed: "ប្រើប្រាស់ (30 ថ្ងៃ)", fabricTreated: "ក្រណាត់បានព្យាបាល", openPipeline: "Pipeline បើក", litersInFlight: "L ក្នុងការដឹក", distributorStock: "ស្តុកអ្នកចែកចាយ", globalWarehouses: "ឃ្លាំងសកល", restockOpen: "ការបញ្ជាទិញបន្ថែមស្តុកបើក", lowStock: "អ្នកចែកចាយស្តុកទាប", belowReorder: "ក្រោមចំណុចបញ្ជាទិញឡើងវិញ", byStatus: "ការបញ្ជាទិញតាមស្ថានភាព", weeklyVolume: "បរិមាណដឹកប្រចាំសប្តាហ៍", barHeightHint: "កម្ពស់របារ = លីត្រដែលបានដឹក", topFactories: "រោងចក្រកំពូល (90 ថ្ងៃ)", topBrands: "ម៉ាកកំពូល (90 ថ្ងៃ)", attention: "ការបញ្ជាទិញត្រូវការការយកចិត្តទុកដាក់", restockInFlight: "ការបន្ថែមស្តុកក្នុងការដឹក", recentEvents: "ព្រឹត្តិការណ៍វដ្តជីវិតថ្មីៗ", statusDraft: "ព្រាង", statusQuoted: "បានដកស្រង់", statusPendingApproval: "កំពុងរង់ចាំការអនុម័ត", statusApproved: "បានអនុម័ត", statusProcessing: "កំពុងដំណើរការ", statusShipped: "បានដឹក", statusDelivered: "បានដឹកជូន", statusCancelled: "បានបោះបង់", noFactoryOrders: "មិនមានការបញ្ជាទិញរោងចក្រក្នុង 90 ថ្ងៃចុងក្រោយ។", noBrandAllocations: "មិនមានការបែងចែកម៉ាកក្នុង 90 ថ្ងៃចុងក្រោយ។", noActionable: "មិនមានការបញ្ជាទិញបើក។ 🎉", aboveReorder: "អ្នកចែកចាយទាំងអស់នៅលើចំណុចបញ្ជាទិញឡើងវិញ។ ✓", noRestockInFlight: "មិនមានការបញ្ជាទិញបន្ថែមស្តុកបើក។", noRecentEvents: "មិនមានព្រឹត្តិការណ៍ថ្មីៗ។", ordersWord: "ការបញ្ជាទិញ", colOrder: "ការបញ្ជាទិញ", colFactory: "រោងចក្រ", colBrand: "ម៉ាក", colVolume: "បរិមាណ", colValue: "តម្លៃ", colDistributor: "អ្នកចែកចាយ", colStatus: "ស្ថានភាព", tagsSuffix: "ស្លាក", directUSA: "ផ្ទាល់ពី USA", reorderAtPrefix: "បញ្ជាទិញឡើងវិញ", loadContext: "ផ្ទុក dashboard ការបញ្ជាទិញ", loadFailed: "មិនអាចផ្ទុក dashboard ការបញ្ជាទិញ", networkError: "កំហុសបណ្តាញពេលផ្ទុក។", noData: "មិនមានទិន្នន័យត្រឡប់មកវិញ។" },
-  distributorRestockAdmin: { title: "ការគ្រប់គ្រងបន្ថែមស្តុកអ្នកចែកចាយ", subtitle: "FUZE → តម្លៃ កម្រិតស្តុក និងការបំពេញការបញ្ជាទិញ", activeDistributors: "អ្នកចែកចាយសកម្ម", openOrders: "ការបញ្ជាទិញបើក", distributorStockGlobal: "ស្តុកអ្នកចែកចាយ (សកល)", openOrderSingular: "ការបញ្ជាទិញបើក", openOrderPlural: "ការបញ្ជាទិញបើក", fuzePricing: "តម្លៃ FUZE", stockOnHand: "ស្តុកនៅក្នុងដៃ", openOrdersHeader: "ការបញ្ជាទិញបើក", edit: "កែសម្រួល", cancel: "បោះបង់", save: "រក្សាទុក", pricePerL: "តម្លៃ/L", pricingNotesPlaceholder: "កំណត់ត្រាតម្លៃ (ស្រេចចិត្ត)", savePricing: "រក្សាទុកតម្លៃ", noPricingSet: "⚠ មិនបានកំណត់តម្លៃ", perLiter: "/លីត្រ", litersPh: "លីត្រ", bottlesPh: "ដប", reorderAtPh: "បញ្ជាទិញឡើងវិញ", saveInventory: "រក្សាទុកស្តុក", bottlesSuffix: "ដប", reorderAtPrefix: "បញ្ជាទិញឡើងវិញ", lowFlag: "· ទាប", trackingLabel: "តាមដាន៖", cancelBtn: "បោះបង់", trackingNumPh: "លេខតាមដាន", carrierPh: "ក្រុមហ៊ុនដឹក (DHL, FedEx…)", markShipped: "សម្គាល់ថាបានដឹក" },
+  home: {
+    goodMorning: "អរុណសួស្ដី",
+    goodAfternoon: "ទិវាសួស្ដី",
+    goodEvening: "សាយ័ណ្ហសួស្ដី",
+    subtitle: "ជ្រើសម៉ូឌុលដើម្បីចាប់ផ្ដើម។",
+    quickJump: "លោតរហ័ស",
+    bizDev: "ការអភិវឌ្ឍន៍អាជីវកម្ម",
+    bizDevBlurb: "Lead, អតិថិជន, outreach, ចំណូល",
+    salesPipeline: "លក់ & Pipeline",
+    salesPipelineBlurb: "BD Wizard, លំដាប់, តម្លៃ",
+    operations: "ប្រតិបត្តិការ",
+    operationsBlurb: "ការបញ្ជាទិញ, ស្តុក, ការដឹកជញ្ជូន",
+    qualityLabs: "គុណភាព & មន្ទីរពិសោធន៍",
+    qualityLabsBlurb: "ក្រណាត់, រូបមន្ត, ការសាកល្បង, វិញ្ញាបនបត្រ",
+    partners: "ដៃគូ",
+    partnersBlurb: "ម៉ាក, រោងចក្រ, អ្នកចែកចាយ",
+    resources: "ធនធាន & ឯកសារ",
+    resourcesBlurb: "បណ្ណាល័យឯកសារ, SDS/TDS/COA, តម្លៃ",
+    admin: "អ្នកគ្រប់គ្រង",
+    adminBlurb: "អ្នកប្រើ, ការកំណត់, កំណត់ហេតុ",
+  },
+  modules: {
+    bdWizard: "BD Wizard",
+    bdSequences: "លំដាប់ BD",
+    bdScoreboard: "BD scoreboard",
+    bdFunnel: "BD funnel",
+    bdCalendar: "ប្រតិទិន BD",
+    bdPlaybooks: "BD playbook",
+    brandPipeline: "Pipeline ម៉ាក",
+    brandDiscovery: "ការរកឃើញម៉ាក",
+    contactHygiene: "សុខភាពទំនាក់ទំនង",
+    conversionTracking: "តាមដានការប្ដូរ",
+    pricingVolume: "តម្លៃ & បរិមាណ",
+    invoices: "វិក្កយបត្រ",
+    myTasks: "កិច្ចការរបស់ខ្ញុំ",
+    meetings: "ការប្រជុំ",
+    kpiDashboard: "KPI dashboard",
+    submissions: "ការដាក់ស្នើ",
+    tests: "ការសាកល្បង",
+    ordersDashboard: "Dashboard ការបញ្ជាទិញ",
+    productionBatches: "បាច់ផលិត",
+    worldwideInventory: "ស្តុកសកល",
+    consumptionReorder: "ការប្រើប្រាស់ & បញ្ជាទិញឡើងវិញ",
+    distributorRestocks: "ការបន្ថែមស្តុកអ្នកចែកចាយ",
+    sampleTracking: "តាមដានគំរូ",
+    shippingDocs: "ឯកសារដឹកជញ្ជូន",
+    commandCenter: "មជ្ឈមណ្ឌលបញ្ជា",
+    supplyChainGlobe: "Globe ច្រវាក់ផ្គត់ផ្គង់",
+    fabrics: "ក្រណាត់",
+    fabricIntake: "ការទទួលក្រណាត់",
+    fuzeFabricLibrary: "បណ្ណាល័យក្រណាត់ FUZE",
+    recipeLibrary: "បណ្ណាល័យរូបមន្ត",
+    recipeCalculator: "ម៉ាស៊ីនគណនារូបមន្ត",
+    recipeBenchSop: "SOP bench រូបមន្ត",
+    icpSamplePrep: "ការរៀបចំគំរូ ICP",
+    icpPrepSop: "SOP រៀបចំ ICP",
+    testRequests: "ការស្នើសុំសាកល្បង",
+    ongoingTests: "ការសាកល្បងកំពុងដំណើរការ",
+    sampleTrials: "ការសាកល្បងគំរូ",
+    testRepository: "ឃ្លាំងសាកល្បង",
+    interLabVariance: "ភាពខុសគ្នារវាងមន្ទីរពិសោធន៍",
+    labReviewQueue: "ជួរពិនិត្យមន្ទីរពិសោធន៍",
+    testCatalogPricing: "កាតាឡុក & តម្លៃសាកល្បង",
+    solarisIrTest: "ការសាកល្បង Solaris IR (FZ-500)",
+    brandPartners: "ដៃគូម៉ាក",
+    factories: "រោងចក្រ",
+    distributors: "អ្នកចែកចាយ",
+    distributorDocuments: "ឯកសារអ្នកចែកចាយ",
+    labs: "មន្ទីរពិសោធន៍",
+    documentLibrary: "បណ្ណាល័យឯកសារ",
+    productDocuments: "ឯកសារផលិតផល (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "ម៉ាស៊ីនគណនាតម្លៃ",
+    applicationCalculator: "ម៉ាស៊ីនគណនាការអនុវត្ត",
+    fuzeBasics: "មូលដ្ឋាន FUZE",
+    howFuzeWorks: "របៀប FUZE ដំណើរការ",
+    lifeCycleAnalysis: "ការវិភាគវដ្តជីវិត",
+    testingValidation: "ការសាកល្បង & ការផ្ទៀងផ្ទាត់",
+    performanceStack: "ដំណើរការ (F1–F4)",
+    fuzeStory: "រឿង FUZE",
+    applicationMethods: "វិធីសាស្ត្រអនុវត្ត",
+    sustainabilityReport: "របាយការណ៍និរន្តរភាព",
+    pressKit: "ឧបករណ៍សារព័ត៌មាន (admin)",
+    publicClaims: "ការអះអាងសាធារណៈ",
+    complianceCertifications: "ការអនុលោម & វិញ្ញាបនបត្រ",
+    marketLandscape: "ទេសភាពទីផ្សារ",
+    weeklySummary: "សង្ខេបប្រចាំសប្តាហ៍",
+    weeklyExecReview: "ការពិនិត្យឡើងវិញរបស់នាយកប្រតិបត្តិប្រចាំសប្តាហ៍",
+    fuzeAiFaq: "FUZE AI FAQ",
+    myProfile: "ប្រវត្តិរូបរបស់ខ្ញុំ",
+    notifications: "ការជូនដំណឹង",
+    userManagement: "ការគ្រប់គ្រងអ្នកប្រើ",
+    accessRequests: "ការស្នើសុំចូលប្រើ",
+    availabilitySettings: "ការកំណត់ភាពអាចរក",
+    exchangeRates: "អត្រាប្តូរប្រាក់",
+    emailTemplates: "ទម្រង់អ៊ីមែល",
+    auditLog: "កំណត់ហេតុសវនកម្ម",
+    orders: "ការបញ្ជាទិញ",
+    pipeline: "Pipeline",
+    documents: "ឯកសារ",
+    education: "ការអប់រំ",
+    testResults: "លទ្ធផលសាកល្បង",
+    contacts: "ទំនាក់ទំនង",
+    documentCenter: "មជ្ឈមណ្ឌលឯកសារ",
+    bookMeeting: "កក់ប្រជុំ",
+    factorySearch: "ស្វែងរករោងចក្រ",
+    pricingEnvironment: "តម្លៃ & បរិស្ថាន",
+    sustainability: "និរន្តរភាព",
+    esgImpactReport: "របាយការណ៍ផលប៉ះពាល់ ESG",
+    submitFabric: "ដាក់ស្នើក្រណាត់",
+    fabricsAndSubmissions: "ក្រណាត់ & ការដាក់ស្នើ",
+    uploadTestReport: "បង្ហោះរបាយការណ៍សាកល្បង",
+    requestTest: "ស្នើសុំសាកល្បង",
+    myRequests: "ការស្នើសុំរបស់ខ្ញុំ",
+    orderFuze: "បញ្ជាទិញ FUZE",
+    pricing: "តម្លៃ",
+    restockFromFuze: "បន្ថែមស្តុកពី FUZE",
+    factoryOrders: "ការបញ្ជាទិញរោងចក្រ",
+    subDistributorOrders: "ការបញ្ជាទិញអ្នកចែកចាយរង",
+    inventoryPricing: "ស្តុក & តម្លៃ",
+    fabricPortfolio: "Portfolio ក្រណាត់",
+    applyForTest: "ដាក់ពាក្យសុំសាកល្បង",
+    testReports: "របាយការណ៍សាកល្បង",
+    brandPipelineLeads: "Pipeline ម៉ាក (Lead)",
+    recipeSearch: "ស្វែងរករូបមន្ត",
+    testCatalog: "កាតាឡុកសាកល្បង",
+    uploadReports: "បង្ហោះរបាយការណ៍",
+    uploadHistory: "ប្រវត្តិបង្ហោះ",
+    formsAndDocuments: "ទម្រង់ & ឯកសារ",
+    labProfile: "ប្រវត្តិមន្ទីរពិសោធន៍",
+  },
+  accounts: {
+    title: "គណនី",
+    subtitle: "ម៉ាកដែលហួសដំណាក់កាល Lead។",
+    searchPlaceholder: "ស្វែងរកគណនី…",
+    empty: "មិនទាន់មានគណនី",
+    emptyBlurb: "គណនីលេចឡើងនៅពេលម៉ាករំកិលពី LEAD ទៅ PRESENTATION។",
+    backToPipeline: "ទៅ Pipeline ម៉ាក",
+    backToLead: "← ត្រឡប់ទៅ Lead",
+    stagePresentation: "បទបង្ហាញ",
+    stageBrandTesting: "ការសាកល្បងម៉ាក",
+    stageFactoryOnboarding: "ការចូលរោងចក្រ",
+    stageFactoryTesting: "ការសាកល្បងរោងចក្រ",
+    stageProduction: "ផលិត",
+    stageBrandExpansion: "ភ្ជាប់ឡើងវិញ",
+    stageCustomerWon: "ឈ្នះអតិថិជន",
+  },
+  ordersDashboard: {
+    title: "Dashboard ការបញ្ជាទិញ",
+    subtitle: "ទិដ្ឋភាពសកលនៃ pipeline ការបញ្ជាទិញ FUZE។",
+    activeOrders: "ការបញ្ជាទិញសកម្ម",
+    pendingApproval: "កំពុងរង់ចាំការអនុម័ត",
+    shippedWeek: "បានដឹកក្នុងសប្តាហ៍នេះ",
+    shippedMonth: "បានដឹក (30 ថ្ងៃ)",
+    consumed: "ប្រើប្រាស់ (30 ថ្ងៃ)",
+    fabricTreated: "ក្រណាត់បានព្យាបាល",
+    openPipeline: "Pipeline បើក",
+    litersInFlight: "L ក្នុងការដឹក",
+    distributorStock: "ស្តុកអ្នកចែកចាយ",
+    globalWarehouses: "ឃ្លាំងសកល",
+    restockOpen: "ការបញ្ជាទិញបន្ថែមស្តុកបើក",
+    lowStock: "អ្នកចែកចាយស្តុកទាប",
+    belowReorder: "ក្រោមចំណុចបញ្ជាទិញឡើងវិញ",
+    byStatus: "ការបញ្ជាទិញតាមស្ថានភាព",
+    weeklyVolume: "បរិមាណដឹកប្រចាំសប្តាហ៍",
+    barHeightHint: "កម្ពស់របារ = លីត្រដែលបានដឹក",
+    topFactories: "រោងចក្រកំពូល (90 ថ្ងៃ)",
+    topBrands: "ម៉ាកកំពូល (90 ថ្ងៃ)",
+    attention: "ការបញ្ជាទិញត្រូវការការយកចិត្តទុកដាក់",
+    restockInFlight: "ការបន្ថែមស្តុកក្នុងការដឹក",
+    recentEvents: "ព្រឹត្តិការណ៍វដ្តជីវិតថ្មីៗ",
+    statusDraft: "ព្រាង",
+    statusQuoted: "បានដកស្រង់",
+    statusPendingApproval: "កំពុងរង់ចាំការអនុម័ត",
+    statusApproved: "បានអនុម័ត",
+    statusProcessing: "កំពុងដំណើរការ",
+    statusShipped: "បានដឹក",
+    statusDelivered: "បានដឹកជូន",
+    statusCancelled: "បានបោះបង់",
+    noFactoryOrders: "មិនមានការបញ្ជាទិញរោងចក្រក្នុង 90 ថ្ងៃចុងក្រោយ។",
+    noBrandAllocations: "មិនមានការបែងចែកម៉ាកក្នុង 90 ថ្ងៃចុងក្រោយ។",
+    noActionable: "មិនមានការបញ្ជាទិញបើក។ 🎉",
+    aboveReorder: "អ្នកចែកចាយទាំងអស់នៅលើចំណុចបញ្ជាទិញឡើងវិញ។ ✓",
+    noRestockInFlight: "មិនមានការបញ្ជាទិញបន្ថែមស្តុកបើក។",
+    noRecentEvents: "មិនមានព្រឹត្តិការណ៍ថ្មីៗ។",
+    ordersWord: "ការបញ្ជាទិញ",
+    colOrder: "ការបញ្ជាទិញ",
+    colFactory: "រោងចក្រ",
+    colBrand: "ម៉ាក",
+    colVolume: "បរិមាណ",
+    colValue: "តម្លៃ",
+    colDistributor: "អ្នកចែកចាយ",
+    colStatus: "ស្ថានភាព",
+    tagsSuffix: "ស្លាក",
+    directUSA: "ផ្ទាល់ពី USA",
+    reorderAtPrefix: "បញ្ជាទិញឡើងវិញ",
+    loadContext: "ផ្ទុក dashboard ការបញ្ជាទិញ",
+    loadFailed: "មិនអាចផ្ទុក dashboard ការបញ្ជាទិញ",
+    networkError: "កំហុសបណ្តាញពេលផ្ទុក។",
+    noData: "មិនមានទិន្នន័យត្រឡប់មកវិញ។",
+  },
+  distributorRestockAdmin: {
+    title: "ការគ្រប់គ្រងបន្ថែមស្តុកអ្នកចែកចាយ",
+    subtitle: "FUZE → តម្លៃ កម្រិតស្តុក និងការបំពេញការបញ្ជាទិញ",
+    activeDistributors: "អ្នកចែកចាយសកម្ម",
+    openOrders: "ការបញ្ជាទិញបើក",
+    distributorStockGlobal: "ស្តុកអ្នកចែកចាយ (សកល)",
+    openOrderSingular: "ការបញ្ជាទិញបើក",
+    openOrderPlural: "ការបញ្ជាទិញបើក",
+    fuzePricing: "តម្លៃ FUZE",
+    stockOnHand: "ស្តុកនៅក្នុងដៃ",
+    openOrdersHeader: "ការបញ្ជាទិញបើក",
+    edit: "កែសម្រួល",
+    cancel: "បោះបង់",
+    save: "រក្សាទុក",
+    pricePerL: "តម្លៃ/L",
+    pricingNotesPlaceholder: "កំណត់ត្រាតម្លៃ (ស្រេចចិត្ត)",
+    savePricing: "រក្សាទុកតម្លៃ",
+    noPricingSet: "⚠ មិនបានកំណត់តម្លៃ",
+    perLiter: "/លីត្រ",
+    litersPh: "លីត្រ",
+    bottlesPh: "ដប",
+    reorderAtPh: "បញ្ជាទិញឡើងវិញ",
+    saveInventory: "រក្សាទុកស្តុក",
+    bottlesSuffix: "ដប",
+    reorderAtPrefix: "បញ្ជាទិញឡើងវិញ",
+    lowFlag: "· ទាប",
+    trackingLabel: "តាមដាន៖",
+    cancelBtn: "បោះបង់",
+    trackingNumPh: "លេខតាមដាន",
+    carrierPh: "ក្រុមហ៊ុនដឹក (DHL, FedEx…)",
+    markShipped: "សម្គាល់ថាបានដឹក",
+  },
   distributorPortal: {
     crumb: "ច្រកអ្នកចែកចាយ",
     landing: {
@@ -843,8 +1078,7 @@ const km: Translations = {
     restock: {
       crumbCurrent: "បញ្ចូលស្តុក",
       pageTitle: "ការបញ្ចូលស្តុកពី FUZE",
-      pageSubtitle:
-        "បញ្ជាទិញ carboy, gaylord ឬកុងតឺន័រពី FUZE Direct នៅ Salt Lake City។",
+      pageSubtitle: "បញ្ជាទិញ carboy, gaylord ឬកុងតឺន័រពី FUZE Direct នៅ Salt Lake City។",
     },
     restockNew: {
       crumbCurrent: "ថ្មី",
@@ -883,8 +1117,7 @@ const km: Translations = {
     documentsPage: {
       crumbCurrent: "ឯកសារ",
       pageTitle: "ឯកសារ",
-      pageSubtitle:
-        "កញ្ចប់អនុលោម C of A, BOL, គយ និងឯកសារនាំចូល/នាំចេញ។",
+      pageSubtitle: "កញ្ចប់អនុលោម C of A, BOL, គយ និងឯកសារនាំចូល/នាំចេញ។",
     },
     testRequestPage: {
       crumbCurrent: "ដាក់ពាក្យសុំតេស្ត",
@@ -901,8 +1134,7 @@ const km: Translations = {
     uploadReportPage: {
       crumbCurrent: "ផ្ទុករបាយការណ៍ឡើង",
       pageTitle: "ផ្ទុករបាយការណ៍តេស្ត",
-      pageSubtitle:
-        "អូស-ហើយ-ទម្លាក់ PDF មន្ទីរពិសោធន៍។ យើងញែក ហើយភ្ជាប់វាទៅក្រណាត់ត្រឹមត្រូវ។",
+      pageSubtitle: "អូស-ហើយ-ទម្លាក់ PDF មន្ទីរពិសោធន៍។ យើងញែក ហើយភ្ជាប់វាទៅក្រណាត់ត្រឹមត្រូវ។",
     },
     ordersPage: {
       crumbCurrent: "ការបញ្ជា",
@@ -927,13 +1159,77 @@ const km: Translations = {
     teamPage: {
       crumbCurrent: "ក្រុម",
       pageTitle: "ក្រុម",
-      pageSubtitle:
-        "អញ្ជើញសមាជិកក្រុម គ្រប់គ្រងតួនាទី និងដកសិទ្ធិចូលសម្រាប់សមាជិកដែលចាកចេញ។",
+      pageSubtitle: "អញ្ជើញសមាជិកក្រុម គ្រប់គ្រងតួនាទី និងដកសិទ្ធិចូលសម្រាប់សមាជិកដែលចាកចេញ។",
     },
   },
-  restock: { title: "បន្ថែមស្តុកពី FUZE", subtitle: "បញ្ជាទិញផលិតផល FUZE ដោយផ្ទាល់", yourPrice: "តម្លៃ FUZE របស់អ្នក", perLiter: "ក្នុងមួយលីត្រ", fobSlc: "FOB Salt Lake City", pricingNotSet: "មិនបានកំណត់តម្លៃ", pricingNotSetBlurb: "ទាក់ទង andrew@fuze47.com", newOrder: "ការបញ្ជាទិញបន្ថែមស្តុកថ្មី", selectUnit: "ជ្រើសប្រភេទឯកតា", quantity: "បរិមាណ", shipTo: "ដឹកទៅអាសយដ្ឋានដែលបានចុះឈ្មោះ", notes: "កំណត់ត្រា (ស្រេចចិត្ត)", submit: "បញ្ជូនការបញ្ជាទិញសម្រាប់ការអនុម័ត", pricingRequired: "មិនបានកំណត់តម្លៃ", summary: "សង្ខេបការបញ្ជាទិញ", total: "សរុប", history: "ប្រវត្តិការបញ្ជាទិញ", noOrders: "មិនទាន់មានការបញ្ជាទិញបន្ថែមស្តុក", confirmReceipt: "បញ្ជាក់ការទទួល", unitCarboy: "Carboy", unitGaylord: "Gaylord", unit20: "Container 20'", unit40: "Container 40'", internationalMin: "អ្នកចែកចាយអន្តរជាតិ: អប្បបរមា 1 Gaylord", noShelfLife: "FUZE មិនមានកាលបរិច្ឆេទផុតកំណត់", everyShipment: "ការដឹកនីមួយៗរួមមាន SDS និង COA តាម QR", leadTime: "ពេលផលិត: ជាធម្មតា 10-14 ថ្ងៃ" },
-  batches: { title: "បាច់ផលិត", subtitle: "បាច់នីមួយៗត្រូវបានផ្ដល់ការរចនាស្ទីកឃ័រ QR។", newBatch: "+ បាច់ថ្មី", logNew: "កត់ត្រាបាច់ផលិតថ្មី", productionDate: "កាលបរិច្ឆេទផលិត", volumeProduced: "បរិមាណផលិត (L)", bottles: "ដប (19 L)", concentration: "ការប្រមូលផ្ដុំ (mg/L)", coaUrl: "URL COA", qcPassed: "QC ឆ្លងកាត់", qcFailed: "QC បរាជ័យ", coaAttached: "COA ភ្ជាប់", coaPending: "COA កំពុងរង់ចាំ", ordersFilled: "ការបញ្ជាទិញបានបំពេញ", totalScans: "ការស្កែនសរុប", stickerQr: "ស្ទីកឃ័រ QR", downloadPng: "ទាញយក PNG", editUpload: "កែសម្រួល / បង្ហោះ COA", empty: "មិនទាន់មានបាច់", emptyHint: "កត់ត្រាការផលិតនីមួយៗនៅទីនេះ។" },
-  verify: { authRequired: "តម្រូវការចុះឈ្មោះ Atlas", authBlurb: "ព័ត៌មានលម្អិតសម្រាប់អ្នកប្រើ Atlas តែប៉ុណ្ណោះ។", logIn: "ចូល Atlas →", noAccountBlurb: "មិនមានគណនី? ទាក់ទង", notFoundTitle: "រកមិនឃើញបាច់", returnToAtlas: "ត្រឡប់ទៅ Atlas →", batchVerification: "ការផ្ទៀងផ្ទាត់បាច់", produced: "បានផលិត", batchDetails: "ព័ត៌មានលម្អិតបាច់", bottlesFilled: "ដបបំពេញ", documents: "ឯកសារ", coa: "វិញ្ញាបនបត្រវិភាគ (COA)", coaBlurb: "ការផ្ទៀងផ្ទាត់ការបញ្ជាក់", coaPendingNote: "វិញ្ញាបនបត្រវិភាគមិនទាន់បានបង្ហោះ។", noDocs: "TDS / SDS មិនទាន់បានបង្ហោះ។" },
+  restock: {
+    title: "បន្ថែមស្តុកពី FUZE",
+    subtitle: "បញ្ជាទិញផលិតផល FUZE ដោយផ្ទាល់",
+    yourPrice: "តម្លៃ FUZE របស់អ្នក",
+    perLiter: "ក្នុងមួយលីត្រ",
+    fobSlc: "FOB Salt Lake City",
+    pricingNotSet: "មិនបានកំណត់តម្លៃ",
+    pricingNotSetBlurb: "ទាក់ទង andrew@fuze47.com",
+    newOrder: "ការបញ្ជាទិញបន្ថែមស្តុកថ្មី",
+    selectUnit: "ជ្រើសប្រភេទឯកតា",
+    quantity: "បរិមាណ",
+    shipTo: "ដឹកទៅអាសយដ្ឋានដែលបានចុះឈ្មោះ",
+    notes: "កំណត់ត្រា (ស្រេចចិត្ត)",
+    submit: "បញ្ជូនការបញ្ជាទិញសម្រាប់ការអនុម័ត",
+    pricingRequired: "មិនបានកំណត់តម្លៃ",
+    summary: "សង្ខេបការបញ្ជាទិញ",
+    total: "សរុប",
+    history: "ប្រវត្តិការបញ្ជាទិញ",
+    noOrders: "មិនទាន់មានការបញ្ជាទិញបន្ថែមស្តុក",
+    confirmReceipt: "បញ្ជាក់ការទទួល",
+    unitCarboy: "Carboy",
+    unitGaylord: "Gaylord",
+    unit20: "Container 20'",
+    unit40: "Container 40'",
+    internationalMin: "អ្នកចែកចាយអន្តរជាតិ: អប្បបរមា 1 Gaylord",
+    noShelfLife: "FUZE មិនមានកាលបរិច្ឆេទផុតកំណត់",
+    everyShipment: "ការដឹកនីមួយៗរួមមាន SDS និង COA តាម QR",
+    leadTime: "ពេលផលិត: ជាធម្មតា 10-14 ថ្ងៃ",
+  },
+  batches: {
+    title: "បាច់ផលិត",
+    subtitle: "បាច់នីមួយៗត្រូវបានផ្ដល់ការរចនាស្ទីកឃ័រ QR។",
+    newBatch: "+ បាច់ថ្មី",
+    logNew: "កត់ត្រាបាច់ផលិតថ្មី",
+    productionDate: "កាលបរិច្ឆេទផលិត",
+    volumeProduced: "បរិមាណផលិត (L)",
+    bottles: "ដប (19 L)",
+    concentration: "ការប្រមូលផ្ដុំ (mg/L)",
+    coaUrl: "URL COA",
+    qcPassed: "QC ឆ្លងកាត់",
+    qcFailed: "QC បរាជ័យ",
+    coaAttached: "COA ភ្ជាប់",
+    coaPending: "COA កំពុងរង់ចាំ",
+    ordersFilled: "ការបញ្ជាទិញបានបំពេញ",
+    totalScans: "ការស្កែនសរុប",
+    stickerQr: "ស្ទីកឃ័រ QR",
+    downloadPng: "ទាញយក PNG",
+    editUpload: "កែសម្រួល / បង្ហោះ COA",
+    empty: "មិនទាន់មានបាច់",
+    emptyHint: "កត់ត្រាការផលិតនីមួយៗនៅទីនេះ។",
+  },
+  verify: {
+    authRequired: "តម្រូវការចុះឈ្មោះ Atlas",
+    authBlurb: "ព័ត៌មានលម្អិតសម្រាប់អ្នកប្រើ Atlas តែប៉ុណ្ណោះ។",
+    logIn: "ចូល Atlas →",
+    noAccountBlurb: "មិនមានគណនី? ទាក់ទង",
+    notFoundTitle: "រកមិនឃើញបាច់",
+    returnToAtlas: "ត្រឡប់ទៅ Atlas →",
+    batchVerification: "ការផ្ទៀងផ្ទាត់បាច់",
+    produced: "បានផលិត",
+    batchDetails: "ព័ត៌មានលម្អិតបាច់",
+    bottlesFilled: "ដបបំពេញ",
+    documents: "ឯកសារ",
+    coa: "វិញ្ញាបនបត្រវិភាគ (COA)",
+    coaBlurb: "ការផ្ទៀងផ្ទាត់ការបញ្ជាក់",
+    coaPendingNote: "វិញ្ញាបនបត្រវិភាគមិនទាន់បានបង្ហោះ។",
+    noDocs: "TDS / SDS មិនទាន់បានបង្ហោះ។",
+  },
   factoryPortal: {
     crumb: "ផតថលរោងចក្រ",
     welcomeBack: "សូមស្វាគមន៍ត្រឡប់មកវិញ",
@@ -1015,13 +1311,14 @@ const km: Translations = {
       uploadFailed: "ការផ្ទុកបរាជ័យ។ សូមព្យាយាមម្ដងទៀត។",
       savedBanner: "✓ ឯកសារត្រូវបានផ្ទុក និងរក្សាទុក",
       savedBlurb:
-        "ឯកសាររបស់អ្នកនៅក្នុងប្រព័ន្ធ។ ទំនុកចិត្ត Parser បង្ហាញថាទិន្នន័យប៉ុន្មានដែលយើងអាចទាញយកដោយស្វ័យប្រវត្តិបាន — សូម្បីតែ 0% PDF ត្រូវបានរក្សាទុក ហើយអ្នកគ្រប់គ្រងនឹងពិនិត្យ។ វានឹងបង្ហាញនៅក្នុងតារាងជាមួយស្លាក ⏳ \"រង់ចាំការពិនិត្យ\"។",
+        'ឯកសាររបស់អ្នកនៅក្នុងប្រព័ន្ធ។ ទំនុកចិត្ត Parser បង្ហាញថាទិន្នន័យប៉ុន្មានដែលយើងអាចទាញយកដោយស្វ័យប្រវត្តិបាន — សូម្បីតែ 0% PDF ត្រូវបានរក្សាទុក ហើយអ្នកគ្រប់គ្រងនឹងពិនិត្យ។ វានឹងបង្ហាញនៅក្នុងតារាងជាមួយស្លាក ⏳ "រង់ចាំការពិនិត្យ"។',
       parsedReport: "របាយការណ៍ដែលបានវិភាគ",
       aiVisionBadge: "🧠 AI Vision",
       aiVisionBlurb:
         "PDF មានស្រទាប់អត្ថបទតិចតួចឬគ្មាន (ការស្កែនរូបភាព)។ Claude AI vision បានអានឯកសារដោយផ្ទាល់ ហើយទាញយកវាលដូចខាងក្រោម។ ពិនិត្យដោយប្រុងប្រយ័ត្ន — ការទាញយកអាចខកខានឬបកស្រាយលេខខុសនៅក្នុងការស្កែនគុណភាពទាប។",
       confidence: "{count}% ទំនុកចិត្ត",
-      lowConfidence: "ការវិភាគទំនុកចិត្តទាប។ ទម្រង់អាចមិនទាន់ត្រូវបានគាំទ្រ។ អ្នកគ្រប់គ្រងនឹងពិនិត្យឯកសារដែលបានផ្ទុក។",
+      lowConfidence:
+        "ការវិភាគទំនុកចិត្តទាប។ ទម្រង់អាចមិនទាន់ត្រូវបានគាំទ្រ។ អ្នកគ្រប់គ្រងនឹងពិនិត្យឯកសារដែលបានផ្ទុក។",
       fieldTestType: "ប្រភេទសាកល្បង",
       fieldReportNumber: "របាយការណ៍ #",
       fieldLab: "មន្ទីរពិសោធន៍",
@@ -1038,19 +1335,22 @@ const km: Translations = {
       colLab: "មន្ទីរពិសោធន៍ · កាលបរិច្ឆេទ",
       colAction: "សកម្មភាព",
       statusPending: "⏳ រង់ចាំការពិនិត្យ",
-      statusPendingTitle: "បានរក្សាទុកដោយជោគជ័យ ប៉ុន្តែ parser មិនអាចទាញយកទិន្នន័យបាន។ អ្នកគ្រប់គ្រងនឹងពិនិត្យ និងភ្ជាប់។",
+      statusPendingTitle:
+        "បានរក្សាទុកដោយជោគជ័យ ប៉ុន្តែ parser មិនអាចទាញយកទិន្នន័យបាន។ អ្នកគ្រប់គ្រងនឹងពិនិត្យ និងភ្ជាប់។",
       statusConfirmed: "✓ បានបញ្ជាក់",
       unlinked: "មិនបានភ្ជាប់",
       washes: "{count} លាង",
       factoryLabel: "រោងចក្រ: {code}",
       download: "↓ ទាញយក",
       awaitingReview: "កំពុងរង់ចាំការពិនិត្យពីអ្នកគ្រប់គ្រង",
-      footerNote: "របាយការណ៍លេចឡើងជា \"មិនបានភ្ជាប់\" រហូតដល់ parser ភ្ជាប់វាដោយស្វ័យប្រវត្តិ។ ប្រសិនបើមួយរង់ចាំជាង 24 ម៉ោង សូមសរសេរទៅ {email} ហើយយើងនឹងភ្ជាប់ដោយដៃ។",
+      footerNote:
+        'របាយការណ៍លេចឡើងជា "មិនបានភ្ជាប់" រហូតដល់ parser ភ្ជាប់វាដោយស្វ័យប្រវត្តិ។ ប្រសិនបើមួយរង់ចាំជាង 24 ម៉ោង សូមសរសេរទៅ {email} ហើយយើងនឹងភ្ជាប់ដោយដៃ។',
     },
     network: {
       crumbCurrent: "បណ្ដាញម៉ាក",
       pageTitle: "បណ្ដាញម៉ាក",
-      pageSubtitle: "ម៉ាកដែលអ្នកផ្គត់ផ្គង់តាមរយៈ Atlas ព្រមទាំងការអញ្ជើញដែលរង់ចាំ។ ទទួលយកការអញ្ជើញដើម្បីចូលរួមខ្សែសង្វាក់ផ្គត់ផ្គង់របស់ម៉ាក។",
+      pageSubtitle:
+        "ម៉ាកដែលអ្នកផ្គត់ផ្គង់តាមរយៈ Atlas ព្រមទាំងការអញ្ជើញដែលរង់ចាំ។ ទទួលយកការអញ្ជើញដើម្បីចូលរួមខ្សែសង្វាក់ផ្គត់ផ្គង់របស់ម៉ាក។",
       loading: "កំពុងផ្ទុកបណ្ដាញ...",
       statBrands: "ម៉ាក",
       statPending: "រង់ចាំ",
@@ -1072,7 +1372,8 @@ const km: Translations = {
     specs: {
       crumbCurrent: "លក្ខណៈម៉ាក",
       pageTitle: "លក្ខណៈម៉ាក",
-      pageSubtitle: "រាល់ម៉ាកដែលយកក្រណាត់ពីរោងចក្ររបស់អ្នកជាមួយតម្រូវការកម្រិត FUZE និងជំហាន ICP។ ប្រើជាសន្លឹកយោងសម្រាប់អ្វីដែលម៉ាកនីមួយៗរំពឹង។",
+      pageSubtitle:
+        "រាល់ម៉ាកដែលយកក្រណាត់ពីរោងចក្ររបស់អ្នកជាមួយតម្រូវការកម្រិត FUZE និងជំហាន ICP។ ប្រើជាសន្លឹកយោងសម្រាប់អ្វីដែលម៉ាកនីមួយៗរំពឹង។",
       loading: "កំពុងផ្ទុកលក្ខណៈ...",
       noBrands: "មិនទាន់មានលក្ខណៈ — បច្ចុប្បន្នគ្មានម៉ាកណាមួយត្រូវបានភ្ជាប់ជាមួយរោងចក្រនេះទេ។",
       tierLabel: "កម្រិតដែលត្រូវការ:",
@@ -1087,7 +1388,8 @@ const km: Translations = {
     inventoryView: {
       crumbCurrent: "សារពើភ័ណ្ឌ FUZE",
       pageTitle: "សារពើភ័ណ្ឌ FUZE",
-      pageSubtitle: "FUZE នៅក្នុងដៃរបស់អ្នកនៅរោងចក្រនេះ ព្រមទាំងអត្រាការប្រើ 30 ថ្ងៃ និងថ្ងៃនៅសល់ដែលបានគ្រោងទុក។ នៅក្នុងដៃ = ការបញ្ជាទទួលបាន − ការប្រើដែលបានកត់ត្រា។",
+      pageSubtitle:
+        "FUZE នៅក្នុងដៃរបស់អ្នកនៅរោងចក្រនេះ ព្រមទាំងអត្រាការប្រើ 30 ថ្ងៃ និងថ្ងៃនៅសល់ដែលបានគ្រោងទុក។ នៅក្នុងដៃ = ការបញ្ជាទទួលបាន − ការប្រើដែលបានកត់ត្រា។",
       loading: "កំពុងផ្ទុកសារពើភ័ណ្ឌ...",
       onHandLabel: "នៅក្នុងដៃ (L)",
       orderedLabel: "បានបញ្ជាសរុប (L)",
@@ -1105,7 +1407,8 @@ const km: Translations = {
     },
     recipeRequests: {
       pageTitle: "ការស្នើសុំរូបមន្ត",
-      pageSubtitle: "ម៉ាកដាក់ស្នើការស្នើសុំរូបមន្ត FUZE លើក្រណាត់របស់អ្នក។ ទទួលស្គាល់ដើម្បីចាប់ផ្ដើមការងារ; នៅពេលការអភិវឌ្ឍបញ្ចប់ FUZE Ops នឹងភ្ជាប់រូបមន្តដែលបានផ្ទៀងផ្ទាត់។",
+      pageSubtitle:
+        "ម៉ាកដាក់ស្នើការស្នើសុំរូបមន្ត FUZE លើក្រណាត់របស់អ្នក។ ទទួលស្គាល់ដើម្បីចាប់ផ្ដើមការងារ; នៅពេលការអភិវឌ្ឍបញ្ចប់ FUZE Ops នឹងភ្ជាប់រូបមន្តដែលបានផ្ទៀងផ្ទាត់។",
       loading: "កំពុងផ្ទុកការស្នើសុំ...",
       empty: "មិនទាន់មានការស្នើសុំរូបមន្ត។",
       emptyBlurb: "នៅពេលម៉ាកមួយស្នើសុំរូបមន្តសម្រាប់ក្រណាត់មួយរបស់អ្នក វានឹងបង្ហាញនៅទីនេះ។",
@@ -1250,18 +1553,20 @@ const km: Translations = {
       acceptQuote: "ទទួលយកតម្លៃ & ដាក់ស្នើ",
       acceptingQuote: "កំពុងទទួលយក...",
       reviewLater: "ពិនិត្យពេលក្រោយ",
-      acceptInfoBlurb: "ការទទួលយកនឹងផ្ញើការបញ្ជានេះទៅអ្នកគ្រប់គ្រងគណនី FUZE របស់អ្នកសម្រាប់ការអនុម័ត និងការបំពេញ។",
+      acceptInfoBlurb:
+        "ការទទួលយកនឹងផ្ញើការបញ្ជានេះទៅអ្នកគ្រប់គ្រងគណនី FUZE របស់អ្នកសម្រាប់ការអនុម័ត និងការបំពេញ។",
       orderTypePrompt: "តើអ្នកចង់បញ្ជាអ្វី?",
       calcToggle: "គណនាពីលក្ខណៈក្រណាត់",
       calcRecommended: "(បានណែនាំ)",
-      calcIntro: "បញ្ចូលលក្ខណៈក្រណាត់របស់អ្នក ហើយយើងនឹងគណនាបរិមាណ FUZE ត្រឹមត្រូវដែលត្រូវការ — រួមទាំង buffer ខ្ជះខ្ជាយរបស់អ្នក។",
+      calcIntro:
+        "បញ្ចូលលក្ខណៈក្រណាត់របស់អ្នក ហើយយើងនឹងគណនាបរិមាណ FUZE ត្រឹមត្រូវដែលត្រូវការ — រួមទាំង buffer ខ្ជះខ្ជាយរបស់អ្នក។",
       calcMethodLabel: "វិធីសាស្ត្រព្យាបាល",
       methodExhaustLabel: "Exhaust (ងូតថ្នាំជ្រលក់)",
       methodExhaustDesc: "វិធីសាស្ត្រ exhaust ងូត",
       methodPadDryCureLabel: "Pad-Dry-Cure",
       methodPadDryCureDesc: "Foulard + ស្ងួត + cure",
       methodSprayLabel: "បាញ់",
-      methodSprayDesc: "ចន្លោះក្បាល 6\", 15 m/min",
+      methodSprayDesc: 'ចន្លោះក្បាល 6", 15 m/min',
       calcMassLabel: "ម៉ាសក្រណាត់សរុប (kg)",
       calcMassPlaceholder: "ប្រសិនបើអ្នកដឹងម៉ាសសរុបរួចហើយ បញ្ចូលនៅទីនេះ",
       calcOrCompute: "ឬគណនាពីវិមាត្រ",
@@ -1317,26 +1622,30 @@ const km: Translations = {
       brandsAttributionLabel: "ម៉ាក(ៗ) ដែលការបញ្ជានេះសម្រាប់",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ បន្ថែមម៉ាកមួយទៀត",
-      brandsAttributionBlurb: "រាល់ការបញ្ជាត្រូវភ្ជាប់ជាមួយម៉ាកយ៉ាងតិចមួយ។ វាតាមដានការប្រើសម្រាប់ការគ្រប់គ្រងគណនី កុំម៉ីសិន និងការសងម៉ាក។",
+      brandsAttributionBlurb:
+        "រាល់ការបញ្ជាត្រូវភ្ជាប់ជាមួយម៉ាកយ៉ាងតិចមួយ។ វាតាមដានការប្រើសម្រាប់ការគ្រប់គ្រងគណនី កុំម៉ីសិន និងការសងម៉ាក។",
       brandsAttributionSplit: " បែងចែកភាគរយបរិមាណរវាងម៉ាក។",
       brandSelectPlaceholder: "ជ្រើសរើសម៉ាក...",
       brandNotListed: "ម៉ាកមិនបានបង្ហាញ? ស្នើសុំបន្ថែម",
       requestNewBrand: "ស្នើសុំម៉ាកថ្មី",
-      requestNewBrandBlurb: "ដាក់ស្នើការស្នើសុំ ហើយ FUZE នឹងទាក់ទងម៉ាក ហើយបន្ថែមពួកវាទៅប្រព័ន្ធ។ អ្នកអាចបន្តដាក់ការបញ្ជារបស់អ្នកនៅពេលម៉ាកត្រូវបានអនុម័ត។",
+      requestNewBrandBlurb:
+        "ដាក់ស្នើការស្នើសុំ ហើយ FUZE នឹងទាក់ទងម៉ាក ហើយបន្ថែមពួកវាទៅប្រព័ន្ធ។ អ្នកអាចបន្តដាក់ការបញ្ជារបស់អ្នកនៅពេលម៉ាកត្រូវបានអនុម័ត។",
       requestBrandNamePlaceholder: "ឈ្មោះម៉ាក *",
       requestBrandWebsitePlaceholder: "គេហទំព័រ (ស្រេចចិត្ត)",
       requestBrandContactPlaceholder: "ទំនាក់ទំនងរបស់អ្នកនៅទីនោះ (ស្រេចចិត្ត)",
       requestBrandSubmit: "ដាក់ស្នើការស្នើសុំម៉ាក",
       requestBrandSubmitting: "កំពុងដាក់ស្នើ...",
-      requestBrandSuccess: "ការស្នើសុំម៉ាក \"{name}\" បានដាក់ស្នើ! FUZE នឹងពិនិត្យ និងទាក់ទង។",
+      requestBrandSuccess: 'ការស្នើសុំម៉ាក "{name}" បានដាក់ស្នើ! FUZE នឹងពិនិត្យ និងទាក់ទង។',
       requestBrandFailed: "បរាជ័យក្នុងការដាក់ស្នើការស្នើសុំម៉ាក",
-      atLeastOneBrand: "សូមជ្រើសរើសម៉ាកយ៉ាងតិចមួយដែលការបញ្ជានេះសម្រាប់។ ប្រសិនបើម៉ាកមិនបានបង្ហាញ ប្រើ 'ស្នើសុំម៉ាកថ្មី' ដើម្បីបន្ថែម។",
+      atLeastOneBrand:
+        "សូមជ្រើសរើសម៉ាកយ៉ាងតិចមួយដែលការបញ្ជានេះសម្រាប់។ ប្រសិនបើម៉ាកមិនបានបង្ហាញ ប្រើ 'ស្នើសុំម៉ាកថ្មី' ដើម្បីបន្ថែម។",
       allocationsTotalError: "ការបែងចែកបរិមាណម៉ាកគួរសរុប 100%។ បច្ចុប្បន្ន: {pct}%",
       fabricLabelOptional: "ក្រណាត់ (ស្រេចចិត្ត)",
       fabricSelectPlaceholder: "ជ្រើសរើសក្រណាត់...",
       fabricHint: "តើក្រណាត់ណាមួយកំពុងព្យាបាល?",
       purposeLabel: "គោលបំណង / កំណត់ត្រា",
-      purposePlaceholderSample: "ឧ. ការអភិវឌ្ឍគណនីថ្មី — ការសាកល្បង FUZE លើ jersey polyester សម្រាប់ Rhone",
+      purposePlaceholderSample:
+        "ឧ. ការអភិវឌ្ឍគណនីថ្មី — ការសាកល្បង FUZE លើ jersey polyester សម្រាប់ Rhone",
       purposePlaceholderHangtag: "ឧ. ស្លាកព្យួរវិញ្ញាបនបត្រ FUZE សម្រាប់ផលិតកម្ម Q3",
       purposePlaceholderDefault: "ឧ. ផលិតកម្មសម្រាប់ម៉ាក X — ដឹក Q3",
       shippingAddressHeader: "អាសយដ្ឋានដឹក",
@@ -1346,7 +1655,8 @@ const km: Translations = {
       additionalNotesLabel: "កំណត់ត្រាបន្ថែម",
       additionalNotesPlaceholder: "ការណែនាំពិសេសសម្រាប់ការបញ្ជានេះ...",
       sampleSubsidyTitle: "ការគាំទ្រគំរូ FUZE",
-      sampleSubsidyBlurb: "FUZE ឧបត្ថម្ភ 50% នៃថ្លៃដើមការបញ្ជាគំរូដើម្បីជួយអ្នកបង្កើតគណនីថ្មី និងសាកល្បងក្រណាត់ថ្មី។ តម្លៃរបស់អ្នកនឹងឆ្លុះបញ្ចាំងពីការឧបត្ថម្ភដោយស្វ័យប្រវត្តិ។",
+      sampleSubsidyBlurb:
+        "FUZE ឧបត្ថម្ភ 50% នៃថ្លៃដើមការបញ្ជាគំរូដើម្បីជួយអ្នកបង្កើតគណនីថ្មី និងសាកល្បងក្រណាត់ថ្មី។ តម្លៃរបស់អ្នកនឹងឆ្លុះបញ្ចាំងពីការឧបត្ថម្ភដោយស្វ័យប្រវត្តិ។",
       getQuote: "ទទួលតម្លៃ",
       generatingQuote: "កំពុងបង្កើតតម្លៃ...",
       cancel: "បោះបង់",
@@ -1475,8 +1785,7 @@ const km: Translations = {
     sampleTrial: {
       crumbCurrent: "ស្នើសុំគំរូ FUZE",
       pageTitle: "ស្នើសុំគំរូ FUZE",
-      pageSubtitle:
-        "ស្នើសុំគំរូផលិតផលសម្រាប់ការសាកល្បងព្យាបាលក្រណាត់។ យើងនឹងរៀបចំ ដឹក និងតាមដាន។",
+      pageSubtitle: "ស្នើសុំគំរូផលិតផលសម្រាប់ការសាកល្បងព្យាបាលក្រណាត់។ យើងនឹងរៀបចំ ដឹក និងតាមដាន។",
       submitButton: "ស្នើសុំគំរូ",
       submittingButton: "កំពុងស្នើ…",
       successTitle: "ការស្នើសុំគំរូត្រូវបានដាក់ស្នើ",
@@ -1577,8 +1886,7 @@ const km: Translations = {
     brandSpec: {
       crumbCurrent: "លក្ខណៈម៉ាក",
       pageTitleFallback: "តម្រូវការម៉ាក",
-      pageSubtitle:
-        "ពិនិត្យកម្រិត FUZE ដែលបានកំណត់ដោយម៉ាក ជំហាន ICP និងឯកសារពិធីការមុនពេលផលិត។",
+      pageSubtitle: "ពិនិត្យកម្រិត FUZE ដែលបានកំណត់ដោយម៉ាក ជំហាន ICP និងឯកសារពិធីការមុនពេលផលិត។",
       requiredTierLabel: "កម្រិត FUZE ត្រូវការ",
       icpCadenceLabel: "ជំហាន ICP",
       cadenceEveryNBatches: "រាល់ {n} ការបញ្ជា",
@@ -1660,15 +1968,57 @@ const km: Translations = {
       catWeeklyDigestDesc: "អ៊ីមែលសេចក្តីសង្ខេបព្រឹកថ្ងៃច័ន្ទ",
       catMonthlyDigest: "សេចក្តីសង្ខេបប្រចាំខែ",
       catMonthlyDigestDesc: "អ៊ីមែលសេចក្តីសង្ខេបចុងខែ",
-      criticalWarning:
-        "នេះគឺជាប្រភេទសំខាន់។ ការបិទវាអាចមានន័យថាបាត់សញ្ញាការអនុលោមដ៏សំខាន់។ បន្ត?",
+      criticalWarning: "នេះគឺជាប្រភេទសំខាន់។ ការបិទវាអាចមានន័យថាបាត់សញ្ញាការអនុលោមដ៏សំខាន់។ បន្ត?",
       adminInfo:
         "អ្នកជាអ្នកគ្រប់គ្រង — អ្នកនឹងទទួលបានរាល់ការជូនដំណឹងដោយមិនគិតពីការកំណត់ទាំងនេះ។ ពួកវានៅតែអនុវត្តចំពោះមិត្តរួមការងាររបស់អ្នក។",
     },
   },
-  fabricTimeline: { crumbCurrent: "ខ្សែពេលវេលា", pageTitle: "FUZE {n} — វដ្តជីវិត", pageSubtitle: "ព្រឹត្តិការណ៍នីមួយៗ។", loading: "កំពុងផ្ទុក…", notFound: "រកមិនឃើញក្រណាត់។", forbidden: "មិនមានសិទ្ធិចូលប្រើ។", filterAll: "ទាំងអស់", filterSubmissions: "ការដាក់ស្នើ", filterTests: "ការសាកល្បង", filterRecipes: "រូបមន្ត", filterOrders: "ការបញ្ជាទិញ", filterConsumption: "ការប្រើប្រាស់", empty: "មិនមានព្រឹត្តិការណ៍ដែលត្រូវនឹងតម្រង។", print: "បោះពុម្ព" },
-  portalFeed: { header: "អ្វីដែលទើបនឹងកើតឡើង", blurb: "ព្រឹត្តិការណ៍ចុងក្រោយ 10 ។", empty: "មិនមានអ្វីថ្មី។", goTo: "បើក →", loading: "កំពុងផ្ទុក…" },
-  library: { crumbCurrent: "បណ្ណាល័យ", pageTitle: "បណ្ណាល័យឯកសារ", pageSubtitle: "ឯកសារយោង FUZE។", loading: "កំពុងផ្ទុក…", catAll: "ទាំងអស់", catTdsSds: "TDS / SDS", catToxicology: "ជាតិពុល", catPricing: "តម្លៃ", catSustainability: "និរន្តរភាព", catEducation: "ការអប់រំ", catClaimsCompliance: "ការអះអាង & ការអនុលោម", catApplicationGuide: "មគ្គុទ្ទេសក៍ការអនុវត្ត", catCaseStudy: "ការសិក្សាករណី", colTitle: "ចំណងជើង", colDescription: "ការពិពណ៌នា", colCategory: "ប្រភេទ", colVersion: "កំណែ", colEffective: "ចូលជាធរមាន", colDownload: "ទាញយក", noDocs: "មិនមានឯកសារ។", download: "↓ ទាញយក" },
+  fabricTimeline: {
+    crumbCurrent: "ខ្សែពេលវេលា",
+    pageTitle: "FUZE {n} — វដ្តជីវិត",
+    pageSubtitle: "ព្រឹត្តិការណ៍នីមួយៗ។",
+    loading: "កំពុងផ្ទុក…",
+    notFound: "រកមិនឃើញក្រណាត់។",
+    forbidden: "មិនមានសិទ្ធិចូលប្រើ។",
+    filterAll: "ទាំងអស់",
+    filterSubmissions: "ការដាក់ស្នើ",
+    filterTests: "ការសាកល្បង",
+    filterRecipes: "រូបមន្ត",
+    filterOrders: "ការបញ្ជាទិញ",
+    filterConsumption: "ការប្រើប្រាស់",
+    empty: "មិនមានព្រឹត្តិការណ៍ដែលត្រូវនឹងតម្រង។",
+    print: "បោះពុម្ព",
+  },
+  portalFeed: {
+    header: "អ្វីដែលទើបនឹងកើតឡើង",
+    blurb: "ព្រឹត្តិការណ៍ចុងក្រោយ 10 ។",
+    empty: "មិនមានអ្វីថ្មី។",
+    goTo: "បើក →",
+    loading: "កំពុងផ្ទុក…",
+  },
+  library: {
+    crumbCurrent: "បណ្ណាល័យ",
+    pageTitle: "បណ្ណាល័យឯកសារ",
+    pageSubtitle: "ឯកសារយោង FUZE។",
+    loading: "កំពុងផ្ទុក…",
+    catAll: "ទាំងអស់",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "ជាតិពុល",
+    catPricing: "តម្លៃ",
+    catSustainability: "និរន្តរភាព",
+    catEducation: "ការអប់រំ",
+    catClaimsCompliance: "ការអះអាង & ការអនុលោម",
+    catApplicationGuide: "មគ្គុទ្ទេសក៍ការអនុវត្ត",
+    catCaseStudy: "ការសិក្សាករណី",
+    colTitle: "ចំណងជើង",
+    colDescription: "ការពិពណ៌នា",
+    colCategory: "ប្រភេទ",
+    colVersion: "កំណែ",
+    colEffective: "ចូលជាធរមាន",
+    colDownload: "ទាញយក",
+    noDocs: "មិនមានឯកសារ។",
+    download: "↓ ទាញយក",
+  },
   admin: {
     commandCenter: {
       pageTitle: "មជ្ឈមណ្ឌលបញ្ជា",
@@ -1734,7 +2084,7 @@ const km: Translations = {
       save: "រក្សាទុក",
       saving: "កំពុងរក្សាទុក…",
       cancel: "បោះបង់",
-      delConfirm: "លុបគំរូ \"{name}\"?",
+      delConfirm: 'លុបគំរូ "{name}"?',
       saveFailed: "ការរក្សាទុកបរាជ័យ",
     },
     inventory: {
@@ -1810,13 +2160,12 @@ const km: Translations = {
       gettingStartedTitle: "ការចាប់ផ្តើម",
       gettingStarted1Title: "បន្ថែមក្រណាត់របស់អ្នក",
       gettingStarted1Body:
-        "ចូលទៅក្រណាត់ហើយចុច \"+ បន្ថែមក្រណាត់\" ដើម្បីចុះឈ្មោះក្រណាត់របស់អ្នកជាមួយសមាសភាព ទម្ងន់ និងព័ត៌មានលម្អិតនៃការសាងសង់។",
+        'ចូលទៅក្រណាត់ហើយចុច "+ បន្ថែមក្រណាត់" ដើម្បីចុះឈ្មោះក្រណាត់របស់អ្នកជាមួយសមាសភាព ទម្ងន់ និងព័ត៌មានលម្អិតនៃការសាងសង់។',
       gettingStarted2Title: "ស្នើសុំតេស្ត",
       gettingStarted2Body:
-        "ចុច \"ស្នើសុំតេស្ត\" លើក្រណាត់ណាមួយដើម្បីដាក់ស្នើការស្នើសុំតេស្តទៅ FUZE ឬមន្ទីរពិសោធន៍ដៃគូ។",
+        'ចុច "ស្នើសុំតេស្ត" លើក្រណាត់ណាមួយដើម្បីដាក់ស្នើការស្នើសុំតេស្តទៅ FUZE ឬមន្ទីរពិសោធន៍ដៃគូ។',
       gettingStarted3Title: "តាមដានវឌ្ឍនភាព",
-      gettingStarted3Body:
-        "តាមដានការដាក់ស្នើរបស់អ្នកតាមរយៈបណ្តាញនៅទំព័រការដាក់ស្នើ។",
+      gettingStarted3Body: "តាមដានការដាក់ស្នើរបស់អ្នកតាមរយៈបណ្តាញនៅទំព័រការដាក់ស្នើ។",
       yourFabricsHeader: "ក្រណាត់របស់អ្នក",
       viewAll: "មើលទាំងអស់ →",
       colFuzeNumber: "FUZE #",
@@ -1901,8 +2250,7 @@ const km: Translations = {
       approveFailed: "ការអនុម័តបរាជ័យ",
       rejectFailed: "ការបដិសេធបរាជ័យ",
       rejectTitle: "បដិសេធ — ត្រូវការហេតុផល",
-      rejectHint:
-        "ប្រាប់រោងចក្រ (និង FUZE Ops) ហេតុអ្វីអ្នកកំពុងបដិសេធ។ ពួកគេនឹងឃើញនេះតាមពាក្យ។",
+      rejectHint: "ប្រាប់រោងចក្រ (និង FUZE Ops) ហេតុអ្វីអ្នកកំពុងបដិសេធ។ ពួកគេនឹងឃើញនេះតាមពាក្យ។",
       reasonPlaceholder: "ពន្យល់ដោយសង្ខេប — អ្វីដែលខុស អ្វីដែលត្រូវការ ។ល។",
       submitReject: "បដិសេធ",
       cancel: "បោះបង់",
@@ -1963,8 +2311,7 @@ const km: Translations = {
       statTeammates: "សមាជិកក្រុម",
       statPending: "ការអញ្ជើញរង់ចាំ",
       inviteHeader: "អញ្ជើញសមាជិកក្រុម",
-      inviteHint:
-        "ផ្ញើសំណើទៅ FUZE ដើម្បីផ្គត់ផ្គង់គណនីសមាជិកក្រុមថ្មី។ Admin ពិនិត្យ និងអនុម័ត។",
+      inviteHint: "ផ្ញើសំណើទៅ FUZE ដើម្បីផ្គត់ផ្គង់គណនីសមាជិកក្រុមថ្មី។ Admin ពិនិត្យ និងអនុម័ត។",
       firstNamePlaceholder: "នាមខ្លួន",
       lastNamePlaceholder: "នាមត្រកូល",
       emailPlaceholder: "work@email.com",
@@ -2041,8 +2388,7 @@ const km: Translations = {
       savedAt: "បានរក្សាទុកនៅ {time}។",
       logoUrlLabel: "URL ឡូហ្គូ",
       logoUrlPlaceholder: "https://…/brand-logo.png",
-      logoUrlHint:
-        "រូបភាពការ៉េ ឬជិតការ៉េ។ បង្ហាញនៅផ្នែកខាងលើខាងឆ្វេងនៃការចុះចតច្រកម៉ាក។",
+      logoUrlHint: "រូបភាពការ៉េ ឬជិតការ៉េ។ បង្ហាញនៅផ្នែកខាងលើខាងឆ្វេងនៃការចុះចតច្រកម៉ាក។",
       logoPreview: "មើលឡូហ្គូជាមុន →",
       primaryColorLabel: "ពណ៌ម៉ាកចម្បង",
       primaryColorPlaceholder: "#0c8ea8",
@@ -2059,7 +2405,8 @@ const km: Translations = {
       supportPhonePlaceholder: "+1-555-0100",
       publicSlugLabel: "Slug សាធារណៈ",
       publicSlugPlaceholder: "kuiu",
-      publicSlugHint: "តួអក្សរតូច គ្មានចន្លោះ។ បានបម្រុងទុកសម្រាប់ទំព័រសាធារណៈ /b/<slug> នាពេលអនាគត។",
+      publicSlugHint:
+        "តួអក្សរតូច គ្មានចន្លោះ។ បានបម្រុងទុកសម្រាប់ទំព័រសាធារណៈ /b/<slug> នាពេលអនាគត។",
       save: "រក្សាទុកប្រវត្តិរូប",
       saving: "កំពុងរក្សាទុក…",
     },
@@ -2098,7 +2445,8 @@ const km: Translations = {
       cadenceNBatchesHint: "ICP មួយក្នុងមួយ N ជួរ FuzeOrder ចាប់តាំងពី ICP ដែលបានជាប់ចុងក្រោយ។",
       cadenceLitersLabel: "រាល់ X លីត្របានប្រើប្រាស់",
       cadenceLitersPlaceholder: "ឧ. 200",
-      cadenceLitersHint: "ICP មួយក្នុងមួយ X លីត្រ FuzeConsumption ចាប់តាំងពី ICP ដែលបានជាប់ចុងក្រោយ។",
+      cadenceLitersHint:
+        "ICP មួយក្នុងមួយ X លីត្រ FuzeConsumption ចាប់តាំងពី ICP ដែលបានជាប់ចុងក្រោយ។",
       protocolUrlLabel: "URL ឯកសារពិធីការ",
       protocolUrlBlurb:
         "តំណសាធារណៈ (ឬ URL ឯកសារដែលបង្ហោះដោយ Atlas) ទៅកាន់ PDF ពិធីការដែលបានកំណត់។ បង្ហាញនៅលើផ្ទាំងគ្រប់គ្រងខ្សែសង្វាក់ផ្គត់ផ្គង់របស់អ្នកដូច្នេះរោងចក្រនីមួយៗអាចយោងវាបាន។",
@@ -2232,8 +2580,7 @@ const km: Translations = {
       unableToLoad: "មិនអាចផ្ទុកតម្លៃបានទេ",
       yourPricing: "តម្លៃរបស់អ្នក",
       discountPct: "បញ្ចុះតម្លៃ {pct}%",
-      noDiscountFallback:
-        "តម្លៃស្តង់ដារ — ការបញ្ចុះតម្លៃបន្ថែមនឹងដោះសោនៅពេលបរិមាណបង្គរកើនឡើង។",
+      noDiscountFallback: "តម្លៃស្តង់ដារ — ការបញ្ចុះតម្លៃបន្ថែមនឹងដោះសោនៅពេលបរិមាណបង្គរកើនឡើង។",
       qualifiedAt: "មានសិទ្ធិនៅ {liters} បានប្រើប្រាស់",
       lifetimeConsumed: "FUZE បានប្រើប្រាស់ពេញមួយជីវិត",
       factoryCountSingular: "ឆ្លងរោងចក្រ {n} · ការបញ្ជាទិញ {orders}{ordersPlural}",
@@ -2270,8 +2617,7 @@ const km: Translations = {
     storefrontPage: {
       crumbCurrent: "ហាង",
       pageTitle: "ហាងម៉ាក",
-      pageSubtitle:
-        "កំណត់រចនាសម្ព័ន្ធទំព័រហាងសាធារណៈដែលអតិថិជនឃើញនៅពេលពួកគេស្កេនកូដ QR របស់អ្នក។",
+      pageSubtitle: "កំណត់រចនាសម្ព័ន្ធទំព័រហាងសាធារណៈដែលអតិថិជនឃើញនៅពេលពួកគេស្កេនកូដ QR របស់អ្នក។",
     },
     testsList: {
       crumbCurrent: "តេស្ត",
@@ -2292,8 +2638,7 @@ const km: Translations = {
     documentsPage: {
       crumbCurrent: "ឯកសារ",
       pageTitle: "ឯកសារ",
-      pageSubtitle:
-        "កញ្ចប់អនុលោម រូបថត ESG ឯកសារពិធីការដែលអ្នកចែករំលែកជាមួយរោងចក្រ។",
+      pageSubtitle: "កញ្ចប់អនុលោម រូបថត ESG ឯកសារពិធីការដែលអ្នកចែករំលែកជាមួយរោងចក្រ។",
     },
     testRequestNew: {
       crumbCurrent: "ការស្នើសុំតេស្តថ្មី",
@@ -2345,7 +2690,8 @@ const km: Translations = {
       pageSubtitle:
         "លក្ខណៈបច្ចេកទេសពីម៉ាកគ្រប់ម៉ាកដែលក្រណាត់របស់ពួកគេអ្នកធ្វើតេស្ត។ ប្រើវាដើម្បីដាក់ពិន្ទុលទ្ធផលធៀបនឹងកម្រិត និងល្បឿនត្រឹមត្រូវ។",
       loading: "កំពុងផ្ទុកលក្ខណៈបច្ចេកទេស…",
-      noBrands: "មិនទាន់មានលក្ខណៈបច្ចេកទេសម៉ាកទេ — រោងចក្រដែលអ្នកដោះស្រាយបច្ចុប្បន្នមិនបានភ្ជាប់ទៅម៉ាកដែលមានលក្ខណៈបច្ចេកទេសកំណត់ទេ។",
+      noBrands:
+        "មិនទាន់មានលក្ខណៈបច្ចេកទេសម៉ាកទេ — រោងចក្រដែលអ្នកដោះស្រាយបច្ចុប្បន្នមិនបានភ្ជាប់ទៅម៉ាកដែលមានលក្ខណៈបច្ចេកទេសកំណត់ទេ។",
       tierLabel: "កម្រិតដែលត្រូវការ៖",
       cadenceHeader: "ល្បឿន ICP",
       cadenceEveryOrders: "រាល់ការបញ្ជា {n}",
@@ -2415,8 +2761,7 @@ const km: Translations = {
     uploadsPage: {
       crumbCurrent: "ការផ្ទុក",
       pageTitle: "របាយការណ៍ដែលបានផ្ទុក",
-      pageSubtitle:
-        "របាយការណ៍តេស្តដែលបានផ្ទុកដោយក្រុមមន្ទីរពិសោធន៍របស់អ្នក ជាមួយស្ថានភាពញែក។",
+      pageSubtitle: "របាយការណ៍តេស្តដែលបានផ្ទុកដោយក្រុមមន្ទីរពិសោធន៍របស់អ្នក ជាមួយស្ថានភាពញែក។",
     },
     uploadPage: {
       crumbCurrent: "ផ្ទុក",
@@ -2449,8 +2794,7 @@ const km: Translations = {
     teamPage: {
       crumbCurrent: "ក្រុម",
       pageTitle: "ក្រុម",
-      pageSubtitle:
-        "អញ្ជើញសមាជិកក្រុម គ្រប់គ្រងតួនាទី និងដកសិទ្ធិចូលសម្រាប់សមាជិកដែលចាកចេញ។",
+      pageSubtitle: "អញ្ជើញសមាជិកក្រុម គ្រប់គ្រងតួនាទី និងដកសិទ្ធិចូលសម្រាប់សមាជិកដែលចាកចេញ។",
     },
     documentsPage: {
       crumbCurrent: "ឯកសារ",
@@ -2460,8 +2804,7 @@ const km: Translations = {
     creditsPage: {
       crumbCurrent: "ឥណទាន",
       pageTitle: "ឥណទានមន្ទីរពិសោធន៍",
-      pageSubtitle:
-        "ឥណទានតេស្តដែលបង់ជាមុនដែលនៅសល់លើគណនីរបស់អ្នក ជាមួយប្រវត្តិប្រើប្រាស់។",
+      pageSubtitle: "ឥណទានតេស្តដែលបង់ជាមុនដែលនៅសល់លើគណនីរបស់អ្នក ជាមួយប្រវត្តិប្រើប្រាស់។",
     },
     wizardPage: {
       crumbCurrent: "មគ្គុទ្ទេសក៍",
@@ -2470,7 +2813,22 @@ const km: Translations = {
         "ទម្រង់មន្ទីរពិសោធន៍មួយជំហានម្តងសម្រាប់ប្រភេទតេស្តនេះ។ រក្សាទុកនៅពេលអ្នកដំណើរការ។",
     },
   },
-  productDocs: { title: "ឯកសារផលិតផល", subtitle: "ឯកសារទូទៅ (TDS, SDS)", upload: "បង្ហោះ", update: "ធ្វើបច្ចុប្បន្នភាព", cancel: "បោះបង់", save: "រក្សាទុក", noDoc: "មិនទាន់បានបង្ហោះ។", uploadedBy: "បានបង្ហោះដោយ", viewFile: "មើល →", titleField: "ចំណងជើង", version: "កំណែ", fileUrl: "URL (PDF)", effectiveDate: "កាលបរិច្ឆេទ", description: "ការពិពណ៌នា" },
+  productDocs: {
+    title: "ឯកសារផលិតផល",
+    subtitle: "ឯកសារទូទៅ (TDS, SDS)",
+    upload: "បង្ហោះ",
+    update: "ធ្វើបច្ចុប្បន្នភាព",
+    cancel: "បោះបង់",
+    save: "រក្សាទុក",
+    noDoc: "មិនទាន់បានបង្ហោះ។",
+    uploadedBy: "បានបង្ហោះដោយ",
+    viewFile: "មើល →",
+    titleField: "ចំណងជើង",
+    version: "កំណែ",
+    fileUrl: "URL (PDF)",
+    effectiveDate: "កាលបរិច្ឆេទ",
+    description: "ការពិពណ៌នា",
+  },
 
   recipeReport: {
     recipeReport: "របាយការណ៍រូបមន្ត",
@@ -2506,8 +2864,7 @@ const km: Translations = {
     cookbookNote1:
       "ការប្រមូលផ្តុំមិនផ្លាស់ប្តូរទេតាមទំហំងូត — សូមមើលតម្លៃ g/L នៅលើកាតកម្រិតនីមួយៗ។ តារាងខាងលើបង្ហាញពី",
     cookbookNote2: "ម៉ាសសរុបនៃ FUZE stock",
-    cookbookNote3:
-      "ដែលត្រូវបន្ថែមសម្រាប់ងូតនៃមាឌនោះ បន្ទាប់មកបំពេញដោយទឹក DI រហូតដល់មាឌងូត។",
+    cookbookNote3: "ដែលត្រូវបន្ថែមសម្រាប់ងូតនៃមាឌនោះ បន្ទាប់មកបំពេញដោយទឹក DI រហូតដល់មាឌងូត។",
     pickupShort: "ការទទួលយក",
     stockShort: "Stock FUZE",
     adjustmentTitle: "ការកែតម្រូវផលិតកម្មសម្រាប់ក្រណាត់ចូលសើម — g នៃ FUZE ក្នុង 1 L នៃងូត",
@@ -2524,7 +2881,7 @@ const km: Translations = {
     effectivePickup: "ការទទួលយកមានប្រសិទ្ធភាព",
     tooWet: "សើមពេក",
     adjustmentFooter:
-      "\"សើមពេក\" មានន័យថាសំណើមចូលគឺនៅឬលើសការទទួលយកតុល្យភាពរបស់ padder — ក្រណាត់មិនអាចទទួលយកងូត FUZE បន្ថែមនៅគោលដៅកម្រិតនោះបានទេ។ សូមធ្វើឱ្យក្រណាត់ស្ងួតបន្ថែមមុនពេលព្យាបាល ឬប្រើងូតដែលមានការប្រមូលផ្តុំខ្លាំង (កម្រិតទាប → រូបមន្តគោល mg/kg ខ្ពស់)។",
+      '"សើមពេក" មានន័យថាសំណើមចូលគឺនៅឬលើសការទទួលយកតុល្យភាពរបស់ padder — ក្រណាត់មិនអាចទទួលយកងូត FUZE បន្ថែមនៅគោលដៅកម្រិតនោះបានទេ។ សូមធ្វើឱ្យក្រណាត់ស្ងួតបន្ថែមមុនពេលព្យាបាល ឬប្រើងូតដែលមានការប្រមូលផ្តុំខ្លាំង (កម្រិតទាប → រូបមន្តគោល mg/kg ខ្ពស់)។',
     measurements: "ការវាស់វែង",
     triplicateRuns: "ការដំណើរការគំរូបីដង",
     run: "ដំណើរការ",
@@ -2613,8 +2970,7 @@ const km: Translations = {
 
   verifySku: {
     errorTitle: "មិនអាចផ្ទៀងផ្ទាត់កូដនេះ",
-    errorBlurb:
-      "We had trouble reaching the verification database. ព្យាយាមម្តងទៀត in a moment.",
+    errorBlurb: "We had trouble reaching the verification database. ព្យាយាមម្តងទៀត in a moment.",
     notCertifiedTitle: "មិនមែនជា SKU ដែលមានវិញ្ញាបនបត្រ FUZE",
     notCertifiedBlurbPrefix: "The code",
     notCertifiedBlurbSuffix:
@@ -2645,8 +3001,7 @@ const km: Translations = {
   verifyBatch: {
     authRequired: "តម្រូវការចូល Atlas",
     authBatchPrefix: "Batch",
-    authBlurb:
-      "details — including COA, TDS, SDS — are available to Atlas users only.",
+    authBlurb: "details — including COA, TDS, SDS — are available to Atlas users only.",
     loginCta: "ចូល to Atlas →",
     noAccountQuestion: "Don't have an account? ទំនាក់ទំនង",
     notFoundTitle: "Batch ទេt Found",
@@ -2728,7 +3083,8 @@ const km: Translations = {
     sampleConditionPlaceholder: "Good, Damaged, etc.",
     saveChanges: "រក្សាទុក Changes",
     advanceTo: "Advance to {status}?",
-    advanceMessage: "This will update the shipment status and log a chain-of-custody event. This action can be reversed by an admin.",
+    advanceMessage:
+      "This will update the shipment status and log a chain-of-custody event. This action can be reversed by an admin.",
     updateTo: "Update to {status}",
     statusUpdated: "ការដឹកជញ្ជូន status updated to {status}",
     failedUpdateStatus: "បរាជ័យ to update shipment status",
@@ -2789,8 +3145,10 @@ const km: Translations = {
     invoiceMarkedAs: "វិក្កយបត្រ marked as {status}",
     markPaidPrompt: "Mark this invoice as paid?",
     cancelInvoicePrompt: "បោះបង់ this invoice?",
-    paidConfirmMsg: "This will record the invoice as paid and update revenue calculations. តើអ្នកប្រាកដទេ?",
-    cancelConfirmMsg: "This will cancel the invoice. You can change the status back later if needed.",
+    paidConfirmMsg:
+      "This will record the invoice as paid and update revenue calculations. តើអ្នកប្រាកដទេ?",
+    cancelConfirmMsg:
+      "This will cancel the invoice. You can change the status back later if needed.",
     markAsPaid: "Mark as Paid",
     cancelInvoice: "បោះបង់ វិក្កយបត្រ",
     confirm: "បញ្ជាក់",
@@ -2819,7 +3177,8 @@ const km: Translations = {
     moveBrandHint: "Move this contact to a different brand (career change, M&A, etc.)",
     moveBrandBtn: "↪ Move to different brand",
     moveContactTitle: "Move contact to another brand",
-    moveContactDesc: "A note is logged on both the old and new brand timelines so the audit trail stays clean.",
+    moveContactDesc:
+      "A note is logged on both the old and new brand timelines so the audit trail stays clean.",
     searchBrands: "ស្វែងរក brands...",
     noMatches: "ទេ matches.",
     current: "(current)",
@@ -2949,7 +3308,7 @@ const km: Translations = {
     days: "Days",
     rush: "Rush",
     preferredLabel: "Preferred",
-    deletePrompt: "លុប \"{name}\"?",
+    deletePrompt: 'លុប "{name}"?',
     uploadedToast: "បង្ហោះed {name}",
     deletedToast: "បានលុប {name}",
     labAdded: "មន្ទីរពិសោធន៍ added successfully",
@@ -3013,10 +3372,12 @@ const km: Translations = {
     typeSowReview: "SOW Review",
     typeCustom: "Custom",
     deleteMeetingTitle: "លុប Meeting?",
-    deleteMeetingMsg: "This will permanently delete this meeting. សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។",
+    deleteMeetingMsg:
+      "This will permanently delete this meeting. សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។",
     deleteMeetingConfirm: "លុប Meeting",
     cancelMeetingTitle: "បោះបង់ Meeting?",
-    cancelMeetingMsg: "This will mark the meeting as cancelled. You can still view it in the cancelled filter.",
+    cancelMeetingMsg:
+      "This will mark the meeting as cancelled. You can still view it in the cancelled filter.",
     cancelMeetingConfirm: "បោះបង់ Meeting",
     scheduleFromTpl: "Schedule: {tpl}",
     newMeetingTitle: "ថ្មី Meeting",
@@ -3087,7 +3448,8 @@ const km: Translations = {
     notes: "កំណត់ត្រា",
     saveChanges: "រក្សាទុក Changes",
     deleteRecipeTitle: "លុប រូបមន្ត?",
-    deleteRecipeMsg: "This will permanently delete this recipe from the library. សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។",
+    deleteRecipeMsg:
+      "This will permanently delete this recipe from the library. សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។",
     deleteRecipeConfirm: "លុប រូបមន្ត",
     recipeCreated: "រូបមន្ត created",
     failedCreate: "បរាជ័យ to create recipe",
@@ -3095,7 +3457,7 @@ const km: Translations = {
     failedUpdate: "បរាជ័យ to update recipe",
     recipeDeleted: "រូបមន្ត deleted",
     failedDelete: "បរាជ័យ to delete recipe",
-    recipeCloned: "រូបមន្ត cloned as \"{name}\"",
+    recipeCloned: 'រូបមន្ត cloned as "{name}"',
     failedClone: "បរាជ័យ to clone recipe",
     copySuffix: "(Copy)",
   },
@@ -3156,7 +3518,7 @@ const km: Translations = {
     estimatedTotal: "Estimated សរុប:",
     cancelBtn: "បោះបង់",
     createBtn: "Create PO & រក្សាទុក ព្រាង",
-    noRequestsWithStatus: "ទេ test requests with status \"{label}\"",
+    noRequestsWithStatus: 'ទេ test requests with status "{label}"',
     noRequestsYet: "ទេ test requests yet",
     createFirst: "Create your first test request",
     returnedForRevision: "Returned for revision",
@@ -3311,7 +3673,8 @@ const km: Translations = {
     saveChanges: "រក្សាទុក Changes",
     cancel: "បោះបង់",
     deleteDocConfirmTitle: "លុប ឯកសារ?",
-    deleteDocConfirmMsg: "This will permanently remove this compliance document from the library. សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។",
+    deleteDocConfirmMsg:
+      "This will permanently remove this compliance document from the library. សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។",
     deleteDocConfirmBtn: "លុប ឯកសារ",
     manageHeaderTemplate: "Manage: {icon} {label}",
     inCategoryCount: "{count} {label} in this category",
@@ -3323,7 +3686,8 @@ const km: Translations = {
     renameCount: "Rename {count} {label}",
     renaming: "Renaming...",
     back: "ត្រឡប់",
-    deleteCategoryWarning: "ទាំងអស់ {count} {label} will be moved to the category you select below.",
+    deleteCategoryWarning:
+      "ទាំងអស់ {count} {label} will be moved to the category you select below.",
     moveDocsTo: "Move documents to",
     deleting: "Deleting...",
     deleteCategoryConfirm: "លុប ប្រភេទ & Move Docs",
@@ -3362,20 +3726,26 @@ const km: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE បានទទួលស្គាល់ ការសាកល្បងing Protocol",
-    metaDescription: "ត្រូវការ testing protocol for FUZE-treated fabric. ICP-first verification, UV-only sterilization, low-sulfur growth medium, ASTM E2149 as primary test.",
+    metaDescription:
+      "ត្រូវការ testing protocol for FUZE-treated fabric. ICP-first verification, UV-only sterilization, low-sulfur growth medium, ASTM E2149 as primary test.",
     breadcrumbEducation: "ការអប់រំ",
     breadcrumbCurrent: "Certified ការសាកល្បងing Protocol",
     requiredReadingBadge: "ត្រូវការ reading",
     pageTitle: "FUZE បានទទួលស្គាល់ ការសាកល្បងing Protocol",
-    heroBlurb: "This is the only test protocol FUZE Technologies will support. Any deviation — different sterilization, different growth medium, different contact period, or skipping ICP verification — voids the results and wastes everyone's time and money. Read this page in full before requesting a test, applying for Atlas access, or shipping samples to any lab.",
+    heroBlurb:
+      "This is the only test protocol FUZE Technologies will support. Any deviation — different sterilization, different growth medium, different contact period, or skipping ICP verification — voids the results and wastes everyone's time and money. Read this page in full before requesting a test, applying for Atlas access, or shipping samples to any lab.",
     sevenRulesLabel: "The seven rules",
-    rule1: "ICP first. ទេ antimicrobial test starts without ICP confirmation of fabric loading in mg/kg.",
-    rule2: "Sterilization is UV ONLY. Autoclave at 120°C opens nylon, polyester, and synthetic blends — destroys the test.",
+    rule1:
+      "ICP first. ទេ antimicrobial test starts without ICP confirmation of fabric loading in mg/kg.",
+    rule2:
+      "Sterilization is UV ONLY. Autoclave at 120°C opens nylon, polyester, and synthetic blends — destroys the test.",
     rule3: "Growth medium is low-sulfur. Mueller Hinton Broth is preferred.",
     rule4: "ASTM E2149 contact time is 24 hours minimum. Use E. coli as the test organism.",
     rule5: "ASTM E2149 is the primary recommended test for every កម្រិត FUZE.",
-    rule6: "AATCC 100, ISO 20743, and JIS L 1902 are supported ONLY at ICP ≥ 1.0 mg/kg (F1 Full Spectrum) with UV sterilization.",
-    rule7: "Use the right test organism per method (see table in §4b). For anti-odor / activewear claims, run Moraxella osloensis.",
+    rule6:
+      "AATCC 100, ISO 20743, and JIS L 1902 are supported ONLY at ICP ≥ 1.0 mg/kg (F1 Full Spectrum) with UV sterilization.",
+    rule7:
+      "Use the right test organism per method (see table in §4b). For anti-odor / activewear claims, run Moraxella osloensis.",
     section1Title: "ICP First — ទេ Exceptions",
     section2Title: "Sterilization — UV Only",
     section3Title: "Growth មធ្យម — ទាប Sulfur",
@@ -3400,9 +3770,11 @@ const km: Translations = {
     antiOdorBadge: "Anti-odor positioning — why Moraxella matters",
     runItLabel: "How to run it:",
     questionsCardTitle: "Questions about the protocol?",
-    questionsCardBlurb: "Ask in the FUZE AI FAQ chat — it has this protocol indexed and can answer specific questions about ICP thresholds, lab selection, sample prep, test sequencing, or how to ask your lab for the right conditions.",
+    questionsCardBlurb:
+      "Ask in the FUZE AI FAQ chat — it has this protocol indexed and can answer specific questions about ICP thresholds, lab selection, sample prep, test sequencing, or how to ask your lab for the right conditions.",
     openFaqBtn: "បើក FUZE AI FAQ →",
-    versionFooter: "Protocol v1.0 · Published 2026-05-20 · Based on BV Hong Kong validation battery (May 2026) and the CAI-Textile failure investigation. Updates published quarterly.",
+    versionFooter:
+      "Protocol v1.0 · Published 2026-05-20 · Based on BV Hong Kong validation battery (May 2026) and the CAI-Textile failure investigation. Updates published quarterly.",
   },
 
   shippingDocsPage: {
@@ -3487,12 +3859,14 @@ const km: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "Request បានដាក់ស្នើ",
-    submittedBlurb: "Thank you for your interest in becoming a FUZE partner factory. Our team will review your application and reach out within 2-3 business days.",
+    submittedBlurb:
+      "Thank you for your interest in becoming a FUZE partner factory. Our team will review your application and reach out within 2-3 business days.",
     alreadyHaveAccount: "Already have an account?",
     signIn: "ចូល",
     pageEyebrow: "រោងចក្រ Portal Access Request",
     cardTitle: "Request Portal Access",
-    cardBlurb: "Fill out the form below to request access to the FUZE រោងចក្រ Portal. Manage fabric submissions, track FUZE treatments, and collaborate with brands.",
+    cardBlurb:
+      "Fill out the form below to request access to the FUZE រោងចក្រ Portal. Manage fabric submissions, track FUZE treatments, and collaborate with brands.",
     section1Title: "Your Information",
     section2Title: "រោងចក្រ ព័ត៌មានលម្អិត",
     section3Title: "រោងចក្រ Capabilities",
@@ -3533,7 +3907,8 @@ const km: Translations = {
     productTypesPlaceholder: "e.g., Athletic wear, Denim, Medical textiles",
     methodsLabel: "FUZE Application Methods of Interest",
     notesLabel: "បន្ថែមitional កំណត់ត្រា",
-    notesPlaceholder: "Tell us about your factory and why you're interested in partnering with FUZE...",
+    notesPlaceholder:
+      "Tell us about your factory and why you're interested in partnering with FUZE...",
     submittingBtn: "បញ្ជូនting...",
     submitBtn: "បញ្ជូន Access Request",
     pageFooter: "FUZE Biotech Inc. · Textile Intelligence Platform",
@@ -3600,7 +3975,7 @@ const km: Translations = {
     modalTitle: "អនុម័ត Access Request",
     modalFromTemplate: " from ",
     modalProvidedLabel: "Company name they provided:",
-    modalSaveAsLabel: "រក្សាទុក as (edit if needed — e.g. add city \"BV Xiaoxing\"):",
+    modalSaveAsLabel: 'រក្សាទុក as (edit if needed — e.g. add city "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "Canonical company name",
     modalRequestSuffix: " request",
     modalTypeChangedTemplate: "(was {type} — you changed it)",
@@ -3630,7 +4005,7 @@ const km: Translations = {
     modalCancelBtn: "បោះបង់",
     modalApproveAsTemplate: "អនុម័ត as {role}",
     modalApproveLinkTemplate: "អនុម័ត & Link to {name}",
-    modalApproveCreateTemplate: "អនុម័ត & Create \"{name}\"",
+    modalApproveCreateTemplate: 'អនុម័ត & Create "{name}"',
     modalApproveCreateFallback: "Company",
     factoriesPlural: "factories",
     entityPluralSuffix: "s",
@@ -3648,7 +4023,8 @@ const km: Translations = {
     cancelBtn: "បោះបង់",
     addUserBtn: "+ បន្ថែម អ្នកប្រើ",
     unassignedHeaderTemplate: "{count} active {label} missing entity assignment",
-    unassignedBlurb: "These users have a role that requires a brand/factory/distributor/lab link, but none is set. They can sign in but their portal will be empty until you assign them.",
+    unassignedBlurb:
+      "These users have a role that requires a brand/factory/distributor/lab link, but none is set. They can sign in but their portal will be empty until you assign them.",
     missingLabel: " — missing {entity}",
     fixBtn: "Fix →",
     addFormTitle: "បន្ថែម ថ្មី អ្នកប្រើ",
@@ -3718,7 +4094,8 @@ const km: Translations = {
     deleteConfirmPre: "This will ",
     deleteConfirmEm: "permanently delete",
     deleteConfirmFromSystem: " from the system.",
-    deleteIrreversible: "សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។ ទាំងអស់ associated data (notifications, audit logs, notes) will also be removed.",
+    deleteIrreversible:
+      "សកម្មភាពនេះមិនអាចមិនធ្វើវិញបានទេ។ ទាំងអស់ associated data (notifications, audit logs, notes) will also be removed.",
     failedCreate: "បរាជ័យ to create user",
     failedUpdate: "បរាជ័យ to update user",
     networkError: "Network error",
@@ -3743,10 +4120,12 @@ const km: Translations = {
     statusLabel: "ស្ថានភាព",
     timezoneLabel: "Timezone (IANA, e.g. America/Denver, Asia/Taipei)",
     timezonePlaceholder: "America/Denver",
-    timezoneHint: "ទេn-urgent notifications between 22:00 and 07:00 local time are deferred to 08:00 the next morning. កំហុសs and approval-required signals fire immediately regardless.",
+    timezoneHint:
+      "ទេn-urgent notifications between 22:00 and 07:00 local time are deferred to 08:00 the next morning. កំហុសs and approval-required signals fire immediately regardless.",
     outboundHeader: "Outbound អ៊ីមែល Identity",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "When you send outbound through the BD Wizard, the email will appear to come from this address. Replies route back to your inbox normally. You'll also receive a BCC summary of every send so you know exactly what went out.",
+    outboundBlurb:
+      "When you send outbound through the BD Wizard, the email will appear to come from this address. Replies route back to your inbox normally. You'll also receive a BCC summary of every send so you know exactly what went out.",
     fromEmailLabel: "ពី: អ៊ីមែល",
     allowedDomainsLabel: "ទាំងអស់owed domains: ",
     fromDisplayNameLabel: "ពី: Display ឈ្មោះ",
@@ -3754,12 +4133,14 @@ const km: Translations = {
     previewLabel: "Preview",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (default)",
     signatureHeader: "អ៊ីមែល Signature",
-    signatureBlurb: "Appended to outbound emails sent through the BD Wizard. Plain text is fine — keep it short. If you leave this blank, no signature is added.",
+    signatureBlurb:
+      "Appended to outbound emails sent through the BD Wizard. Plain text is fine — keep it short. If you leave this blank, no signature is added.",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 characters",
     calendarHeader: "ប្រតិទិន Subscription",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "Subscribe your calendar app to a read-only overlay of your Atlas meetings and open CRM tasks. Updates flow automatically — no IT permission required. The URL contains a private token, so don't share it.",
+    calendarBlurb:
+      "Subscribe your calendar app to a read-only overlay of your Atlas meetings and open CRM tasks. Updates flow automatically — no IT permission required. The URL contains a private token, so don't share it.",
     copyUrl: "Copy URL",
     copiedCheck: "Copied ✓",
     subscribeBtn: "Subscribe →",
@@ -3769,7 +4150,8 @@ const km: Translations = {
     calendarGoogle: "Google ប្រតិទិន:",
     calendarGoogleSteps: " ផ្សេងទៀត calendars + → ពី URL → paste URL.",
     calendarApple: "Apple ប្រតិទិន:",
-    calendarAppleSteps: " File → ថ្មី ប្រតិទិន Subscription → paste URL → set auto-refresh to 1 hour.",
+    calendarAppleSteps:
+      " File → ថ្មី ប្រតិទិន Subscription → paste URL → set auto-refresh to 1 hour.",
     loadingSubscriptionUrl: "កំពុងផ្ទុក subscription URL…",
     savedFlag: "បានរក្សាទុក.",
     cancelBtn: "បោះបង់",
@@ -3783,13 +4165,15 @@ const km: Translations = {
     accessDenied: "Super admin access required",
     backLink: "← ក្រណាត់",
     pageTitle: "FUZE Input (FI) Data Enrichment",
-    pageSubtitle: "Scan, extrapolate, and generate missing fabric data with probability-based heuristics",
+    pageSubtitle:
+      "Scan, extrapolate, and generate missing fabric data with probability-based heuristics",
     step1Title: "Step 1: Data Completeness Scan",
     runScan: "Run Scan",
     scanning: "Scanning...",
     totalFabricsTemplate: "{n} total fabrics",
     step2Title: "Step 2: FI Field Enrichment",
-    step2Subtitle: "Extrapolate construction, weight, width, yarn, blend from raw CSV data + heuristics",
+    step2Subtitle:
+      "Extrapolate construction, weight, width, yarn, blend from raw CSV data + heuristics",
     previewDryRun: "Preview (Dry Run)",
     analyzing: "Analyzing...",
     applyToTemplate: "Apply to {n} ក្រណាត់",
@@ -3806,7 +4190,8 @@ const km: Translations = {
     colContentAdded: "Content បន្ថែមed",
     colReasons: "Reasons",
     step3Title: "Step 3: ICP ការសាកល្បង ប្រវត្តិរូប Generation",
-    step3Subtitle: "Generate probable ICP antimicrobial test results + corroborating antibacterial estimates",
+    step3Subtitle:
+      "Generate probable ICP antimicrobial test results + corroborating antibacterial estimates",
     previewIcp: "Preview ICP ប្រវត្តិរូបs",
     generateIcpTemplate: "Generate {n} ICP ប្រវត្តិរូបs",
     creating: "Creating...",
@@ -3829,16 +4214,19 @@ const km: Translations = {
     noteHeader: "ទេte:",
     noteBody: " ទាំងអស់ auto-generated data is tagged with ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) markers and should be reviewed before use in customer-facing reports. Enrichment is reversible — filter by \"[FI]\" in notes to find all auto-populated records.",
+    noteAfterCode:
+      ' (FUZE Input) markers and should be reviewed before use in customer-facing reports. Enrichment is reversible — filter by "[FI]" in notes to find all auto-populated records.',
     confirmEnrichApply: "This will update fabric records with FI-estimated data. បន្ត?",
-    confirmIcpApply: "This will create FI-estimated ICP test profiles for fabrics without ICP data. បន្ត?",
+    confirmIcpApply:
+      "This will create FI-estimated ICP test profiles for fabrics without ICP data. បន្ត?",
   },
 
   pricingPage: {
     crumbDashboard: "ផ្ទាំងបញ្ជា",
     crumbCurrent: "តម្លៃ & Environmental Comparison",
     pageTitle: "FUZE តម្លៃ & Environmental Score",
-    pageSubtitle: "Calculate FUZE application cost, compare against competitors, and generate environmental impact scores.",
+    pageSubtitle:
+      "Calculate FUZE application cost, compare against competitors, and generate environmental impact scores.",
 
     calculatorTitle: "FUZE Quote Calculator",
     currencyLabel: "Currency",
@@ -3875,7 +4263,8 @@ const km: Translations = {
 
     comparisonTitle: "Competitor Displacement Analysis",
     editCompetitorPricing: "កែសម្រួល Competitor តម្លៃ →",
-    comparisonSubtitle: "Select the antimicrobial your customer currently uses to see environmental and cost savings.",
+    comparisonSubtitle:
+      "Select the antimicrobial your customer currently uses to see environmental and cost savings.",
     realIntelTemplate: "({n} with real intel)",
     competitorProductLabel: "Current Competitor Product",
     competitorSelectPlaceholder: "Select competitor...",
@@ -3883,13 +4272,16 @@ const km: Translations = {
     benchmarkValueTemplate: "FUZE {id} — Permanent integration vs competitor re-application cycles",
 
     tierLadderTitle: "កម្រិត FUZE ladder — every tier is permanent",
-    tierLadderSubtitle: "Each step adds another layer of FUZE performance on top of the antimicrobial baseline",
+    tierLadderSubtitle:
+      "Each step adds another layer of FUZE performance on top of the antimicrobial baseline",
     validatedByLabel: "ផ្ទៀងផ្ទាត់ដោយ",
     selectedBadge: "Selected",
-    tierLadderFooter: "Click any tier to make it the active comparison below. Per-meter cost stays flat across the entire wash life of whichever tier you pick — there is no per-wash or per-cycle pricing on FUZE.",
+    tierLadderFooter:
+      "Click any tier to make it the active comparison below. Per-meter cost is paid once for whichever tier you pick — there is no per-wash or per-cycle pricing on FUZE.",
 
     activeTierVsTemplate: "FUZE {id} {name} vs {product}",
-    millAppliedNote: "Both products are mill-applied. Neither can be reapplied to a garment that has shipped to a customer. What separates them is",
+    millAppliedNote:
+      "Both products are mill-applied. Neither can be reapplied to a garment that has shipped to a customer. What separates them is",
     millAppliedNoteEmphasis: "whether the ការអះអាងលាង is ផ្ទៀងផ្ទាត់ដោយភាគីទីបី",
     costPerMeterLabel: "Cost per meter",
     washClaimLabel: "Wash claim",
@@ -3901,7 +4293,8 @@ const km: Translations = {
     costDifferenceLabel: "Cost difference at FUZE {id}:",
     cheaperThanTemplate: "{delta}/m cheaper than {competitor}",
     premiumForTemplate: "+{delta}/m premium for {washes}-wash third-party validation",
-    priceMatchText: "price match — pivot the conversation to chemistry, leaching, and validated wash data",
+    priceMatchText:
+      "price match — pivot the conversation to chemistry, leaching, and validated wash data",
     defendHeader: "What you can actually defend in a brand conversation",
 
     meetUsTitle: "Meet us on the right test",
@@ -3957,7 +4350,8 @@ const km: Translations = {
     binderKeptFromWater: "Binder kept from water",
     totalDischargeEliminated: "សរុប discharge eliminated",
     carbonReductionLabel: "Estimated carbon footprint reduction",
-    carbonReductionNote: "ពី eliminated binder production, curing energy, and reduced chemistry manufacturing",
+    carbonReductionNote:
+      "ពី eliminated binder production, curing energy, and reduced chemistry manufacturing",
     compositeScoreLabel: "Environmental Composite Score",
     competitorToxicityHeader: "Competitor Aquatic & Environmental ទៅxicity",
 
@@ -3966,7 +4360,8 @@ const km: Translations = {
     competitorAppsTemplate: "{product} — {n} Application{s} ត្រូវការ",
     appLabel: "App",
     lifetimeProtection: "Lifetime EPA Protection — Single Application",
-    retreatmentNote: "Each re-treatment requires stripping, re-applying chemistry + binder, and curing again — increasing factory cost, waste, and environmental discharge",
+    retreatmentNote:
+      "Each re-treatment requires stripping, re-applying chemistry + binder, and curing again — increasing factory cost, waste, and environmental discharge",
 
     saveTemplate: "រក្សាទុក {amount}/m",
     trueCostWinner: "True Cost Winner",
@@ -3975,7 +4370,8 @@ const km: Translations = {
     lifetimeApprovalLabel: "The Only Lifetime Approval",
 
     epaComparisonTitle: "EPA Registration Comparison",
-    epaComparisonSubtitle: "Many competitor products were registered decades ago under far less stringent efficacy and toxicity standards.",
+    epaComparisonSubtitle:
+      "Many competitor products were registered decades ago under far less stringent efficacy and toxicity standards.",
     epaRegNumLabel: "EPA Reg #:",
     epaFirstRegLabel: "First registered:",
     epaYearsAgoTemplate: "({n} years ago)",
@@ -3992,7 +4388,8 @@ const km: Translations = {
     curingRequiredLabel: "Curing ត្រូវការ:",
     heavyMetalLeachLabel: "Heavy Metal Leaching:",
     zeroValue: "Zero",
-    fuzeEpaNote: "FUZE is the only antimicrobial textile treatment with EPA-verified lifetime durability. Single application, no binder, no curing, no environmental discharge.",
+    fuzeEpaNote:
+      "FUZE is the only antimicrobial textile treatment with EPA-verified lifetime durability. Single application, no binder, no curing, no environmental discharge.",
     regContextHeader: "Regulatory Context",
 
     fullCompetitorTitle: "Full Competitor EPA Registry",
@@ -4006,12 +4403,14 @@ const km: Translations = {
     colLink: "Link",
     viewLink: "មើល",
 
-    selectCompetitorPlaceholder: "Select a competitor product above to generate the environmental displacement analysis",
+    selectCompetitorPlaceholder:
+      "Select a competitor product above to generate the environmental displacement analysis",
   },
 
   sustainabilityPage: {
     heroTitle: "FUZE និរន្តរភាព Impact Calculator",
-    heroSubtitle: "Quantify the environmental benefit of switching to FUZE — for របាយការណ៍ ESGs, brand marketing, and hangtag claims.",
+    heroSubtitle:
+      "Quantify the environmental benefit of switching to FUZE — for របាយការណ៍ ESGs, brand marketing, and hangtag claims.",
 
     configTitle: "Configure Your Comparison",
     currentAntimicrobial: "Current Antimicrobial",
@@ -4022,7 +4421,8 @@ const km: Translations = {
     annualProduction: "Annual ផលិតកម្ម (m)",
 
     exportTitle: "Export និរន្តរភាព + Competitive Intelligence របាយការណ៍",
-    exportSubtitle: "Generate a branded PDF-ready report with full competitor teardowns, EPA data, and environmental impact analysis.",
+    exportSubtitle:
+      "Generate a branded PDF-ready report with full competitor teardowns, EPA data, and environmental impact analysis.",
     generating: "Generating...",
     exportSingleTemplate: "Export {product} vs FUZE",
     exportAll: "Export ទាំងអស់ Competitors",
@@ -4040,9 +4440,11 @@ const km: Translations = {
     sustainabilityScore: "និរន្តរភាព Score",
     versusTemplate: "vs {product}",
     co2SavedLabel: "CO₂ បានរក្សាទុក per Meter",
-    co2BreakdownTemplate: "ពី eliminated binder production ({binder}g), curing energy ({curing}g), chemistry ({chem}g)",
+    co2BreakdownTemplate:
+      "ពី eliminated binder production ({binder}g), curing energy ({curing}g), chemistry ({chem}g)",
     waterSavedLabel: "Water បានរក្សាទុក per Meter",
-    waterSavedNote: "Contaminated wastewater not generated — FUZE production and application create zero effluent",
+    waterSavedNote:
+      "Contaminated wastewater not generated — FUZE production and application create zero effluent",
     energySavedLabel: "រោងចក្រ Energy បានរក្សាទុក per Meter",
     energyNoCuringTemplate: "ទេ {temp}°C curing oven needed — FUZE bonds at ambient temperature",
     energyCompetitorNoCuring: "Competitor also doesn't require curing",
@@ -4061,7 +4463,8 @@ const km: Translations = {
     recyclableLabel: "Recyclable",
     notRecyclableLabel: "ទេt Recyclable",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "Requires textile producers to fund and implement collection and recycling programs. Chemical binders and curing agents that prevent clean fiber recovery create compliance risk and increased producer responsibility fees. FUZE-treated textiles remain fully recyclable.",
+    sb707Body:
+      "Requires textile producers to fund and implement collection and recycling programs. Chemical binders and curing agents that prevent clean fiber recovery create compliance risk and increased producer responsibility fees. FUZE-treated textiles remain fully recyclable.",
 
     stage1Nav: "Chemical Plant",
     stage2Nav: "រោងចក្រ Application",
@@ -4083,7 +4486,8 @@ const km: Translations = {
     synthesisLabel: "kg CO₂ — Synthesis",
     synthesisNote: "Product formulation, compounding",
     fuzeMfgHeader: "FUZE Manufacturing ប្រវត្តិរូប",
-    fuzeMfgBody: "30-amp liquid laser ablation on a 1m² table. Recycled electronics feedstock. Solar-capable.",
+    fuzeMfgBody:
+      "30-amp liquid laser ablation on a 1m² table. Recycled electronics feedstock. Solar-capable.",
     fuzeMfgEmph: "Zero chemicals. Zero waste. Zero VOCs. Zero process water.",
 
     stage2Title: "Stage 2: Textile រោងចក្រ Application",
@@ -4101,7 +4505,8 @@ const km: Translations = {
     offGassingRequired: "Off-gassing required",
     zeroOffGassing: "Zero off-gassing",
     fuzeAppHeader: "FUZE Application ប្រវត្តិរូប",
-    fuzeAppBody: "Integrates into existing dye bath, exhaust, or spray equipment. Zero additional steps. Bonds at ambient temperature.",
+    fuzeAppBody:
+      "Integrates into existing dye bath, exhaust, or spray equipment. Zero additional steps. Bonds at ambient temperature.",
     noBinder: "ទេ binder.",
     noCuring: "ទេ curing.",
     noEnergy: "ទេ energy.",
@@ -4118,9 +4523,11 @@ const km: Translations = {
     treatmentEnergyNote: "Pumps, reactors, filtration",
     whatThisCovers: "What this covers:",
     aboutWashTemplate: "About that {n}-wash number:",
-    epaRegistersBody: "EPA registers the active ingredient as a pesticide. EPA does NOT validate or certify any wash count. The {n}-ការអះអាងលាង for {product} is self-published by {company} —",
+    epaRegistersBody:
+      "EPA registers the active ingredient as a pesticide. EPA does NOT validate or certify any wash count. The {n}-ការអះអាងលាង for {product} is self-published by {company} —",
     noEpaRegHeader: "ទេ EPA registration.",
-    noEpaRegBody: "is not federally registered as an antimicrobial. ម៉ាក citing this product as \"antimicrobial\" in marketing are exposed to FIFRA risk.",
+    noEpaRegBody:
+      'is not federally registered as an antimicrobial. ម៉ាក citing this product as "antimicrobial" in marketing are exposed to FIFRA risk.',
     competitorTrueCost: "{product} True Cost/Meter",
     antimicrobialLine: "Antimicrobial:",
     wastewaterLine: "+ Wastewater remediation:",
@@ -4147,7 +4554,8 @@ const km: Translations = {
     zeroLeaching: "Zero leaching.",
     zeroMicroplastic: "Zero microplastic.",
     zeroMunicipalBurden: "Zero municipal burden.",
-    fuzeConsumerBody: "FUZE metamaterial does not leach into home wash water. ទេ binder = no polymer shedding. Zero treatment cost at municipal water facilities.",
+    fuzeConsumerBody:
+      "FUZE metamaterial does not leach into home wash water. ទេ binder = no polymer shedding. Zero treatment cost at municipal water facilities.",
 
     per10kHeaderTemplate: "Per 10,000 Garments — Switching from {product} to FUZE",
     kgCo2: "kg CO₂",
@@ -4162,22 +4570,28 @@ const km: Translations = {
     totalTrueCostSavings: "សរុប true cost savings",
 
     annualImpactTemplate: "Annual ម៉ាក Impact at {n} Meters/Year",
-    annualImpactSubtitle: "លេខs your brand can use in របាយការណ៍ ESGs, sustainability statements, and marketing materials.",
+    annualImpactSubtitle:
+      "លេខs your brand can use in របាយការណ៍ ESGs, sustainability statements, and marketing materials.",
 
     productionProfileTitle: "FUZE ផលិតកម្ម និរន្តរភាព ប្រវត្តិរូប",
     productionProfileSubtitle: "How FUZE is made — and why it matters for your brand.",
     recycledMetalSource: "Recycled Metal Source",
-    recycledMetalNote: "ខ្ពស់ density allotrope synthesized from metals recovered from electronic waste streams. ទេ virgin mining required.",
+    recycledMetalNote:
+      "ខ្ពស់ density allotrope synthesized from metals recovered from electronic waste streams. ទេ virgin mining required.",
     laserSynthesis: "Laser Synthesis",
-    laserSynthesisNote: "30 amp laser is the sole energy source for meta-material production. ទេ heat, no pressure, no chemical reactions. Just physics.",
+    laserSynthesisNote:
+      "30 amp laser is the sole energy source for meta-material production. ទេ heat, no pressure, no chemical reactions. Just physics.",
     pureWater: "99.98% Pure Water",
-    pureWaterNote: "Product is 99.98% deionized water with FUZE meta-material suspension. ទេ binders, no surfactants, no stabilizers, no additives of any kind.",
+    pureWaterNote:
+      "Product is 99.98% deionized water with FUZE meta-material suspension. ទេ binders, no surfactants, no stabilizers, no additives of any kind.",
     closedLoopPackaging: "បិទd-Loop Packaging",
-    closedLoopNote: "PET-1 recyclable bottles returned for re-use. Only production waste: periodic DI water filter replacement (non-hazardous).",
+    closedLoopNote:
+      "PET-1 recyclable bottles returned for re-use. Only production waste: periodic DI water filter replacement (non-hazardous).",
     producesZeroHeader: "What FUZE Produces Zero Of:",
 
     appFlexTitle: "រោងចក្រ Application Flexibility",
-    appFlexSubtitle: "FUZE integrates into your existing process — no equipment modification, no additional steps, no additional energy.",
+    appFlexSubtitle:
+      "FUZE integrates into your existing process — no equipment modification, no additional steps, no additional energy.",
 
     pricingLink: "តម្លៃ & Environmental Comparison ទៅol →",
     exportReportTemplate: "Export {product} vs FUZE របាយការណ៍",
@@ -4187,7 +4601,8 @@ const km: Translations = {
     backLink: "← ត្រឡប់ to FUZE Basics",
     eyebrow: "What you can claim",
     pageTitle: "Defensible brand claims for FUZE-treated fabric",
-    pageIntro: "A reference for compliance teams, brand marketing, and hangtag copy. Three categories: product claims, sustainability claims, and certification claims. Each row is rated",
+    pageIntro:
+      "A reference for compliance teams, brand marketing, and hangtag copy. Three categories: product claims, sustainability claims, and certification claims. Each row is rated",
     introCiteFreely: "cite freely",
     introWithData: "cite with tier-specific data",
     introAvoid: "avoid",
@@ -4199,7 +4614,8 @@ const km: Translations = {
     badgeWithData: "With data",
     badgeAvoid: "Avoid",
     fifraTitle: "A note on FIFRA",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) governs antimicrobial claims in the United States. Treated-article exemption permits descriptive claims like \"antimicrobial-treated\" without separate product-level EPA registration, but specific pathogen claims (\"kills 99.9% of E. coli\") require backing test data tied to the active ingredient's registration. This page is guidance, not legal counsel — review proposed marketing copy with your in-house compliance team before it ships.",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) governs antimicrobial claims in the United States. Treated-article exemption permits descriptive claims like "antimicrobial-treated" without separate product-level EPA registration, but specific pathogen claims ("kills 99.9% of E. coli") require backing test data tied to the active ingredient\'s registration. This page is guidance, not legal counsel — review proposed marketing copy with your in-house compliance team before it ships.',
     backToBasics: "ត្រឡប់ to FUZE Basics",
     seeCerts: "See certifications stack",
   },
@@ -4208,12 +4624,14 @@ const km: Translations = {
     backToFabric: "← ត្រឡប់ to ក្រណាត់",
     emailToCustomer: "អ៊ីមែល to Customer",
     notSafeExternal: "⚠ ទេt Safe to ផ្ញើ Externally",
-    notSafeBody: "This report is missing identifying information that the customer needs in order to recognize the submission. Fill these in on the fabric record before emailing:",
+    notSafeBody:
+      "This report is missing identifying information that the customer needs in order to recognize the submission. Fill these in on the fabric record before emailing:",
     editFabricRecord: "→ កែសម្រួល fabric record",
 
     coverEyebrow: "FUZE Biotech · Application & Validation របាយការណ៍",
     coverTitle: "FUZE Treatment រូបមន្ត & Validation",
-    issuedTemplate: "បានចេញ {date} · ឯកសារ covers recommended bath recipe, in-house pad/dry validation, and independent lab ICP verification.",
+    issuedTemplate:
+      "បានចេញ {date} · ឯកសារ covers recommended bath recipe, in-house pad/dry validation, and independent lab ICP verification.",
 
     preparedForHeader: "Prepared For",
     brandLabel: "ម៉ាក",
@@ -4232,19 +4650,25 @@ const km: Translations = {
     executiveSummaryHeader: "Executive Summary",
     summaryValidatedPrefix: "FUZE Biotech has validated",
     summaryFuzeTier: "for compatibility with FUZE",
-    summaryTreatmentSuffix: "treatment using a proprietary metamaterial antimicrobial finishing system. The recipe below was derived from a measured liquor pickup of",
+    summaryTreatmentSuffix:
+      "treatment using a proprietary metamaterial antimicrobial finishing system. The recipe below was derived from a measured liquor pickup of",
     summaryOnBenchTest: "on bench test",
-    summaryApplicationDetails: "and is applied via standard textile finishing equipment (pad-dry-cure) at room temperature with no auxiliary, binder, or rinse step required.",
+    summaryApplicationDetails:
+      "and is applied via standard textile finishing equipment (pad-dry-cure) at room temperature with no auxiliary, binder, or rinse step required.",
     summaryBenchDepositPrefix: "In-house bench validation deposited",
     summaryBenchExpectedPrefix: "against an expected target of",
-    summaryBenchAffinityTemplate: "on fabric ({n}% affinity), confirming the recipe lands on tier within standard operating tolerance.",
-    summaryThirdPartyLab: "A third-party laboratory independently measured FUZE deposit on the treated sample, validating the recipe is production-ready (see Section 5).",
-    summaryComplianceLine: "FUZE is OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered, and PFAS-free. FUZE metamaterial bonds elementally to fibers during standard textile finishing.",
+    summaryBenchAffinityTemplate:
+      "on fabric ({n}% affinity), confirming the recipe lands on tier within standard operating tolerance.",
+    summaryThirdPartyLab:
+      "A third-party laboratory independently measured FUZE deposit on the treated sample, validating the recipe is production-ready (see Section 5).",
+    summaryComplianceLine:
+      "FUZE is OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered, and PFAS-free. FUZE metamaterial bonds elementally to fibers during standard textile finishing.",
 
     recommendedRecipeHeader: "Recommended រូបមន្ត",
     recipeFor100L: "For every",
     recipeMixIn: "of bath, mix",
-    recipeOfFuzeStockTemplate: "of FUZE stock ({stock} mg/L) with DI water to volume. This yields a bath concentration of",
+    recipeOfFuzeStockTemplate:
+      "of FUZE stock ({stock} mg/L) with DI water to volume. This yields a bath concentration of",
     recipeYieldTemplate: "which deposits",
     recipeOnFabricTemplate: "on fabric — កម្រិត",
     methodLabel: "Method:",
@@ -4260,18 +4684,23 @@ const km: Translations = {
     derivedFromBenchTemplate: "Derived from validated bench test",
     derivedPickupTemplate: "pickup",
     noBenchTestHeader: "ទេ validated bench test on file for this fabric.",
-    noBenchTestBody: "Run the រូបមន្ត Calculator to produce a measured pickup % before this section can be filled in.",
+    noBenchTestBody:
+      "Run the រូបមន្ត Calculator to produce a measured pickup % before this section can be filled in.",
 
     productionScaleHeader: "FUZE ត្រូវការ (ផលិតកម្ម Bath Sizes)",
-    productionScaleNoteTemplate: "FUZE stock at {stock} mg/L. លេខs are exact for the measured pickup of {pickup}% — re-run if your line conditions change pickup by more than ±2 percentage points.",
+    productionScaleNoteTemplate:
+      "FUZE stock at {stock} mg/L. លេខs are exact for the measured pickup of {pickup}% — re-run if your line conditions change pickup by more than ±2 percentage points.",
     colBathSize: "Bath Size",
     fuzeStockLabel: "FUZE stock",
     bathPpmLabel: "bath:",
     fabricPpmLabel: "fabric:",
-    bathTopupNote: "ទៅp-up the bath with DI water to reach the bath size column header. Example: for a 200 L bath at F1, mix the listed mL of FUZE stock with DI water until total volume equals 200 L.",
+    bathTopupNote:
+      "ទៅp-up the bath with DI water to reach the bath size column header. Example: for a 200 L bath at F1, mix the listed mL of FUZE stock with DI water until total volume equals 200 L.",
     unitReference: "Unit reference:",
-    unitReferenceBody: "bath ppm = mg of FUZE metamaterial per L of bath water. ក្រណាត់ ppm = mg per kg of dry fabric (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0.0001%.",
-    matrixUnavailable: "FUZE ត្រូវការ matrix unavailable — requires a measured pickup % from a validated bench test.",
+    unitReferenceBody:
+      "bath ppm = mg of FUZE metamaterial per L of bath water. ក្រណាត់ ppm = mg per kg of dry fabric (OWF, on-weight-of-fabric). 1 ppm = 1 mg/kg = 0.0001%.",
+    matrixUnavailable:
+      "FUZE ត្រូវការ matrix unavailable — requires a measured pickup % from a validated bench test.",
 
     inHouseValidationHeader: "In-House Validation",
     benchTestLabel: "Bench ការសាកល្បង",
@@ -4295,8 +4724,10 @@ const km: Translations = {
     colFuzeOnFabric: "FUZE on fabric (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "Method",
-    icpExplainer: "ICP-OES results expressed as elemental FUZE metamaterial. On solid fabric, ppm and mg/kg are numerically equivalent (1 ppm = 1 mg per 1 kg of fabric).",
-    noLabResults: "ទេ third-party lab ICP results on file for this fabric yet. Bench validation (Section 5) is the current proof of recipe.",
+    icpExplainer:
+      "ICP-OES results expressed as elemental FUZE metamaterial. On solid fabric, ppm and mg/kg are numerically equivalent (1 ppm = 1 mg per 1 kg of fabric).",
+    noLabResults:
+      "ទេ third-party lab ICP results on file for this fabric yet. Bench validation (Section 5) is the current proof of recipe.",
     antibacterialHeader: "Antibacterial efficacy (third-party)",
     reductionLabel: "reduction",
     activityLabel: "A =",
@@ -4308,23 +4739,30 @@ const km: Translations = {
     myReports: "My របាយការណ៍",
     portalStepsIntro: "ទៅ find it next month:",
     portalStep1: "បើក",
-    portalStep2a: "ចូល with the email this report was sent to. If you don't have a password yet, click",
-    portalStep2b: "\"ភ្លេចពាក្យសម្ងាត់ / Set password\"",
+    portalStep2a:
+      "ចូល with the email this report was sent to. If you don't have a password yet, click",
+    portalStep2b: '"ភ្លេចពាក្យសម្ងាត់ / Set password"',
     portalStep2c: "and we'll email you a one-time link.",
     portalStep3: "In the sidebar, open",
-    portalStep3Tail: "— your reports are sorted newest-first and searchable by your customer reference, item number, or លេខ FUZE.",
-    portalStep4: "The download link in the email that delivered this report stays live for 90 days; after that, sign in to pull a fresh copy that includes any new lab results.",
-    troubleLoggingIn: "Trouble logging in? ឆ្លើយតប to the email this report came from — it routes to your FUZE account manager.",
+    portalStep3Tail:
+      "— your reports are sorted newest-first and searchable by your customer reference, item number, or លេខ FUZE.",
+    portalStep4:
+      "The download link in the email that delivered this report stays live for 90 days; after that, sign in to pull a fresh copy that includes any new lab results.",
+    troubleLoggingIn:
+      "Trouble logging in? ឆ្លើយតប to the email this report came from — it routes to your FUZE account manager.",
 
     appendixHeader: "Appendix",
     fuzeCompliance: "FUZE compliance",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® approved · EPA registered (federal) · California EPA approved (Q1 2026) · PFAS-free.",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® approved · EPA registered (federal) · California EPA approved (Q1 2026) · PFAS-free.",
     testStandards: "ការសាកល្បង standards",
     testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES per lab method.",
     issuedBy: "បានចេញ by",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "ឯកសារ version",
-    documentVersionTemplate: "Live report — regenerated on every download from the Atlas database. Bench test {testNum} · pickup {pickup}%.",
+    documentVersionTemplate:
+      "Live report — regenerated on every download from the Atlas database. Bench test {testNum} · pickup {pickup}%.",
     footerTemplate: "FUZE Atlas · Application របាយការណ៍ ·",
     printedTemplate: "បោះពុម្ពed {date}",
   },
@@ -4351,7 +4789,8 @@ const km: Translations = {
     step8Title: "Review & រក្សាទុក → ICP",
     step8Desc: "បញ្ជាក់ recipes, save, bag & tag for ICP",
 
-    step1Intro: "Link this bench test to a fabric that's already in Atlas. If it's not here, enter a free-text label.",
+    step1Intro:
+      "Link this bench test to a fabric that's already in Atlas. If it's not here, enter a free-text label.",
     linkedFabricLabel: "Linked fabric",
     freeTextLabel: "Or free-text label *",
     freeTextPlaceholder: "e.g. 180 gsm French Terry · Cotton",
@@ -4375,14 +4814,16 @@ const km: Translations = {
     liquorRatioLabel: "Liquor ratio",
 
     pickupHeader: "💧 Dry-to-wet pickup — run in triplicate",
-    pickupRunHelp: "* Run 1 required. Runs 2 & 3 strongly recommended — any run >10% from the mean flags the sample.",
+    pickupRunHelp:
+      "* Run 1 required. Runs 2 & 3 strongly recommended — any run >10% from the mean flags the sample.",
     meanPickupTemplate: "Mean pickup ({n} run{s})",
     meanPickupNote: "Used for all bath recipe calculations",
     maxDeviationLabel: "Max run deviation",
 
     bathPrepHeader: "🧪 Prepare the bench test bath",
     bathReservoirNote: "Typical bench test uses",
-    bathReservoirNoteAfter: "for the reservoir. Smaller 0.5 L batches are fine if you're tight on sample material.",
+    bathReservoirNoteAfter:
+      "for the reservoir. Smaller 0.5 L batches are fine if you're tight on sample material.",
     targetTierLabel: "Target tier",
     bathVolumeLabel: "Bath volume (reservoir)",
     recipeMeasureLabel: "រូបមន្ត — measure these exactly",
@@ -4433,7 +4874,8 @@ const km: Translations = {
     skipBrand: "Skip this brand →",
 
     setFromAddressHeader: "Set your outbound ពី: address before sending",
-    setFromAddressBody: "Without this, outbound ships from the generic FUZE Atlas notification address and replies won't land in your inbox.",
+    setFromAddressBody:
+      "Without this, outbound ships from the generic FUZE Atlas notification address and replies won't land in your inbox.",
     currentlyLabel: "Currently:",
     openProfile: "បើក ប្រវត្តិរូប",
   },
@@ -4695,7 +5137,8 @@ const km: Translations = {
     linkNone: "— none —",
 
     step2Heading: "2. Device setup snapshot",
-    step2Help: "These measurements are captured with the test so we can reproduce or compare across units. Defaults are from the standard Solaris bench.",
+    step2Help:
+      "These measurements are captured with the test so we can reproduce or compare across units. Defaults are from the standard Solaris bench.",
     deviceNameLabel: "Device name",
     bulbWattsLabel: "Bulb wattage (W)",
     bulbTypeLabel: "Bulb type",
@@ -4712,9 +5155,11 @@ const km: Translations = {
     sampleIntervalLabel: "គំរូ interval (ms)",
 
     step3Heading: "3. Baseline run (untreated control)",
-    step3Help: "Run the device with an UNTREATED fabric of the same construction/color or no fabric at all. This is our comparison line.",
+    step3Help:
+      "Run the device with an UNTREATED fabric of the same construction/color or no fabric at all. This is our comparison line.",
     step4Heading: "4. Treated run (FUZE applied)",
-    step4Help: "Run the device with the FUZE-treated fabric at the selected tier. Series format matches the baseline.",
+    step4Help:
+      "Run the device with the FUZE-treated fabric at the selected tier. Series format matches the baseline.",
     csvFormatLine: "Paste CSV from the Pi OR enter manually. Format:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "Header row optional. Pi sampling at 1 Hz for 10 min = 600 rows.",
@@ -4749,7 +5194,8 @@ const km: Translations = {
     crumbDashboard: "ផ្ទាំងបញ្ជា",
     crumbHere: "អ្នកចែកចាយ ឯកសារ",
     pageTitle: "អ្នកចែកចាយ ឯកសារ Management",
-    pageSubtitle: "Create, upload, and manage C of A, BOL, customs, and logistics documents for distributors",
+    pageSubtitle:
+      "Create, upload, and manage C of A, BOL, customs, and logistics documents for distributors",
 
     btnNewDocument: "+ ថ្មី ឯកសារ",
     btnCancel: "បោះបង់",
@@ -4761,7 +5207,8 @@ const km: Translations = {
     errorFailedCreate: "បរាជ័យ to create document",
 
     formHeading: "Create ឯកសារ Entry",
-    formHelp: "Enter document details directly. This creates a database record the distributor can see. Attach a URL to an uploaded file, or leave blank to fill in details for printing/emailing.",
+    formHelp:
+      "Enter document details directly. This creates a database record the distributor can see. Attach a URL to an uploaded file, or leave blank to fill in details for printing/emailing.",
     labelDistributor: "អ្នកចែកចាយ *",
     placeholderDistributor: "Select distributor...",
     labelDocType: "ឯកសារ ប្រភេទ *",
@@ -4831,7 +5278,8 @@ const km: Translations = {
   consumptionAdmin: {
     loading: "កំពុងផ្ទុក consumption data...",
     pageTitle: "Consumption & Reorder",
-    pageSubtitle: "Track factory FUZE usage, projected run-out dates, and automated reorder triggers",
+    pageSubtitle:
+      "Track factory FUZE usage, projected run-out dates, and automated reorder triggers",
 
     btnNewOrder: "+ ថ្មី ការបញ្ជាទិញ",
     btnLogUsage: "+ Log Usage",
@@ -4989,7 +5437,8 @@ const km: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "ម៉ាក Discovery",
     pageTitle: "🌎 Worldwide ម៉ាក Discovery",
-    pageSubtitle: "Multi-AI engine — finds + validates textile brands across Anthropic, បើកAI, and Grok, then auto-attaches Apollo contacts to every new brand so the BD Wizard can use them immediately.",
+    pageSubtitle:
+      "Multi-AI engine — finds + validates textile brands across Anthropic, បើកAI, and Grok, then auto-attaches Apollo contacts to every new brand so the BD Wizard can use them immediately.",
 
     statTotalLabel: "សរុប ម៉ាក in DB",
     backToWizard: "← ត្រឡប់ to Wizard",
@@ -5000,7 +5449,8 @@ const km: Translations = {
     statsNetworkError: "Network error while loading discovery stats.",
 
     autoEnrichTitle: "Auto-enrichment is on",
-    autoEnrichBody: "Every new brand created here gets up to 8 senior contacts (founder / C-suite / VP / head / director) attached via Apollo people-search by domain. The BD Wizard's filter lets these brands through immediately — no separate enrichment pass needed.",
+    autoEnrichBody:
+      "Every new brand created here gets up to 8 senior contacts (founder / C-suite / VP / head / director) attached via Apollo people-search by domain. The BD Wizard's filter lets these brands through immediately — no separate enrichment pass needed.",
 
     settingsHeading: "Discovery ការកំណត់",
     labelCategory: "ប្រភេទ",
@@ -5011,7 +5461,8 @@ const km: Translations = {
     btnRunning: "Running...",
     btnAllCategories: "🌍 ទាំងអស់ ប្រភេទ",
 
-    runningBanner: "⏳ Running multi-AI discovery across Anthropic + បើកAI + Grok... This takes 30-60 seconds per category.",
+    runningBanner:
+      "⏳ Running multi-AI discovery across Anthropic + បើកAI + Grok... This takes 30-60 seconds per category.",
     errorPrefix: "❌",
     errorDefault: "Discovery failed",
 
@@ -5041,7 +5492,8 @@ const km: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "Worldwide Inventory",
-    pageSubtitle: "Global FUZE stock levels, consumption trends, hangtag inventory, and shipment tracking — the CFO/dashboard view.",
+    pageSubtitle:
+      "Global FUZE stock levels, consumption trends, hangtag inventory, and shipment tracking — the CFO/dashboard view.",
     sidelineLead: "Looking to spot-check who's about to run out instead?",
     sidelineLink: "បើក the burn-rate / days-of-stock view →",
     updatedPrefix: "បានធ្វើបច្ចុប្បន្នភាព:",
@@ -5333,7 +5785,8 @@ const km: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · Quality & មន្ទីរពិសោធន៍",
     headerTitle: "ICP គំរូ Prep",
-    headerSubtitle: "Build a CTLA submission packet with one or more FUZE-treated fabric samples. One PO covers the whole batch; CTLA bills per fabric submission number.",
+    headerSubtitle:
+      "Build a CTLA submission packet with one or more FUZE-treated fabric samples. One PO covers the whole batch; CTLA bills per fabric submission number.",
     btnHowTo: "📋 How-ទៅ (SOP)",
 
     stepPick: "Pick fabrics",
@@ -5351,7 +5804,8 @@ const km: Translations = {
     btnContinue: "បន្ត →",
 
     step2Heading: "2. បញ្ជាក់ the fabric details we pulled from the library",
-    step2Sub: "These come straight from the Atlas fabric record — no re-typing. លុបចេញ any row that isn't actually in the bag, or go back to add more.",
+    step2Sub:
+      "These come straight from the Atlas fabric record — no re-typing. លុបចេញ any row that isn't actually in the bag, or go back to add more.",
     colFuze: "FUZE #",
     colCustomerCode: "Customer code",
     colFactoryCode: "រោងចក្រ code",
@@ -5363,10 +5817,12 @@ const km: Translations = {
     btnBack: "← ត្រឡប់",
 
     step3Heading: "3. Apply FUZE — build the bath, pad, and dry",
-    step3Sub: "Pull the recipe straight from this fabric's latest រូបមន្ត Bench ការសាកល្បង. Pick the កម្រិត FUZE and bath volume — we compute mL of 30 ppm FUZE stock + mL of DI water on the fly. Pad through the vertical micro-padder at the saved settings, dry in the chamber, then hit Pad + dry complete to record the គំរូApplication.",
+    step3Sub:
+      "Pull the recipe straight from this fabric's latest រូបមន្ត Bench ការសាកល្បង. Pick the កម្រិត FUZE and bath volume — we compute mL of 30 ppm FUZE stock + mL of DI water on the fly. Pad through the vertical micro-padder at the saved settings, dry in the chamber, then hit Pad + dry complete to record the គំរូApplication.",
     sampleFallback: "គំរូ",
     noRecipeTitle: "ទេ រូបមន្ត Bench ការសាកល្បង linked to this fabric.",
-    noRecipeBody: "You have to run the រូបមន្ត Calculator first — that's where we measure pickup % and save per-tier dilution. Without it we can't build a bath.",
+    noRecipeBody:
+      "You have to run the រូបមន្ត Calculator first — that's where we measure pickup % and save per-tier dilution. Without it we can't build a bath.",
     openRecipeCalc: "បើក រូបមន្ត Calculator →",
     labelRecipeBench: "រូបមន្ត Bench ការសាកល្បង",
     pickupPrefix: "Pickup:",
@@ -5400,7 +5856,8 @@ const km: Translations = {
     errorBathVolume: "Bath volume must be greater than 0 L.",
 
     step4Heading: "4. Weigh each sample + confirm tier",
-    step4SubTpl: "Cut with the {wheel} cm² wheel, fragment to ~5 mm bits, and weigh the whole bag. We need more than {ship} g per fabric — CTLA digests {digest} g at a time.",
+    step4SubTpl:
+      "Cut with the {wheel} cm² wheel, fragment to ~5 mm bits, and weigh the whole bag. We need more than {ship} g per fabric — CTLA digests {digest} g at a time.",
     labelSampleMass: "គំរូ mass (g)",
     massBelow: "⚠ Below the {ship} g ship minimum — cut more.",
     labelTierLocked: "កម្រិត FUZE (locked from Step 3)",
@@ -5412,7 +5869,8 @@ const km: Translations = {
     underSummary: "under",
 
     step5Heading: "5. Review & submit to CTLA",
-    step5Sub: "បញ្ជូនting creates a FUZE PO, auto-adds a line per fabric (so CTLA can invoice per submission number), and opens the printable packet to drop in the shipping bag.",
+    step5Sub:
+      "បញ្ជូនting creates a FUZE PO, auto-adds a line per fabric (so CTLA can invoice per submission number), and opens the printable packet to drop in the shipping bag.",
     labelPriority: "Priority",
     priorityNormal: "ទេrmal",
     priorityHigh: "ខ្ពស់",
@@ -5427,7 +5885,8 @@ const km: Translations = {
     colConstructionColor: "Construction / color",
     totalRow: "សរុប",
     warningShort: "samples below",
-    warningShortTail: "g. CTLA needs at least {digest} g per digest run — ship extra so they can re-run if needed.",
+    warningShortTail:
+      "g. CTLA needs at least {digest} g per digest run — ship extra so they can re-run if needed.",
     btnSubmitting: "បញ្ជូនting…",
     btnCreatePo: "Create PO & បើក បោះពុម្ពable Packet →",
   },
@@ -5436,7 +5895,8 @@ const km: Translations = {
     crumbAdmin: "នាយក",
     crumbHere: "ទំនាក់ទំនង Hygiene",
     pageTitle: "ទំនាក់ទំនង Hygiene",
-    pageSubtitle: "Flags placeholder, role-mailbox, and malformed contacts so reps stop wasting outreach on Jane Doe. Reversible — un-hide to bring a contact back into the wizard.",
+    pageSubtitle:
+      "Flags placeholder, role-mailbox, and malformed contacts so reps stop wasting outreach on Jane Doe. Reversible — un-hide to bring a contact back into the wizard.",
 
     btnPreviewScan: "🔍 Preview scan",
     btnAutoHide: "🙈 Scan + auto-hide",
@@ -5444,7 +5904,8 @@ const km: Translations = {
     btnHiding: "Hiding…",
     titlePreviewScan: "Re-run the hygiene snapshot on every contact, without changing visibility",
     titleAutoHide: "Scan + auto-hide placeholder contacts from the BD Wizard",
-    confirmAutoHide: "Auto-hide will flip hiddenពីWizard = true for every contact the scan flags as placeholder or invalid-email. This is reversible (you can un-hide from this page) but affects every rep's BD Wizard immediately. បន្ត?",
+    confirmAutoHide:
+      "Auto-hide will flip hiddenពីWizard = true for every contact the scan flags as placeholder or invalid-email. This is reversible (you can un-hide from this page) but affects every rep's BD Wizard immediately. បន្ត?",
     promptHide: "Hide this contact from the BD Wizard? Reason (optional):",
     promptUnhide: "Un-hide this contact? Reason (optional, written to their notes):",
     failedPrefix: "បរាជ័យ:",
@@ -5480,7 +5941,7 @@ const km: Translations = {
     searchPlaceholder: "ស្វែងរក name or email…",
 
     emptyTitle: "ទេ contacts match the current filter.",
-    emptyUnscannedTpl: "{n} contacts have never been scanned — hit \"Preview scan\" to populate.",
+    emptyUnscannedTpl: '{n} contacts have never been scanned — hit "Preview scan" to populate.',
 
     colContact: "ទំនាក់ទំនង",
     colBrandFactory: "ម៉ាក / រោងចក្រ",
@@ -5499,7 +5960,8 @@ const km: Translations = {
     actionHide: "Hide",
     actionUnhide: "Un-hide",
 
-    helpFooter: "Scan walks every contact and snapshots verdict + flags onto the row. Preview only records the verdict; Scan + auto-hide also flips hiddenពីWizard for placeholders and invalid-email contacts. Both are reversible — click \"Un-hide\" to restore a contact, which also re-runs the snapshot in case the data has been fixed.",
+    helpFooter:
+      'Scan walks every contact and snapshots verdict + flags onto the row. Preview only records the verdict; Scan + auto-hide also flips hiddenពីWizard for placeholders and invalid-email contacts. Both are reversible — click "Un-hide" to restore a contact, which also re-runs the snapshot in case the data has been fixed.',
 
     verdictReal: "real",
     verdictSuspect: "suspect",
@@ -5511,12 +5973,13 @@ const km: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← ការកំណត់",
     pageTitle: "ទម្រង់អ៊ីមែល",
-    pageSubtitle: "Reusable email scaffolds for outreach. Use {firstName}, {company}, etc. to personalize on the fly.",
+    pageSubtitle:
+      "Reusable email scaffolds for outreach. Use {firstName}, {company}, etc. to personalize on the fly.",
     btnNew: "+ ថ្មី Template",
     errorRequired: "ចំណងជើង, subject, and body are required.",
     errorLoadUser: "បរាជ័យ to load user",
     errorLoadTemplates: "បរាជ័យ to load templates",
-    confirmArchive: "Archive \"{title}\"? It won't show up in the picker anymore.",
+    confirmArchive: 'Archive "{title}"? It won\'t show up in the picker anymore.',
 
     formHeadingEdit: "កែសម្រួល template",
     formHeadingNew: "ថ្មី template",
@@ -5542,7 +6005,8 @@ const km: Translations = {
     previewBodyLabel: "Body",
 
     slotsHeading: "BD Wizard quick-pick slots",
-    slotsHelp: "Pin up to 10 of your templates to numbered slots. On the wizard ព្រាង step, you'll see a 1–10 button strip that one-click-fills the subject and body.",
+    slotsHelp:
+      "Pin up to 10 of your templates to numbered slots. On the wizard ព្រាង step, you'll see a 1–10 button strip that one-click-fills the subject and body.",
     openBdWizard: "បើក BD Wizard →",
     slotEmptyTitle: "Empty slot — assign below.",
     slotEmpty: "empty",
@@ -5606,7 +6070,8 @@ const km: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE ក្រណាត់ Library",
-    pageSubtitle: "Browse FUZE-treated fabrics and verified test results across our global network. ទាំងអស់ data is anonymized — factory and brand identities are confidential.",
+    pageSubtitle:
+      "Browse FUZE-treated fabrics and verified test results across our global network. ទាំងអស់ data is anonymized — factory and brand identities are confidential.",
 
     statFabrics: "ក្រណាត់ ការសាកល្បងed",
     statTests: "សរុប ការសាកល្បង",
@@ -5668,7 +6133,8 @@ const km: Translations = {
     businessHoursTitle: "Business Hours",
     startHourLabel: "Start Hour",
     endHourLabel: "End Hour",
-    hoursHintTpl: "Hours are in 24-hour format (0-23). Slots available from {start}:00 to {end}:00.",
+    hoursHintTpl:
+      "Hours are in 24-hour format (0-23). Slots available from {start}:00 to {end}:00.",
     slotDurationLabel: "Time Slot Duration",
     minSuffix: "min",
     timezoneLabel: "Timezone",
@@ -5729,25 +6195,38 @@ const km: Translations = {
     backLink: "← ត្រឡប់ to FUZE Basics",
     kicker: "Application Methods",
     heroTitle: "FUZE works in your existing finishing line",
-    heroBody: "You don't need a new tank, a new oven, or a new piece of equipment to apply FUZE. Three application paths cover every textile production setup in operation today. F4 Essential Protection requires no curing oven at all on many substrates.",
+    heroBody:
+      "You don't need a new tank, a new oven, or a new piece of equipment to apply FUZE. Three application paths cover every textile production setup in operation today. F4 Essential Protection requires no curing oven at all on many substrates.",
     methodExhaustName: "Exhaust (dyebath)",
-    methodExhaustDesc: "បន្ថែម FUZE to the dyebath. The metamaterial bonds during the existing dye exhaust process. ទេ new tank, no new vessel, no new line.",
-    methodExhaustWhen: "Best for high-volume continuous dyeing. The metamaterial integrates with the dye-fixation step.",
+    methodExhaustDesc:
+      "បន្ថែម FUZE to the dyebath. The metamaterial bonds during the existing dye exhaust process. ទេ new tank, no new vessel, no new line.",
+    methodExhaustWhen:
+      "Best for high-volume continuous dyeing. The metamaterial integrates with the dye-fixation step.",
     methodPdcName: "Pad-Dry-Cure",
-    methodPdcDesc: "Run the fabric through a standard padder loaded with diluted FUZE bath. Squeeze, dry, cure as you normally would. Cure temperature 150-170°C.",
-    methodPdcWhen: "Most common application path. Compatible with every textile finishing line in operation today.",
+    methodPdcDesc:
+      "Run the fabric through a standard padder loaded with diluted FUZE bath. Squeeze, dry, cure as you normally would. Cure temperature 150-170°C.",
+    methodPdcWhen:
+      "Most common application path. Compatible with every textile finishing line in operation today.",
     methodSprayName: "Spray (head-spaced)",
-    methodSprayDesc: "6-inch head spacing, 15 m/min line speed. Atomizes diluted FUZE onto the fabric surface, then dry/cure. Ideal for finished garments or non-woven substrates.",
-    methodSprayWhen: "Garments already cut/sewn, or specialty substrates where exhaust/PDC don't apply.",
+    methodSprayDesc:
+      "6-inch head spacing, 15 m/min line speed. Atomizes diluted FUZE onto the fabric surface, then dry/cure. Ideal for finished garments or non-woven substrates.",
+    methodSprayWhen:
+      "Garments already cut/sewn, or specialty substrates where exhaust/PDC don't apply.",
     whenToUseLabel: "When to use",
     operatorTitle: "Why this matters to a factory operator",
-    operatorBullet1: "✓ ទេ new capital equipment. FUZE drops into your existing pad/dye/spray line.",
-    operatorBullet2: "✓ ទេ binder, no crosslinker, no formaldehyde. Less inventory to manage, no carcinogenic-substance handling protocols.",
-    operatorBullet3: "✓ ទេ curing-oven dependency at F4. ទាបer-tier applications can air-dry; F1-F3 use 150-170°C, the same range as standard PDC finishing.",
-    operatorBullet4: "✓ ទេ shelf life on stored FUZE. Drums and carboys can sit in your finishing room indefinitely without degrading.",
-    operatorBullet5: "✓ Standard 19L carboy is the smallest order unit. ការបញ្ជាទិញ custom volumes (47L, 285L, 1300L) when you need an exact match.",
+    operatorBullet1:
+      "✓ ទេ new capital equipment. FUZE drops into your existing pad/dye/spray line.",
+    operatorBullet2:
+      "✓ ទេ binder, no crosslinker, no formaldehyde. Less inventory to manage, no carcinogenic-substance handling protocols.",
+    operatorBullet3:
+      "✓ ទេ curing-oven dependency at F4. ទាបer-tier applications can air-dry; F1-F3 use 150-170°C, the same range as standard PDC finishing.",
+    operatorBullet4:
+      "✓ ទេ shelf life on stored FUZE. Drums and carboys can sit in your finishing room indefinitely without degrading.",
+    operatorBullet5:
+      "✓ Standard 19L carboy is the smallest order unit. ការបញ្ជាទិញ custom volumes (47L, 285L, 1300L) when you need an exact match.",
     runNumbersTitle: "Run your numbers",
-    runNumbersBody: "The application calculator computes exact FUZE volume needed per square meter of fabric at your tier of choice. Plug in fabric weight (gsm), width, and target tier — get back liters of FUZE bath, mL of stock concentrate, and dollars per linear meter.",
+    runNumbersBody:
+      "The application calculator computes exact FUZE volume needed per square meter of fabric at your tier of choice. Plug in fabric weight (gsm), width, and target tier — get back liters of FUZE bath, mL of stock concentrate, and dollars per linear meter.",
     runNumbersCta: "បើក the application calculator →",
     backBasicsBtn: "ត្រឡប់ to FUZE Basics",
     seePricingBtn: "See pricing & tiers",
@@ -5758,8 +6237,10 @@ const km: Translations = {
     crumbDistributors: "អ្នកចែកចាយ",
     crumbInventory: "Inventory",
     title: "អ្នកចែកចាយ Inventory & Burn Rate",
-    subtitle: "Stock on hand, 90-day burn rate, projected runout — sortable spot-check view across every active distributor.",
-    worldwideHintPrefix: "Looking for hangtag inventory, weekly consumption charts, or in-transit shipment tracking? ",
+    subtitle:
+      "Stock on hand, 90-day burn rate, projected runout — sortable spot-check view across every active distributor.",
+    worldwideHintPrefix:
+      "Looking for hangtag inventory, weekly consumption charts, or in-transit shipment tracking? ",
     worldwideHintLink: "បើក the worldwide dashboard view →",
     sumDistributors: "អ្នកចែកចាយ",
     sumTotalStock: "សរុប Stock",
@@ -5784,7 +6265,8 @@ const km: Translations = {
     healthyBadge: "✓ healthy",
     neverLabel: "never",
     burnSuffix: "L/day",
-    footerNote: "Sorted: low-stock first, then idle, then by days-of-stock-left ascending. \"Daily burn\" = rolling 90-day average of liters shipped to factories. \"Days left\" = current stock ÷ daily burn. \"Idle\" = no factory orders in last 90 days. \"ទេ price\" means FUZE wholesale rate is unset; the distributor cannot place restock orders. កែសម្រួល on the per-distributor page.",
+    footerNote:
+      'Sorted: low-stock first, then idle, then by days-of-stock-left ascending. "Daily burn" = rolling 90-day average of liters shipped to factories. "Days left" = current stock ÷ daily burn. "Idle" = no factory orders in last 90 days. "ទេ price" means FUZE wholesale rate is unset; the distributor cannot place restock orders. កែសម្រួល on the per-distributor page.',
   },
 
   conversionTracking: {
@@ -5814,7 +6296,8 @@ const km: Translations = {
 
   testCatalogAdmin: {
     title: "ការសាកល្បង Catalog & តម្លៃ",
-    subtitle: "Manage test types, pricing, turnaround times, and sample requirements. Changes are reflected immediately on the factory test request form.",
+    subtitle:
+      "Manage test types, pricing, turnaround times, and sample requirements. Changes are reflected immediately on the factory test request form.",
     sourcePrefix: "Source:",
     sourceDb: "Database (admin-managed)",
     sourceStatic: "Static defaults",
@@ -5955,7 +6438,8 @@ const km: Translations = {
     failLabel: "FAIL",
     emptyEmoji: "🔎",
     emptyTitle: "ទេ tests match these filters",
-    emptyBody: "Try widening the date range, clearing the tier/passed filter, or removing the test-type constraint.",
+    emptyBody:
+      "Try widening the date range, clearing the tier/passed filter, or removing the test-type constraint.",
     compareHeader: "Compare",
     rowTestType: "ការសាកល្បង type",
     rowDate: "កាលបរិច្ឆេទ",
@@ -5979,7 +6463,8 @@ const km: Translations = {
 
   batchesAdmin: {
     title: "ផលិតកម្ម Batches",
-    subtitle: "Each batch gets a QR sticker design printed and applied identically to every 19L carboy from that batch.",
+    subtitle:
+      "Each batch gets a QR sticker design printed and applied identically to every 19L carboy from that batch.",
     newBatchBtn: "+ ថ្មី Batch",
     formTitle: "Log ថ្មី ផលិតកម្ម Batch",
     fProductionDate: "ផលិតកម្ម កាលបរិច្ឆេទ",
@@ -6015,7 +6500,8 @@ const km: Translations = {
 
   competitorPricing: {
     title: "Market Landscape",
-    subtitle: "ការព្យាបាលប្រឆាំងមីក្រូជីវាណូលើក្រណាត់ market — pricing, chemistry, and product comparison across providers.",
+    subtitle:
+      "ការព្យាបាលប្រឆាំងមីក្រូជីវាណូលើក្រណាត់ market — pricing, chemistry, and product comparison across providers.",
     legendVerified: "Verified data",
     legendEstimated: "Estimated",
     loading: "កំពុងផ្ទុក…",
@@ -6057,9 +6543,10 @@ const km: Translations = {
     crumbAdmin: "នាយក",
     crumbCurrent: "Data entry",
     title: "Data entry hub",
-    subtitle: "Quick mini-forms for the common setup tasks. Each one is the fast path; richer editing lives on the per-entity page.",
+    subtitle:
+      "Quick mini-forms for the common setup tasks. Each one is the fast path; richer editing lives on the per-entity page.",
     toastSpecSavedTpl: "Spec saved for {name}",
-    toastPricingSavedTpl: "កម្រិតតម្លៃ \"{label}\" saved",
+    toastPricingSavedTpl: 'កម្រិតតម្លៃ "{label}" saved',
     toastLinkedTpl: "Linked {brand} → {factory}",
     toastCatalogSavedTpl: "Catalog row for {test} saved",
     cliHeader: "Or use the CLI for bulk seeding:",
@@ -6067,7 +6554,8 @@ const km: Translations = {
     fallbackFactory: "factory",
     errSave: "រក្សាទុក failed",
     secSpecTitle: "Set brand spec",
-    secSpecHint: "កម្រិត + ICP cadence + protocol doc. Triggers cadence cron + supply chain dashboard.",
+    secSpecHint:
+      "កម្រិត + ICP cadence + protocol doc. Triggers cadence cron + supply chain dashboard.",
     secSpecDeepLinkPrefix: "Or go deep: ",
     pickBrand: "— pick brand —",
     cadenceBatchesPlaceholder: "cadence (batches)",
@@ -6080,7 +6568,8 @@ const km: Translations = {
     discountPlaceholder: "discount %",
     pricingLabelPlaceholder: "label (Bronze / Steel / Gold)",
     secLinkTitle: "Link a brand to a factory",
-    secLinkHint: "បន្ថែមs a SupplyChainLink — brand sees this factory in their supply chain dashboard.",
+    secLinkHint:
+      "បន្ថែមs a SupplyChainLink — brand sees this factory in their supply chain dashboard.",
     pickBrandShort: "— brand —",
     pickFactory: "— factory —",
     linkBtn: "Link",
@@ -6110,15 +6599,18 @@ const km: Translations = {
     kicker: "BD Wizard — ឆ្លើយតប",
     draftTitleTpl: "ព្រាង a reply to {contact}",
     exitedRepliedBadge: "✓ Sequence exited — replied",
-    stillActiveBadge: "Sequence still active — it will be exited as \"replied\" on first auto-detect.",
+    stillActiveBadge:
+      'Sequence still active — it will be exited as "replied" on first auto-detect.',
     originalColdLabel: "Original cold email",
     subjectPrefix: "ប្រធានបទ:",
     noSubject: "(no subject)",
     sentAtTpl: "បានផ្ញើ {when}",
     noPriorSent: "ទេ prior sent email in this sequence.",
     summaryLabel: "What did they say? (summary of the reply)",
-    summaryPlaceholder: "They're interested but want to know how FUZE F1 compares to their existing treatment. Also asked about MOQ for a sample run.",
-    summaryHint: "This feeds the draft generator — the draft will lead with their reply, not with FUZE. Keep it conversational, 1-3 sentences.",
+    summaryPlaceholder:
+      "They're interested but want to know how FUZE F1 compares to their existing treatment. Also asked about MOQ for a sample run.",
+    summaryHint:
+      "This feeds the draft generator — the draft will lead with their reply, not with FUZE. Keep it conversational, 1-3 sentences.",
     draftingBtn: "ព្រាងing…",
     regenerateBtn: "Regenerate draft",
     generateBtn: "Generate draft",
@@ -6126,7 +6618,8 @@ const km: Translations = {
     reviewTitle: "Review & send",
     subjectFieldLabel: "ប្រធានបទ",
     bodyFieldLabel: "Body",
-    scrubberFlagTpl: "Anti-AI scrubber flagged: {list}. Scan the body and rewrite any phrases that still feel canned.",
+    scrubberFlagTpl:
+      "Anti-AI scrubber flagged: {list}. Scan the body and rewrite any phrases that still feel canned.",
     sendingBtn: "ផ្ញើing…",
     sendBtnTpl: "ផ្ញើ to {recipient}",
     clearDraft: "Clear draft",
@@ -6136,7 +6629,8 @@ const km: Translations = {
 
   productDocumentsAdmin: {
     title: "Product ឯកសារ",
-    introPrefix: "Product-wide documents (TDS, SDS, Application Guide). These are static and apply to every batch. Batch-specific COAs are uploaded per batch in ",
+    introPrefix:
+      "Product-wide documents (TDS, SDS, Application Guide). These are static and apply to every batch. Batch-specific COAs are uploaded per batch in ",
     introLink: "ផលិតកម្ម Batches",
     introSuffix: ".",
     docTypeTDSLabel: "Technical Data Sheet (TDS)",
@@ -6209,7 +6703,8 @@ const km: Translations = {
     colPipeline: "Pipeline $",
     colRefs: "Refs",
     colWon: "Won (90d)",
-    footerTpl: "Window starts {date}. Refreshes every 5 minutes. \"អ៊ីមែលs\" = every outbound email the rep sent (wizard + brand page + contact page). \"Sequences\" is the subset that ran through a multi-step cadence. \"ទំនាក់ទំនង\" is the distinct number of humans the rep touched via email or LinkedIn. \"Converted\" = brands moved past PRESENTATION stage in window. ACM hand-off keeps sourcing rep as account manager — commission attribution is preserved.",
+    footerTpl:
+      'Window starts {date}. Refreshes every 5 minutes. "អ៊ីមែលs" = every outbound email the rep sent (wizard + brand page + contact page). "Sequences" is the subset that ran through a multi-step cadence. "ទំនាក់ទំនង" is the distinct number of humans the rep touched via email or LinkedIn. "Converted" = brands moved past PRESENTATION stage in window. ACM hand-off keeps sourcing rep as account manager — commission attribution is preserved.',
   },
 
   brandPricingTiers: {
@@ -6219,9 +6714,11 @@ const km: Translations = {
     backToBrandTpl: "← ត្រឡប់ to {name}",
     titlePrefix: "បរិមាណ តម្លៃ",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "Cumulative consumption thresholds and the discount the brand qualifies for once they cross each level. Surfaces on the brand's ",
+    introPrefix:
+      "Cumulative consumption thresholds and the discount the brand qualifies for once they cross each level. Surfaces on the brand's ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " dashboard. តម្លៃ changes are contractual — only ADMIN / EMPLOYEE / SALES_MANAGER can edit.",
+    introSuffix:
+      " dashboard. តម្លៃ changes are contractual — only ADMIN / EMPLOYEE / SALES_MANAGER can edit.",
     formAddTitle: "បន្ថែម a new pricing level",
     formEditTitle: "កែសម្រួល pricing level",
     fieldThresholdLabel: "Threshold liters",
@@ -6255,7 +6752,8 @@ const km: Translations = {
     configuredHintSuffix: " to load a row into the form above.",
     emptyEmoji: "📊",
     emptyTitle: "ទេ volume pricing configured yet",
-    emptyBody: "បន្ថែម the first level above. ម៉ាក without any active pricing see a friendly standard-pricing message on their pricing page.",
+    emptyBody:
+      "បន្ថែម the first level above. ម៉ាក without any active pricing see a friendly standard-pricing message on their pricing page.",
     colThreshold: "Threshold",
     colDiscount: "Discount",
     colLabel: "មន្ទីរពិសោធន៍el",
@@ -6277,7 +6775,8 @@ const km: Translations = {
     backShort: "← ត្រឡប់",
     printButton: "🖨 បោះពុម្ព / រក្សាទុក as PDF",
     unsafeBadge: "⚠ ទេt safe to share externally",
-    unsafeIntro: "This report is missing customer context that the recipient needs to identify it. Fill in the following on the fabric record before sending:",
+    unsafeIntro:
+      "This report is missing customer context that the recipient needs to identify it. Fill in the following on the fabric record before sending:",
     unsafeEditPrefix: "កែសម្រួល the fabric → ",
     unsafeOpenLink: "open the fabric page",
     missingBrand: "ម៉ាក",
@@ -6327,7 +6826,8 @@ const km: Translations = {
     forKgPrefixTpl: "For {kg} kg",
     targetProdTpl: "Target production: {kg} kg fabric · សរុប bath volume: {volume} L",
     quickBathTitle: "Quick bath reference — FUZE stock per bath",
-    quickBathFootTpl: "Pickup {pickup}% · Stock {stock} mg/L · ទៅp up with water to reach bath volume.",
+    quickBathFootTpl:
+      "Pickup {pickup}% · Stock {stock} mg/L · ទៅp up with water to reach bath volume.",
     notesTitle: "កំណត់ត្រា",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "បោះពុម្ពed {when}",
@@ -6338,11 +6838,13 @@ const km: Translations = {
     crumbAdmin: "នាយក",
     crumbCurrent: "HubSpot Import",
     title: "HubSpot → Atlas Migration",
-    intro: "Day 1 — pull every Company and ទំនាក់ទំនង from your HubSpot account into Atlas. Idempotent: re-running picks up where it left off and updates existing rows instead of duplicating. Day 2 will add កំណត់ត្រា + Engagements.",
+    intro:
+      "Day 1 — pull every Company and ទំនាក់ទំនង from your HubSpot account into Atlas. Idempotent: re-running picks up where it left off and updates existing rows instead of duplicating. Day 2 will add កំណត់ត្រា + Engagements.",
     authChecking: "Checking HubSpot connection…",
     authReady: "✓ HubSpot key works. Ready to import.",
     authFailed: "HubSpot connection failed:",
-    authHint: "Set HUBSPOT_API_KEY in Vercel ការកំណត់ → Environment Variables (ផលិតកម្ម scope). The token is a Private App access token (ការកំណត់ → Integrations → Private Apps in HubSpot). After adding, redeploy or hard-refresh.",
+    authHint:
+      "Set HUBSPOT_API_KEY in Vercel ការកំណត់ → Environment Variables (ផលិតកម្ម scope). The token is a Private App access token (ការកំណត់ → Integrations → Private Apps in HubSpot). After adding, redeploy or hard-refresh.",
     previewTitle: "Source preview",
     previewRefresh: "↻ Refresh",
     previewRefreshing: "Refreshing…",
@@ -6354,13 +6856,17 @@ const km: Translations = {
     previewNoCompanies: "ទេ companies",
     previewMostRecent: "Most-recent 5",
     previewNoName: "(no name)",
-    previewFooter: "These are the totals you should expect to land in Atlas after running both phases below. គំរូ rows are the 5 most-recently modified — useful to spot field drift (missing emails, junk domains, stale form-submission contacts).",
+    previewFooter:
+      "These are the totals you should expect to land in Atlas after running both phases below. គំរូ rows are the 5 most-recently modified — useful to spot field drift (missing emails, junk domains, stale form-submission contacts).",
     apiPathLabel: "API path (legacy — needs working HubSpot token)",
-    apiPathHint: "Use this if you have a Private App access token in HUBSPOT_API_KEY. Falls through to CSV path above if auth fails.",
+    apiPathHint:
+      "Use this if you have a Private App access token in HUBSPOT_API_KEY. Falls through to CSV path above if auth fails.",
     step1Title: "1. Pull Companies → ម៉ាក",
-    step1Description: "Runs first. HubSpot Companies become Atlas ម៉ាក rows in LEAD stage. Matched by hubspotId → website domain → name. Subsequent contacts will link to brands via this match.",
+    step1Description:
+      "Runs first. HubSpot Companies become Atlas ម៉ាក rows in LEAD stage. Matched by hubspotId → website domain → name. Subsequent contacts will link to brands via this match.",
     step2Title: "2. Pull ទំនាក់ទំនង",
-    step2Description: "Runs after companies so each contact can link to its ម៉ាក via the HubSpot company association. Matched by hubspotId → email. ទំនាក់ទំនង whose company hasn't been imported will land unlinked — re-run companies then contacts to fix.",
+    step2Description:
+      "Runs after companies so each contact can link to its ម៉ាក via the HubSpot company association. Matched by hubspotId → email. ទំនាក់ទំនង whose company hasn't been imported will land unlinked — re-run companies then contacts to fix.",
     pullNext50: "Pull next 50",
     pullUntilDone: "Pull until done",
     pullingState: "⏳ Pulling…",
@@ -6369,7 +6875,8 @@ const km: Translations = {
     allPulled: "✓ ទាំងអស់ HubSpot rows pulled",
     resumeNote: "Resume cursor saved — next click continues from where you left off.",
     requireCompaniesFirst: "Pull companies first so contacts can link to their brand.",
-    day2Note: "Day 2 (next ship): កំណត់ត្រា + Engagements (calls, emails, meetings) → become Atlas ទេte rows on the right brandId with original author + timestamp preserved.",
+    day2Note:
+      "Day 2 (next ship): កំណត់ត្រា + Engagements (calls, emails, meetings) → become Atlas ទេte rows on the right brandId with original author + timestamp preserved.",
     statPulled: "Pulled",
     statBatches: "Batches",
     statBrandsCreated: "ម៉ាក created",
@@ -6407,7 +6914,8 @@ const km: Translations = {
     triageNotesLabel: "Triage notes (internal)",
     triageNotesPlaceholder: "Internal only — why this is valid / what to do / who owns it",
     resolutionLabel: "Resolution (shown to user in the notification email)",
-    resolutionPlaceholder: 'E.g. "រោងចក្រ dropdown now shows all approved factories. ព្យាយាមម្តងទៀត on the same page."',
+    resolutionPlaceholder:
+      'E.g. "រោងចក្រ dropdown now shows all approved factories. ព្យាយាមម្តងទៀត on the same page."',
     changeStatusLabel: "Change status →",
     fixPromptMessage: "បន្ថែម a one-line resolution note (shown to the user in the email):",
     catBroken: "Broken",
@@ -6465,10 +6973,13 @@ const km: Translations = {
     deleteIrrelevantTpl: "Irrelevant ({count})",
     deleteUnknownTpl: "មិនស្គាល់ ({count})",
     deleteNote: "Only brands with zero activity are deleted",
-    confirmDeleteDead: "DELETE all dead/non-existent brands with no activity? This cannot be undone.",
-    confirmDeleteIrrelevant: "DELETE all irrelevant brands with no activity? This cannot be undone.",
+    confirmDeleteDead:
+      "DELETE all dead/non-existent brands with no activity? This cannot be undone.",
+    confirmDeleteIrrelevant:
+      "DELETE all irrelevant brands with no activity? This cannot be undone.",
     confirmDeleteUnknown: "DELETE all unknown brands with no activity? This cannot be undone.",
-    confirmArchiveIrrelevant: "ARCHIVE all irrelevant LEAD brands? They will be moved to Archive stage.",
+    confirmArchiveIrrelevant:
+      "ARCHIVE all irrelevant LEAD brands? They will be moved to Archive stage.",
     confirmArchiveUnknown: "ARCHIVE all unknown LEAD brands? They will be moved to Archive stage.",
     confirmGeneric: "Run cleanup action: {action}?",
     validationLogTitle: "Validation Log",
@@ -6575,9 +7086,11 @@ const km: Translations = {
     colPerLab: "Per-lab results",
     emptyTitle: "ទេ multi-lab fabrics yet",
     emptyBodyBefore: "ភាពខុសគ្នារវាងមន្ទីរពិសោធន៍ compares fabrics tested by ≥2 labs in the last",
-    emptyBodyAfter: "days. Once you have the same fabric tested at a partner lab AND at FUZE USA (or any 2-lab pair), it'll show up here.",
+    emptyBodyAfter:
+      "days. Once you have the same fabric tested at a partner lab AND at FUZE USA (or any 2-lab pair), it'll show up here.",
     biasTitle: "Per-lab calibration bias",
-    biasHint: "Mean of (this lab's result − group mean) across every shared fabric. Positive = runs higher than peer labs; negative = runs lower.",
+    biasHint:
+      "Mean of (this lab's result − group mean) across every shared fabric. Positive = runs higher than peer labs; negative = runs lower.",
     emptyBias: "ទេ bias data yet.",
   },
 
@@ -6606,7 +7119,8 @@ const km: Translations = {
     crumbSalesPipeline: "Sales & Pipeline",
     crumbBdFunnel: "BD funnel",
     title: "Pipeline funnel",
-    subtitle: "Inflow / outflow over the last 30 / 60 / 90 days, plus stage-to-stage conversion rate. Sourced from ម៉ាកStageTransition rows written on every ម៉ាក.pipelineStage flip.",
+    subtitle:
+      "Inflow / outflow over the last 30 / 60 / 90 days, plus stage-to-stage conversion rate. Sourced from ម៉ាកStageTransition rows written on every ម៉ាក.pipelineStage flip.",
     colStage: "Stage",
     colCurrent: "Current",
     colIn30: "In 30d",
@@ -6617,7 +7131,8 @@ const km: Translations = {
     colOut90: "Out 90d",
     colAvgDwell: "Avg dwell",
     colToNext: "→ next",
-    footerHint: "Conversion = exits that landed on the canonical next stage / total exits observed in the last 90 days. Stages with no exits in the window show n=0 — they're slow or stable, not bad.",
+    footerHint:
+      "Conversion = exits that landed on the canonical next stage / total exits observed in the last 90 days. Stages with no exits in the window show n=0 — they're slow or stable, not bad.",
     errLoadFailed: "បរាជ័យ to load funnel",
   },
 
@@ -6657,7 +7172,8 @@ const km: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "ការបញ្ជាទិញ",
     scanToVerifyTitle: "Scan to verify",
-    scanToVerifyBody: "បើក this label on a phone camera to load shipment status, lifecycle, SDS, and COA.",
+    scanToVerifyBody:
+      "បើក this label on a phone camera to load shipment status, lifecycle, SDS, and COA.",
     tierLabel: "កម្រិត",
     volumeLabel: "បរិមាណ",
     bottlesSuffix: "bottles",
@@ -6674,7 +7190,8 @@ const km: Translations = {
 
   pressKitAdmin: {
     title: "ឧបករណ៍សារព័ត៌មាន",
-    subtitle: "Manage what appears on the public /press page. ទៅggling active hides a row without deleting it.",
+    subtitle:
+      "Manage what appears on the public /press page. ទៅggling active hides a row without deleting it.",
     addItemTitle: "បន្ថែម item",
     urlPlaceholder: "URL",
     captionPlaceholder: "caption",
@@ -6697,7 +7214,8 @@ const km: Translations = {
 
   accountsAdmin: {
     title: "គណនី",
-    subtitleBefore: "ម៉ាក past the Lead stage — received a presentation, in testing, producing, or already customers. For new prospects, go to",
+    subtitleBefore:
+      "ម៉ាក past the Lead stage — received a presentation, in testing, producing, or already customers. For new prospects, go to",
     brandPipelineLink: "ម៉ាក Pipeline",
     allFilter: "ទាំងអស់",
     stagePresentation: "Presentation",
@@ -6723,7 +7241,8 @@ const km: Translations = {
     title: "Supply-chain globe",
     emptyTitle: "ទេ geocoded entities yet",
     emptyHint: "Run the geocoder to populate lat/lng from each entity's city + country:",
-    emptyFooter: "ទេminatim has a 1 req/sec rate limit — a full pass takes a few minutes. Re-runs skip rows that already have coordinates.",
+    emptyFooter:
+      "ទេminatim has a 1 req/sec rate limit — a full pass takes a few minutes. Re-runs skip rows that already have coordinates.",
     factoriesLabel: "factories",
     brandsLabel: "brands",
     labsLabel: "labs",
@@ -6751,14 +7270,16 @@ const km: Translations = {
     crumbDistributors: "អ្នកចែកចាយ",
     crumbTiers: "កម្រិតs",
     headerPrefix: "តម្លៃ កម្រិតs —",
-    subtitle: "Set up to 5 pricing tiers for this distributor. កម្រិតs are generic by name (កម្រិត 1…កម្រិត 5); the distributor decides what each tier means — geography, shipping/tariff bands, end-use margin, position in the chain. រោងចក្រ assigned to this distributor get placed into a tier below.",
+    subtitle:
+      "Set up to 5 pricing tiers for this distributor. កម្រិតs are generic by name (កម្រិត 1…កម្រិត 5); the distributor decides what each tier means — geography, shipping/tariff bands, end-use margin, position in the chain. រោងចក្រ assigned to this distributor get placed into a tier below.",
     subDistNoteBefore: "ទេte: this distributor is a sub of",
     subDistNoteAfter: "Their restocks order from the master, not from FUZE.",
     distributorNotFound: "អ្នកចែកចាយ not found.",
     savedMsg: "បានរក្សាទុក.",
     saveBtn: "💾 រក្សាទុក កម្រិត Table",
     savingBtn: "Saving...",
-    saveHint: "Empty $/L clears that tier. រោងចក្រ assigned to a cleared tier will fall back to the default pricing row.",
+    saveHint:
+      "Empty $/L clears that tier. រោងចក្រ assigned to a cleared tier will fall back to the default pricing row.",
     colTier: "កម្រិត",
     colName: "ឈ្មោះ",
     colPricePerL: "$/L",
@@ -6770,7 +7291,8 @@ const km: Translations = {
     colFactories: "រោងចក្រ",
     optionalPlaceholder: "optional",
     assignTitle: "Assign រោងចក្រ to កម្រិតs",
-    noFactoriesLinked: "ទេ factories are linked to this distributor yet — assign them on the factory edit page.",
+    noFactoriesLinked:
+      "ទេ factories are linked to this distributor yet — assign them on the factory edit page.",
     factorySingularPart: "factory is",
     factoryPluralPart: "factories are",
     linkedToPrefix: "linked to",
@@ -6790,7 +7312,8 @@ const km: Translations = {
     crumbAdmin: "នាយក",
     crumbSampleRequests: "គំរូ Requests",
     title: "រោងចក្រ គំរូ Requests",
-    subtitle: "Inbound FUZE sample / trial requests from factories. Action needed rows (SUBMITTED, UNDER_REVIEW, ICP_PENDING) bubble to the top so they don't fall through the cracks.",
+    subtitle:
+      "Inbound FUZE sample / trial requests from factories. Action needed rows (SUBMITTED, UNDER_REVIEW, ICP_PENDING) bubble to the top so they don't fall through the cracks.",
     tileTotal: "សរុប",
     tileSubmitted: "បានដាក់ស្នើ",
     tileUnderReview: "Under review",
@@ -6828,7 +7351,8 @@ const km: Translations = {
     crumbSOWs: "SOWs",
     crumbDashboard: "ផ្ទាំងបញ្ជា",
     title: "SOW ផ្ទាំងបញ្ជា",
-    subtitle: "Every active SOW across the customer portfolio. Stale and signed-but-no-progress engagements bubble to the top so they don't slip. Click into a brand to act.",
+    subtitle:
+      "Every active SOW across the customer portfolio. Stale and signed-but-no-progress engagements bubble to the top so they don't slip. Click into a brand to act.",
     cardTotal: "សរុប SOWs",
     cardStale: "Stale 14+d",
     cardSignedNoProgress: "Signed, no progress",
@@ -6854,12 +7378,14 @@ const km: Translations = {
     duePrefix: "due",
     daysAgoSuffix: "d ago",
     healthyLabel: "✓ healthy",
-    footerHint: "Stale = 14+ days no activity while still in DRAFT/SENT/SIGNED/ACTIVE. Signed-no-progress = SIGNED or ACTIVE for 30+ days with milestones defined but none completed. សកម្មភាពចុងក្រោយ is the most recent of SOW edit, milestone completion, or test request submission.",
+    footerHint:
+      "Stale = 14+ days no activity while still in DRAFT/SENT/SIGNED/ACTIVE. Signed-no-progress = SIGNED or ACTIVE for 30+ days with milestones defined but none completed. សកម្មភាពចុងក្រោយ is the most recent of SOW edit, milestone completion, or test request submission.",
   },
 
   acmTasks: {
     title: "🗓️ ACM Tasks",
-    subtitle: "Week-before + day-before reminders go out automatically via bell + email at 8 AM Taipei.",
+    subtitle:
+      "Week-before + day-before reminders go out automatically via bell + email at 8 AM Taipei.",
     tabOpen: "បើក",
     tabCompleted: "បានបញ្ចប់",
     onlyMine: "Only mine",
@@ -6947,15 +7473,20 @@ const km: Translations = {
     printBtn: "🖨 បោះពុម្ព",
     instructionsTitle: "Two 4×6 sheets will print:",
     page1TitleBold: "Page 1 — carrier sticker sheet:",
-    page1Body: "5 distinct labels stacked vertically. Cut along the dashed lines and apply one to each cut sample.",
+    page1Body:
+      "5 distinct labels stacked vertically. Cut along the dashed lines and apply one to each cut sample.",
     page2TitleBold: "Page 2 — baggie sticker:",
-    page2Body: "single full 4×6 with fabric info + the ICP request data (PO#, tier, lab). Stick on the outside of the plastic baggie holding the cut samples.",
-    paperHint: "Both pages use the same 4×6 paper size — set your label printer to 4 × 6 inches + scale actual size and run them as a single job.",
+    page2Body:
+      "single full 4×6 with fabric info + the ICP request data (PO#, tier, lab). Stick on the outside of the plastic baggie holding the cut samples.",
+    paperHint:
+      "Both pages use the same 4×6 paper size — set your label printer to 4 × 6 inches + scale actual size and run them as a single job.",
     multiRequestsTitleBefore: "This fabric has",
     multiRequestsTitleAfter: "test requests on file",
-    multiRequestsBody: "The baggie sticker pulls from the selected request. Default is the most recent. Pick a different one to re-print labels for a past ICP run:",
+    multiRequestsBody:
+      "The baggie sticker pulls from the selected request. Default is the most recent. Pick a different one to re-print labels for a past ICP run:",
     noRequestWarn: "⚠ ទេ ICP request linked to this fabric yet.",
-    noRequestBody: "The baggie sticker will print fabric identity but won't have a PO#, tier, or lab. Run the ICP គំរូ Prep wizard at",
+    noRequestBody:
+      "The baggie sticker will print fabric identity but won't have a PO#, tier, or lab. Run the ICP គំរូ Prep wizard at",
     noRequestSuffix: "first if this is going to a lab.",
     ofLabel: "of",
     icpSampleSubmission: "ICP គំរូ ការដាក់ស្នើ",
@@ -6964,7 +7495,8 @@ const km: Translations = {
     appliedRecipePrefix: "Applied recipe:",
     bathSuffix: "bath",
     driedPrefix: "dried",
-    noIcpRequestBox: "ទេ ICP request linked. Run the គំរូ Prep wizard before shipping or write the PO# on this label by hand.",
+    noIcpRequestBox:
+      "ទេ ICP request linked. Run the គំរូ Prep wizard before shipping or write the PO# on this label by hand.",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "ម៉ាក",
     fieldFactory: "រោងចក្រ",
@@ -7017,7 +7549,8 @@ const km: Translations = {
     resettingBtn: "Resetting...",
     backToSignIn: "ត្រឡប់ to Sign In",
     successTitle: "ពាក្យសម្ងាត់ Reset ជោគជ័យful",
-    successBody: "Your password has been reset successfully. You can now sign in with your new password.",
+    successBody:
+      "Your password has been reset successfully. You can now sign in with your new password.",
     signInBtn: "Sign In",
     invalidLinkTitle: "Invalid Reset Link",
     invalidLinkBody: "The reset link is invalid or has expired. Please request a new one.",
@@ -7040,7 +7573,8 @@ const km: Translations = {
     failedTitle: "Verification បរាជ័យ",
     resendVerificationBtn: "Resend Verification អ៊ីមែល",
     checkEmailTitle: "Check Your អ៊ីមែល",
-    checkEmailBody: "A verification link has been sent to your email address. Click the link to verify your account.",
+    checkEmailBody:
+      "A verification link has been sent to your email address. Click the link to verify your account.",
     resendEmailBtn: "Resend អ៊ីមែល",
     sendingBtn: "ផ្ញើing...",
     errVerifyFailed: "បរាជ័យ to verify email",
@@ -7052,7 +7586,8 @@ const km: Translations = {
     crumbPublicDocs: "Public ឯកសារ",
     headerPrefix: "FUZE",
     headerLeadBefore: "Public reference documents for the FUZE",
-    headerLeadAfter: "product line. For private documents (full TDS/SDS, internal pricing, application guides), log in to the FUZE Atlas portal for your role.",
+    headerLeadAfter:
+      "product line. For private documents (full TDS/SDS, internal pricing, application guides), log in to the FUZE Atlas portal for your role.",
     catTdsSds: "TDS / SDS",
     catToxicology: "ទៅxicology",
     catPricing: "តម្លៃ",
@@ -7102,8 +7637,10 @@ const km: Translations = {
     heroTitle: "ឧបករណ៍សារព័ត៌មាន",
     heroSubtitle: "Logos, imagery, releases, and company background for FUZE Biotech.",
     aboutTitle: "About FUZE Biotech",
-    aboutBody1: "FUZE Biotech, headquartered in Salt Lake City, Utah, develops a proprietary antimicrobial textile treatment built around FUZE metamaterial. The treatment bonds permanently to fibers during standard textile finishing — no PFAS, no binders, no chemistry change to the fabric's hand or breathability.",
-    aboutBody2: "The product is EPA registered (federal), California EPA approved (Q1 2026), OEKO-TEX Standard 100 Class I, and bluesign® approved. Performance is validated to ASTM E2149, AATCC 100, AATCC 30, ISO 18184, and ISO 20743 by independent third-party labs.",
+    aboutBody1:
+      "FUZE Biotech, headquartered in Salt Lake City, Utah, develops a proprietary antimicrobial textile treatment built around FUZE metamaterial. The treatment bonds permanently to fibers during standard textile finishing — no PFAS, no binders, no chemistry change to the fabric's hand or breathability.",
+    aboutBody2:
+      "The product is EPA registered (federal), California EPA approved (Q1 2026), OEKO-TEX Standard 100 Class I, and bluesign® approved. Performance is validated to ASTM E2149, AATCC 100, AATCC 30, ISO 18184, and ISO 20743 by independent third-party labs.",
     foundedLabel: "Founded",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "បន្ថែមress",
@@ -7122,7 +7659,8 @@ const km: Translations = {
   changePassword: {
     titleDefault: "Change ពាក្យសម្ងាត់",
     titleForced: "Set Your ថ្មី ពាក្យសម្ងាត់",
-    forcedBanner: "You were assigned a temporary password. Please create a secure password to continue.",
+    forcedBanner:
+      "You were assigned a temporary password. Please create a secure password to continue.",
     currentPasswordLabel: "Current ពាក្យសម្ងាត់",
     newPasswordLabel: "ថ្មី ពាក្យសម្ងាត់",
     newPasswordPlaceholder: "Min 8 chars, 1 uppercase, 1 number",
@@ -7148,10 +7686,12 @@ const km: Translations = {
     backLink: "← ត្រឡប់ to FUZE Basics",
     kicker: "ការអនុលោម & Certifications",
     heroTitle: "Every certification stack a brand asks for",
-    heroBody: "One screenshot for your vendor questionnaire. EPA federal + California, OEKO-TEX Standard 100 Class I, bluesign® approved, PFAS-free, formaldehyde-free, ZDHC-aligned. Antibacterial / antiviral / antifungal test data across the four tiers — reports available on request.",
+    heroBody:
+      "One screenshot for your vendor questionnaire. EPA federal + California, OEKO-TEX Standard 100 Class I, bluesign® approved, PFAS-free, formaldehyde-free, ZDHC-aligned. Antibacterial / antiviral / antifungal test data across the four tiers — reports available on request.",
     activeBadge: "សកម្ម ✓",
     docCopiesTitle: "Need actual document copies?",
-    docCopiesBody: "The ឯកសារ Center holds the live PDF copies of every certification, SDS, TDS, and COA. ការអនុលោម teams can download them directly for vendor questionnaires.",
+    docCopiesBody:
+      "The ឯកសារ Center holds the live PDF copies of every certification, SDS, TDS, and COA. ការអនុលោម teams can download them directly for vendor questionnaires.",
     docCenterCta: "បើក ឯកសារ Center →",
     backBasicsBtn: "ត្រឡប់ to FUZE Basics",
     whatYouCanClaimBtn: "What you can claim →",
@@ -7167,7 +7707,8 @@ const km: Translations = {
     lastPassedLabel: "Last passed",
     aboutSummaryTitle: "About FUZE technology",
     verifyCtaTitle: "Verify a specific product",
-    verifyCtaBody: "Every certified product carries a unique កូដ QR linked to its production batch and test history.",
+    verifyCtaBody:
+      "Every certified product carries a unique កូដ QR linked to its production batch and test history.",
     verifyCtaBtn: "Look up a product →",
     footerCertifiedBy: "Certified by FUZE Atlas",
     brandSiteLink: "ម៉ាក site →",
@@ -7187,7 +7728,8 @@ const km: Translations = {
     batchPlaceholder: "batch code",
     mintBtn: "Mint",
     mintingBusy: "Minting…",
-    mintFootnote: "Max 500 per mint. បោះពុម្ព the resulting tokens as កូដ QR on hangtags using your QR generator of choice (each URL is exactly the verify-page URL).",
+    mintFootnote:
+      "Max 500 per mint. បោះពុម្ព the resulting tokens as កូដ QR on hangtags using your QR generator of choice (each URL is exactly the verify-page URL).",
     mintFailedError: "Mint failed",
     tokenSingular: "token",
     tokenPlural: "tokens",
@@ -7231,7 +7773,8 @@ const km: Translations = {
     adminCrumb: "នាយក",
     crumb: "កំណត់ហេតុសវនកម្ម",
     heading: "កំណត់ហេតុសវនកម្ម",
-    subtitle: "Full audit trail across every entity. តម្រង by action, entity, or date. 90-day retention.",
+    subtitle:
+      "Full audit trail across every entity. តម្រង by action, entity, or date. 90-day retention.",
     errorContext: "Load audit log",
     couldntLoadPrefix: "Couldn't load audit log",
     networkError: "Network error while loading audit log.",
@@ -7254,17 +7797,20 @@ const km: Translations = {
     loadingLabel: "កំពុងផ្ទុក admin",
     crumb: "នាយក",
     heading: "នាយក",
-    subtitle: "FUZE-Ops control surfaces. Pick a module to dive in, or use the sidebar for the full nav.",
+    subtitle:
+      "FUZE-Ops control surfaces. Pick a module to dive in, or use the sidebar for the full nav.",
     openPrefix: "បើក",
     fastPathLabel: "Fast path",
     dataEntryHubTitle: "Data entry hub",
-    dataEntryHubBody: "Set brand spec, pricing tier, supply-chain link, lab pricing — all in one page.",
+    dataEntryHubBody:
+      "Set brand spec, pricing tier, supply-chain link, lab pricing — all in one page.",
     liveStateLabel: "Live state",
     commandCenterTitle: "Command Center",
     commandCenterBody: "Six metric tiles, brand × factory cadence matrix, recent activity, queues.",
     weeklyLabel: "Weekly",
     mondayReviewTitle: "Monday review queue",
-    mondayReviewBody: "AI-flagged test runs + brand rejections. Sunday 22:00 UTC email seeds the agenda.",
+    mondayReviewBody:
+      "AI-flagged test runs + brand rejections. Sunday 22:00 UTC email seeds the agenda.",
   },
 
   brandEngagement: {
@@ -7298,7 +7844,8 @@ const km: Translations = {
     sendFailedError: "ផ្ញើ failed",
     sentSuccessPrefix: "✓ របាយការណ៍ sent to",
     directUrlLabel: "Direct download URL:",
-    sentSuccessBody: "Customer can also access this under My របាយការណ៍ after signing in to FUZE Atlas.",
+    sentSuccessBody:
+      "Customer can also access this under My របាយការណ៍ after signing in to FUZE Atlas.",
     recipientEmailLabel: "Recipient email",
     recipientNameLabel: "Recipient name",
     optionalSuffix: "(optional)",
@@ -7340,7 +7887,8 @@ const km: Translations = {
 
   recipeSearch: {
     heading: "រូបមន្ត ស្វែងរក",
-    subtitle: "Network-wide FUZE recipe library. ស្វែងរក across every validated fabric in Atlas — match what you're working on to a proven recipe, even when the fabric isn't yours. Out-of-scope rows are anonymized but the recipe physics are visible.",
+    subtitle:
+      "Network-wide FUZE recipe library. ស្វែងរក across every validated fabric in Atlas — match what you're working on to a proven recipe, even when the fabric isn't yours. Out-of-scope rows are anonymized but the recipe physics are visible.",
     keywordPlaceholder: "Keyword (cotton, jersey, twill...)",
     anyCategory: "Any category",
     knit: "Knit",
@@ -7354,12 +7902,14 @@ const km: Translations = {
     searchingBtn: "ស្វែងរកing...",
     searchBtn: "ស្វែងរក",
     emptyTitle: "ទេ matching recipes yet.",
-    emptyBody: "Try widening the filters — or remove the \"validated bench test\" filter if you want to see fabrics that are still mid-development.",
+    emptyBody:
+      'Try widening the filters — or remove the "validated bench test" filter if you want to see fabrics that are still mid-development.',
   },
 
   importBrands: {
     title: "Bulk import — ម៉ាក",
-    subtitle: "Paste or upload a CSV of brand candidates from a trade show, list, or research dump. We'll map the columns, preview validation, and write idempotently through the same seed-brand helper the CLI uses.",
+    subtitle:
+      "Paste or upload a CSV of brand candidates from a trade show, list, or research dump. We'll map the columns, preview validation, and write idempotently through the same seed-brand helper the CLI uses.",
     backLabel: "ម៉ាក Pipeline",
     brandNameLabel: "ម៉ាក name",
     brandNameHint: "(natural key — upsert is keyed here)",
@@ -7377,7 +7927,8 @@ const km: Translations = {
 
   importContacts: {
     title: "Bulk import — ទំនាក់ទំនង",
-    subtitle: "Paste or upload a CSV of contacts. អ៊ីមែល is the natural key — we upsert by email when present. Rows with no email but a LinkedIn URL are imported as 'email missing' so the existing Apollo enrichment job can chase them. Rows with neither are rejected.",
+    subtitle:
+      "Paste or upload a CSV of contacts. អ៊ីមែល is the natural key — we upsert by email when present. Rows with no email but a LinkedIn URL are imported as 'email missing' so the existing Apollo enrichment job can chase them. Rows with neither are rejected.",
     backLabel: "Lead Management",
     firstNameLabel: "នាមខ្លួន",
     lastNameLabel: "នាមត្រកូល",
@@ -7395,7 +7946,8 @@ const km: Translations = {
 
   importFactories: {
     title: "Bulk import — រោងចក្រ",
-    subtitle: "Paste or upload a CSV of factories. We'll upsert by name (natural key), link to a distributor if you give one, and stamp SupplyChainLink rows for each brand that already exists in Atlas. ម៉ាក that don't exist yet are reported as 'missing' so you can run a brand import first.",
+    subtitle:
+      "Paste or upload a CSV of factories. We'll upsert by name (natural key), link to a distributor if you give one, and stamp SupplyChainLink rows for each brand that already exists in Atlas. ម៉ាក that don't exist yet are reported as 'missing' so you can run a brand import first.",
     backLabel: "រោងចក្រ",
     factoryNameLabel: "រោងចក្រ name",
     factoryNameHint: "(natural key — upsert is keyed here)",
@@ -7412,7 +7964,8 @@ const km: Translations = {
     unavailableTitle: "របាយការណ៍ unavailable",
     unavailableBodyPrefix: "For long-term access, sign in at",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "and find the report under My របាយការណ៍, or reply to the email this came from.",
+    unavailableBodySuffix:
+      "and find the report under My របាយការណ៍, or reply to the email this came from.",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · Application & Validation របាយការណ៍",
     heading: "FUZE Treatment រូបមន្ត & Validation",
@@ -7496,10 +8049,13 @@ const km: Translations = {
     afterWashesPrefix: "after",
     afterWashesSuffix: "washes",
     whatDoesThisMean: "What does this mean?",
-    explainerP1: "FUZE is a proprietary antimicrobial textile treatment. The FUZE metamaterial bonds permanently to the fiber surface during standard textile finishing — no leaching, no PFAS, no chemistry change to the fabric's hand or breathability.",
-    explainerP2: "Bacterial reduction happens through direct contact with the bonded metamaterial — that's why FUZE leads with ASTM E2149 (the contact-kill test designed for non-leaching antimicrobials), alongside AATCC 100 for layered geometry validation.",
+    explainerP1:
+      "FUZE is a proprietary antimicrobial textile treatment. The FUZE metamaterial bonds permanently to the fiber surface during standard textile finishing — no leaching, no PFAS, no chemistry change to the fabric's hand or breathability.",
+    explainerP2:
+      "Bacterial reduction happens through direct contact with the bonded metamaterial — that's why FUZE leads with ASTM E2149 (the contact-kill test designed for non-leaching antimicrobials), alongside AATCC 100 for layered geometry validation.",
     certificationsLabel: "Certifications:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered, California EPA approved (Q1 2026), PFAS-free.",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® approved, EPA registered, California EPA approved (Q1 2026), PFAS-free.",
     sustainabilityTitle: "និរន្តរភាព",
     sustainabilityBody: "FUZE consumed across this fabric to date.",
     seeMorePrefix: "មើលបន្ថែម",
@@ -7516,7 +8072,8 @@ const km: Translations = {
     backArrowPrefix: "←",
     headingSuffix: "— ESG impact",
     heroSubtitle: "Quarterly snapshots of FUZE-certified fabric and antimicrobial test outcomes.",
-    emptyBody: "ទេ published snapshots yet. Quarterly reports publish at the start of the next quarter.",
+    emptyBody:
+      "ទេ published snapshots yet. Quarterly reports publish at the start of the next quarter.",
     statFabricsCertified: "ក្រណាត់ certified",
     statTestsPassed: "ការសាកល្បង passed",
     statFuzeLiters: "FUZE liters",
@@ -7539,7 +8096,8 @@ const km: Translations = {
     failedFallback: "បរាជ័យ to process request",
     networkError: "Network error",
     checkEmailTitle: "Check Your អ៊ីមែល",
-    checkEmailBody: "If an account exists with that email, you'll receive a password reset link shortly.",
+    checkEmailBody:
+      "If an account exists with that email, you'll receive a password reset link shortly.",
     backToSignIn: "ត្រឡប់ to Sign In",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -7551,8 +8109,10 @@ const km: Translations = {
     chipLabel: "FUZE Atlas invitation",
     headingMiddle: "invited",
     headingSuffix: "to their FUZE supply chain",
-    heroSubtitleFallbackPrefix: "uses FUZE Atlas to coordinate antimicrobial textile programs across their supply chain.",
-    heroSubtitleFallbackSuffix: "Joining lets the factory submit fabrics for testing, place FUZE orders, and track ICP results — all directly tied to the brand.",
+    heroSubtitleFallbackPrefix:
+      "uses FUZE Atlas to coordinate antimicrobial textile programs across their supply chain.",
+    heroSubtitleFallbackSuffix:
+      "Joining lets the factory submit fabrics for testing, place FUZE orders, and track ICP results — all directly tied to the brand.",
     notePrefix: "ទេte from",
     closedPrefix: "This invitation has already been",
     closedReachOutPrefix: "Reach out to",
@@ -7572,7 +8132,8 @@ const km: Translations = {
     bdCrumb: "BD",
     crumb: "Playbooks",
     heading: "BD playbooks",
-    subtitle: "ប្រភេទ-tagged outreach guidance. Favorite the ones you use; brands show a suggested playbook based on ម៉ាក.textileប្រភេទ.",
+    subtitle:
+      "ប្រភេទ-tagged outreach guidance. Favorite the ones you use; brands show a suggested playbook based on ម៉ាក.textileប្រភេទ.",
     failedFallback: "បរាជ័យ",
     emptyBody: "ទេ playbooks yet for this category.",
     emptySeedHint: "Trigger",
@@ -7585,12 +8146,14 @@ const km: Translations = {
     adminCrumb: "នាយក",
     crumb: "ការទាក់ទង ICP",
     heading: "ICP × AB correlation",
-    subtitle: "The chart Joseph (KUIU) asked about. FUZE residual on fabric (ICP-measured) plotted against antibacterial kill rate across every brand-visible test run in Atlas. Best-fit line + R² overlaid.",
+    subtitle:
+      "The chart Joseph (KUIU) asked about. FUZE residual on fabric (ICP-measured) plotted against antibacterial kill rate across every brand-visible test run in Atlas. Best-fit line + R² overlaid.",
     errorContext: "Load ការទាក់ទង ICP",
     couldntLoadPrefix: "Couldn't load correlation data",
     networkError: "Network error.",
     loadingState: "កំពុងផ្ទុក correlation data…",
-    footnote: "Customer-facing copy uses \"FUZE residual\" — the metamaterial measurement from the lab's ICP report. Always labelled FUZE / metamaterial in customer deliverables (CLAUDE.md brand-voice rule).",
+    footnote:
+      'Customer-facing copy uses "FUZE residual" — the metamaterial measurement from the lab\'s ICP report. Always labelled FUZE / metamaterial in customer deliverables (CLAUDE.md brand-voice rule).',
   },
 
   engagementDebug: {
@@ -7616,14 +8179,16 @@ const km: Translations = {
   educationMain: {
     kicker: "FUZE Basics",
     pageTitle: "How FUZE actually works — and why it's different",
-    pageIntro: "A four-section primer on what FUZE puts on a fabric, how it kills bacteria, which tests measure it correctly, and what that means when a brand is choosing between us and a silver-ion / zinc / QAC competitor.",
+    pageIntro:
+      "A four-section primer on what FUZE puts on a fabric, how it kills bacteria, which tests measure it correctly, and what that means when a brand is choosing between us and a silver-ion / zinc / QAC competitor.",
     forBrands: "For brands",
     forFactories: "For factories",
     forDistributors: "For distributors",
     forSalesReps: "For sales reps",
     segmentKicker: "Pitch by segment",
     segmentTitle: "FUZE for your specific industry",
-    segmentIntro: "The science above is universal. Each segment below has the recommended កម្រិត FUZE ladder, test stack, regulatory checkmarks, and an outreach hook tailored to that audience.",
+    segmentIntro:
+      "The science above is universal. Each segment below has the recommended កម្រិត FUZE ladder, test stack, regulatory checkmarks, and an outreach hook tailored to that audience.",
     openSegment: "បើក segment page →",
     dosageKicker: "Section 1 — Footprint",
     mechanismKicker: "Section 2 — Mechanism",
@@ -7640,13 +8205,16 @@ const km: Translations = {
 
   educationLifecycle: {
     metaTitle: "FUZE Life Cycle Analysis",
-    metaDescription: "Cradle-to-grave LCA for FUZE antimicrobial textile treatment — production, distribution, application, use phase, end-of-life.",
+    metaDescription:
+      "Cradle-to-grave LCA for FUZE antimicrobial textile treatment — production, distribution, application, use phase, end-of-life.",
     backLink: "← ត្រឡប់ to FUZE Basics",
     heroEyebrow: "Life Cycle Analysis",
     heroTitle: "FUZE — Cradle to Grave",
-    heroBlurbPrefix: "A structured five-stage environmental profile of the FUZE antimicrobial treatment, following the",
+    heroBlurbPrefix:
+      "A structured five-stage environmental profile of the FUZE antimicrobial treatment, following the",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA framework. Functional unit: one square meter of F1-treated knit fabric (200 g/m², 100 industrial wash cycles). System boundary: cradle-to-grave, no exclusions.",
+    heroBlurbSuffix:
+      " LCA framework. Functional unit: one square meter of F1-treated knit fabric (200 g/m², 100 industrial wash cycles). System boundary: cradle-to-grave, no exclusions.",
     badgeBrandTeams: "For brand sustainability teams",
     badgeFramework: "ISO 14040 / 14044 framework",
     badgeCradle: "Cradle-to-grave",
@@ -7655,43 +8223,54 @@ const km: Translations = {
     stageOfTemplate: "Stage {n} of 5 — {label}",
     compareEyebrow: "Comparative analysis",
     compareTitle: "FUZE vs. incumbent antimicrobial chemistries",
-    compareBlurb: "Side-by-side comparison against the three most common incumbent chemistries used in apparel and home-textile finishing.",
+    compareBlurb:
+      "Side-by-side comparison against the three most common incumbent chemistries used in apparel and home-textile finishing.",
     compareColAttribute: "Attribute",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "The most material distinction is the active loading on fabric. FUZE achieves equivalent or superior antimicrobial performance at 50–500× lower active loading than incumbent leaching chemistries — the fundamental driver of FUZE's environmental profile across every downstream life-cycle stage.",
+    compareFooter:
+      "The most material distinction is the active loading on fabric. FUZE achieves equivalent or superior antimicrobial performance at 50–500× lower active loading than incumbent leaching chemistries — the fundamental driver of FUZE's environmental profile across every downstream life-cycle stage.",
     headlineEyebrow: "The headline",
     headlineNumber: "50–500×",
     headlineMid: " lower active loading on fabric at ",
     headlineEquivalent: "equivalent or superior",
     headlineSuffix: " antimicrobial performance",
-    headlineBlurb: "vs. incumbent silver-ion, silver-chloride, and quaternary ammonium finishes. Less active means less feedstock, less wash effluent, less wastewater treatment load, and less downstream environmental release at every subsequent life-cycle stage.",
+    headlineBlurb:
+      "vs. incumbent silver-ion, silver-chloride, and quaternary ammonium finishes. Less active means less feedstock, less wash effluent, less wastewater treatment load, and less downstream environmental release at every subsequent life-cycle stage.",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® approved",
     badgeEPA: "EPA federally registered",
     badgePFASfree: "PFAS-free",
     esgTitle: "What this means in your ESG / sustainability report",
     esgBullet1Title: "Circular feedstock claim",
-    esgBullet1Text: " — FUZE is produced from end-of-life electronics, supporting your circular-economy commitments.",
+    esgBullet1Text:
+      " — FUZE is produced from end-of-life electronics, supporting your circular-economy commitments.",
     esgBullet2Title: "Net-zero-capable production",
-    esgBullet2Text: " — the production cell is solar-compatible, supporting renewable-energy commitments upstream of your supply chain.",
+    esgBullet2Text:
+      " — the production cell is solar-compatible, supporting renewable-energy commitments upstream of your supply chain.",
     esgBullet3Title: "Zero wash-effluent metallic release",
-    esgBullet3Text: " — FUZE is non-leaching by design. Your downstream contribution to municipal water-treatment burden from this finish = 0.",
+    esgBullet3Text:
+      " — FUZE is non-leaching by design. Your downstream contribution to municipal water-treatment burden from this finish = 0.",
     esgBullet4Title: "PFAS-free, formaldehyde-free, binder-free",
     esgBullet4Text: " — every petrochemical input incumbents require, FUZE eliminates.",
     esgBullet5Title: "Mechanical and chemical recycling compatible",
-    esgBullet5Text: " — treated articles can re-enter your circularity programs without contaminating recovered fiber streams.",
+    esgBullet5Text:
+      " — treated articles can re-enter your circularity programs without contaminating recovered fiber streams.",
     esgBullet6Title: "ZDHC MRSL compatible",
     esgBullet6Text: " — no flagged substances. Compatible with ZDHC Conformance Level 3.",
     methodologyEyebrow: "Methodology note",
     methodologyTitle: "Why ASTM E2149 is FUZE's primary efficacy test",
-    methodologyPara1: "ម៉ាក sustainability teams often ask why FUZE primary efficacy testing is reported under ASTM E2149 rather than AATCC 100 at F3 and F4. The short answer: ASTM E2149 is the dynamic-contact test designed for non-leaching contact-kill chemistry. It rewards direct physical contact between the bacterial cell and the metamaterial-bonded fiber surface — which is exactly FUZE's mechanism.",
-    methodologyPara2Lead: "AATCC 100 stacks fabric layers around an inoculated coupon and measures surviving colony-forming units. It was designed for ",
+    methodologyPara1:
+      "ម៉ាក sustainability teams often ask why FUZE primary efficacy testing is reported under ASTM E2149 rather than AATCC 100 at F3 and F4. The short answer: ASTM E2149 is the dynamic-contact test designed for non-leaching contact-kill chemistry. It rewards direct physical contact between the bacterial cell and the metamaterial-bonded fiber surface — which is exactly FUZE's mechanism.",
+    methodologyPara2Lead:
+      "AATCC 100 stacks fabric layers around an inoculated coupon and measures surviving colony-forming units. It was designed for ",
     methodologyPara2Em: "leaching",
-    methodologyPara2Suffix: " antimicrobials — chemistries that release ions into the surrounding moisture and kill bacteria via that ion field. The layered geometry helps leaching chemistries; released ions saturate the inter-layer space.",
-    methodologyPara3: "FUZE passes AATCC 100 at the higher tiers (F1 and F2) where metamaterial density is sufficient to overcome the test geometry. For F3 and F4, the appropriate primary efficacy test is ASTM E2149. សវនកម្មម៉ាកs receive ASTM E2149 across all four tiers with AATCC 100 alongside at F1 and F2 as a complementary view.",
+    methodologyPara2Suffix:
+      " antimicrobials — chemistries that release ions into the surrounding moisture and kill bacteria via that ion field. The layered geometry helps leaching chemistries; released ions saturate the inter-layer space.",
+    methodologyPara3:
+      "FUZE passes AATCC 100 at the higher tiers (F1 and F2) where metamaterial density is sufficient to overcome the test geometry. For F3 and F4, the appropriate primary efficacy test is ASTM E2149. សវនកម្មម៉ាកs receive ASTM E2149 across all four tiers with AATCC 100 alongside at F1 and F2 as a complementary view.",
     ctaBack: "← ត្រឡប់ to FUZE Basics",
     ctaStory: "The FUZE Story →",
     ctaApplication: "Application methods →",
@@ -7723,9 +8302,11 @@ const km: Translations = {
     labFallback: "CTLA មន្ទីរពិសោធន៍oratories",
 
     requestedTestsLabel: "Requested ការសាកល្បង",
-    requestedTestsBody: "ICP-MS quantitative determination of silver (Ag) on treated fabric. Microwave-assisted aqua regia digest. 0.5 g per digest run. របាយការណ៍ silver content in mg/kg (ppm) on fabric weight basis per fabric submission number.",
+    requestedTestsBody:
+      "ICP-MS quantitative determination of silver (Ag) on treated fabric. Microwave-assisted aqua regia digest. 0.5 g per digest run. របាយការណ៍ silver content in mg/kg (ppm) on fabric weight basis per fabric submission number.",
     billingLabel: "Billing:",
-    billingBody: "Please invoice per fabric submission number so we can reconcile to the Atlas PO line items above.",
+    billingBody:
+      "Please invoice per fabric submission number so we can reconcile to the Atlas PO line items above.",
 
     manifestHeading: "គំរូ Manifest",
     colIndex: "#",
@@ -7863,21 +8444,31 @@ const km: Translations = {
     backLink: "← ត្រឡប់ to FUZE Basics",
     kicker: "The FUZE Story",
     heroTitle: "ពី recycled electronics to permanent antimicrobial",
-    heroBody: "FUZE metamaterial is produced via liquid laser ablation: a 30-amp laser, a 1m² production table, and a feedstock of recycled electronics. The entire production cell can be powered by solar. We're not just antimicrobial — we're an e-waste upcycling operation that ends in your fabric.",
+    heroBody:
+      "FUZE metamaterial is produced via liquid laser ablation: a 30-amp laser, a 1m² production table, and a feedstock of recycled electronics. The entire production cell can be powered by solar. We're not just antimicrobial — we're an e-waste upcycling operation that ends in your fabric.",
     card1Title: "Recycled feedstock",
-    card1Body: "Every gram of FUZE active agent originates from elemental precious metal recovered from end-of-life electronics. We don't mine. We don't refine virgin material. We pull metal that would otherwise sit in a landfill or get incinerated.",
+    card1Body:
+      "Every gram of FUZE active agent originates from elemental precious metal recovered from end-of-life electronics. We don't mine. We don't refine virgin material. We pull metal that would otherwise sit in a landfill or get incinerated.",
     card2Title: "Liquid laser ablation",
-    card2Body: "A 30-amp laser pulse vaporizes the metal feedstock submerged in 99.998% ultrapure 18-megaohm DI water. What condenses out is FUZE metamaterial — a high-density elemental allotrope, 20 ppm in the delivered stock concentration. ទេ solvents. ទេ precursor chemistry. ទេ surfactants.",
+    card2Body:
+      "A 30-amp laser pulse vaporizes the metal feedstock submerged in 99.998% ultrapure 18-megaohm DI water. What condenses out is FUZE metamaterial — a high-density elemental allotrope, 20 ppm in the delivered stock concentration. ទេ solvents. ទេ precursor chemistry. ទេ surfactants.",
     card3Title: "Solar-capable production",
-    card3Body: "The 1m² production cell runs on roughly the electricity a residential solar array produces in a sunny day. ម៉ាក committing to FUZE are committing to an antimicrobial supply chain that can be net-zero at the production step — something no silver-ion / zinc / QAC competitor can claim.",
+    card3Body:
+      "The 1m² production cell runs on roughly the electricity a residential solar array produces in a sunny day. ម៉ាក committing to FUZE are committing to an antimicrobial supply chain that can be net-zero at the production step — something no silver-ion / zinc / QAC competitor can claim.",
     esgTitle: "What this means in your របាយការណ៍ ESG",
-    esgBullet1: "✓ Circular feedstock claim — FUZE is produced from end-of-life electronics, supporting your circular-economy commitments.",
-    esgBullet2: "✓ Net-zero-capable production — the production cell is solar-compatible. Pair with renewable supply contracts and the antimicrobial step contributes zero scope-2 emissions.",
-    esgBullet3: "✓ Zero virgin-mining contribution — no coordination required with conflict-mineral or mining-derived supply chains.",
-    esgBullet4: "✓ PFAS-free, formaldehyde-free, binder-free, curing-oven-free — every petrochemical input that competitors require, FUZE eliminates.",
-    esgBullet5: "✓ ឯកសារed water cleanliness — FUZE leaches nothing into wash water. Your downstream contribution to municipal water treatment burden = 0.",
+    esgBullet1:
+      "✓ Circular feedstock claim — FUZE is produced from end-of-life electronics, supporting your circular-economy commitments.",
+    esgBullet2:
+      "✓ Net-zero-capable production — the production cell is solar-compatible. Pair with renewable supply contracts and the antimicrobial step contributes zero scope-2 emissions.",
+    esgBullet3:
+      "✓ Zero virgin-mining contribution — no coordination required with conflict-mineral or mining-derived supply chains.",
+    esgBullet4:
+      "✓ PFAS-free, formaldehyde-free, binder-free, curing-oven-free — every petrochemical input that competitors require, FUZE eliminates.",
+    esgBullet5:
+      "✓ ឯកសារed water cleanliness — FUZE leaches nothing into wash water. Your downstream contribution to municipal water treatment burden = 0.",
     differentTitle: "A different kind of antimicrobial company",
-    differentBody: "Most antimicrobial textile companies are chemical companies. They blend, dilute, formulate, and ship drums of synthesized chemistry to mills. We're a materials-science operation: we ablate metal in water and ship the result. The simplicity is the differentiator. Less chemistry on the fabric. Less chemistry in the wash water. Less chemistry in the production line. Less chemistry in your របាយការណ៍ ESG.",
+    differentBody:
+      "Most antimicrobial textile companies are chemical companies. They blend, dilute, formulate, and ship drums of synthesized chemistry to mills. We're a materials-science operation: we ablate metal in water and ship the result. The simplicity is the differentiator. Less chemistry on the fabric. Less chemistry in the wash water. Less chemistry in the production line. Less chemistry in your របាយការណ៍ ESG.",
     backBasicsBtn: "ត្រឡប់ to FUZE Basics",
     seeSustainabilityBtn: "See sustainability impact",
   },
@@ -7886,31 +8477,41 @@ const km: Translations = {
     heroTitle: "Claims, certifications & methodology",
     heroSubtitle: "How FUZE works, what it's certified for, and why we test it the way we do.",
     techTitle: "FUZE technology",
-    techBody1: "FUZE is a proprietary antimicrobial textile treatment built around FUZE metamaterial — produced via liquid laser ablation from recycled electronics in our Salt Lake City facility. The treatment bonds permanently to fibers during standard textile finishing (exhaust, pad-dry-cure, or spray application) without changing the fabric's hand, dye, drape, or breathability.",
-    techBody2: "FUZE is non-leaching by design. Bacterial reduction happens through direct physical contact between bacterial cells and the bonded FUZE metamaterial on the fiber surface — there's no chemistry released into wash water, no PFAS, no binders, no curing chemistry. The posture sits FUZE on the right side of every regulatory tailwind (Texas AG PFAS investigations, California SB-707).",
-    techBody3: "Treatment tiers: F1 Full Spectrum (1.0 mg/kg, 100 washes validated) · F2 Advanced (0.75 mg/kg, 75 washes) · F3 Core (0.5 mg/kg, 50 washes) · F4 Foundation (0.25 mg/kg, 25 washes). Wash counts are documented through independent-lab AATCC 100 + ISO 20743 testing, published on request.",
+    techBody1:
+      "FUZE is a proprietary antimicrobial textile treatment built around FUZE metamaterial — produced via liquid laser ablation from recycled electronics in our Salt Lake City facility. The treatment bonds permanently to fibers during standard textile finishing (exhaust, pad-dry-cure, or spray application) without changing the fabric's hand, dye, drape, or breathability.",
+    techBody2:
+      "FUZE is non-leaching by design. Bacterial reduction happens through direct physical contact between bacterial cells and the bonded FUZE metamaterial on the fiber surface — there's no chemistry released into wash water, no PFAS, no binders, no curing chemistry. The posture sits FUZE on the right side of every regulatory tailwind (Texas AG PFAS investigations, California SB-707).",
+    techBody3:
+      "Treatment tiers: F1 Full Spectrum (1.0 mg/kg) · F2 Advanced (0.75 mg/kg) · F3 Core (0.5 mg/kg) · F4 Foundation (0.25 mg/kg). Every level attaches permanently to the fiber; the level sets the loading on the fabric, not a number of washes. Independent-lab AATCC 100 and ISO 20743 reports on washed fabric are available on request.",
     certsTitle: "Certifications",
     certEpaTitle: "EPA registered (federal)",
-    certEpaBody: "FUZE chemistry is registered with the U.S. Environmental Protection Agency as an antimicrobial pesticide.",
+    certEpaBody:
+      "FUZE chemistry is registered with the U.S. Environmental Protection Agency as an antimicrobial pesticide.",
     certCaEpaTitle: "California EPA approved (Q1 2026)",
-    certCaEpaBody: "Cleared for activewear, baby/kids textiles, and healthcare use cases under California's stricter regime.",
+    certCaEpaBody:
+      "Cleared for activewear, baby/kids textiles, and healthcare use cases under California's stricter regime.",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
     certOekoBody: "Certified safe for direct skin contact — including baby and intimate apparel.",
     certBluesignTitle: "bluesign® approved",
-    certBluesignBody: "Chemistry verified safe for workers, consumers, and the environment under bluesign criteria.",
+    certBluesignBody:
+      "Chemistry verified safe for workers, consumers, and the environment under bluesign criteria.",
     certPfasTitle: "PFAS-free",
-    certPfasBody: "Zero per- and polyfluoroalkyl substances anywhere in the formulation. ទេ binders, no curing aids.",
+    certPfasBody:
+      "Zero per- and polyfluoroalkyl substances anywhere in the formulation. ទេ binders, no curing aids.",
     certStandardsTitle: "Standards validated",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — third-party reports available on request.",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — third-party reports available on request.",
     standardsTitle: "ការសាកល្បង standards",
-    standardsBody: "Antimicrobial performance for textiles isn't a single number — it depends heavily on which standard you ran the test on, and whether that standard fits the chemistry. Here's how FUZE maps onto the methods.",
+    standardsBody:
+      "Antimicrobial performance for textiles isn't a single number — it depends heavily on which standard you ran the test on, and whether that standard fits the chemistry. Here's how FUZE maps onto the methods.",
     jabTitle: "Why we lead with ASTM E2149",
-    jabBody: "We test on ASTM E2149 because it's the test designed for non-leaching antimicrobials. Competitor chemistries that rely on AATCC 100 do so because AATCC 100's stacked-layer geometry helps leaching ions saturate the inter-layer space — the test favors leaching by construction. FUZE doesn't leach, by design. Meet us on the right test.",
-    jabFootnote: "(Competitor attribution: the layered-test caveat applies to silver-ion, silver-chloride, and quat-based finishers — not to FUZE.)",
+    jabBody:
+      "We test on ASTM E2149 because it's the test designed for non-leaching antimicrobials. Competitor chemistries that rely on AATCC 100 do so because AATCC 100's stacked-layer geometry helps leaching ions saturate the inter-layer space — the test favors leaching by construction. FUZE doesn't leach, by design. Meet us on the right test.",
+    jabFootnote:
+      "(Competitor attribution: the layered-test caveat applies to silver-ion, silver-chloride, and quat-based finishers — not to FUZE.)",
     documentsTitle: "ឯកសារ",
     pressKitLink: "ឧបករណ៍សារព័ត៌មាន",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -7993,9 +8594,11 @@ const km: Translations = {
     summaryAmRows: "កំណត់ត្រាប្រឆាំងមីក្រូជីវសាស្ត្រ",
     summaryAliases: "ឈ្មោះក្លែងបាន​សិក្សា",
     unknownHeaderTitle: "ជួរឈរមិនបានផែនទី",
-    unknownHeaderBlurb: "ជួរឈរទាំងនេះមិនត្រូវបានស្គាល់។ តម្លៃត្រូវបានរក្សាជាកំណត់ចំណាំលើជួរក្រណាត់នីមួយៗ។",
+    unknownHeaderBlurb:
+      "ជួរឈរទាំងនេះមិនត្រូវបានស្គាល់។ តម្លៃត្រូវបានរក្សាជាកំណត់ចំណាំលើជួរក្រណាត់នីមួយៗ។",
     aliasesUnresolvedTitle: "ផែនទីរោងចក្រនីមួយៗទៅរោងចក្រដែលមាន",
-    aliasesUnresolvedBlurb: "យើងមិនអាចផ្គូផ្គងឈ្មោះរោងចក្រទាំងនេះ។ ជ្រើសរើសរោងចក្រដែលមាន ឬបង្កើតថ្មីមុនពេលប្រគល់។",
+    aliasesUnresolvedBlurb:
+      "យើងមិនអាចផ្គូផ្គងឈ្មោះរោងចក្រទាំងនេះ។ ជ្រើសរើសរោងចក្រដែលមាន ឬបង្កើតថ្មីមុនពេលប្រគល់។",
     aliasMillLabel: "ឈ្មោះរោងចក្រនៅក្នុង CSV",
     aliasFactoryPlaceholder: "ជ្រើសរើសរោងចក្រ…",
     aliasFactorySearch: "ស្វែងរករោងចក្រ",

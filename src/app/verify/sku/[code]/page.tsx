@@ -37,14 +37,13 @@ interface VerifyResponse {
   certifications?: { name: string; icon: string }[];
 }
 
-const APP_URL =
-  process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://fuzeatlas.com";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://fuzeatlas.com";
 
-const TIER_DESCRIPTIONS: Record<string, { name: string; washes: number }> = {
-  F1: { name: "Full Spectrum", washes: 100 },
-  F2: { name: "Advanced Performance", washes: 75 },
-  F3: { name: "Core Performance", washes: 50 },
-  F4: { name: "Essential Protection", washes: 25 },
+const TIER_DESCRIPTIONS: Record<string, { name: string }> = {
+  F1: { name: "Full Spectrum" },
+  F2: { name: "Advanced Performance" },
+  F3: { name: "Core Performance" },
+  F4: { name: "Essential Protection" },
 };
 
 function formatDate(iso: string | null): string {
@@ -94,9 +93,7 @@ export default async function VerifySkuPage({
         <div className="max-w-md w-full bg-white rounded-2xl shadow-md border border-slate-200 p-8 text-center">
           <div className="text-4xl mb-3">🤔</div>
           <h1 className="text-lg font-bold text-slate-900 mb-1">{T.errorTitle}</h1>
-          <p className="text-sm text-slate-600">
-            {T.errorBlurb}
-          </p>
+          <p className="text-sm text-slate-600">{T.errorBlurb}</p>
         </div>
       </div>
     );
@@ -110,7 +107,8 @@ export default async function VerifySkuPage({
           <div className="text-4xl mb-3">🔎</div>
           <h1 className="text-lg font-bold text-slate-900 mb-1">{T.notCertifiedTitle}</h1>
           <p className="text-sm text-slate-600 mb-4">
-            {T.notCertifiedBlurbPrefix} <span className="font-mono font-bold">{code}</span> {T.notCertifiedBlurbSuffix}
+            {T.notCertifiedBlurbPrefix} <span className="font-mono font-bold">{code}</span>{" "}
+            {T.notCertifiedBlurbSuffix}
           </p>
           <Link
             href="https://fuzefaq.com"
@@ -137,12 +135,8 @@ export default async function VerifySkuPage({
               <div className="text-[10px] uppercase tracking-widest font-bold text-emerald-200 mb-1">
                 {T.fuzeVerified}
               </div>
-              <h1 className="text-2xl sm:text-3xl font-black">
-                {T.pageTitle}
-              </h1>
-              <p className="text-sm text-emerald-100 mt-1">
-                {T.pageSubtitle}
-              </p>
+              <h1 className="text-2xl sm:text-3xl font-black">{T.pageTitle}</h1>
+              <p className="text-sm text-emerald-100 mt-1">{T.pageSubtitle}</p>
             </div>
             <span className="text-4xl shrink-0" aria-hidden="true">
               ✓
@@ -181,9 +175,7 @@ export default async function VerifySkuPage({
                 <p className="text-lg font-bold mt-0.5">
                   {fabric.tier}
                   {tierInfo && (
-                    <span className="text-emerald-200 font-normal ml-1">
-                      · {tierInfo.washes} {T.washClaimSuffix}
-                    </span>
+                    <span className="text-emerald-200 font-normal ml-1">· {tierInfo.name}</span>
                   )}
                 </p>
               </div>
@@ -193,9 +185,7 @@ export default async function VerifySkuPage({
                 <p className="text-[10px] uppercase tracking-wider text-emerald-200 font-bold">
                   {T.fuzeNumberLabel}
                 </p>
-                <p className="text-lg font-mono font-bold mt-0.5">
-                  FUZE-{fabric.fuzeNumber}
-                </p>
+                <p className="text-lg font-mono font-bold mt-0.5">FUZE-{fabric.fuzeNumber}</p>
               </div>
             )}
           </div>
@@ -212,9 +202,10 @@ export default async function VerifySkuPage({
               <span className="text-emerald-700">{T.testPassed}</span>
             </p>
             <p className="text-sm text-slate-600 mt-1">
-              {latestTest.labName ? `${T.validatedByPrefix} ${latestTest.labName}` : T.validatedByGeneric}
-              {latestTest.labCountry ? ` (${latestTest.labCountry})` : ""}
-              {" "}{T.validatedOn}{" "}
+              {latestTest.labName
+                ? `${T.validatedByPrefix} ${latestTest.labName}`
+                : T.validatedByGeneric}
+              {latestTest.labCountry ? ` (${latestTest.labCountry})` : ""} {T.validatedOn}{" "}
               <span className="font-semibold text-slate-900">
                 {formatDate(latestTest.testDate)}
               </span>
@@ -250,9 +241,7 @@ export default async function VerifySkuPage({
 
         {/* About strip */}
         <div className="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
-          <p className="text-sm text-slate-700">
-            {T.aboutBody}
-          </p>
+          <p className="text-sm text-slate-700">{T.aboutBody}</p>
           <Link
             href="https://fuzefaq.com"
             className="inline-block text-xs text-[#00b4c3] font-bold hover:underline mt-2"
@@ -261,9 +250,7 @@ export default async function VerifySkuPage({
           </Link>
         </div>
 
-        <p className="text-center text-[10px] text-slate-400 mt-6">
-          {T.footerAddress}
-        </p>
+        <p className="text-center text-[10px] text-slate-400 mt-6">{T.footerAddress}</p>
       </div>
     </div>
   );

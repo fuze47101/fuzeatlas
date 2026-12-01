@@ -23,14 +23,15 @@ export async function POST() {
           name: "Acme Clothing Company",
           customerType: "Enterprise",
           website: "https://acmeclothing.com",
-          backgroundInfo: "Leading sportswear and activewear brand with global distribution. Interested in antimicrobial treatment for their performance athletic line and hospitality uniform division.",
+          backgroundInfo:
+            "Leading sportswear and activewear brand with global distribution. Interested in antimicrobial treatment for their performance athletic line and hospitality uniform division.",
           dateOfInitialContact: new Date("2025-09-15"),
         },
       });
       // Update pipeline stage with raw SQL to avoid Prisma enum cache issues
       await prisma.$executeRawUnsafe(
         `UPDATE "Brand" SET "pipelineStage" = 'BRAND_TESTING' WHERE id = $1`,
-        brand.id
+        brand.id,
       );
     }
 
@@ -62,9 +63,27 @@ export async function POST() {
     if (existingContacts === 0) {
       await prisma.contact.createMany({
         data: [
-          { name: "Sarah Chen", email: "sarah.chen@acmeclothing.com", title: "Product Development Manager", phone: "+1-555-0101", brandId: brand.id },
-          { name: "James Rodriguez", email: "j.rodriguez@acmeclothing.com", title: "VP of Sourcing", phone: "+1-555-0102", brandId: brand.id },
-          { name: "Min Liu", email: "min.liu@acmeclothing.com", title: "Quality Assurance Director", phone: "+1-555-0103", brandId: brand.id },
+          {
+            name: "Sarah Chen",
+            email: "sarah.chen@acmeclothing.com",
+            title: "Product Development Manager",
+            phone: "+1-555-0101",
+            brandId: brand.id,
+          },
+          {
+            name: "James Rodriguez",
+            email: "j.rodriguez@acmeclothing.com",
+            title: "VP of Sourcing",
+            phone: "+1-555-0102",
+            brandId: brand.id,
+          },
+          {
+            name: "Min Liu",
+            email: "min.liu@acmeclothing.com",
+            title: "Quality Assurance Director",
+            phone: "+1-555-0103",
+            brandId: brand.id,
+          },
         ],
       });
     }
@@ -146,7 +165,8 @@ export async function POST() {
       const p1 = await prisma.project.create({
         data: {
           name: "Acme Performance Athletic Line — FUZE F2",
-          description: "Antimicrobial treatment for Acme's performance athletic wear collection including moisture-wicking shirts, shorts, and compression gear. Targeting F2 tier for 75-wash durability.",
+          description:
+            "Antimicrobial treatment for Acme's performance athletic wear collection including moisture-wicking shirts, shorts, and compression gear. Targeting the F2 level.",
           brandId: brand.id,
           stage: "TESTING",
           projectedValue: 85000,
@@ -159,7 +179,8 @@ export async function POST() {
       const p2 = await prisma.project.create({
         data: {
           name: "Acme Hospitality Uniforms — FUZE F1",
-          description: "Premium F1 treatment for hotel and restaurant uniform line. High durability requirement for industrial laundering.",
+          description:
+            "Premium F1 treatment for hotel and restaurant uniform line. High durability requirement for industrial laundering.",
           brandId: brand.id,
           stage: "SAMPLING",
           projectedValue: 120000,
@@ -240,7 +261,10 @@ export async function POST() {
         submissions.push(s);
       }
     } else {
-      submissions = await prisma.fabricSubmission.findMany({ where: { brandId: brand.id }, take: 5 });
+      submissions = await prisma.fabricSubmission.findMany({
+        where: { brandId: brand.id },
+        take: 5,
+      });
     }
 
     // ─── 7. Create test runs with results ─────────────────────────

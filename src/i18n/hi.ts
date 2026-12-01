@@ -88,7 +88,8 @@ const hi: Translations = {
     groupLabPortal: "लैब पोर्टल",
     allModules: "सभी मॉड्यूल (होम)",
     module: "मॉड्यूल",
-    pickModuleHint: "दाईं ओर के कार्ड से एक मॉड्यूल चुनें। साइडबार उस मॉड्यूल के टूल पर केंद्रित हो जाएगा। मॉड्यूल बदलने के लिए कभी भी \"होम\" दबाएं।",
+    pickModuleHint:
+      'दाईं ओर के कार्ड से एक मॉड्यूल चुनें। साइडबार उस मॉड्यूल के टूल पर केंद्रित हो जाएगा। मॉड्यूल बदलने के लिए कभी भी "होम" दबाएं।',
     viewAs: "के रूप में देखें...",
     exitViewAs: "देखना समाप्त करें",
     viewAsSwitching: "स्विच हो रहा है...",
@@ -207,8 +208,10 @@ const hi: Translations = {
     noBrands: "कोई ब्रांड नहीं",
     deleteBrand: "ब्रांड हटाएं",
     deleteConfirm: "{name} हटाएं?",
-    deleteHasRecords: "इस ब्रांड में {details} है। लिंक किए गए रिकॉर्ड होने पर हटाना विफल हो सकता है।",
-    deleteSafe: "इस ब्रांड में कोई लिंक किया गया रिकॉर्ड नहीं है और इसे सुरक्षित रूप से हटाया जा सकता है।",
+    deleteHasRecords:
+      "इस ब्रांड में {details} है। लिंक किए गए रिकॉर्ड होने पर हटाना विफल हो सकता है।",
+    deleteSafe:
+      "इस ब्रांड में कोई लिंक किया गया रिकॉर्ड नहीं है और इसे सुरक्षित रूप से हटाया जा सकता है।",
     adminCode: "एडमिन कोड",
     adminCodePlaceholder: "पुष्टि के लिए एडमिन कोड दर्ज करें",
     brandName: "ब्रांड का नाम",
@@ -233,7 +236,8 @@ const hi: Translations = {
     loading: "ब्रांड लोड हो रहे हैं...",
     hasLinkedRecords: "इस ब्रांड में",
     deleteMayFail: "लिंक किए गए रिकॉर्ड होने पर हटाना विफल हो सकता है।",
-    noLinkedRecords: "इस ब्रांड में कोई लिंक किया गया रिकॉर्ड नहीं है और इसे सुरक्षित रूप से हटाया जा सकता है।",
+    noLinkedRecords:
+      "इस ब्रांड में कोई लिंक किया गया रिकॉर्ड नहीं है और इसे सुरक्षित रूप से हटाया जा सकता है।",
     brandNameRequired: "ब्रांड का नाम आवश्यक है",
     createBrandFailed: "ब्रांड बनाने में विफल",
     notFound: "नहीं मिला",
@@ -565,7 +569,8 @@ const hi: Translations = {
   // ─── Research ───
   research: {
     title: "AI ब्रांड इंटेलिजेंस",
-    subtitle: "{name} पर AI-संचालित अनुसंधान — निर्णयकर्ता, कंपनी जानकारी और बिक्री के अवसर खोजता है",
+    subtitle:
+      "{name} पर AI-संचालित अनुसंधान — निर्णयकर्ता, कंपनी जानकारी और बिक्री के अवसर खोजता है",
     lastResearched: "अंतिम अनुसंधान: {date} को {time} बजे",
     runResearch: "अनुसंधान चलाएं",
     rerunResearch: "पुनः अनुसंधान चलाएं",
@@ -573,7 +578,8 @@ const hi: Translations = {
     saveContacts: "ब्रांड में संपर्क सहेजें",
     dualAiResearching: "Dual-AI {name} पर अनुसंधान कर रहा है...",
     readyToResearch: "{name} पर अनुसंधान के लिए तैयार",
-    readyDescription: "'अनुसंधान चलाएं' पर क्लिक करें ताकि AI इस ब्रांड का विश्लेषण करे और प्रमुख संपर्क, अवसर और बिक्री के कोण खोजे।",
+    readyDescription:
+      "'अनुसंधान चलाएं' पर क्लिक करें ताकि AI इस ब्रांड का विश्लेषण करे और प्रमुख संपर्क, अवसर और बिक्री के कोण खोजे।",
     companyOverview: "कंपनी अवलोकन",
     keyDecisionMakers: "प्रमुख निर्णयकर्ता",
     opportunityAnalysis: "अवसर विश्लेषण",
@@ -616,7 +622,8 @@ const hi: Translations = {
   // ─── CSV Ingest ───
   ingest: {
     title: "CSV इंजेस्ट",
-    subtitle: "CSV एक्सपोर्ट अपलोड करें। हम कपड़े बनाएंगे/अपडेट करेंगे, FUZE # होने पर सबमिशन बनाएंगे और ट्रेसेबिलिटी के लिए हर पंक्ति SourceRecord में सहेजेंगे।",
+    subtitle:
+      "CSV एक्सपोर्ट अपलोड करें। हम कपड़े बनाएंगे/अपडेट करेंगे, FUZE # होने पर सबमिशन बनाएंगे और ट्रेसेबिलिटी के लिए हर पंक्ति SourceRecord में सहेजेंगे।",
     sourceLabel: "स्रोत तालिका लेबल",
     sourcePlaceholder: "knack_fabrics / knack_tests_icp / etc",
     csvFile: "CSV फ़ाइल",
@@ -674,13 +681,16 @@ const hi: Translations = {
     signInBtn: "साइन इन",
     setupHelp: "यह पहला एडमिन अकाउंट बनाता है। आप बाद में सेटिंग्स से और उपयोगकर्ता जोड़ सकते हैं।",
     brandAccessTitle: "ब्रांड पार्टनर एक्सेस",
-    brandAccessDesc: "क्या आप एंटीमाइक्रोबियल टेक्सटाइल सॉल्यूशन खोज रहे हैं? अपने फैब्रिक, टेस्ट रिजल्ट देखने और FUZE प्रोग्राम प्रबंधित करने के लिए एक्सेस का अनुरोध करें।",
+    brandAccessDesc:
+      "क्या आप एंटीमाइक्रोबियल टेक्सटाइल सॉल्यूशन खोज रहे हैं? अपने फैब्रिक, टेस्ट रिजल्ट देखने और FUZE प्रोग्राम प्रबंधित करने के लिए एक्सेस का अनुरोध करें।",
     requestBrandAccess: "ब्रांड एक्सेस का अनुरोध करें",
     factoryAccessTitle: "फैक्ट्री / मिल एक्सेस",
-    factoryAccessDesc: "क्या आप टेक्सटाइल मिल या फैक्ट्री पार्टनर हैं? फैब्रिक सबमिट करने, FUZE टेस्टिंग का अनुरोध करने, रिजल्ट ट्रैक करने और उत्पादन प्रबंधित करने के लिए रजिस्टर करें।",
+    factoryAccessDesc:
+      "क्या आप टेक्सटाइल मिल या फैक्ट्री पार्टनर हैं? फैब्रिक सबमिट करने, FUZE टेस्टिंग का अनुरोध करने, रिजल्ट ट्रैक करने और उत्पादन प्रबंधित करने के लिए रजिस्टर करें।",
     requestFactoryAccess: "फैक्ट्री एक्सेस का अनुरोध करें",
     labAccessTitle: "ल्यबोरटोरी एक्सेस",
-    labAccessDesc: "क्या आप परीक्षण प्रयोगशाला हैं? अपना परीक्षण कैटलॉग, मूल्य प्रबंधित करने और FUZE ग्राहकों से परीक्षण अनुरोध प्राप्त करने के लिए रजिस्टर करें।",
+    labAccessDesc:
+      "क्या आप परीक्षण प्रयोगशाला हैं? अपना परीक्षण कैटलॉग, मूल्य प्रबंधित करने और FUZE ग्राहकों से परीक्षण अनुरोध प्राप्त करने के लिए रजिस्टर करें।",
     requestLabAccess: "लैब एक्सेस का अनुरोध करें",
     faqTitle: "FUZE FAQ और ज्ञान आधार",
     faqDesc: "FUZE एंटीमाइक्रोबियल तकनीक के बारे में प्रश्न हैं? हमारे ज्ञान आधार में खोजें।",
@@ -749,11 +759,241 @@ const hi: Translations = {
     notesPlaceholder: "आप अपनी कार्यक्रम आवश्यकताओं के बारे में और क्या बताना चाहेंगे...",
     footer: "FUZE Biotech Inc. · टेक्सटाइल इंटेलिजेंस प्लेटफ़ॉर्म",
   },
-  home: { goodMorning: "शुभ प्रभात", goodAfternoon: "शुभ दोपहर", goodEvening: "शुभ संध्या", subtitle: "शुरू करने के लिए मॉड्यूल चुनें। बाएं नेविगेशन स्वचालित रूप से चुने गए मॉड्यूल पर स्विच हो जाएगा।", quickJump: "त्वरित जंप", bizDev: "व्यवसाय विकास", bizDevBlurb: "Lead, ग्राहक, आउटरीच, राजस्व", salesPipeline: "बिक्री और पाइपलाइन", salesPipelineBlurb: "BD Wizard, अनुक्रम, ब्रांड पाइपलाइन, रूपांतरण, मूल्य", operations: "संचालन", operationsBlurb: "ऑर्डर, स्टॉक, शिपिंग, खपत", qualityLabs: "गुणवत्ता और प्रयोगशालाएं", qualityLabsBlurb: "कपड़ा, रेसिपी, परीक्षण, प्रमाणन", partners: "साझेदार", partnersBlurb: "ब्रांड, कारखाने, वितरक", resources: "संसाधन और दस्तावेज़", resourcesBlurb: "दस्तावेज़ लाइब्रेरी, SDS/TDS/COA, SOW, मूल्य", admin: "एडमिन", adminBlurb: "उपयोगकर्ता, सेटिंग्स, ऑडिट लॉग, अनुमतियां" },
-  modules: { bdWizard: "BD Wizard", bdSequences: "BD अनुक्रम", bdScoreboard: "BD स्कोरबोर्ड", bdFunnel: "BD फनल", bdCalendar: "BD कैलेंडर", bdPlaybooks: "BD प्लेबुक", brandPipeline: "ब्रांड पाइपलाइन", brandDiscovery: "ब्रांड खोज", contactHygiene: "संपर्क स्वच्छता", conversionTracking: "रूपांतरण ट्रैकिंग", pricingVolume: "मूल्य और मात्रा", invoices: "चालान", myTasks: "मेरे कार्य", meetings: "बैठकें", kpiDashboard: "KPI डैशबोर्ड", submissions: "जमाएं", tests: "परीक्षण", ordersDashboard: "ऑर्डर डैशबोर्ड", productionBatches: "उत्पादन बैच", worldwideInventory: "विश्वव्यापी स्टॉक", consumptionReorder: "खपत और पुनः ऑर्डर", distributorRestocks: "वितरक रिस्टॉक", sampleTracking: "नमूना ट्रैकिंग", shippingDocs: "शिपिंग दस्तावेज़", commandCenter: "कमांड सेंटर", supplyChainGlobe: "सप्लाई चेन ग्लोब", fabrics: "कपड़े", fabricIntake: "कपड़ा इनटेक", fuzeFabricLibrary: "FUZE कपड़ा लाइब्रेरी", recipeLibrary: "रेसिपी लाइब्रेरी", recipeCalculator: "रेसिपी कैलकुलेटर", recipeBenchSop: "रेसिपी बेंच SOP", icpSamplePrep: "ICP नमूना तैयारी", icpPrepSop: "ICP तैयारी SOP", testRequests: "परीक्षण अनुरोध", ongoingTests: "चल रहे परीक्षण", sampleTrials: "नमूना ट्रायल", testRepository: "परीक्षण रिपॉजिटरी", interLabVariance: "लैब विचलन", labReviewQueue: "लैब समीक्षा कतार", testCatalogPricing: "परीक्षण कैटलॉग और मूल्य", solarisIrTest: "Solaris IR परीक्षण (FZ-500)", brandPartners: "ब्रांड साझेदार", factories: "कारखाने", distributors: "वितरक", distributorDocuments: "वितरक दस्तावेज़", labs: "प्रयोगशालाएं", documentLibrary: "दस्तावेज़ लाइब्रेरी", productDocuments: "उत्पाद दस्तावेज़ (TDS/SDS/COA)", sows: "SOW", pricingCalculator: "मूल्य कैलकुलेटर", applicationCalculator: "अनुप्रयोग कैलकुलेटर", fuzeBasics: "FUZE मूल बातें", howFuzeWorks: "FUZE कैसे काम करता है", lifeCycleAnalysis: "जीवन चक्र विश्लेषण", testingValidation: "परीक्षण और सत्यापन", performanceStack: "प्रदर्शन (F1–F4)", fuzeStory: "FUZE कहानी", applicationMethods: "अनुप्रयोग विधियां", sustainabilityReport: "स्थिरता रिपोर्ट", pressKit: "प्रेस किट (एडमिन)", publicClaims: "सार्वजनिक दावे", complianceCertifications: "अनुपालन और प्रमाणन", marketLandscape: "बाजार परिदृश्य", weeklySummary: "साप्ताहिक सारांश", weeklyExecReview: "साप्ताहिक कार्यकारी समीक्षा", fuzeAiFaq: "FUZE AI FAQ", myProfile: "मेरी प्रोफ़ाइल", notifications: "सूचनाएं", userManagement: "उपयोगकर्ता प्रबंधन", accessRequests: "एक्सेस अनुरोध", availabilitySettings: "उपलब्धता सेटिंग्स", exchangeRates: "विनिमय दरें", emailTemplates: "ईमेल टेम्पलेट", auditLog: "ऑडिट लॉग", orders: "ऑर्डर", pipeline: "पाइपलाइन", documents: "दस्तावेज़", education: "शिक्षा", testResults: "परीक्षण परिणाम", contacts: "संपर्क", documentCenter: "दस्तावेज़ केंद्र", bookMeeting: "बैठक बुक करें", factorySearch: "कारखाना खोज", pricingEnvironment: "मूल्य और पर्यावरण", sustainability: "स्थिरता", esgImpactReport: "ESG प्रभाव रिपोर्ट", submitFabric: "कपड़ा जमा करें", fabricsAndSubmissions: "कपड़े और जमा", uploadTestReport: "परीक्षण रिपोर्ट अपलोड", requestTest: "परीक्षण अनुरोध", myRequests: "मेरे अनुरोध", orderFuze: "FUZE ऑर्डर", pricing: "मूल्य", restockFromFuze: "FUZE से रिस्टॉक", factoryOrders: "कारखाना ऑर्डर", subDistributorOrders: "सब-वितरक ऑर्डर", inventoryPricing: "स्टॉक और मूल्य", fabricPortfolio: "कपड़ा पोर्टफोलियो", applyForTest: "परीक्षण के लिए आवेदन", testReports: "परीक्षण रिपोर्ट", brandPipelineLeads: "ब्रांड पाइपलाइन (Lead)", recipeSearch: "रेसिपी खोज", testCatalog: "परीक्षण कैटलॉग", uploadReports: "रिपोर्ट अपलोड", uploadHistory: "अपलोड इतिहास", formsAndDocuments: "फॉर्म और दस्तावेज़", labProfile: "लैब प्रोफ़ाइल" },
-  accounts: { title: "खाते", subtitle: "Lead चरण से आगे बढ़े ब्रांड — प्रस्तुति प्राप्त, परीक्षण में, उत्पादन में या मौजूदा ग्राहक।", searchPlaceholder: "नाम या संपर्क से खाता खोजें…", empty: "इस दृश्य में अभी कोई खाता नहीं", emptyBlurb: "ब्रांड LEAD से PRESENTATION या बाद के चरण में जाने पर खाते दिखते हैं।", backToPipeline: "ब्रांड पाइपलाइन पर जाएं", backToLead: "← Lead पर वापस", stagePresentation: "प्रस्तुति", stageBrandTesting: "ब्रांड परीक्षण", stageFactoryOnboarding: "कारखाना ऑनबोर्डिंग", stageFactoryTesting: "कारखाना परीक्षण", stageProduction: "उत्पादन", stageBrandExpansion: "पुनः कनेक्ट", stageCustomerWon: "ग्राहक जीता" },
-  ordersDashboard: { title: "ऑर्डर डैशबोर्ड", subtitle: "FUZE ऑर्डर पाइपलाइन का वैश्विक दृश्य — कारखाना ऑर्डर, वितरक रिस्टॉक, खपत और स्टॉक।", activeOrders: "सक्रिय ऑर्डर", pendingApproval: "अनुमोदन प्रतीक्षित", shippedWeek: "इस सप्ताह भेजा", shippedMonth: "भेजा (30 दिन)", consumed: "खपत (30 दिन)", fabricTreated: "कपड़ा उपचारित", openPipeline: "खुली पाइपलाइन", litersInFlight: "L रास्ते में", distributorStock: "वितरक स्टॉक", globalWarehouses: "वैश्विक गोदाम", restockOpen: "खुले रिस्टॉक ऑर्डर", lowStock: "कम स्टॉक वाले वितरक", belowReorder: "पुनः ऑर्डर बिंदु के नीचे", byStatus: "स्थिति के अनुसार ऑर्डर", weeklyVolume: "साप्ताहिक शिपिंग मात्रा (पिछले 8 सप्ताह)", barHeightHint: "बार की ऊंचाई = भेजे गए लीटर", topFactories: "शीर्ष कारखाने (90 दिन)", topBrands: "शीर्ष ब्रांड (90 दिन)", attention: "ध्यान देने योग्य ऑर्डर", restockInFlight: "रास्ते में रिस्टॉक", recentEvents: "हाल की जीवनचक्र घटनाएं", statusDraft: "मसौदा", statusQuoted: "उद्धृत", statusPendingApproval: "अनुमोदन प्रतीक्षित", statusApproved: "अनुमोदित", statusProcessing: "प्रक्रिया में", statusShipped: "भेजा", statusDelivered: "वितरित", statusCancelled: "रद्द", noFactoryOrders: "पिछले 90 दिनों में कोई कारखाना ऑर्डर नहीं।", noBrandAllocations: "पिछले 90 दिनों में कोई ब्रांड आवंटन नहीं।", noActionable: "कोई खुला ऑर्डर नहीं। 🎉", aboveReorder: "सभी वितरक पुनः ऑर्डर बिंदु से ऊपर हैं। ✓", noRestockInFlight: "कोई खुला रिस्टॉक ऑर्डर नहीं।", noRecentEvents: "कोई हाल की घटना नहीं।", ordersWord: "ऑर्डर", colOrder: "ऑर्डर", colFactory: "कारखाना", colBrand: "ब्रांड", colVolume: "मात्रा", colValue: "मूल्य", colDistributor: "वितरक", colStatus: "स्थिति", tagsSuffix: "टैग", directUSA: "USA सीधे", reorderAtPrefix: "पुनः ऑर्डर", loadContext: "ऑर्डर डैशबोर्ड लोड", loadFailed: "ऑर्डर डैशबोर्ड लोड नहीं हुआ", networkError: "ऑर्डर डैशबोर्ड लोड करते समय नेटवर्क त्रुटि।", noData: "कोई डेटा वापस नहीं आया।" },
-  distributorRestockAdmin: { title: "वितरक रिस्टॉक प्रबंधन", subtitle: "FUZE → वितरक मूल्य, स्टॉक स्तर और ऑर्डर पूर्ति", activeDistributors: "सक्रिय वितरक", openOrders: "खुले ऑर्डर", distributorStockGlobal: "वितरक स्टॉक (वैश्विक)", openOrderSingular: "खुला ऑर्डर", openOrderPlural: "खुले ऑर्डर", fuzePricing: "FUZE मूल्य", stockOnHand: "हाथ में स्टॉक", openOrdersHeader: "खुले ऑर्डर", edit: "संपादित", cancel: "रद्द", save: "सहेजें", pricePerL: "प्रति L मूल्य", pricingNotesPlaceholder: "मूल्य नोट (वैकल्पिक)", savePricing: "मूल्य सहेजें", noPricingSet: "⚠ मूल्य निर्धारित नहीं", perLiter: "/लीटर", litersPh: "लीटर", bottlesPh: "बोतलें", reorderAtPh: "पुनः ऑर्डर", saveInventory: "स्टॉक सहेजें", bottlesSuffix: "बोतलें", reorderAtPrefix: "पुनः ऑर्डर", lowFlag: "· कम", trackingLabel: "ट्रैकिंग:", cancelBtn: "रद्द", trackingNumPh: "ट्रैकिंग #", carrierPh: "वाहक (DHL, FedEx…)", markShipped: "भेजा गया चिह्नित करें" },
+  home: {
+    goodMorning: "शुभ प्रभात",
+    goodAfternoon: "शुभ दोपहर",
+    goodEvening: "शुभ संध्या",
+    subtitle:
+      "शुरू करने के लिए मॉड्यूल चुनें। बाएं नेविगेशन स्वचालित रूप से चुने गए मॉड्यूल पर स्विच हो जाएगा।",
+    quickJump: "त्वरित जंप",
+    bizDev: "व्यवसाय विकास",
+    bizDevBlurb: "Lead, ग्राहक, आउटरीच, राजस्व",
+    salesPipeline: "बिक्री और पाइपलाइन",
+    salesPipelineBlurb: "BD Wizard, अनुक्रम, ब्रांड पाइपलाइन, रूपांतरण, मूल्य",
+    operations: "संचालन",
+    operationsBlurb: "ऑर्डर, स्टॉक, शिपिंग, खपत",
+    qualityLabs: "गुणवत्ता और प्रयोगशालाएं",
+    qualityLabsBlurb: "कपड़ा, रेसिपी, परीक्षण, प्रमाणन",
+    partners: "साझेदार",
+    partnersBlurb: "ब्रांड, कारखाने, वितरक",
+    resources: "संसाधन और दस्तावेज़",
+    resourcesBlurb: "दस्तावेज़ लाइब्रेरी, SDS/TDS/COA, SOW, मूल्य",
+    admin: "एडमिन",
+    adminBlurb: "उपयोगकर्ता, सेटिंग्स, ऑडिट लॉग, अनुमतियां",
+  },
+  modules: {
+    bdWizard: "BD Wizard",
+    bdSequences: "BD अनुक्रम",
+    bdScoreboard: "BD स्कोरबोर्ड",
+    bdFunnel: "BD फनल",
+    bdCalendar: "BD कैलेंडर",
+    bdPlaybooks: "BD प्लेबुक",
+    brandPipeline: "ब्रांड पाइपलाइन",
+    brandDiscovery: "ब्रांड खोज",
+    contactHygiene: "संपर्क स्वच्छता",
+    conversionTracking: "रूपांतरण ट्रैकिंग",
+    pricingVolume: "मूल्य और मात्रा",
+    invoices: "चालान",
+    myTasks: "मेरे कार्य",
+    meetings: "बैठकें",
+    kpiDashboard: "KPI डैशबोर्ड",
+    submissions: "जमाएं",
+    tests: "परीक्षण",
+    ordersDashboard: "ऑर्डर डैशबोर्ड",
+    productionBatches: "उत्पादन बैच",
+    worldwideInventory: "विश्वव्यापी स्टॉक",
+    consumptionReorder: "खपत और पुनः ऑर्डर",
+    distributorRestocks: "वितरक रिस्टॉक",
+    sampleTracking: "नमूना ट्रैकिंग",
+    shippingDocs: "शिपिंग दस्तावेज़",
+    commandCenter: "कमांड सेंटर",
+    supplyChainGlobe: "सप्लाई चेन ग्लोब",
+    fabrics: "कपड़े",
+    fabricIntake: "कपड़ा इनटेक",
+    fuzeFabricLibrary: "FUZE कपड़ा लाइब्रेरी",
+    recipeLibrary: "रेसिपी लाइब्रेरी",
+    recipeCalculator: "रेसिपी कैलकुलेटर",
+    recipeBenchSop: "रेसिपी बेंच SOP",
+    icpSamplePrep: "ICP नमूना तैयारी",
+    icpPrepSop: "ICP तैयारी SOP",
+    testRequests: "परीक्षण अनुरोध",
+    ongoingTests: "चल रहे परीक्षण",
+    sampleTrials: "नमूना ट्रायल",
+    testRepository: "परीक्षण रिपॉजिटरी",
+    interLabVariance: "लैब विचलन",
+    labReviewQueue: "लैब समीक्षा कतार",
+    testCatalogPricing: "परीक्षण कैटलॉग और मूल्य",
+    solarisIrTest: "Solaris IR परीक्षण (FZ-500)",
+    brandPartners: "ब्रांड साझेदार",
+    factories: "कारखाने",
+    distributors: "वितरक",
+    distributorDocuments: "वितरक दस्तावेज़",
+    labs: "प्रयोगशालाएं",
+    documentLibrary: "दस्तावेज़ लाइब्रेरी",
+    productDocuments: "उत्पाद दस्तावेज़ (TDS/SDS/COA)",
+    sows: "SOW",
+    pricingCalculator: "मूल्य कैलकुलेटर",
+    applicationCalculator: "अनुप्रयोग कैलकुलेटर",
+    fuzeBasics: "FUZE मूल बातें",
+    howFuzeWorks: "FUZE कैसे काम करता है",
+    lifeCycleAnalysis: "जीवन चक्र विश्लेषण",
+    testingValidation: "परीक्षण और सत्यापन",
+    performanceStack: "प्रदर्शन (F1–F4)",
+    fuzeStory: "FUZE कहानी",
+    applicationMethods: "अनुप्रयोग विधियां",
+    sustainabilityReport: "स्थिरता रिपोर्ट",
+    pressKit: "प्रेस किट (एडमिन)",
+    publicClaims: "सार्वजनिक दावे",
+    complianceCertifications: "अनुपालन और प्रमाणन",
+    marketLandscape: "बाजार परिदृश्य",
+    weeklySummary: "साप्ताहिक सारांश",
+    weeklyExecReview: "साप्ताहिक कार्यकारी समीक्षा",
+    fuzeAiFaq: "FUZE AI FAQ",
+    myProfile: "मेरी प्रोफ़ाइल",
+    notifications: "सूचनाएं",
+    userManagement: "उपयोगकर्ता प्रबंधन",
+    accessRequests: "एक्सेस अनुरोध",
+    availabilitySettings: "उपलब्धता सेटिंग्स",
+    exchangeRates: "विनिमय दरें",
+    emailTemplates: "ईमेल टेम्पलेट",
+    auditLog: "ऑडिट लॉग",
+    orders: "ऑर्डर",
+    pipeline: "पाइपलाइन",
+    documents: "दस्तावेज़",
+    education: "शिक्षा",
+    testResults: "परीक्षण परिणाम",
+    contacts: "संपर्क",
+    documentCenter: "दस्तावेज़ केंद्र",
+    bookMeeting: "बैठक बुक करें",
+    factorySearch: "कारखाना खोज",
+    pricingEnvironment: "मूल्य और पर्यावरण",
+    sustainability: "स्थिरता",
+    esgImpactReport: "ESG प्रभाव रिपोर्ट",
+    submitFabric: "कपड़ा जमा करें",
+    fabricsAndSubmissions: "कपड़े और जमा",
+    uploadTestReport: "परीक्षण रिपोर्ट अपलोड",
+    requestTest: "परीक्षण अनुरोध",
+    myRequests: "मेरे अनुरोध",
+    orderFuze: "FUZE ऑर्डर",
+    pricing: "मूल्य",
+    restockFromFuze: "FUZE से रिस्टॉक",
+    factoryOrders: "कारखाना ऑर्डर",
+    subDistributorOrders: "सब-वितरक ऑर्डर",
+    inventoryPricing: "स्टॉक और मूल्य",
+    fabricPortfolio: "कपड़ा पोर्टफोलियो",
+    applyForTest: "परीक्षण के लिए आवेदन",
+    testReports: "परीक्षण रिपोर्ट",
+    brandPipelineLeads: "ब्रांड पाइपलाइन (Lead)",
+    recipeSearch: "रेसिपी खोज",
+    testCatalog: "परीक्षण कैटलॉग",
+    uploadReports: "रिपोर्ट अपलोड",
+    uploadHistory: "अपलोड इतिहास",
+    formsAndDocuments: "फॉर्म और दस्तावेज़",
+    labProfile: "लैब प्रोफ़ाइल",
+  },
+  accounts: {
+    title: "खाते",
+    subtitle:
+      "Lead चरण से आगे बढ़े ब्रांड — प्रस्तुति प्राप्त, परीक्षण में, उत्पादन में या मौजूदा ग्राहक।",
+    searchPlaceholder: "नाम या संपर्क से खाता खोजें…",
+    empty: "इस दृश्य में अभी कोई खाता नहीं",
+    emptyBlurb: "ब्रांड LEAD से PRESENTATION या बाद के चरण में जाने पर खाते दिखते हैं।",
+    backToPipeline: "ब्रांड पाइपलाइन पर जाएं",
+    backToLead: "← Lead पर वापस",
+    stagePresentation: "प्रस्तुति",
+    stageBrandTesting: "ब्रांड परीक्षण",
+    stageFactoryOnboarding: "कारखाना ऑनबोर्डिंग",
+    stageFactoryTesting: "कारखाना परीक्षण",
+    stageProduction: "उत्पादन",
+    stageBrandExpansion: "पुनः कनेक्ट",
+    stageCustomerWon: "ग्राहक जीता",
+  },
+  ordersDashboard: {
+    title: "ऑर्डर डैशबोर्ड",
+    subtitle: "FUZE ऑर्डर पाइपलाइन का वैश्विक दृश्य — कारखाना ऑर्डर, वितरक रिस्टॉक, खपत और स्टॉक।",
+    activeOrders: "सक्रिय ऑर्डर",
+    pendingApproval: "अनुमोदन प्रतीक्षित",
+    shippedWeek: "इस सप्ताह भेजा",
+    shippedMonth: "भेजा (30 दिन)",
+    consumed: "खपत (30 दिन)",
+    fabricTreated: "कपड़ा उपचारित",
+    openPipeline: "खुली पाइपलाइन",
+    litersInFlight: "L रास्ते में",
+    distributorStock: "वितरक स्टॉक",
+    globalWarehouses: "वैश्विक गोदाम",
+    restockOpen: "खुले रिस्टॉक ऑर्डर",
+    lowStock: "कम स्टॉक वाले वितरक",
+    belowReorder: "पुनः ऑर्डर बिंदु के नीचे",
+    byStatus: "स्थिति के अनुसार ऑर्डर",
+    weeklyVolume: "साप्ताहिक शिपिंग मात्रा (पिछले 8 सप्ताह)",
+    barHeightHint: "बार की ऊंचाई = भेजे गए लीटर",
+    topFactories: "शीर्ष कारखाने (90 दिन)",
+    topBrands: "शीर्ष ब्रांड (90 दिन)",
+    attention: "ध्यान देने योग्य ऑर्डर",
+    restockInFlight: "रास्ते में रिस्टॉक",
+    recentEvents: "हाल की जीवनचक्र घटनाएं",
+    statusDraft: "मसौदा",
+    statusQuoted: "उद्धृत",
+    statusPendingApproval: "अनुमोदन प्रतीक्षित",
+    statusApproved: "अनुमोदित",
+    statusProcessing: "प्रक्रिया में",
+    statusShipped: "भेजा",
+    statusDelivered: "वितरित",
+    statusCancelled: "रद्द",
+    noFactoryOrders: "पिछले 90 दिनों में कोई कारखाना ऑर्डर नहीं।",
+    noBrandAllocations: "पिछले 90 दिनों में कोई ब्रांड आवंटन नहीं।",
+    noActionable: "कोई खुला ऑर्डर नहीं। 🎉",
+    aboveReorder: "सभी वितरक पुनः ऑर्डर बिंदु से ऊपर हैं। ✓",
+    noRestockInFlight: "कोई खुला रिस्टॉक ऑर्डर नहीं।",
+    noRecentEvents: "कोई हाल की घटना नहीं।",
+    ordersWord: "ऑर्डर",
+    colOrder: "ऑर्डर",
+    colFactory: "कारखाना",
+    colBrand: "ब्रांड",
+    colVolume: "मात्रा",
+    colValue: "मूल्य",
+    colDistributor: "वितरक",
+    colStatus: "स्थिति",
+    tagsSuffix: "टैग",
+    directUSA: "USA सीधे",
+    reorderAtPrefix: "पुनः ऑर्डर",
+    loadContext: "ऑर्डर डैशबोर्ड लोड",
+    loadFailed: "ऑर्डर डैशबोर्ड लोड नहीं हुआ",
+    networkError: "ऑर्डर डैशबोर्ड लोड करते समय नेटवर्क त्रुटि।",
+    noData: "कोई डेटा वापस नहीं आया।",
+  },
+  distributorRestockAdmin: {
+    title: "वितरक रिस्टॉक प्रबंधन",
+    subtitle: "FUZE → वितरक मूल्य, स्टॉक स्तर और ऑर्डर पूर्ति",
+    activeDistributors: "सक्रिय वितरक",
+    openOrders: "खुले ऑर्डर",
+    distributorStockGlobal: "वितरक स्टॉक (वैश्विक)",
+    openOrderSingular: "खुला ऑर्डर",
+    openOrderPlural: "खुले ऑर्डर",
+    fuzePricing: "FUZE मूल्य",
+    stockOnHand: "हाथ में स्टॉक",
+    openOrdersHeader: "खुले ऑर्डर",
+    edit: "संपादित",
+    cancel: "रद्द",
+    save: "सहेजें",
+    pricePerL: "प्रति L मूल्य",
+    pricingNotesPlaceholder: "मूल्य नोट (वैकल्पिक)",
+    savePricing: "मूल्य सहेजें",
+    noPricingSet: "⚠ मूल्य निर्धारित नहीं",
+    perLiter: "/लीटर",
+    litersPh: "लीटर",
+    bottlesPh: "बोतलें",
+    reorderAtPh: "पुनः ऑर्डर",
+    saveInventory: "स्टॉक सहेजें",
+    bottlesSuffix: "बोतलें",
+    reorderAtPrefix: "पुनः ऑर्डर",
+    lowFlag: "· कम",
+    trackingLabel: "ट्रैकिंग:",
+    cancelBtn: "रद्द",
+    trackingNumPh: "ट्रैकिंग #",
+    carrierPh: "वाहक (DHL, FedEx…)",
+    markShipped: "भेजा गया चिह्नित करें",
+  },
   distributorPortal: {
     crumb: "वितरक पोर्टल",
     landing: {
@@ -843,8 +1083,7 @@ const hi: Translations = {
     restock: {
       crumbCurrent: "पुनः स्टॉक",
       pageTitle: "FUZE से पुनः स्टॉक",
-      pageSubtitle:
-        "साल्ट लेक सिटी में FUZE डायरेक्ट से कारबॉय, गेलॉर्ड या कंटेनर ऑर्डर करें।",
+      pageSubtitle: "साल्ट लेक सिटी में FUZE डायरेक्ट से कारबॉय, गेलॉर्ड या कंटेनर ऑर्डर करें।",
     },
     restockNew: {
       crumbCurrent: "नया",
@@ -866,8 +1105,7 @@ const hi: Translations = {
     fabricsList: {
       crumbCurrent: "फैब्रिक",
       pageTitle: "परीक्षित फैब्रिक",
-      pageSubtitle:
-        "हर फैब्रिक जो आपके वितरक पाइपलाइन से गुज़रा है — जमा, उपचार, परीक्षण।",
+      pageSubtitle: "हर फैब्रिक जो आपके वितरक पाइपलाइन से गुज़रा है — जमा, उपचार, परीक्षण।",
     },
     inventoryView: {
       crumbCurrent: "इन्वेंट्री",
@@ -883,8 +1121,7 @@ const hi: Translations = {
     documentsPage: {
       crumbCurrent: "दस्तावेज़",
       pageTitle: "दस्तावेज़",
-      pageSubtitle:
-        "अनुपालन पैक, C of A, BOL, सीमा शुल्क और आयात/निर्यात दस्तावेज़।",
+      pageSubtitle: "अनुपालन पैक, C of A, BOL, सीमा शुल्क और आयात/निर्यात दस्तावेज़।",
     },
     testRequestPage: {
       crumbCurrent: "परीक्षण के लिए आवेदन करें",
@@ -931,9 +1168,75 @@ const hi: Translations = {
         "टीम के साथियों को आमंत्रित करें, भूमिकाओं का प्रबंधन करें, और छोड़ने वाले सदस्यों के लिए पहुँच रद्द करें।",
     },
   },
-  restock: { title: "FUZE से रिस्टॉक", subtitle: "Salt Lake City मुख्यालय से सीधे FUZE उत्पाद ऑर्डर करें", yourPrice: "आपका FUZE मूल्य", perLiter: "प्रति लीटर", fobSlc: "FOB Salt Lake City", pricingNotSet: "मूल्य निर्धारित नहीं", pricingNotSetBlurb: "मूल्य सेट करने के लिए andrew@fuze47.com पर संपर्क करें", newOrder: "नया रिस्टॉक ऑर्डर", selectUnit: "इकाई प्रकार चुनें", quantity: "मात्रा", shipTo: "पंजीकृत पते पर भेजें", notes: "नोट (वैकल्पिक)", submit: "अनुमोदन के लिए ऑर्डर जमा करें", pricingRequired: "मूल्य निर्धारित नहीं — FUZE HQ से संपर्क करें", summary: "ऑर्डर सारांश", total: "कुल", history: "ऑर्डर इतिहास", noOrders: "अभी कोई रिस्टॉक ऑर्डर नहीं", confirmReceipt: "प्राप्ति की पुष्टि करें", unitCarboy: "कैरबॉय", unitGaylord: "Gaylord", unit20: "20' कंटेनर", unit40: "40' कंटेनर", internationalMin: "अंतर्राष्ट्रीय वितरक: न्यूनतम 1 Gaylord (32 कैरबॉय / 608 L)", noShelfLife: "FUZE की कोई समाप्ति तिथि नहीं — असीमित समय स्टॉक", everyShipment: "हर शिपमेंट में QR के माध्यम से SDS और COA शामिल", leadTime: "उत्पादन समय: आमतौर पर 10-14 दिन" },
-  batches: { title: "उत्पादन बैच", subtitle: "प्रत्येक बैच को एक QR स्टिकर डिज़ाइन दिया जाता है जो उस बैच के प्रत्येक 19 L कैरबॉय पर समान रूप से मुद्रित और लगाया जाता है।", newBatch: "+ नया बैच", logNew: "नया उत्पादन बैच लॉग करें", productionDate: "उत्पादन तिथि", volumeProduced: "उत्पादित मात्रा (L)", bottles: "बोतलें (19 L)", concentration: "सांद्रता (mg/L)", coaUrl: "COA URL (निर्माण समय वैकल्पिक)", qcPassed: "QC पास", qcFailed: "QC विफल", coaAttached: "COA संलग्न", coaPending: "COA प्रतीक्षित", ordersFilled: "ऑर्डर पूरे", totalScans: "कुल स्कैन", stickerQr: "QR स्टिकर", downloadPng: "PNG डाउनलोड", editUpload: "संपादित / COA अपलोड", empty: "अभी कोई बैच लॉग नहीं", emptyHint: "प्रत्येक उत्पादन को यहां लॉग करें।" },
-  verify: { authRequired: "Atlas साइन-इन आवश्यक", authBlurb: "विवरण — COA, TDS, SDS सहित — केवल Atlas उपयोगकर्ताओं के लिए उपलब्ध।", logIn: "Atlas लॉग इन →", noAccountBlurb: "खाता नहीं? संपर्क", notFoundTitle: "बैच नहीं मिला", returnToAtlas: "Atlas पर वापस →", batchVerification: "बैच सत्यापन", produced: "उत्पादित", batchDetails: "बैच विवरण", bottlesFilled: "भरी बोतलें", documents: "दस्तावेज़", coa: "विश्लेषण प्रमाणपत्र (COA)", coaBlurb: "इस बैच की विनिर्देश सत्यापन", coaPendingNote: "इस बैच के लिए विश्लेषण प्रमाणपत्र अभी अपलोड नहीं किया गया।", noDocs: "TDS / SDS अभी अपलोड नहीं किए गए। एडमिन उत्पाद दस्तावेज़ में जोड़ सकते हैं।" },
+  restock: {
+    title: "FUZE से रिस्टॉक",
+    subtitle: "Salt Lake City मुख्यालय से सीधे FUZE उत्पाद ऑर्डर करें",
+    yourPrice: "आपका FUZE मूल्य",
+    perLiter: "प्रति लीटर",
+    fobSlc: "FOB Salt Lake City",
+    pricingNotSet: "मूल्य निर्धारित नहीं",
+    pricingNotSetBlurb: "मूल्य सेट करने के लिए andrew@fuze47.com पर संपर्क करें",
+    newOrder: "नया रिस्टॉक ऑर्डर",
+    selectUnit: "इकाई प्रकार चुनें",
+    quantity: "मात्रा",
+    shipTo: "पंजीकृत पते पर भेजें",
+    notes: "नोट (वैकल्पिक)",
+    submit: "अनुमोदन के लिए ऑर्डर जमा करें",
+    pricingRequired: "मूल्य निर्धारित नहीं — FUZE HQ से संपर्क करें",
+    summary: "ऑर्डर सारांश",
+    total: "कुल",
+    history: "ऑर्डर इतिहास",
+    noOrders: "अभी कोई रिस्टॉक ऑर्डर नहीं",
+    confirmReceipt: "प्राप्ति की पुष्टि करें",
+    unitCarboy: "कैरबॉय",
+    unitGaylord: "Gaylord",
+    unit20: "20' कंटेनर",
+    unit40: "40' कंटेनर",
+    internationalMin: "अंतर्राष्ट्रीय वितरक: न्यूनतम 1 Gaylord (32 कैरबॉय / 608 L)",
+    noShelfLife: "FUZE की कोई समाप्ति तिथि नहीं — असीमित समय स्टॉक",
+    everyShipment: "हर शिपमेंट में QR के माध्यम से SDS और COA शामिल",
+    leadTime: "उत्पादन समय: आमतौर पर 10-14 दिन",
+  },
+  batches: {
+    title: "उत्पादन बैच",
+    subtitle:
+      "प्रत्येक बैच को एक QR स्टिकर डिज़ाइन दिया जाता है जो उस बैच के प्रत्येक 19 L कैरबॉय पर समान रूप से मुद्रित और लगाया जाता है।",
+    newBatch: "+ नया बैच",
+    logNew: "नया उत्पादन बैच लॉग करें",
+    productionDate: "उत्पादन तिथि",
+    volumeProduced: "उत्पादित मात्रा (L)",
+    bottles: "बोतलें (19 L)",
+    concentration: "सांद्रता (mg/L)",
+    coaUrl: "COA URL (निर्माण समय वैकल्पिक)",
+    qcPassed: "QC पास",
+    qcFailed: "QC विफल",
+    coaAttached: "COA संलग्न",
+    coaPending: "COA प्रतीक्षित",
+    ordersFilled: "ऑर्डर पूरे",
+    totalScans: "कुल स्कैन",
+    stickerQr: "QR स्टिकर",
+    downloadPng: "PNG डाउनलोड",
+    editUpload: "संपादित / COA अपलोड",
+    empty: "अभी कोई बैच लॉग नहीं",
+    emptyHint: "प्रत्येक उत्पादन को यहां लॉग करें।",
+  },
+  verify: {
+    authRequired: "Atlas साइन-इन आवश्यक",
+    authBlurb: "विवरण — COA, TDS, SDS सहित — केवल Atlas उपयोगकर्ताओं के लिए उपलब्ध।",
+    logIn: "Atlas लॉग इन →",
+    noAccountBlurb: "खाता नहीं? संपर्क",
+    notFoundTitle: "बैच नहीं मिला",
+    returnToAtlas: "Atlas पर वापस →",
+    batchVerification: "बैच सत्यापन",
+    produced: "उत्पादित",
+    batchDetails: "बैच विवरण",
+    bottlesFilled: "भरी बोतलें",
+    documents: "दस्तावेज़",
+    coa: "विश्लेषण प्रमाणपत्र (COA)",
+    coaBlurb: "इस बैच की विनिर्देश सत्यापन",
+    coaPendingNote: "इस बैच के लिए विश्लेषण प्रमाणपत्र अभी अपलोड नहीं किया गया।",
+    noDocs: "TDS / SDS अभी अपलोड नहीं किए गए। एडमिन उत्पाद दस्तावेज़ में जोड़ सकते हैं।",
+  },
   factoryPortal: {
     crumb: "फैक्ट्री पोर्टल",
     welcomeBack: "वापसी पर स्वागत है",
@@ -1015,13 +1318,14 @@ const hi: Translations = {
       uploadFailed: "अपलोड विफल। कृपया पुनः प्रयास करें।",
       savedBanner: "✓ फ़ाइल अपलोड और सहेजी गई",
       savedBlurb:
-        "आपकी फ़ाइल सिस्टम में है। पार्सर विश्वास दिखाता है कि हम कितना डेटा स्वचालित रूप से निकाल सके — 0% पर भी, PDF सहेजी जाती है और एक एडमिन इसकी समीक्षा करेगा। यह तालिका में ⏳ \"समीक्षा लंबित\" लेबल के साथ दिखाई देगी।",
+        'आपकी फ़ाइल सिस्टम में है। पार्सर विश्वास दिखाता है कि हम कितना डेटा स्वचालित रूप से निकाल सके — 0% पर भी, PDF सहेजी जाती है और एक एडमिन इसकी समीक्षा करेगा। यह तालिका में ⏳ "समीक्षा लंबित" लेबल के साथ दिखाई देगी।',
       parsedReport: "पार्स की गई रिपोर्ट",
       aiVisionBadge: "🧠 AI विज़न",
       aiVisionBlurb:
         "PDF में बहुत कम या कोई टेक्स्ट परत नहीं थी (इमेज स्कैन)। Claude AI विज़न ने दस्तावेज़ को सीधे पढ़ा और निम्नलिखित फ़ील्ड निकाले। ध्यान से समीक्षा करें — कम गुणवत्ता वाले स्कैन में निष्कर्षण संख्याओं को छोड़ या गलत व्याख्या कर सकता है।",
       confidence: "{count}% विश्वास",
-      lowConfidence: "कम विश्वास पार्स। प्रारूप अभी समर्थित नहीं हो सकता। एक एडमिन अपलोड की गई फ़ाइल की समीक्षा करेगा।",
+      lowConfidence:
+        "कम विश्वास पार्स। प्रारूप अभी समर्थित नहीं हो सकता। एक एडमिन अपलोड की गई फ़ाइल की समीक्षा करेगा।",
       fieldTestType: "परीक्षण प्रकार",
       fieldReportNumber: "रिपोर्ट #",
       fieldLab: "लैब",
@@ -1038,19 +1342,22 @@ const hi: Translations = {
       colLab: "लैब · तिथि",
       colAction: "क्रिया",
       statusPending: "⏳ समीक्षा लंबित",
-      statusPendingTitle: "सफलतापूर्वक सहेजा गया लेकिन पार्सर डेटा निकाल नहीं सका। एक एडमिन समीक्षा और लिंक करेगा।",
+      statusPendingTitle:
+        "सफलतापूर्वक सहेजा गया लेकिन पार्सर डेटा निकाल नहीं सका। एक एडमिन समीक्षा और लिंक करेगा।",
       statusConfirmed: "✓ पुष्टि की गई",
       unlinked: "अनलिंक्ड",
       washes: "{count} धुलाई",
       factoryLabel: "फैक्ट्री: {code}",
       download: "↓ डाउनलोड",
       awaitingReview: "एडमिन समीक्षा की प्रतीक्षा",
-      footerNote: "रिपोर्ट तब तक \"अनलिंक्ड\" दिखती हैं जब तक पार्सर उन्हें स्वचालित रूप से लिंक नहीं करता। यदि एक 24 घंटे से अधिक समय से लंबित है, तो {email} पर लिखें और हम मैन्युअल रूप से लिंक करेंगे।",
+      footerNote:
+        'रिपोर्ट तब तक "अनलिंक्ड" दिखती हैं जब तक पार्सर उन्हें स्वचालित रूप से लिंक नहीं करता। यदि एक 24 घंटे से अधिक समय से लंबित है, तो {email} पर लिखें और हम मैन्युअल रूप से लिंक करेंगे।',
     },
     network: {
       crumbCurrent: "ब्रांड नेटवर्क",
       pageTitle: "ब्रांड नेटवर्क",
-      pageSubtitle: "Atlas के माध्यम से आप जिन ब्रांडों की आपूर्ति करते हैं, साथ ही लंबित निमंत्रण। ब्रांड की आपूर्ति श्रृंखला में शामिल होने के लिए निमंत्रण स्वीकार करें।",
+      pageSubtitle:
+        "Atlas के माध्यम से आप जिन ब्रांडों की आपूर्ति करते हैं, साथ ही लंबित निमंत्रण। ब्रांड की आपूर्ति श्रृंखला में शामिल होने के लिए निमंत्रण स्वीकार करें।",
       loading: "नेटवर्क लोड हो रहा है...",
       statBrands: "ब्रांड",
       statPending: "लंबित",
@@ -1072,7 +1379,8 @@ const hi: Translations = {
     specs: {
       crumbCurrent: "ब्रांड विनिर्देश",
       pageTitle: "ब्रांड विनिर्देश",
-      pageSubtitle: "हर ब्रांड जो आपकी फैक्ट्री से कपड़ा लेता है, उसके FUZE स्तर और ICP कैडेंस आवश्यकताओं के साथ। प्रत्येक ब्रांड क्या अपेक्षा करता है उसके लिए संदर्भ पत्र के रूप में उपयोग करें।",
+      pageSubtitle:
+        "हर ब्रांड जो आपकी फैक्ट्री से कपड़ा लेता है, उसके FUZE स्तर और ICP कैडेंस आवश्यकताओं के साथ। प्रत्येक ब्रांड क्या अपेक्षा करता है उसके लिए संदर्भ पत्र के रूप में उपयोग करें।",
       loading: "विनिर्देश लोड हो रहे हैं...",
       noBrands: "अभी तक कोई विनिर्देश नहीं — कोई ब्रांड वर्तमान में इस फैक्ट्री से लिंक नहीं है।",
       tierLabel: "आवश्यक स्तर:",
@@ -1087,7 +1395,8 @@ const hi: Translations = {
     inventoryView: {
       crumbCurrent: "FUZE इन्वेंट्री",
       pageTitle: "FUZE इन्वेंट्री",
-      pageSubtitle: "इस फैक्ट्री में आपकी FUZE हाथ में मात्रा साथ ही 30-दिन की खपत दर और अनुमानित शेष दिन। हाथ में = प्राप्त ऑर्डर − लॉग की गई खपत।",
+      pageSubtitle:
+        "इस फैक्ट्री में आपकी FUZE हाथ में मात्रा साथ ही 30-दिन की खपत दर और अनुमानित शेष दिन। हाथ में = प्राप्त ऑर्डर − लॉग की गई खपत।",
       loading: "इन्वेंट्री लोड हो रही है...",
       onHandLabel: "हाथ में (L)",
       orderedLabel: "कुल ऑर्डर की गई (L)",
@@ -1105,7 +1414,8 @@ const hi: Translations = {
     },
     recipeRequests: {
       pageTitle: "रेसिपी अनुरोध",
-      pageSubtitle: "ब्रांड आपके कपड़े पर FUZE रेसिपी के लिए अनुरोध जमा करते हैं। काम शुरू करने के लिए स्वीकार करें; जब विकास पूरा हो, FUZE Ops सत्यापित रेसिपी संलग्न करेगा।",
+      pageSubtitle:
+        "ब्रांड आपके कपड़े पर FUZE रेसिपी के लिए अनुरोध जमा करते हैं। काम शुरू करने के लिए स्वीकार करें; जब विकास पूरा हो, FUZE Ops सत्यापित रेसिपी संलग्न करेगा।",
       loading: "अनुरोध लोड हो रहे हैं...",
       empty: "अभी तक कोई रेसिपी अनुरोध नहीं।",
       emptyBlurb: "जब कोई ब्रांड आपके किसी कपड़े के लिए रेसिपी मांगता है, तो यह यहाँ दिखाई देगा।",
@@ -1121,7 +1431,8 @@ const hi: Translations = {
       notesLabel: "नोट्स",
       ackButton: "स्वीकार करें",
       acking: "स्वीकार किया जा रहा है...",
-      ackHint: "अनुरोध को विकास में के रूप में चिह्नित करता है ताकि ब्रांड को पता चले कि आप इस पर काम कर रहे हैं।",
+      ackHint:
+        "अनुरोध को विकास में के रूप में चिह्नित करता है ताकि ब्रांड को पता चले कि आप इस पर काम कर रहे हैं।",
       ackFailed: "स्वीकार विफल",
     },
     orderDetail: {
@@ -1250,18 +1561,20 @@ const hi: Translations = {
       acceptQuote: "उद्धरण स्वीकार करें और जमा करें",
       acceptingQuote: "स्वीकार किया जा रहा है...",
       reviewLater: "बाद में समीक्षा करें",
-      acceptInfoBlurb: "स्वीकार करने से यह ऑर्डर आपके FUZE खाता प्रबंधक को अनुमोदन और पूर्ति के लिए भेज देगा।",
+      acceptInfoBlurb:
+        "स्वीकार करने से यह ऑर्डर आपके FUZE खाता प्रबंधक को अनुमोदन और पूर्ति के लिए भेज देगा।",
       orderTypePrompt: "आप क्या ऑर्डर करना चाहेंगे?",
       calcToggle: "कपड़े के विनिर्देश से गणना करें",
       calcRecommended: "(अनुशंसित)",
-      calcIntro: "अपने कपड़े के विनिर्देश दर्ज करें और हम आवश्यक सटीक FUZE मात्रा की गणना करेंगे — आपके बर्बादी बफर सहित।",
+      calcIntro:
+        "अपने कपड़े के विनिर्देश दर्ज करें और हम आवश्यक सटीक FUZE मात्रा की गणना करेंगे — आपके बर्बादी बफर सहित।",
       calcMethodLabel: "उपचार विधि",
       methodExhaustLabel: "एग्ज़ॉस्ट (डाई बाथ)",
       methodExhaustDesc: "बाथ एग्ज़ॉशन विधि",
       methodPadDryCureLabel: "पैड-ड्राई-क्योर",
       methodPadDryCureDesc: "फूलार्ड + सुखाना + क्योर",
       methodSprayLabel: "स्प्रे",
-      methodSprayDesc: "6\" हेड स्पेसिंग, 15 m/min",
+      methodSprayDesc: '6" हेड स्पेसिंग, 15 m/min',
       calcMassLabel: "कुल कपड़ा द्रव्यमान (kg)",
       calcMassPlaceholder: "यदि आप पहले से कुल द्रव्यमान जानते हैं, तो यहाँ दर्ज करें",
       calcOrCompute: "या आयाम से गणना करें",
@@ -1298,7 +1611,8 @@ const hi: Translations = {
       bottlesLabel: "या बोतलें दर्ज करें (19L)",
       bottlesPlaceholder: "जैसे 10",
       bottlesTotal: "= कुल {liters}L",
-      bottlesSampleTitle: "नमूना ऑर्डर sub-19L आकारों के लिए ऊपर के मात्रा फ़ील्ड का उपयोग करते हैं।",
+      bottlesSampleTitle:
+        "नमूना ऑर्डर sub-19L आकारों के लिए ऊपर के मात्रा फ़ील्ड का उपयोग करते हैं।",
       bottlesSampleDisabled: "नमूनों के लिए अक्षम — ऊपर के मात्रा फ़ील्ड का उपयोग करें।",
       wastageOutsideLabel: "बर्बादी / सुरक्षा बफर —",
       wastageOutsideHint: "QC और इन्वेंट्री योजना के लिए ऑर्डर पर संग्रहीत",
@@ -1317,26 +1631,31 @@ const hi: Translations = {
       brandsAttributionLabel: "ब्रांड(s) जिनके लिए यह ऑर्डर है",
       brandsAttributionRequired: "*",
       addAnotherBrand: "+ दूसरा ब्रांड जोड़ें",
-      brandsAttributionBlurb: "प्रत्येक ऑर्डर कम से कम एक ब्रांड से लिंक होना चाहिए। यह खाता प्रबंधन, कमीशन और ब्रांड रिबेट के लिए उपयोग ट्रैक करता है।",
+      brandsAttributionBlurb:
+        "प्रत्येक ऑर्डर कम से कम एक ब्रांड से लिंक होना चाहिए। यह खाता प्रबंधन, कमीशन और ब्रांड रिबेट के लिए उपयोग ट्रैक करता है।",
       brandsAttributionSplit: " मात्रा प्रतिशत को ब्रांडों में विभाजित करें।",
       brandSelectPlaceholder: "ब्रांड चुनें...",
       brandNotListed: "ब्रांड सूचीबद्ध नहीं? जोड़ने का अनुरोध करें",
       requestNewBrand: "नया ब्रांड अनुरोध",
-      requestNewBrandBlurb: "एक अनुरोध सबमिट करें और FUZE ब्रांड तक पहुंचेगा और उन्हें सिस्टम में जोड़ेगा। ब्रांड स्वीकृत होने के बाद आप अपना ऑर्डर देना जारी रख सकते हैं।",
+      requestNewBrandBlurb:
+        "एक अनुरोध सबमिट करें और FUZE ब्रांड तक पहुंचेगा और उन्हें सिस्टम में जोड़ेगा। ब्रांड स्वीकृत होने के बाद आप अपना ऑर्डर देना जारी रख सकते हैं।",
       requestBrandNamePlaceholder: "ब्रांड का नाम *",
       requestBrandWebsitePlaceholder: "वेबसाइट (वैकल्पिक)",
       requestBrandContactPlaceholder: "आपका वहां संपर्क (वैकल्पिक)",
       requestBrandSubmit: "ब्रांड अनुरोध सबमिट करें",
       requestBrandSubmitting: "सबमिट हो रहा है...",
-      requestBrandSuccess: "ब्रांड \"{name}\" अनुरोध सबमिट किया गया! FUZE समीक्षा करेगा और संपर्क करेगा।",
+      requestBrandSuccess:
+        'ब्रांड "{name}" अनुरोध सबमिट किया गया! FUZE समीक्षा करेगा और संपर्क करेगा।',
       requestBrandFailed: "ब्रांड अनुरोध सबमिट करने में विफल",
-      atLeastOneBrand: "कृपया कम से कम एक ब्रांड चुनें जिसके लिए यह ऑर्डर है। यदि ब्रांड सूचीबद्ध नहीं है, तो जोड़ने के लिए 'नया ब्रांड अनुरोध' का उपयोग करें।",
+      atLeastOneBrand:
+        "कृपया कम से कम एक ब्रांड चुनें जिसके लिए यह ऑर्डर है। यदि ब्रांड सूचीबद्ध नहीं है, तो जोड़ने के लिए 'नया ब्रांड अनुरोध' का उपयोग करें।",
       allocationsTotalError: "ब्रांड मात्रा आवंटन कुल 100% होना चाहिए। वर्तमान में: {pct}%",
       fabricLabelOptional: "कपड़ा (वैकल्पिक)",
       fabricSelectPlaceholder: "कपड़ा चुनें...",
       fabricHint: "कौन सा कपड़ा उपचारित किया जा रहा है?",
       purposeLabel: "उद्देश्य / नोट्स",
-      purposePlaceholderSample: "जैसे नया खाता विकास — Rhone के लिए पॉलिएस्टर जर्सी पर FUZE का परीक्षण",
+      purposePlaceholderSample:
+        "जैसे नया खाता विकास — Rhone के लिए पॉलिएस्टर जर्सी पर FUZE का परीक्षण",
       purposePlaceholderHangtag: "जैसे Q3 उत्पादन रन के लिए FUZE-प्रमाणित हैंगटैग",
       purposePlaceholderDefault: "जैसे ब्रांड X के लिए उत्पादन रन — Q3 डिलीवरी",
       shippingAddressHeader: "शिपिंग पता",
@@ -1346,7 +1665,8 @@ const hi: Translations = {
       additionalNotesLabel: "अतिरिक्त नोट्स",
       additionalNotesPlaceholder: "इस ऑर्डर के लिए कोई विशेष निर्देश...",
       sampleSubsidyTitle: "FUZE नमूना समर्थन",
-      sampleSubsidyBlurb: "FUZE नमूना ऑर्डर लागत का 50% सब्सिडी देता है ताकि आप नए खाते विकसित कर सकें और नए कपड़ों का परीक्षण कर सकें। आपका उद्धरण सब्सिडी को स्वचालित रूप से दर्शाएगा।",
+      sampleSubsidyBlurb:
+        "FUZE नमूना ऑर्डर लागत का 50% सब्सिडी देता है ताकि आप नए खाते विकसित कर सकें और नए कपड़ों का परीक्षण कर सकें। आपका उद्धरण सब्सिडी को स्वचालित रूप से दर्शाएगा।",
       getQuote: "उद्धरण प्राप्त करें",
       generatingQuote: "उद्धरण उत्पन्न हो रहा है...",
       cancel: "रद्द करें",
@@ -1382,7 +1702,8 @@ const hi: Translations = {
       cancelOrder: "ऑर्डर रद्द करें",
       close: "बंद करें",
       validationHeader: "अनुप्रयोग सत्यापन",
-      validationDetail: "स्तर {tier} पर {mass} kg के लिए {expected} L अपेक्षित। वास्तविक: {actual} L।",
+      validationDetail:
+        "स्तर {tier} पर {mass} kg के लिए {expected} L अपेक्षित। वास्तविक: {actual} L।",
       validationOk: "मात्रा अनुप्रयोग से मेल खाती है",
       validationInfo: "मात्रा अपेक्षित के 10% के भीतर — ठीक",
       validationWarn: "मात्रा अपेक्षित से 10–25% दूर — समीक्षा करें",
@@ -1666,14 +1987,56 @@ const hi: Translations = {
         "आप एडमिन हैं — आप इन सेटिंग्स के बावजूद हर अधिसूचना प्राप्त करेंगे। ये अभी भी आपके साथियों पर लागू होती हैं।",
     },
   },
-  fabricTimeline: { crumbCurrent: "टाइमलाइन", pageTitle: "FUZE {n} — जीवनचक्र", pageSubtitle: "FUZE {n} के लिए प्रत्येक घटना, नवीनतम सबसे ऊपर।", loading: "टाइमलाइन लोड…", notFound: "कपड़ा नहीं मिला।", forbidden: "इस कपड़े की टाइमलाइन तक पहुंच नहीं।", filterAll: "सभी", filterSubmissions: "जमाएं", filterTests: "परीक्षण", filterRecipes: "रेसिपी", filterOrders: "ऑर्डर", filterConsumption: "खपत", empty: "फ़िल्टर से मेल खाने वाली कोई घटना नहीं।", print: "प्रिंट" },
-  portalFeed: { header: "अभी क्या हुआ", blurb: "आपके खाते की नवीनतम 10 घटनाएं।", empty: "कुछ नया नहीं — आप अद्यतित हैं।", goTo: "खोलें →", loading: "लोड हो रहा…" },
-  library: { crumbCurrent: "लाइब्रेरी", pageTitle: "दस्तावेज़ लाइब्रेरी", pageSubtitle: "FUZE संदर्भ दस्तावेज़।", loading: "लाइब्रेरी लोड…", catAll: "सभी", catTdsSds: "TDS / SDS", catToxicology: "विष विज्ञान", catPricing: "मूल्य", catSustainability: "स्थिरता", catEducation: "शिक्षा", catClaimsCompliance: "दावे और अनुपालन", catApplicationGuide: "आवेदन गाइड", catCaseStudy: "केस स्टडी", colTitle: "शीर्षक", colDescription: "विवरण", colCategory: "श्रेणी", colVersion: "संस्करण", colEffective: "प्रभावी", colDownload: "डाउनलोड", noDocs: "आपकी भूमिका के लिए अभी कोई दस्तावेज़ नहीं।", download: "↓ डाउनलोड" },
+  fabricTimeline: {
+    crumbCurrent: "टाइमलाइन",
+    pageTitle: "FUZE {n} — जीवनचक्र",
+    pageSubtitle: "FUZE {n} के लिए प्रत्येक घटना, नवीनतम सबसे ऊपर।",
+    loading: "टाइमलाइन लोड…",
+    notFound: "कपड़ा नहीं मिला।",
+    forbidden: "इस कपड़े की टाइमलाइन तक पहुंच नहीं।",
+    filterAll: "सभी",
+    filterSubmissions: "जमाएं",
+    filterTests: "परीक्षण",
+    filterRecipes: "रेसिपी",
+    filterOrders: "ऑर्डर",
+    filterConsumption: "खपत",
+    empty: "फ़िल्टर से मेल खाने वाली कोई घटना नहीं।",
+    print: "प्रिंट",
+  },
+  portalFeed: {
+    header: "अभी क्या हुआ",
+    blurb: "आपके खाते की नवीनतम 10 घटनाएं।",
+    empty: "कुछ नया नहीं — आप अद्यतित हैं।",
+    goTo: "खोलें →",
+    loading: "लोड हो रहा…",
+  },
+  library: {
+    crumbCurrent: "लाइब्रेरी",
+    pageTitle: "दस्तावेज़ लाइब्रेरी",
+    pageSubtitle: "FUZE संदर्भ दस्तावेज़।",
+    loading: "लाइब्रेरी लोड…",
+    catAll: "सभी",
+    catTdsSds: "TDS / SDS",
+    catToxicology: "विष विज्ञान",
+    catPricing: "मूल्य",
+    catSustainability: "स्थिरता",
+    catEducation: "शिक्षा",
+    catClaimsCompliance: "दावे और अनुपालन",
+    catApplicationGuide: "आवेदन गाइड",
+    catCaseStudy: "केस स्टडी",
+    colTitle: "शीर्षक",
+    colDescription: "विवरण",
+    colCategory: "श्रेणी",
+    colVersion: "संस्करण",
+    colEffective: "प्रभावी",
+    colDownload: "डाउनलोड",
+    noDocs: "आपकी भूमिका के लिए अभी कोई दस्तावेज़ नहीं।",
+    download: "↓ डाउनलोड",
+  },
   admin: {
     commandCenter: {
       pageTitle: "कमांड सेंटर",
-      pageSubtitle:
-        "FUZE नेटवर्क पर सब कुछ गति में। हर 30 सेकंड में स्वतः ताज़ा होता है।",
+      pageSubtitle: "FUZE नेटवर्क पर सब कुछ गति में। हर 30 सेकंड में स्वतः ताज़ा होता है।",
       loading: "लोड हो रहा है…",
       mActiveBrands: "सक्रिय ब्रांड (30 दिन)",
       mShippingFactories: "शिपिंग कारखाने (30 दिन)",
@@ -1734,7 +2097,7 @@ const hi: Translations = {
       save: "सहेजें",
       saving: "सहेजा जा रहा…",
       cancel: "रद्द",
-      delConfirm: "टेम्पलेट \"{name}\" हटाएँ?",
+      delConfirm: 'टेम्पलेट "{name}" हटाएँ?',
       saveFailed: "सहेजना विफल",
     },
     inventory: {
@@ -1798,8 +2161,7 @@ const hi: Translations = {
       quickSupplyChainBlurb:
         "हर वह फैक्ट्री जो आपके अकाउंट के लिए FUZE-उपचारित कपड़े बना रही है — सबमिशन, परीक्षण और खपत।",
       quickPricingTitle: "मूल्य & वॉल्यूम",
-      quickPricingBlurb:
-        "आपकी आपूर्ति श्रृंखला में संचयी FUZE खपत — और आपका वर्तमान डिस्काउंट।",
+      quickPricingBlurb: "आपकी आपूर्ति श्रृंखला में संचयी FUZE खपत — और आपका वर्तमान डिस्काउंट।",
       quickFaqTitle: "FUZE FAQ",
       quickFaqBlurb: "FUZE उपचार, परीक्षण और बहुत कुछ के बारे में प्रश्न पूछें",
       learnLabel: "FUZE सीखें",
@@ -1810,13 +2172,12 @@ const hi: Translations = {
       gettingStartedTitle: "शुरुआत करें",
       gettingStarted1Title: "अपने कपड़े जोड़ें",
       gettingStarted1Body:
-        "कपड़े पर जाएं और \"+ कपड़ा जोड़ें\" पर क्लिक करें ताकि अपने कपड़ों को संरचना, वजन और निर्माण विवरण के साथ पंजीकृत करें।",
+        'कपड़े पर जाएं और "+ कपड़ा जोड़ें" पर क्लिक करें ताकि अपने कपड़ों को संरचना, वजन और निर्माण विवरण के साथ पंजीकृत करें।',
       gettingStarted2Title: "परीक्षण का अनुरोध",
       gettingStarted2Body:
-        "किसी भी कपड़े पर \"परीक्षण अनुरोध\" क्लिक करें ताकि परीक्षण चुनें और FUZE या पार्टनर लैब को परीक्षण अनुरोध सबमिट करें।",
+        'किसी भी कपड़े पर "परीक्षण अनुरोध" क्लिक करें ताकि परीक्षण चुनें और FUZE या पार्टनर लैब को परीक्षण अनुरोध सबमिट करें।',
       gettingStarted3Title: "प्रगति ट्रैक करें",
-      gettingStarted3Body:
-        "सबमिशन पेज पर पाइपलाइन के माध्यम से अपने सबमिशन की निगरानी करें।",
+      gettingStarted3Body: "सबमिशन पेज पर पाइपलाइन के माध्यम से अपने सबमिशन की निगरानी करें।",
       yourFabricsHeader: "आपके कपड़े",
       viewAll: "सब देखें →",
       colFuzeNumber: "FUZE #",
@@ -2046,7 +2407,8 @@ const hi: Translations = {
       logoPreview: "लोगो पूर्वावलोकन →",
       primaryColorLabel: "प्राथमिक ब्रांड रंग",
       primaryColorPlaceholder: "#0c8ea8",
-      primaryColorHint: "हेक्स, जैसे #0c8ea8। लैंडिंग पर एक एक्सेंट पट्टी के रूप में प्रदर्शित होता है।",
+      primaryColorHint:
+        "हेक्स, जैसे #0c8ea8। लैंडिंग पर एक एक्सेंट पट्टी के रूप में प्रदर्शित होता है।",
       heroHeadlineLabel: "हीरो शीर्षक",
       heroHeadlinePlaceholder: "जैसे KUIU के FUZE कार्यक्रम में स्वागत है",
       heroHeadlineHint: "पोर्टल के शीर्ष पर डिफ़ॉल्ट 'स्वागत' अभिवादन को बदलता है।",
@@ -2059,7 +2421,8 @@ const hi: Translations = {
       supportPhonePlaceholder: "+1-555-0100",
       publicSlugLabel: "सार्वजनिक स्लग",
       publicSlugPlaceholder: "kuiu",
-      publicSlugHint: "छोटे अक्षर, कोई स्थान नहीं। भविष्य के /b/<slug> सार्वजनिक पेज के लिए आरक्षित।",
+      publicSlugHint:
+        "छोटे अक्षर, कोई स्थान नहीं। भविष्य के /b/<slug> सार्वजनिक पेज के लिए आरक्षित।",
       save: "प्रोफ़ाइल सहेजें",
       saving: "सहेजा जा रहा…",
     },
@@ -2176,7 +2539,8 @@ const hi: Translations = {
       sectionApprovers: "अनुमोदक",
       sectionOtherContacts: "अन्य संपर्क",
       sectionAllContacts: "सभी संपर्क",
-      noContacts: "अभी तक कोई संपर्क नहीं। अपने टीम के सदस्यों को जोड़ें जो FUZE के साथ काम करते हैं।",
+      noContacts:
+        "अभी तक कोई संपर्क नहीं। अपने टीम के सदस्यों को जोड़ें जो FUZE के साथ काम करते हैं।",
       cardEdit: "संपादित करें",
       cardRemove: "हटाएं",
       cardSave: "सहेजें",
@@ -2232,8 +2596,7 @@ const hi: Translations = {
       unableToLoad: "मूल्य लोड नहीं कर सका",
       yourPricing: "आपका मूल्य",
       discountPct: "{pct}% छूट",
-      noDiscountFallback:
-        "मानक मूल्य — संचयी वॉल्यूम बढ़ने पर अतिरिक्त डिस्काउंट खुलते हैं।",
+      noDiscountFallback: "मानक मूल्य — संचयी वॉल्यूम बढ़ने पर अतिरिक्त डिस्काउंट खुलते हैं।",
       qualifiedAt: "{liters} खपत पर योग्य",
       lifetimeConsumed: "आजीवन FUZE खपत",
       factoryCountSingular: "{n} फैक्ट्री में · {orders} ऑर्डर{ordersPlural}",
@@ -2276,8 +2639,7 @@ const hi: Translations = {
     testsList: {
       crumbCurrent: "परीक्षण",
       pageTitle: "परीक्षण परिणाम",
-      pageSubtitle:
-        "आपकी आपूर्ति श्रृंखला में कपड़ों के लिए लैब-सत्यापित परिणाम।",
+      pageSubtitle: "आपकी आपूर्ति श्रृंखला में कपड़ों के लिए लैब-सत्यापित परिणाम।",
     },
     libraryPage: {
       crumbCurrent: "लाइब्रेरी",
@@ -2345,7 +2707,8 @@ const hi: Translations = {
       pageSubtitle:
         "हर ब्रांड के विनिर्देश जिसके फ़ैब्रिक का आप परीक्षण करते हैं। इसका उपयोग परिणामों को सही स्तर और लय के विरुद्ध स्कोर करने के लिए करें।",
       loading: "विनिर्देश लोड हो रहे हैं…",
-      noBrands: "अभी तक कोई ब्रांड विनिर्देश नहीं — आप जिन कारखानों को संभालते हैं उनमें से कोई वर्तमान में किसी निर्धारित विनिर्देश वाले ब्रांड से नहीं जुड़ता।",
+      noBrands:
+        "अभी तक कोई ब्रांड विनिर्देश नहीं — आप जिन कारखानों को संभालते हैं उनमें से कोई वर्तमान में किसी निर्धारित विनिर्देश वाले ब्रांड से नहीं जुड़ता।",
       tierLabel: "आवश्यक स्तर:",
       cadenceHeader: "ICP लय",
       cadenceEveryOrders: "हर {n} ऑर्डर",
@@ -2378,7 +2741,8 @@ const hi: Translations = {
       quickProfileLabel: "लैब प्रोफ़ाइल",
       quickProfileDesc: "अपनी जानकारी अद्यतन करें",
       recentRequestsHeader: "हाल के परीक्षण अनुरोध",
-      noRequests: "अभी तक कोई परीक्षण अनुरोध नहीं। ग्राहकों के ऑर्डर जमा करने पर वे यहाँ दिखाई देंगे।",
+      noRequests:
+        "अभी तक कोई परीक्षण अनुरोध नहीं। ग्राहकों के ऑर्डर जमा करने पर वे यहाँ दिखाई देंगे।",
       colPoNumber: "PO नंबर",
       colBrand: "ब्रांड",
       colFabric: "फ़ैब्रिक",
@@ -2398,8 +2762,7 @@ const hi: Translations = {
     formsPage: {
       crumbCurrent: "फ़ॉर्म",
       pageTitle: "लैब फ़ॉर्म",
-      pageSubtitle:
-        "प्रत्येक परीक्षण रन के साथ आपकी टीम जो लैब फ़ॉर्म भरती है उसके टेम्पलेट।",
+      pageSubtitle: "प्रत्येक परीक्षण रन के साथ आपकी टीम जो लैब फ़ॉर्म भरती है उसके टेम्पलेट।",
     },
     catalogPage: {
       crumbCurrent: "परीक्षण कैटलॉग",
@@ -2415,8 +2778,7 @@ const hi: Translations = {
     uploadsPage: {
       crumbCurrent: "अपलोड",
       pageTitle: "अपलोड की गई रिपोर्ट",
-      pageSubtitle:
-        "आपकी लैब टीम द्वारा अपलोड की गई परीक्षण रिपोर्ट, पार्स स्थिति के साथ।",
+      pageSubtitle: "आपकी लैब टीम द्वारा अपलोड की गई परीक्षण रिपोर्ट, पार्स स्थिति के साथ।",
     },
     uploadPage: {
       crumbCurrent: "अपलोड",
@@ -2443,8 +2805,7 @@ const hi: Translations = {
     profilePage: {
       crumbCurrent: "प्रोफ़ाइल",
       pageTitle: "लैब प्रोफ़ाइल",
-      pageSubtitle:
-        "अपनी लैब की संपर्क जानकारी, क्षमताओं और टर्नअराउंड समय को अद्यतन करें।",
+      pageSubtitle: "अपनी लैब की संपर्क जानकारी, क्षमताओं और टर्नअराउंड समय को अद्यतन करें।",
     },
     teamPage: {
       crumbCurrent: "टीम",
@@ -2460,8 +2821,7 @@ const hi: Translations = {
     creditsPage: {
       crumbCurrent: "क्रेडिट",
       pageTitle: "लैब क्रेडिट",
-      pageSubtitle:
-        "आपके खाते पर बचे प्रीपेड परीक्षण क्रेडिट, खपत इतिहास के साथ।",
+      pageSubtitle: "आपके खाते पर बचे प्रीपेड परीक्षण क्रेडिट, खपत इतिहास के साथ।",
     },
     wizardPage: {
       crumbCurrent: "विज़ार्ड",
@@ -2470,7 +2830,23 @@ const hi: Translations = {
         "इस परीक्षण प्रकार के लिए चरण-दर-चरण लैब फ़ॉर्म। जैसे आप आगे बढ़ें वैसे सहेजें।",
     },
   },
-  productDocs: { title: "उत्पाद दस्तावेज़", subtitle: "पूरे उत्पाद के लिए सामान्य दस्तावेज़ (TDS, SDS, आवेदन गाइड)। स्थिर और प्रत्येक बैच पर लागू। बैच-विशिष्ट COA उत्पादन बैच में अपलोड किए जाते हैं।", upload: "अपलोड", update: "अपडेट", cancel: "रद्द", save: "सहेजें", noDoc: "दस्तावेज़ अभी अपलोड नहीं किया गया।", uploadedBy: "अपलोडकर्ता", viewFile: "फ़ाइल देखें →", titleField: "शीर्षक", version: "संस्करण (जैसे v3.1)", fileUrl: "फ़ाइल URL (PDF)", effectiveDate: "प्रभावी तिथि", description: "विवरण / नोट" },
+  productDocs: {
+    title: "उत्पाद दस्तावेज़",
+    subtitle:
+      "पूरे उत्पाद के लिए सामान्य दस्तावेज़ (TDS, SDS, आवेदन गाइड)। स्थिर और प्रत्येक बैच पर लागू। बैच-विशिष्ट COA उत्पादन बैच में अपलोड किए जाते हैं।",
+    upload: "अपलोड",
+    update: "अपडेट",
+    cancel: "रद्द",
+    save: "सहेजें",
+    noDoc: "दस्तावेज़ अभी अपलोड नहीं किया गया।",
+    uploadedBy: "अपलोडकर्ता",
+    viewFile: "फ़ाइल देखें →",
+    titleField: "शीर्षक",
+    version: "संस्करण (जैसे v3.1)",
+    fileUrl: "फ़ाइल URL (PDF)",
+    effectiveDate: "प्रभावी तिथि",
+    description: "विवरण / नोट",
+  },
 
   recipeReport: {
     recipeReport: "रेसिपी रिपोर्ट",
@@ -2506,8 +2882,7 @@ const hi: Translations = {
     cookbookNote1:
       "सांद्रता बाथ आकार के साथ नहीं बदलती — प्रत्येक टियर कार्ड पर g/L आँकड़ा देखें। ऊपर की तालिका दर्शाती है",
     cookbookNote2: "FUZE स्टॉक का कुल द्रव्यमान",
-    cookbookNote3:
-      "उस आयतन के बाथ के लिए जोड़ने के लिए, फिर DI पानी से बाथ आयतन तक भरें।",
+    cookbookNote3: "उस आयतन के बाथ के लिए जोड़ने के लिए, फिर DI पानी से बाथ आयतन तक भरें।",
     pickupShort: "पिकअप",
     stockShort: "स्टॉक FUZE",
     adjustmentTitle: "नम आने वाले फ़ैब्रिक के लिए उत्पादन समायोजन — प्रति लीटर बाथ FUZE के ग्राम",
@@ -2524,7 +2899,7 @@ const hi: Translations = {
     effectivePickup: "प्रभावी पिकअप",
     tooWet: "बहुत गीला",
     adjustmentFooter:
-      "\"बहुत गीला\" का मतलब है आने वाली नमी पैडर के संतुलन पिकअप पर या उससे ऊपर है — फ़ैब्रिक उस टियर लक्ष्य पर अतिरिक्त FUZE बाथ स्वीकार नहीं कर सकता। उपचार से पहले फ़ैब्रिक को और सुखाएँ, या अधिक केंद्रित बाथ का उपयोग करें (निचला टियर → उच्च mg/kg आधार रेसिपी)।",
+      '"बहुत गीला" का मतलब है आने वाली नमी पैडर के संतुलन पिकअप पर या उससे ऊपर है — फ़ैब्रिक उस टियर लक्ष्य पर अतिरिक्त FUZE बाथ स्वीकार नहीं कर सकता। उपचार से पहले फ़ैब्रिक को और सुखाएँ, या अधिक केंद्रित बाथ का उपयोग करें (निचला टियर → उच्च mg/kg आधार रेसिपी)।',
     measurements: "मापन",
     triplicateRuns: "तीन गुना नमूना रन",
     run: "रन",
@@ -2613,8 +2988,7 @@ const hi: Translations = {
 
   verifySku: {
     errorTitle: "इस कोड को सत्यापित नहीं किया जा सका",
-    errorBlurb:
-      "सत्यापन डेटाबेस तक पहुंचने में समस्या हुई। कुछ क्षण बाद पुनः प्रयास करें।",
+    errorBlurb: "सत्यापन डेटाबेस तक पहुंचने में समस्या हुई। कुछ क्षण बाद पुनः प्रयास करें।",
     notCertifiedTitle: "FUZE-प्रमाणित SKU नहीं है",
     notCertifiedBlurbPrefix: "कोड",
     notCertifiedBlurbSuffix:
@@ -2645,8 +3019,7 @@ const hi: Translations = {
   verifyBatch: {
     authRequired: "Atlas लॉगिन आवश्यक",
     authBatchPrefix: "बैच",
-    authBlurb:
-      "विवरण — COA, TDS, SDS सहित — केवल Atlas उपयोगकर्ताओं के लिए उपलब्ध हैं।",
+    authBlurb: "विवरण — COA, TDS, SDS सहित — केवल Atlas उपयोगकर्ताओं के लिए उपलब्ध हैं।",
     loginCta: "Atlas में लॉग इन करें →",
     noAccountQuestion: "खाता नहीं है? संपर्क करें",
     notFoundTitle: "बैच नहीं मिला",
@@ -2728,7 +3101,8 @@ const hi: Translations = {
     sampleConditionPlaceholder: "अच्छा, क्षतिग्रस्त, आदि।",
     saveChanges: "परिवर्तन सहेजें",
     advanceTo: "{status} पर आगे बढ़ें?",
-    advanceMessage: "यह शिपमेंट स्थिति को अपडेट करेगा और एक अभिरक्षा-श्रृंखला घटना लॉग करेगा। यह क्रिया एडमिन द्वारा पलटी जा सकती है।",
+    advanceMessage:
+      "यह शिपमेंट स्थिति को अपडेट करेगा और एक अभिरक्षा-श्रृंखला घटना लॉग करेगा। यह क्रिया एडमिन द्वारा पलटी जा सकती है।",
     updateTo: "{status} पर अपडेट करें",
     statusUpdated: "शिपमेंट स्थिति {status} पर अपडेट की गई",
     failedUpdateStatus: "शिपमेंट स्थिति अपडेट करने में विफल",
@@ -2789,7 +3163,8 @@ const hi: Translations = {
     invoiceMarkedAs: "चालान {status} के रूप में चिह्नित किया गया",
     markPaidPrompt: "क्या इस चालान को भुगतान के रूप में चिह्नित करें?",
     cancelInvoicePrompt: "क्या इस चालान को रद्द करें?",
-    paidConfirmMsg: "यह चालान को भुगतान किए गए के रूप में दर्ज करेगा और राजस्व गणना अपडेट करेगा। क्या आप निश्चित हैं?",
+    paidConfirmMsg:
+      "यह चालान को भुगतान किए गए के रूप में दर्ज करेगा और राजस्व गणना अपडेट करेगा। क्या आप निश्चित हैं?",
     cancelConfirmMsg: "यह चालान को रद्द करेगा। आवश्यकता हो तो आप बाद में स्थिति वापस बदल सकते हैं।",
     markAsPaid: "भुगतान के रूप में चिह्नित करें",
     cancelInvoice: "चालान रद्द करें",
@@ -2819,7 +3194,8 @@ const hi: Translations = {
     moveBrandHint: "इस संपर्क को दूसरे ब्रांड में ले जाएं (करियर परिवर्तन, M&A, आदि)",
     moveBrandBtn: "↪ दूसरे ब्रांड में ले जाएं",
     moveContactTitle: "संपर्क को दूसरे ब्रांड में ले जाएं",
-    moveContactDesc: "पुराने और नए दोनों ब्रांड टाइमलाइन पर एक नोट लॉग किया जाता है ताकि ऑडिट ट्रेल साफ रहे।",
+    moveContactDesc:
+      "पुराने और नए दोनों ब्रांड टाइमलाइन पर एक नोट लॉग किया जाता है ताकि ऑडिट ट्रेल साफ रहे।",
     searchBrands: "ब्रांड खोजें...",
     noMatches: "कोई मिलान नहीं।",
     current: "(वर्तमान)",
@@ -2841,7 +3217,8 @@ const hi: Translations = {
     subject: "विषय",
     message: "संदेश",
     attachments: "अनुलग्नक",
-    attachmentsHint: "फ़ाइलें यहां छोड़ें या संलग्न करने के लिए क्लिक करें (PDF, DOCX, चित्र, आदि — कुल 25 MB)",
+    attachmentsHint:
+      "फ़ाइलें यहां छोड़ें या संलग्न करने के लिए क्लिक करें (PDF, DOCX, चित्र, आदि — कुल 25 MB)",
     attachmentsExceed: "अनुलग्नक कुल 25 MB से अधिक हैं — Resend उन्हें स्वीकार नहीं करेगा।",
     removeFile: "{name} हटाएं",
     sending: "भेज रहे हैं…",
@@ -2949,7 +3326,7 @@ const hi: Translations = {
     days: "दिन",
     rush: "रश",
     preferredLabel: "पसंदीदा",
-    deletePrompt: "\"{name}\" हटाएं?",
+    deletePrompt: '"{name}" हटाएं?',
     uploadedToast: "{name} अपलोड किया गया",
     deletedToast: "{name} हटाया गया",
     labAdded: "लैब सफलतापूर्वक जोड़ी गई",
@@ -2962,14 +3339,16 @@ const hi: Translations = {
   educationMain: {
     kicker: "FUZE मूल बातें",
     pageTitle: "FUZE वास्तव में कैसे काम करता है — और यह अलग क्यों है",
-    pageIntro: "एक चार-खंड का प्राइमर — FUZE फैब्रिक पर क्या लगाता है, यह बैक्टीरिया को कैसे मारता है, कौन से परीक्षण इसे सही ढंग से मापते हैं, और जब कोई ब्रांड हमारे और किसी पारंपरिक धातु-आयन / जिंक / QAC प्रतिस्पर्धी के बीच चुनाव कर रहा हो तो इसका क्या मतलब है।",
+    pageIntro:
+      "एक चार-खंड का प्राइमर — FUZE फैब्रिक पर क्या लगाता है, यह बैक्टीरिया को कैसे मारता है, कौन से परीक्षण इसे सही ढंग से मापते हैं, और जब कोई ब्रांड हमारे और किसी पारंपरिक धातु-आयन / जिंक / QAC प्रतिस्पर्धी के बीच चुनाव कर रहा हो तो इसका क्या मतलब है।",
     forBrands: "ब्रांडों के लिए",
     forFactories: "कारखानों के लिए",
     forDistributors: "वितरकों के लिए",
     forSalesReps: "बिक्री प्रतिनिधियों के लिए",
     segmentKicker: "सेगमेंट द्वारा पिच",
     segmentTitle: "आपके विशिष्ट उद्योग के लिए FUZE",
-    segmentIntro: "ऊपर का विज्ञान सार्वभौमिक है। नीचे प्रत्येक सेगमेंट में अनुशंसित FUZE टियर सीढ़ी, परीक्षण स्टैक, नियामक चेकमार्क और उस दर्शकों के लिए तैयार किया गया एक आउटरीच हुक है।",
+    segmentIntro:
+      "ऊपर का विज्ञान सार्वभौमिक है। नीचे प्रत्येक सेगमेंट में अनुशंसित FUZE टियर सीढ़ी, परीक्षण स्टैक, नियामक चेकमार्क और उस दर्शकों के लिए तैयार किया गया एक आउटरीच हुक है।",
     openSegment: "सेगमेंट पृष्ठ खोलें →",
     dosageKicker: "खंड 1 — फुटप्रिंट",
     mechanismKicker: "खंड 2 — मैकेनिज्म",
@@ -2986,7 +3365,8 @@ const hi: Translations = {
 
   meetingsAdmin: {
     pageTitle: "बैठकें और कैलेंडर",
-    pageSubtitle: "बैठकें शेड्यूल करें, पाइपलाइन मील के पत्थर ट्रैक करें, Teams और Calendar के साथ सिंक करें",
+    pageSubtitle:
+      "बैठकें शेड्यूल करें, पाइपलाइन मील के पत्थर ट्रैक करें, Teams और Calendar के साथ सिंक करें",
     newMeeting: "+ नई बैठक",
     loadMeetingsContext: "बैठकें लोड करें",
     networkLoadError: "बैठकें लोड करते समय नेटवर्क त्रुटि।",
@@ -3041,7 +3421,8 @@ const hi: Translations = {
     deleteMeetingMsg: "यह इस बैठक को स्थायी रूप से हटा देगा। यह क्रिया पूर्ववत नहीं की जा सकती।",
     deleteMeetingConfirm: "बैठक हटाएं",
     cancelMeetingTitle: "बैठक रद्द करें?",
-    cancelMeetingMsg: "यह बैठक को रद्द के रूप में चिह्नित करेगा। आप अभी भी इसे रद्द फ़िल्टर में देख सकते हैं।",
+    cancelMeetingMsg:
+      "यह बैठक को रद्द के रूप में चिह्नित करेगा। आप अभी भी इसे रद्द फ़िल्टर में देख सकते हैं।",
     cancelMeetingConfirm: "बैठक रद्द करें",
     scheduleFromTpl: "शेड्यूल: {tpl}",
     newMeetingTitle: "नई बैठक",
@@ -3112,7 +3493,8 @@ const hi: Translations = {
     notes: "नोट्स",
     saveChanges: "परिवर्तन सहेजें",
     deleteRecipeTitle: "रेसिपी हटाएं?",
-    deleteRecipeMsg: "यह इस रेसिपी को लाइब्रेरी से स्थायी रूप से हटा देगा। यह क्रिया पूर्ववत नहीं की जा सकती।",
+    deleteRecipeMsg:
+      "यह इस रेसिपी को लाइब्रेरी से स्थायी रूप से हटा देगा। यह क्रिया पूर्ववत नहीं की जा सकती।",
     deleteRecipeConfirm: "रेसिपी हटाएं",
     recipeCreated: "रेसिपी बनाई गई",
     failedCreate: "रेसिपी बनाने में विफल",
@@ -3120,7 +3502,7 @@ const hi: Translations = {
     failedUpdate: "रेसिपी अपडेट करने में विफल",
     recipeDeleted: "रेसिपी हटाई गई",
     failedDelete: "रेसिपी हटाने में विफल",
-    recipeCloned: "रेसिपी \"{name}\" के रूप में क्लोन की गई",
+    recipeCloned: 'रेसिपी "{name}" के रूप में क्लोन की गई',
     failedClone: "रेसिपी क्लोन करने में विफल",
     copySuffix: "(कॉपी)",
   },
@@ -3181,7 +3563,7 @@ const hi: Translations = {
     estimatedTotal: "अनुमानित कुल:",
     cancelBtn: "रद्द करें",
     createBtn: "PO बनाएं और मसौदा सहेजें",
-    noRequestsWithStatus: "स्थिति \"{label}\" के साथ कोई परीक्षण अनुरोध नहीं",
+    noRequestsWithStatus: 'स्थिति "{label}" के साथ कोई परीक्षण अनुरोध नहीं',
     noRequestsYet: "अभी कोई परीक्षण अनुरोध नहीं",
     createFirst: "अपना पहला परीक्षण अनुरोध बनाएं",
     returnedForRevision: "संशोधन के लिए लौटाया गया",
@@ -3298,7 +3680,7 @@ const hi: Translations = {
     manageCategoryTooltip: "श्रेणी प्रबंधित करें",
     noDocsThisCategory: "इस श्रेणी में कोई दस्तावेज़ नहीं।",
     noDocsYet: "अभी कोई अनुपालन दस्तावेज़ अपलोड नहीं किए गए।",
-    getStartedHint: "शुरू करने के लिए \"दस्तावेज़ अपलोड करें\" पर क्लिक करें।",
+    getStartedHint: 'शुरू करने के लिए "दस्तावेज़ अपलोड करें" पर क्लिक करें।',
     colDocument: "दस्तावेज़",
     colCategory: "श्रेणी",
     colVersion: "संस्करण",
@@ -3336,7 +3718,8 @@ const hi: Translations = {
     saveChanges: "परिवर्तन सहेजें",
     cancel: "रद्द करें",
     deleteDocConfirmTitle: "दस्तावेज़ हटाएं?",
-    deleteDocConfirmMsg: "यह इस अनुपालन दस्तावेज़ को लाइब्रेरी से स्थायी रूप से हटा देगा। यह क्रिया पूर्ववत नहीं की जा सकती।",
+    deleteDocConfirmMsg:
+      "यह इस अनुपालन दस्तावेज़ को लाइब्रेरी से स्थायी रूप से हटा देगा। यह क्रिया पूर्ववत नहीं की जा सकती।",
     deleteDocConfirmBtn: "दस्तावेज़ हटाएं",
     manageHeaderTemplate: "प्रबंधित करें: {icon} {label}",
     inCategoryCount: "इस श्रेणी में {count} {label}",
@@ -3387,20 +3770,27 @@ const hi: Translations = {
 
   educationTestingProtocol: {
     metaTitle: "FUZE प्रमाणित परीक्षण प्रोटोकॉल",
-    metaDescription: "FUZE-उपचारित फैब्रिक के लिए आवश्यक परीक्षण प्रोटोकॉल। ICP-पहले सत्यापन, केवल UV स्टेरिलाइज़ेशन, कम-सल्फर ग्रोथ मीडियम, प्राथमिक परीक्षण के रूप में ASTM E2149।",
+    metaDescription:
+      "FUZE-उपचारित फैब्रिक के लिए आवश्यक परीक्षण प्रोटोकॉल। ICP-पहले सत्यापन, केवल UV स्टेरिलाइज़ेशन, कम-सल्फर ग्रोथ मीडियम, प्राथमिक परीक्षण के रूप में ASTM E2149।",
     breadcrumbEducation: "शिक्षा",
     breadcrumbCurrent: "प्रमाणित परीक्षण प्रोटोकॉल",
     requiredReadingBadge: "अनिवार्य पठन",
     pageTitle: "FUZE प्रमाणित परीक्षण प्रोटोकॉल",
-    heroBlurb: "यह एकमात्र परीक्षण प्रोटोकॉल है जिसे FUZE Technologies समर्थन देगा। कोई भी विचलन — अलग स्टेरिलाइज़ेशन, अलग ग्रोथ मीडियम, अलग संपर्क अवधि, या ICP सत्यापन को छोड़ना — परिणामों को अमान्य कर देता है और सभी का समय और पैसा बर्बाद करता है। परीक्षण का अनुरोध करने, Atlas एक्सेस के लिए आवेदन करने, या किसी भी लैब को नमूने भेजने से पहले इस पृष्ठ को पूरी तरह पढ़ें।",
+    heroBlurb:
+      "यह एकमात्र परीक्षण प्रोटोकॉल है जिसे FUZE Technologies समर्थन देगा। कोई भी विचलन — अलग स्टेरिलाइज़ेशन, अलग ग्रोथ मीडियम, अलग संपर्क अवधि, या ICP सत्यापन को छोड़ना — परिणामों को अमान्य कर देता है और सभी का समय और पैसा बर्बाद करता है। परीक्षण का अनुरोध करने, Atlas एक्सेस के लिए आवेदन करने, या किसी भी लैब को नमूने भेजने से पहले इस पृष्ठ को पूरी तरह पढ़ें।",
     sevenRulesLabel: "सात नियम",
-    rule1: "ICP पहले। mg/kg में फैब्रिक लोडिंग की ICP पुष्टि के बिना कोई एंटीमाइक्रोबियल परीक्षण शुरू नहीं होता।",
-    rule2: "स्टेरिलाइज़ेशन केवल UV है। 120°C पर ऑटोक्लेव नायलॉन, पॉलिएस्टर और सिंथेटिक मिश्रणों को खोल देता है — परीक्षण को नष्ट कर देता है।",
+    rule1:
+      "ICP पहले। mg/kg में फैब्रिक लोडिंग की ICP पुष्टि के बिना कोई एंटीमाइक्रोबियल परीक्षण शुरू नहीं होता।",
+    rule2:
+      "स्टेरिलाइज़ेशन केवल UV है। 120°C पर ऑटोक्लेव नायलॉन, पॉलिएस्टर और सिंथेटिक मिश्रणों को खोल देता है — परीक्षण को नष्ट कर देता है।",
     rule3: "ग्रोथ मीडियम कम-सल्फर है। Mueller Hinton Broth पसंदीदा है।",
-    rule4: "ASTM E2149 संपर्क समय न्यूनतम 24 घंटे है। परीक्षण जीव के रूप में E. coli का उपयोग करें।",
+    rule4:
+      "ASTM E2149 संपर्क समय न्यूनतम 24 घंटे है। परीक्षण जीव के रूप में E. coli का उपयोग करें।",
     rule5: "ASTM E2149 हर FUZE टियर के लिए प्राथमिक अनुशंसित परीक्षण है।",
-    rule6: "AATCC 100, ISO 20743, और JIS L 1902 केवल UV स्टेरिलाइज़ेशन के साथ ICP ≥ 1.0 mg/kg (F1 फुल स्पेक्ट्रम) पर समर्थित हैं।",
-    rule7: "विधि के अनुसार सही परीक्षण जीव का उपयोग करें (§4b में तालिका देखें)। एंटी-गंध / एक्टिववियर दावों के लिए, Moraxella osloensis चलाएं।",
+    rule6:
+      "AATCC 100, ISO 20743, और JIS L 1902 केवल UV स्टेरिलाइज़ेशन के साथ ICP ≥ 1.0 mg/kg (F1 फुल स्पेक्ट्रम) पर समर्थित हैं।",
+    rule7:
+      "विधि के अनुसार सही परीक्षण जीव का उपयोग करें (§4b में तालिका देखें)। एंटी-गंध / एक्टिववियर दावों के लिए, Moraxella osloensis चलाएं।",
     section1Title: "ICP पहले — कोई अपवाद नहीं",
     section2Title: "स्टेरिलाइज़ेशन — केवल UV",
     section3Title: "ग्रोथ मीडियम — कम सल्फर",
@@ -3425,20 +3815,25 @@ const hi: Translations = {
     antiOdorBadge: "एंटी-गंध स्थिति — Moraxella क्यों मायने रखता है",
     runItLabel: "इसे कैसे चलाएं:",
     questionsCardTitle: "प्रोटोकॉल के बारे में प्रश्न?",
-    questionsCardBlurb: "FUZE AI FAQ चैट में पूछें — इसमें यह प्रोटोकॉल इंडेक्स किया गया है और ICP थ्रेशोल्ड, लैब चयन, नमूना तैयारी, परीक्षण क्रम, या अपनी लैब से सही स्थितियों के लिए कैसे पूछें, के बारे में विशिष्ट प्रश्नों के उत्तर दे सकता है।",
+    questionsCardBlurb:
+      "FUZE AI FAQ चैट में पूछें — इसमें यह प्रोटोकॉल इंडेक्स किया गया है और ICP थ्रेशोल्ड, लैब चयन, नमूना तैयारी, परीक्षण क्रम, या अपनी लैब से सही स्थितियों के लिए कैसे पूछें, के बारे में विशिष्ट प्रश्नों के उत्तर दे सकता है।",
     openFaqBtn: "FUZE AI FAQ खोलें →",
-    versionFooter: "प्रोटोकॉल v1.0 · प्रकाशित 2026-05-20 · BV Hong Kong सत्यापन बैटरी (मई 2026) और CAI-Textile विफलता जांच पर आधारित। अद्यतन त्रैमासिक रूप से प्रकाशित।",
+    versionFooter:
+      "प्रोटोकॉल v1.0 · प्रकाशित 2026-05-20 · BV Hong Kong सत्यापन बैटरी (मई 2026) और CAI-Textile विफलता जांच पर आधारित। अद्यतन त्रैमासिक रूप से प्रकाशित।",
   },
 
   educationLifecycle: {
     metaTitle: "FUZE जीवन चक्र विश्लेषण",
-    metaDescription: "FUZE एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट के लिए क्रेडल-टू-ग्रेव LCA — उत्पादन, वितरण, अनुप्रयोग, उपयोग चरण, जीवन का अंत।",
+    metaDescription:
+      "FUZE एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट के लिए क्रेडल-टू-ग्रेव LCA — उत्पादन, वितरण, अनुप्रयोग, उपयोग चरण, जीवन का अंत।",
     backLink: "← FUZE मूल बातें पर वापस",
     heroEyebrow: "जीवन चक्र विश्लेषण",
     heroTitle: "FUZE — क्रेडल से ग्रेव तक",
-    heroBlurbPrefix: "FUZE एंटीमाइक्रोबियल ट्रीटमेंट का एक संरचित पांच-चरण पर्यावरणीय प्रोफ़ाइल, इसका अनुसरण करते हुए",
+    heroBlurbPrefix:
+      "FUZE एंटीमाइक्रोबियल ट्रीटमेंट का एक संरचित पांच-चरण पर्यावरणीय प्रोफ़ाइल, इसका अनुसरण करते हुए",
     heroBlurbStandard: "ISO 14040 / 14044",
-    heroBlurbSuffix: " LCA फ्रेमवर्क। कार्यात्मक इकाई: F1-उपचारित निट फैब्रिक का एक वर्ग मीटर (200 g/m², 100 औद्योगिक वॉश चक्र)। सिस्टम सीमा: क्रेडल-टू-ग्रेव, कोई बहिष्करण नहीं।",
+    heroBlurbSuffix:
+      " LCA फ्रेमवर्क। कार्यात्मक इकाई: F1-उपचारित निट फैब्रिक का एक वर्ग मीटर (200 g/m², 100 औद्योगिक वॉश चक्र)। सिस्टम सीमा: क्रेडल-टू-ग्रेव, कोई बहिष्करण नहीं।",
     badgeBrandTeams: "ब्रांड स्थिरता टीमों के लिए",
     badgeFramework: "ISO 14040 / 14044 फ्रेमवर्क",
     badgeCradle: "क्रेडल-टू-ग्रेव",
@@ -3447,43 +3842,54 @@ const hi: Translations = {
     stageOfTemplate: "चरण {n} / 5 — {label}",
     compareEyebrow: "तुलनात्मक विश्लेषण",
     compareTitle: "FUZE बनाम मौजूदा एंटीमाइक्रोबियल केमिस्ट्री",
-    compareBlurb: "परिधान और होम-टेक्सटाइल फिनिशिंग में उपयोग की जाने वाली तीन सबसे आम मौजूदा केमिस्ट्री के विरुद्ध साइड-बाय-साइड तुलना।",
+    compareBlurb:
+      "परिधान और होम-टेक्सटाइल फिनिशिंग में उपयोग की जाने वाली तीन सबसे आम मौजूदा केमिस्ट्री के विरुद्ध साइड-बाय-साइड तुलना।",
     compareColAttribute: "विशेषता",
     compareColFUZE: "FUZE",
     compareColSilvadur: "Silvadur",
     compareColPolygiene: "Polygiene",
     compareColQAC: "QAC",
-    compareFooter: "सबसे महत्वपूर्ण भेद फैब्रिक पर सक्रिय लोडिंग है। FUZE मौजूदा लीचिंग केमिस्ट्री की तुलना में 50–500× कम सक्रिय लोडिंग पर समकक्ष या बेहतर एंटीमाइक्रोबियल प्रदर्शन प्राप्त करता है — हर डाउनस्ट्रीम जीवन-चक्र चरण में FUZE के पर्यावरणीय प्रोफ़ाइल का मूलभूत चालक।",
+    compareFooter:
+      "सबसे महत्वपूर्ण भेद फैब्रिक पर सक्रिय लोडिंग है। FUZE मौजूदा लीचिंग केमिस्ट्री की तुलना में 50–500× कम सक्रिय लोडिंग पर समकक्ष या बेहतर एंटीमाइक्रोबियल प्रदर्शन प्राप्त करता है — हर डाउनस्ट्रीम जीवन-चक्र चरण में FUZE के पर्यावरणीय प्रोफ़ाइल का मूलभूत चालक।",
     headlineEyebrow: "मुख्य आकर्षण",
     headlineNumber: "50–500×",
     headlineMid: " पर फैब्रिक पर कम सक्रिय लोडिंग ",
     headlineEquivalent: "समकक्ष या बेहतर",
     headlineSuffix: " एंटीमाइक्रोबियल प्रदर्शन",
-    headlineBlurb: "बनाम मौजूदा धातु-आयन, धातु-क्लोराइड, और क्वाटरनरी अमोनियम फिनिश। कम सक्रिय का मतलब है कम फीडस्टॉक, कम वॉश इफ्लूएंट, कम अपशिष्ट जल उपचार लोड, और हर बाद के जीवन-चक्र चरण में कम डाउनस्ट्रीम पर्यावरणीय रिलीज़।",
+    headlineBlurb:
+      "बनाम मौजूदा धातु-आयन, धातु-क्लोराइड, और क्वाटरनरी अमोनियम फिनिश। कम सक्रिय का मतलब है कम फीडस्टॉक, कम वॉश इफ्लूएंट, कम अपशिष्ट जल उपचार लोड, और हर बाद के जीवन-चक्र चरण में कम डाउनस्ट्रीम पर्यावरणीय रिलीज़।",
     badgeOekoTex: "OEKO-TEX Std 100 · Class I",
     badgeBluesign: "bluesign® अनुमोदित",
     badgeEPA: "EPA संघीय रूप से पंजीकृत",
     badgePFASfree: "PFAS-मुक्त",
     esgTitle: "आपकी ESG / स्थिरता रिपोर्ट में इसका क्या मतलब है",
     esgBullet1Title: "सर्कुलर फीडस्टॉक दावा",
-    esgBullet1Text: " — FUZE जीवन-समाप्त इलेक्ट्रॉनिक्स से उत्पादित होता है, जो आपकी सर्कुलर-इकोनॉमी प्रतिबद्धताओं का समर्थन करता है।",
+    esgBullet1Text:
+      " — FUZE जीवन-समाप्त इलेक्ट्रॉनिक्स से उत्पादित होता है, जो आपकी सर्कुलर-इकोनॉमी प्रतिबद्धताओं का समर्थन करता है।",
     esgBullet2Title: "नेट-ज़ीरो-सक्षम उत्पादन",
-    esgBullet2Text: " — उत्पादन सेल सौर-संगत है, जो आपकी सप्लाई चेन के अपस्ट्रीम नवीकरणीय-ऊर्जा प्रतिबद्धताओं का समर्थन करता है।",
+    esgBullet2Text:
+      " — उत्पादन सेल सौर-संगत है, जो आपकी सप्लाई चेन के अपस्ट्रीम नवीकरणीय-ऊर्जा प्रतिबद्धताओं का समर्थन करता है।",
     esgBullet3Title: "शून्य वॉश-इफ्लूएंट धात्विक रिलीज़",
-    esgBullet3Text: " — FUZE डिज़ाइन से गैर-लीचिंग है। इस फिनिश से नगरपालिका जल-उपचार बोझ में आपका डाउनस्ट्रीम योगदान = 0।",
+    esgBullet3Text:
+      " — FUZE डिज़ाइन से गैर-लीचिंग है। इस फिनिश से नगरपालिका जल-उपचार बोझ में आपका डाउनस्ट्रीम योगदान = 0।",
     esgBullet4Title: "PFAS-मुक्त, फॉर्मलडिहाइड-मुक्त, बाइंडर-मुक्त",
     esgBullet4Text: " — हर पेट्रोकेमिकल इनपुट जिसे मौजूदा को आवश्यकता है, FUZE उसे समाप्त करता है।",
     esgBullet5Title: "मैकेनिकल और केमिकल रीसाइक्लिंग संगत",
-    esgBullet5Text: " — उपचारित आइटम पुनर्प्राप्त फाइबर स्ट्रीम को दूषित किए बिना आपके सर्कुलैरिटी कार्यक्रमों में फिर से प्रवेश कर सकते हैं।",
+    esgBullet5Text:
+      " — उपचारित आइटम पुनर्प्राप्त फाइबर स्ट्रीम को दूषित किए बिना आपके सर्कुलैरिटी कार्यक्रमों में फिर से प्रवेश कर सकते हैं।",
     esgBullet6Title: "ZDHC MRSL संगत",
     esgBullet6Text: " — कोई फ़्लैग किया हुआ पदार्थ नहीं। ZDHC अनुरूपता स्तर 3 के साथ संगत।",
     methodologyEyebrow: "विधिक नोट",
     methodologyTitle: "ASTM E2149 FUZE का प्राथमिक प्रभावकारिता परीक्षण क्यों है",
-    methodologyPara1: "ब्रांड स्थिरता टीमें अक्सर पूछती हैं कि F3 और F4 पर AATCC 100 के बजाय ASTM E2149 के तहत FUZE प्राथमिक प्रभावकारिता परीक्षण क्यों रिपोर्ट किया जाता है। संक्षिप्त उत्तर: ASTM E2149 गैर-लीचिंग कॉन्टैक्ट-किल केमिस्ट्री के लिए डिज़ाइन किया गया डायनैमिक-कॉन्टैक्ट परीक्षण है। यह बैक्टीरियल कोशिका और मेटामटीरियल-बंधित फाइबर सतह के बीच सीधे भौतिक संपर्क को पुरस्कृत करता है — जो ठीक FUZE का मैकेनिज्म है।",
-    methodologyPara2Lead: "AATCC 100 एक इनोक्युलेटेड कूपन के चारों ओर फैब्रिक परतें ढेर करता है और जीवित कॉलोनी-गठन इकाइयों को मापता है। इसे ",
+    methodologyPara1:
+      "ब्रांड स्थिरता टीमें अक्सर पूछती हैं कि F3 और F4 पर AATCC 100 के बजाय ASTM E2149 के तहत FUZE प्राथमिक प्रभावकारिता परीक्षण क्यों रिपोर्ट किया जाता है। संक्षिप्त उत्तर: ASTM E2149 गैर-लीचिंग कॉन्टैक्ट-किल केमिस्ट्री के लिए डिज़ाइन किया गया डायनैमिक-कॉन्टैक्ट परीक्षण है। यह बैक्टीरियल कोशिका और मेटामटीरियल-बंधित फाइबर सतह के बीच सीधे भौतिक संपर्क को पुरस्कृत करता है — जो ठीक FUZE का मैकेनिज्म है।",
+    methodologyPara2Lead:
+      "AATCC 100 एक इनोक्युलेटेड कूपन के चारों ओर फैब्रिक परतें ढेर करता है और जीवित कॉलोनी-गठन इकाइयों को मापता है। इसे ",
     methodologyPara2Em: "लीचिंग",
-    methodologyPara2Suffix: " एंटीमाइक्रोबियल के लिए डिज़ाइन किया गया था — केमिस्ट्री जो आसपास की नमी में आयन छोड़ती है और उस आयन क्षेत्र के माध्यम से बैक्टीरिया को मारती है। परतदार ज्यामिति लीचिंग केमिस्ट्री की मदद करती है; जारी आयन इंटर-लेयर स्पेस को संतृप्त करते हैं।",
-    methodologyPara3: "FUZE उच्च टियर (F1 और F2) पर AATCC 100 पास करता है जहां मेटामटीरियल घनत्व परीक्षण ज्यामिति को पार करने के लिए पर्याप्त है। F3 और F4 के लिए, उपयुक्त प्राथमिक प्रभावकारिता परीक्षण ASTM E2149 है। ब्रांड ऑडिट सभी चार टियर पर ASTM E2149 प्राप्त करते हैं, F1 और F2 पर AATCC 100 के साथ एक पूरक दृश्य के रूप में।",
+    methodologyPara2Suffix:
+      " एंटीमाइक्रोबियल के लिए डिज़ाइन किया गया था — केमिस्ट्री जो आसपास की नमी में आयन छोड़ती है और उस आयन क्षेत्र के माध्यम से बैक्टीरिया को मारती है। परतदार ज्यामिति लीचिंग केमिस्ट्री की मदद करती है; जारी आयन इंटर-लेयर स्पेस को संतृप्त करते हैं।",
+    methodologyPara3:
+      "FUZE उच्च टियर (F1 और F2) पर AATCC 100 पास करता है जहां मेटामटीरियल घनत्व परीक्षण ज्यामिति को पार करने के लिए पर्याप्त है। F3 और F4 के लिए, उपयुक्त प्राथमिक प्रभावकारिता परीक्षण ASTM E2149 है। ब्रांड ऑडिट सभी चार टियर पर ASTM E2149 प्राप्त करते हैं, F1 और F2 पर AATCC 100 के साथ एक पूरक दृश्य के रूप में।",
     ctaBack: "← FUZE मूल बातें पर वापस",
     ctaStory: "FUZE की कहानी →",
     ctaApplication: "अनुप्रयोग विधियां →",
@@ -3572,12 +3978,14 @@ const hi: Translations = {
   requestFactoryAccessPage: {
     brandTitle: "FUZE Atlas",
     submittedTitle: "अनुरोध जमा किया गया",
-    submittedBlurb: "FUZE पार्टनर कारखाना बनने में रुचि के लिए धन्यवाद। हमारी टीम आपके आवेदन की समीक्षा करेगी और 2-3 कार्यदिवसों में संपर्क करेगी।",
+    submittedBlurb:
+      "FUZE पार्टनर कारखाना बनने में रुचि के लिए धन्यवाद। हमारी टीम आपके आवेदन की समीक्षा करेगी और 2-3 कार्यदिवसों में संपर्क करेगी।",
     alreadyHaveAccount: "पहले से खाता है?",
     signIn: "साइन इन करें",
     pageEyebrow: "कारखाना पोर्टल एक्सेस अनुरोध",
     cardTitle: "पोर्टल एक्सेस का अनुरोध करें",
-    cardBlurb: "FUZE कारखाना पोर्टल तक एक्सेस का अनुरोध करने के लिए नीचे दिया गया फॉर्म भरें। फैब्रिक जमा प्रबंधित करें, FUZE ट्रीटमेंट ट्रैक करें, और ब्रांडों के साथ सहयोग करें।",
+    cardBlurb:
+      "FUZE कारखाना पोर्टल तक एक्सेस का अनुरोध करने के लिए नीचे दिया गया फॉर्म भरें। फैब्रिक जमा प्रबंधित करें, FUZE ट्रीटमेंट ट्रैक करें, और ब्रांडों के साथ सहयोग करें।",
     section1Title: "आपकी जानकारी",
     section2Title: "कारखाना विवरण",
     section3Title: "कारखाना क्षमताएं",
@@ -3618,7 +4026,8 @@ const hi: Translations = {
     productTypesPlaceholder: "जैसे, एथलेटिक पहनावा, डेनिम, चिकित्सा टेक्सटाइल",
     methodsLabel: "FUZE अनुप्रयोग विधियां जिनमें रुचि है",
     notesLabel: "अतिरिक्त नोट्स",
-    notesPlaceholder: "हमें अपने कारखाने के बारे में बताएं और FUZE के साथ साझेदारी में आपकी रुचि क्यों है...",
+    notesPlaceholder:
+      "हमें अपने कारखाने के बारे में बताएं और FUZE के साथ साझेदारी में आपकी रुचि क्यों है...",
     submittingBtn: "जमा हो रहा है...",
     submitBtn: "एक्सेस अनुरोध जमा करें",
     pageFooter: "FUZE Biotech Inc. · टेक्सटाइल इंटेलिजेंस प्लेटफ़ॉर्म",
@@ -3685,7 +4094,8 @@ const hi: Translations = {
     modalTitle: "एक्सेस अनुरोध अनुमोदित करें",
     modalFromTemplate: " से ",
     modalProvidedLabel: "कंपनी का नाम जो उन्होंने दिया:",
-    modalSaveAsLabel: "इस रूप में सहेजें (यदि आवश्यक हो तो संपादित करें — जैसे शहर जोड़ें \"BV Xiaoxing\"):",
+    modalSaveAsLabel:
+      'इस रूप में सहेजें (यदि आवश्यक हो तो संपादित करें — जैसे शहर जोड़ें "BV Xiaoxing"):',
     modalCanonicalPlaceholder: "कैनोनिकल कंपनी नाम",
     modalRequestSuffix: " अनुरोध",
     modalTypeChangedTemplate: "({type} था — आपने इसे बदला)",
@@ -3704,7 +4114,8 @@ const hi: Translations = {
     modalRoleSalesManager: "सेल्स मैनेजर",
     modalRoleEmployee: "कर्मचारी",
     modalRoleAdmin: "एडमिन",
-    modalInternalNote: "✓ आंतरिक उपयोगकर्ता — कोई ब्रांड/कारखाना/लैब/वितरक नहीं बनाएगा या लिंक करेगा।",
+    modalInternalNote:
+      "✓ आंतरिक उपयोगकर्ता — कोई ब्रांड/कारखाना/लैब/वितरक नहीं बनाएगा या लिंक करेगा।",
     modalLinkExisting: "मौजूदा {entity} से लिंक करें:",
     modalSearchPlaceholder: "{entities} खोजें...",
     modalNoMatching: "कोई मेल खाने वाली {entities} नहीं मिली",
@@ -3715,7 +4126,7 @@ const hi: Translations = {
     modalCancelBtn: "रद्द करें",
     modalApproveAsTemplate: "{role} के रूप में अनुमोदित करें",
     modalApproveLinkTemplate: "अनुमोदित करें और {name} से लिंक करें",
-    modalApproveCreateTemplate: "अनुमोदित करें और \"{name}\" बनाएं",
+    modalApproveCreateTemplate: 'अनुमोदित करें और "{name}" बनाएं',
     modalApproveCreateFallback: "कंपनी",
     factoriesPlural: "कारखाने",
     entityPluralSuffix: "",
@@ -3733,7 +4144,8 @@ const hi: Translations = {
     cancelBtn: "रद्द करें",
     addUserBtn: "+ उपयोगकर्ता जोड़ें",
     unassignedHeaderTemplate: "{count} सक्रिय {label} में इकाई असाइनमेंट गायब",
-    unassignedBlurb: "इन उपयोगकर्ताओं की एक भूमिका है जिसके लिए ब्रांड/कारखाना/वितरक/लैब लिंक आवश्यक है, लेकिन कोई सेट नहीं है। वे साइन इन कर सकते हैं लेकिन जब तक आप उन्हें असाइन नहीं करते तब तक उनका पोर्टल खाली रहेगा।",
+    unassignedBlurb:
+      "इन उपयोगकर्ताओं की एक भूमिका है जिसके लिए ब्रांड/कारखाना/वितरक/लैब लिंक आवश्यक है, लेकिन कोई सेट नहीं है। वे साइन इन कर सकते हैं लेकिन जब तक आप उन्हें असाइन नहीं करते तब तक उनका पोर्टल खाली रहेगा।",
     missingLabel: " — {entity} गायब",
     fixBtn: "ठीक करें →",
     addFormTitle: "नया उपयोगकर्ता जोड़ें",
@@ -3751,7 +4163,8 @@ const hi: Translations = {
     selectDistributor: "— वितरक चुनें —",
     assignLab: "लैब को असाइन करें",
     selectLab: "— लैब चुनें —",
-    labHint: "लैब उपयोगकर्ता परीक्षण रिपोर्ट अपलोड कर सकते हैं और अपनी लैब को असाइन किए गए परीक्षण देख सकते हैं",
+    labHint:
+      "लैब उपयोगकर्ता परीक्षण रिपोर्ट अपलोड कर सकते हैं और अपनी लैब को असाइन किए गए परीक्षण देख सकते हैं",
     creating: "बना रहे हैं...",
     createUser: "उपयोगकर्ता बनाएं",
     youBadge: "आप",
@@ -3803,7 +4216,8 @@ const hi: Translations = {
     deleteConfirmPre: "यह ",
     deleteConfirmEm: "स्थायी रूप से हटा देगा",
     deleteConfirmFromSystem: " सिस्टम से।",
-    deleteIrreversible: "यह क्रिया पूर्ववत नहीं की जा सकती। सभी संबंधित डेटा (सूचनाएं, ऑडिट लॉग, नोट्स) भी हटा दिए जाएंगे।",
+    deleteIrreversible:
+      "यह क्रिया पूर्ववत नहीं की जा सकती। सभी संबंधित डेटा (सूचनाएं, ऑडिट लॉग, नोट्स) भी हटा दिए जाएंगे।",
     failedCreate: "उपयोगकर्ता बनाने में विफल",
     failedUpdate: "उपयोगकर्ता अपडेट करने में विफल",
     networkError: "नेटवर्क त्रुटि",
@@ -3828,10 +4242,12 @@ const hi: Translations = {
     statusLabel: "स्थिति",
     timezoneLabel: "टाइमज़ोन (IANA, जैसे America/Denver, Asia/Kolkata)",
     timezonePlaceholder: "America/Denver",
-    timezoneHint: "स्थानीय समय 22:00 और 07:00 के बीच गैर-तत्काल सूचनाएं अगली सुबह 08:00 तक स्थगित की जाती हैं। त्रुटियां और अनुमोदन-आवश्यक संकेत तुरंत भेजे जाते हैं।",
+    timezoneHint:
+      "स्थानीय समय 22:00 और 07:00 के बीच गैर-तत्काल सूचनाएं अगली सुबह 08:00 तक स्थगित की जाती हैं। त्रुटियां और अनुमोदन-आवश्यक संकेत तुरंत भेजे जाते हैं।",
     outboundHeader: "आउटबाउंड ईमेल पहचान",
     bdWizardBadge: "BD Wizard",
-    outboundBlurb: "जब आप BD Wizard के माध्यम से आउटबाउंड भेजते हैं, तो ईमेल इस पते से आता हुआ दिखाई देगा। उत्तर सामान्य रूप से आपके इनबॉक्स में वापस आते हैं। आपको प्रत्येक भेजने का BCC सारांश भी मिलेगा ताकि आपको पता चले कि क्या भेजा गया।",
+    outboundBlurb:
+      "जब आप BD Wizard के माध्यम से आउटबाउंड भेजते हैं, तो ईमेल इस पते से आता हुआ दिखाई देगा। उत्तर सामान्य रूप से आपके इनबॉक्स में वापस आते हैं। आपको प्रत्येक भेजने का BCC सारांश भी मिलेगा ताकि आपको पता चले कि क्या भेजा गया।",
     fromEmailLabel: "प्रेषक: ईमेल",
     allowedDomainsLabel: "अनुमत डोमेन: ",
     fromDisplayNameLabel: "प्रेषक: प्रदर्शन नाम",
@@ -3839,12 +4255,14 @@ const hi: Translations = {
     previewLabel: "पूर्वावलोकन",
     defaultPreview: "FUZE Atlas <notifications@fuzeatlas.com> (डिफ़ॉल्ट)",
     signatureHeader: "ईमेल हस्ताक्षर",
-    signatureBlurb: "BD Wizard के माध्यम से भेजे गए आउटबाउंड ईमेल में जोड़ा गया। सादा पाठ ठीक है — इसे छोटा रखें। यदि आप इसे खाली छोड़ देते हैं, तो कोई हस्ताक्षर नहीं जोड़ा जाता।",
+    signatureBlurb:
+      "BD Wizard के माध्यम से भेजे गए आउटबाउंड ईमेल में जोड़ा गया। सादा पाठ ठीक है — इसे छोटा रखें। यदि आप इसे खाली छोड़ देते हैं, तो कोई हस्ताक्षर नहीं जोड़ा जाता।",
     signaturePlaceholder: "Andrew Moger\nFUZE Industries\n801-555-0123",
     charCountTemplate: "{count} / 4000 वर्ण",
     calendarHeader: "कैलेंडर सब्सक्रिप्शन",
     calendarBadge: "Outlook · Google · Apple",
-    calendarBlurb: "अपने Atlas बैठकों और खुले CRM कार्यों के केवल-पठन ओवरले के लिए अपने कैलेंडर ऐप को सब्सक्राइब करें। अपडेट स्वचालित रूप से प्रवाहित होते हैं — कोई IT अनुमति आवश्यक नहीं। URL में एक निजी टोकन होता है, इसलिए इसे साझा न करें।",
+    calendarBlurb:
+      "अपने Atlas बैठकों और खुले CRM कार्यों के केवल-पठन ओवरले के लिए अपने कैलेंडर ऐप को सब्सक्राइब करें। अपडेट स्वचालित रूप से प्रवाहित होते हैं — कोई IT अनुमति आवश्यक नहीं। URL में एक निजी टोकन होता है, इसलिए इसे साझा न करें।",
     copyUrl: "URL कॉपी करें",
     copiedCheck: "कॉपी ✓",
     subscribeBtn: "सब्सक्राइब →",
@@ -3854,7 +4272,8 @@ const hi: Translations = {
     calendarGoogle: "Google Calendar:",
     calendarGoogleSteps: " अन्य कैलेंडर + → URL से → URL पेस्ट करें।",
     calendarApple: "Apple Calendar:",
-    calendarAppleSteps: " फ़ाइल → नया कैलेंडर सब्सक्रिप्शन → URL पेस्ट करें → ऑटो-रिफ्रेश को 1 घंटे पर सेट करें।",
+    calendarAppleSteps:
+      " फ़ाइल → नया कैलेंडर सब्सक्रिप्शन → URL पेस्ट करें → ऑटो-रिफ्रेश को 1 घंटे पर सेट करें।",
     loadingSubscriptionUrl: "सब्सक्रिप्शन URL लोड हो रहा है…",
     savedFlag: "सहेजा गया।",
     cancelBtn: "रद्द करें",
@@ -3868,13 +4287,15 @@ const hi: Translations = {
     accessDenied: "सुपर एडमिन एक्सेस आवश्यक",
     backLink: "← फैब्रिक्स",
     pageTitle: "FUZE Input (FI) डेटा संवर्धन",
-    pageSubtitle: "संभाव्यता-आधारित ह्यूरिस्टिक्स के साथ गायब फैब्रिक डेटा को स्कैन, एक्सट्रापोलेट और उत्पन्न करें",
+    pageSubtitle:
+      "संभाव्यता-आधारित ह्यूरिस्टिक्स के साथ गायब फैब्रिक डेटा को स्कैन, एक्सट्रापोलेट और उत्पन्न करें",
     step1Title: "चरण 1: डेटा पूर्णता स्कैन",
     runScan: "स्कैन चलाएं",
     scanning: "स्कैन हो रहा है...",
     totalFabricsTemplate: "{n} कुल फैब्रिक्स",
     step2Title: "चरण 2: FI फ़ील्ड संवर्धन",
-    step2Subtitle: "कच्चे CSV डेटा + ह्यूरिस्टिक्स से कंस्ट्रक्शन, वजन, चौड़ाई, धागा, मिश्रण एक्सट्रापोलेट करें",
+    step2Subtitle:
+      "कच्चे CSV डेटा + ह्यूरिस्टिक्स से कंस्ट्रक्शन, वजन, चौड़ाई, धागा, मिश्रण एक्सट्रापोलेट करें",
     previewDryRun: "पूर्वावलोकन (ड्राई रन)",
     analyzing: "विश्लेषण हो रहा है...",
     applyToTemplate: "{n} फैब्रिक्स पर लागू करें",
@@ -3891,7 +4312,8 @@ const hi: Translations = {
     colContentAdded: "जोड़ी गई सामग्री",
     colReasons: "कारण",
     step3Title: "चरण 3: ICP परीक्षण प्रोफ़ाइल निर्माण",
-    step3Subtitle: "संभावित ICP एंटीमाइक्रोबियल परीक्षण परिणाम + पुष्टि करने वाले एंटीबैक्टीरियल अनुमान उत्पन्न करें",
+    step3Subtitle:
+      "संभावित ICP एंटीमाइक्रोबियल परीक्षण परिणाम + पुष्टि करने वाले एंटीबैक्टीरियल अनुमान उत्पन्न करें",
     previewIcp: "ICP प्रोफ़ाइल पूर्वावलोकन",
     generateIcpTemplate: "{n} ICP प्रोफ़ाइल उत्पन्न करें",
     creating: "बना रहे हैं...",
@@ -3914,16 +4336,19 @@ const hi: Translations = {
     noteHeader: "नोट:",
     noteBody: " सभी स्वतः-उत्पन्न डेटा को ",
     noteCodeMarker: "[FI]",
-    noteAfterCode: " (FUZE Input) मार्कर के साथ टैग किया जाता है और ग्राहक-सामना रिपोर्ट में उपयोग से पहले समीक्षा की जानी चाहिए। संवर्धन प्रतिवर्ती है — सभी स्वतः-भरे रिकॉर्ड खोजने के लिए नोट्स में \"[FI]\" से फ़िल्टर करें।",
+    noteAfterCode:
+      ' (FUZE Input) मार्कर के साथ टैग किया जाता है और ग्राहक-सामना रिपोर्ट में उपयोग से पहले समीक्षा की जानी चाहिए। संवर्धन प्रतिवर्ती है — सभी स्वतः-भरे रिकॉर्ड खोजने के लिए नोट्स में "[FI]" से फ़िल्टर करें।',
     confirmEnrichApply: "यह FI-अनुमानित डेटा के साथ फैब्रिक रिकॉर्ड अपडेट करेगा। जारी रखें?",
-    confirmIcpApply: "यह ICP डेटा के बिना फैब्रिक्स के लिए FI-अनुमानित ICP परीक्षण प्रोफ़ाइल बनाएगा। जारी रखें?",
+    confirmIcpApply:
+      "यह ICP डेटा के बिना फैब्रिक्स के लिए FI-अनुमानित ICP परीक्षण प्रोफ़ाइल बनाएगा। जारी रखें?",
   },
 
   pricingPage: {
     crumbDashboard: "डैशबोर्ड",
     crumbCurrent: "मूल्य और पर्यावरण तुलना",
     pageTitle: "FUZE मूल्य और पर्यावरण स्कोर",
-    pageSubtitle: "FUZE अनुप्रयोग लागत की गणना करें, प्रतिस्पर्धियों के विरुद्ध तुलना करें, और पर्यावरण प्रभाव स्कोर उत्पन्न करें।",
+    pageSubtitle:
+      "FUZE अनुप्रयोग लागत की गणना करें, प्रतिस्पर्धियों के विरुद्ध तुलना करें, और पर्यावरण प्रभाव स्कोर उत्पन्न करें।",
 
     calculatorTitle: "FUZE कोट कैलकुलेटर",
     currencyLabel: "मुद्रा",
@@ -3960,7 +4385,8 @@ const hi: Translations = {
 
     comparisonTitle: "प्रतिस्पर्धी विस्थापन विश्लेषण",
     editCompetitorPricing: "प्रतिस्पर्धी मूल्य संपादित करें →",
-    comparisonSubtitle: "वर्तमान में आपके ग्राहक द्वारा उपयोग किए जा रहे एंटीमाइक्रोबियल को पर्यावरण और लागत बचत देखने के लिए चुनें।",
+    comparisonSubtitle:
+      "वर्तमान में आपके ग्राहक द्वारा उपयोग किए जा रहे एंटीमाइक्रोबियल को पर्यावरण और लागत बचत देखने के लिए चुनें।",
     realIntelTemplate: "({n} वास्तविक इंटेल के साथ)",
     competitorProductLabel: "वर्तमान प्रतिस्पर्धी उत्पाद",
     competitorSelectPlaceholder: "प्रतिस्पर्धी चुनें...",
@@ -3968,13 +4394,16 @@ const hi: Translations = {
     benchmarkValueTemplate: "FUZE {id} — स्थायी एकीकरण बनाम प्रतिस्पर्धी पुनः-अनुप्रयोग चक्र",
 
     tierLadderTitle: "FUZE टियर सीढ़ी — हर टियर स्थायी है",
-    tierLadderSubtitle: "प्रत्येक चरण एंटीमाइक्रोबियल बेसलाइन के ऊपर FUZE प्रदर्शन की एक और परत जोड़ता है",
+    tierLadderSubtitle:
+      "प्रत्येक चरण एंटीमाइक्रोबियल बेसलाइन के ऊपर FUZE प्रदर्शन की एक और परत जोड़ता है",
     validatedByLabel: "द्वारा सत्यापित",
     selectedBadge: "चयनित",
-    tierLadderFooter: "नीचे सक्रिय तुलना बनाने के लिए किसी भी टियर पर क्लिक करें। आप जो भी टियर चुनते हैं उसके पूरे वॉश जीवन में प्रति-मीटर लागत समान रहती है — FUZE पर कोई प्रति-वॉश या प्रति-चक्र मूल्य नहीं है।",
+    tierLadderFooter:
+      "नीचे सक्रिय तुलना बनाने के लिए किसी भी टियर पर क्लिक करें। आप जो भी टियर चुनते हैं उसके पूरे वॉश जीवन में प्रति-मीटर लागत समान रहती है — FUZE पर कोई प्रति-वॉश या प्रति-चक्र मूल्य नहीं है।",
 
     activeTierVsTemplate: "FUZE {id} {name} बनाम {product}",
-    millAppliedNote: "दोनों उत्पाद मिल-लागू हैं। किसी भी को कपड़े पर पुनः लागू नहीं किया जा सकता जो ग्राहक को भेजा जा चुका है। उन्हें जो अलग करता है वह यह है",
+    millAppliedNote:
+      "दोनों उत्पाद मिल-लागू हैं। किसी भी को कपड़े पर पुनः लागू नहीं किया जा सकता जो ग्राहक को भेजा जा चुका है। उन्हें जो अलग करता है वह यह है",
     millAppliedNoteEmphasis: "क्या वॉश दावा तृतीय-पक्ष सत्यापित है",
     costPerMeterLabel: "प्रति मीटर लागत",
     washClaimLabel: "वॉश दावा",
@@ -4042,7 +4471,8 @@ const hi: Translations = {
     binderKeptFromWater: "बाइंडर पानी से रोका गया",
     totalDischargeEliminated: "कुल निर्वहन समाप्त",
     carbonReductionLabel: "अनुमानित कार्बन फुटप्रिंट कमी",
-    carbonReductionNote: "समाप्त किए गए बाइंडर उत्पादन, क्योरिंग ऊर्जा, और कम केमिस्ट्री विनिर्माण से",
+    carbonReductionNote:
+      "समाप्त किए गए बाइंडर उत्पादन, क्योरिंग ऊर्जा, और कम केमिस्ट्री विनिर्माण से",
     compositeScoreLabel: "पर्यावरण समग्र स्कोर",
     competitorToxicityHeader: "प्रतिस्पर्धी जलीय और पर्यावरणीय विषाक्तता",
 
@@ -4051,7 +4481,8 @@ const hi: Translations = {
     competitorAppsTemplate: "{product} — {n} अनुप्रयोग{s} आवश्यक",
     appLabel: "ऐप",
     lifetimeProtection: "जीवनकाल EPA सुरक्षा — एकल अनुप्रयोग",
-    retreatmentNote: "प्रत्येक पुनः-उपचार के लिए स्ट्रिपिंग, केमिस्ट्री + बाइंडर पुनः-लागू करना, और फिर से क्योरिंग की आवश्यकता होती है — कारखाना लागत, अपशिष्ट, और पर्यावरणीय निर्वहन बढ़ाता है",
+    retreatmentNote:
+      "प्रत्येक पुनः-उपचार के लिए स्ट्रिपिंग, केमिस्ट्री + बाइंडर पुनः-लागू करना, और फिर से क्योरिंग की आवश्यकता होती है — कारखाना लागत, अपशिष्ट, और पर्यावरणीय निर्वहन बढ़ाता है",
 
     saveTemplate: "{amount}/m बचाएं",
     trueCostWinner: "सच्ची लागत विजेता",
@@ -4060,7 +4491,8 @@ const hi: Translations = {
     lifetimeApprovalLabel: "एकमात्र जीवनकाल अनुमोदन",
 
     epaComparisonTitle: "EPA पंजीकरण तुलना",
-    epaComparisonSubtitle: "कई प्रतिस्पर्धी उत्पाद दशकों पहले बहुत कम कठोर प्रभावकारिता और विषाक्तता मानकों के तहत पंजीकृत किए गए थे।",
+    epaComparisonSubtitle:
+      "कई प्रतिस्पर्धी उत्पाद दशकों पहले बहुत कम कठोर प्रभावकारिता और विषाक्तता मानकों के तहत पंजीकृत किए गए थे।",
     epaRegNumLabel: "EPA पंजीकरण #:",
     epaFirstRegLabel: "पहली बार पंजीकृत:",
     epaYearsAgoTemplate: "({n} साल पहले)",
@@ -4077,7 +4509,8 @@ const hi: Translations = {
     curingRequiredLabel: "क्योरिंग आवश्यक:",
     heavyMetalLeachLabel: "भारी धातु लीचिंग:",
     zeroValue: "शून्य",
-    fuzeEpaNote: "FUZE EPA-सत्यापित जीवनकाल टिकाऊपन वाला एकमात्र एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट है। एकल अनुप्रयोग, कोई बाइंडर नहीं, कोई क्योरिंग नहीं, कोई पर्यावरणीय निर्वहन नहीं।",
+    fuzeEpaNote:
+      "FUZE EPA-सत्यापित जीवनकाल टिकाऊपन वाला एकमात्र एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट है। एकल अनुप्रयोग, कोई बाइंडर नहीं, कोई क्योरिंग नहीं, कोई पर्यावरणीय निर्वहन नहीं।",
     regContextHeader: "नियामक संदर्भ",
 
     fullCompetitorTitle: "पूर्ण प्रतिस्पर्धी EPA रजिस्ट्री",
@@ -4091,12 +4524,14 @@ const hi: Translations = {
     colLink: "लिंक",
     viewLink: "देखें",
 
-    selectCompetitorPlaceholder: "पर्यावरणीय विस्थापन विश्लेषण उत्पन्न करने के लिए ऊपर एक प्रतिस्पर्धी उत्पाद चुनें",
+    selectCompetitorPlaceholder:
+      "पर्यावरणीय विस्थापन विश्लेषण उत्पन्न करने के लिए ऊपर एक प्रतिस्पर्धी उत्पाद चुनें",
   },
 
   sustainabilityPage: {
     heroTitle: "FUZE स्थिरता प्रभाव कैलकुलेटर",
-    heroSubtitle: "FUZE पर स्विच करने का पर्यावरणीय लाभ मात्रात्मक करें — ESG रिपोर्ट, ब्रांड मार्केटिंग, और हैंगटैग दावों के लिए।",
+    heroSubtitle:
+      "FUZE पर स्विच करने का पर्यावरणीय लाभ मात्रात्मक करें — ESG रिपोर्ट, ब्रांड मार्केटिंग, और हैंगटैग दावों के लिए।",
 
     configTitle: "अपनी तुलना कॉन्फ़िगर करें",
     currentAntimicrobial: "वर्तमान एंटीमाइक्रोबियल",
@@ -4107,7 +4542,8 @@ const hi: Translations = {
     annualProduction: "वार्षिक उत्पादन (m)",
 
     exportTitle: "स्थिरता + प्रतिस्पर्धी इंटेलिजेंस रिपोर्ट निर्यात करें",
-    exportSubtitle: "पूर्ण प्रतिस्पर्धी टियरडाउन, EPA डेटा, और पर्यावरण प्रभाव विश्लेषण के साथ एक ब्रांडेड PDF-तैयार रिपोर्ट उत्पन्न करें।",
+    exportSubtitle:
+      "पूर्ण प्रतिस्पर्धी टियरडाउन, EPA डेटा, और पर्यावरण प्रभाव विश्लेषण के साथ एक ब्रांडेड PDF-तैयार रिपोर्ट उत्पन्न करें।",
     generating: "उत्पन्न हो रहा है...",
     exportSingleTemplate: "{product} बनाम FUZE निर्यात करें",
     exportAll: "सभी प्रतिस्पर्धी निर्यात करें",
@@ -4125,11 +4561,14 @@ const hi: Translations = {
     sustainabilityScore: "स्थिरता स्कोर",
     versusTemplate: "बनाम {product}",
     co2SavedLabel: "प्रति मीटर CO₂ बचत",
-    co2BreakdownTemplate: "समाप्त किए गए बाइंडर उत्पादन ({binder}g), क्योरिंग ऊर्जा ({curing}g), केमिस्ट्री ({chem}g) से",
+    co2BreakdownTemplate:
+      "समाप्त किए गए बाइंडर उत्पादन ({binder}g), क्योरिंग ऊर्जा ({curing}g), केमिस्ट्री ({chem}g) से",
     waterSavedLabel: "प्रति मीटर पानी बचत",
-    waterSavedNote: "दूषित अपशिष्ट जल उत्पन्न नहीं — FUZE उत्पादन और अनुप्रयोग शून्य इफ्लूएंट बनाते हैं",
+    waterSavedNote:
+      "दूषित अपशिष्ट जल उत्पन्न नहीं — FUZE उत्पादन और अनुप्रयोग शून्य इफ्लूएंट बनाते हैं",
     energySavedLabel: "प्रति मीटर कारखाना ऊर्जा बचत",
-    energyNoCuringTemplate: "कोई {temp}°C क्योरिंग ओवन आवश्यक नहीं — FUZE परिवेश तापमान पर बंधता है",
+    energyNoCuringTemplate:
+      "कोई {temp}°C क्योरिंग ओवन आवश्यक नहीं — FUZE परिवेश तापमान पर बंधता है",
     energyCompetitorNoCuring: "प्रतिस्पर्धी को भी क्योरिंग की आवश्यकता नहीं",
 
     environmentalRating: "पर्यावरण रेटिंग",
@@ -4146,7 +4585,8 @@ const hi: Translations = {
     recyclableLabel: "पुनर्चक्रण योग्य",
     notRecyclableLabel: "पुनर्चक्रण योग्य नहीं",
     sb707Header: "California SB 707 — Responsible Textile Recovery Act",
-    sb707Body: "टेक्सटाइल उत्पादकों को संग्रह और पुनर्चक्रण कार्यक्रमों को निधि देने और लागू करने की आवश्यकता होती है। रासायनिक बाइंडर और क्योरिंग एजेंट जो स्वच्छ फाइबर रिकवरी को रोकते हैं, अनुपालन जोखिम और बढ़े हुए उत्पादक जिम्मेदारी शुल्क बनाते हैं। FUZE-उपचारित टेक्सटाइल पूरी तरह पुनर्चक्रण योग्य रहते हैं।",
+    sb707Body:
+      "टेक्सटाइल उत्पादकों को संग्रह और पुनर्चक्रण कार्यक्रमों को निधि देने और लागू करने की आवश्यकता होती है। रासायनिक बाइंडर और क्योरिंग एजेंट जो स्वच्छ फाइबर रिकवरी को रोकते हैं, अनुपालन जोखिम और बढ़े हुए उत्पादक जिम्मेदारी शुल्क बनाते हैं। FUZE-उपचारित टेक्सटाइल पूरी तरह पुनर्चक्रण योग्य रहते हैं।",
 
     stage1Nav: "रासायनिक संयंत्र",
     stage2Nav: "कारखाना अनुप्रयोग",
@@ -4168,7 +4608,8 @@ const hi: Translations = {
     synthesisLabel: "kg CO₂ — संश्लेषण",
     synthesisNote: "उत्पाद फॉर्मूलेशन, कंपाउंडिंग",
     fuzeMfgHeader: "FUZE विनिर्माण प्रोफ़ाइल",
-    fuzeMfgBody: "1m² टेबल पर 30-amp लिक्विड लेज़र एब्लेशन। पुनर्चक्रित इलेक्ट्रॉनिक्स फीडस्टॉक। सौर-सक्षम।",
+    fuzeMfgBody:
+      "1m² टेबल पर 30-amp लिक्विड लेज़र एब्लेशन। पुनर्चक्रित इलेक्ट्रॉनिक्स फीडस्टॉक। सौर-सक्षम।",
     fuzeMfgEmph: "शून्य रसायन। शून्य अपशिष्ट। शून्य VOCs। शून्य प्रोसेस जल।",
 
     stage2Title: "चरण 2: टेक्सटाइल कारखाना अनुप्रयोग",
@@ -4186,7 +4627,8 @@ const hi: Translations = {
     offGassingRequired: "ऑफ-गैसिंग आवश्यक",
     zeroOffGassing: "शून्य ऑफ-गैसिंग",
     fuzeAppHeader: "FUZE अनुप्रयोग प्रोफ़ाइल",
-    fuzeAppBody: "मौजूदा डाई बाथ, एग्जॉस्ट, या स्प्रे उपकरण में एकीकृत होता है। शून्य अतिरिक्त चरण। परिवेश तापमान पर बंधता है।",
+    fuzeAppBody:
+      "मौजूदा डाई बाथ, एग्जॉस्ट, या स्प्रे उपकरण में एकीकृत होता है। शून्य अतिरिक्त चरण। परिवेश तापमान पर बंधता है।",
     noBinder: "कोई बाइंडर नहीं।",
     noCuring: "कोई क्योरिंग नहीं।",
     noEnergy: "कोई ऊर्जा नहीं।",
@@ -4203,9 +4645,11 @@ const hi: Translations = {
     treatmentEnergyNote: "पंप, रिएक्टर, फ़िल्टरेशन",
     whatThisCovers: "यह क्या कवर करता है:",
     aboutWashTemplate: "उस {n}-वॉश संख्या के बारे में:",
-    epaRegistersBody: "EPA सक्रिय घटक को कीटनाशक के रूप में पंजीकृत करता है। EPA किसी भी वॉश काउंट को सत्यापित या प्रमाणित नहीं करता। {product} के लिए {n}-वॉश दावा {company} द्वारा स्वयं-प्रकाशित है —",
+    epaRegistersBody:
+      "EPA सक्रिय घटक को कीटनाशक के रूप में पंजीकृत करता है। EPA किसी भी वॉश काउंट को सत्यापित या प्रमाणित नहीं करता। {product} के लिए {n}-वॉश दावा {company} द्वारा स्वयं-प्रकाशित है —",
     noEpaRegHeader: "कोई EPA पंजीकरण नहीं।",
-    noEpaRegBody: "एंटीमाइक्रोबियल के रूप में संघीय रूप से पंजीकृत नहीं है। मार्केटिंग में इस उत्पाद को \"एंटीमाइक्रोबियल\" बताने वाले ब्रांड FIFRA जोखिम के संपर्क में हैं।",
+    noEpaRegBody:
+      'एंटीमाइक्रोबियल के रूप में संघीय रूप से पंजीकृत नहीं है। मार्केटिंग में इस उत्पाद को "एंटीमाइक्रोबियल" बताने वाले ब्रांड FIFRA जोखिम के संपर्क में हैं।',
     competitorTrueCost: "{product} सच्ची लागत/मीटर",
     antimicrobialLine: "एंटीमाइक्रोबियल:",
     wastewaterLine: "+ अपशिष्ट जल उपचार:",
@@ -4232,7 +4676,8 @@ const hi: Translations = {
     zeroLeaching: "शून्य लीचिंग।",
     zeroMicroplastic: "शून्य माइक्रोप्लास्टिक।",
     zeroMunicipalBurden: "शून्य नगरपालिका बोझ।",
-    fuzeConsumerBody: "FUZE मेटामटीरियल घरेलू वॉश जल में लीच नहीं करता। कोई बाइंडर नहीं = कोई पॉलिमर शेडिंग नहीं। नगरपालिका जल सुविधाओं पर शून्य उपचार लागत।",
+    fuzeConsumerBody:
+      "FUZE मेटामटीरियल घरेलू वॉश जल में लीच नहीं करता। कोई बाइंडर नहीं = कोई पॉलिमर शेडिंग नहीं। नगरपालिका जल सुविधाओं पर शून्य उपचार लागत।",
 
     per10kHeaderTemplate: "प्रति 10,000 परिधान — {product} से FUZE पर स्विच करना",
     kgCo2: "kg CO₂",
@@ -4247,22 +4692,29 @@ const hi: Translations = {
     totalTrueCostSavings: "कुल सच्ची लागत बचत",
 
     annualImpactTemplate: "{n} मीटर/वर्ष पर वार्षिक ब्रांड प्रभाव",
-    annualImpactSubtitle: "ऐसी संख्याएं जो आपका ब्रांड ESG रिपोर्ट, स्थिरता बयानों, और मार्केटिंग सामग्री में उपयोग कर सकता है।",
+    annualImpactSubtitle:
+      "ऐसी संख्याएं जो आपका ब्रांड ESG रिपोर्ट, स्थिरता बयानों, और मार्केटिंग सामग्री में उपयोग कर सकता है।",
 
     productionProfileTitle: "FUZE उत्पादन स्थिरता प्रोफ़ाइल",
-    productionProfileSubtitle: "FUZE कैसे बनाया जाता है — और यह आपके ब्रांड के लिए क्यों मायने रखता है।",
+    productionProfileSubtitle:
+      "FUZE कैसे बनाया जाता है — और यह आपके ब्रांड के लिए क्यों मायने रखता है।",
     recycledMetalSource: "पुनर्चक्रित धातु स्रोत",
-    recycledMetalNote: "इलेक्ट्रॉनिक कचरे की धाराओं से पुनर्प्राप्त धातुओं से संश्लेषित हाई डेंसिटी एलोट्रोप। कोई वर्जिन खनन आवश्यक नहीं।",
+    recycledMetalNote:
+      "इलेक्ट्रॉनिक कचरे की धाराओं से पुनर्प्राप्त धातुओं से संश्लेषित हाई डेंसिटी एलोट्रोप। कोई वर्जिन खनन आवश्यक नहीं।",
     laserSynthesis: "लेज़र संश्लेषण",
-    laserSynthesisNote: "30 amp लेज़र मेटा-मटीरियल उत्पादन का एकमात्र ऊर्जा स्रोत है। कोई गर्मी नहीं, कोई दबाव नहीं, कोई रासायनिक प्रतिक्रिया नहीं। केवल भौतिकी।",
+    laserSynthesisNote:
+      "30 amp लेज़र मेटा-मटीरियल उत्पादन का एकमात्र ऊर्जा स्रोत है। कोई गर्मी नहीं, कोई दबाव नहीं, कोई रासायनिक प्रतिक्रिया नहीं। केवल भौतिकी।",
     pureWater: "99.98% शुद्ध जल",
-    pureWaterNote: "उत्पाद 99.98% डिआयनीकृत जल है जिसमें FUZE मेटा-मटीरियल सस्पेंशन है। कोई बाइंडर नहीं, कोई सर्फेक्टेंट नहीं, कोई स्टेबिलाइज़र नहीं, किसी भी प्रकार का कोई एडिटिव नहीं।",
+    pureWaterNote:
+      "उत्पाद 99.98% डिआयनीकृत जल है जिसमें FUZE मेटा-मटीरियल सस्पेंशन है। कोई बाइंडर नहीं, कोई सर्फेक्टेंट नहीं, कोई स्टेबिलाइज़र नहीं, किसी भी प्रकार का कोई एडिटिव नहीं।",
     closedLoopPackaging: "क्लोज्ड-लूप पैकेजिंग",
-    closedLoopNote: "पुनः-उपयोग के लिए वापस की गई PET-1 पुनर्चक्रण योग्य बोतलें। केवल उत्पादन अपशिष्ट: आवधिक DI जल फ़िल्टर प्रतिस्थापन (गैर-खतरनाक)।",
+    closedLoopNote:
+      "पुनः-उपयोग के लिए वापस की गई PET-1 पुनर्चक्रण योग्य बोतलें। केवल उत्पादन अपशिष्ट: आवधिक DI जल फ़िल्टर प्रतिस्थापन (गैर-खतरनाक)।",
     producesZeroHeader: "FUZE किन चीज़ों का शून्य उत्पादन करता है:",
 
     appFlexTitle: "कारखाना अनुप्रयोग लचीलापन",
-    appFlexSubtitle: "FUZE आपकी मौजूदा प्रक्रिया में एकीकृत होता है — कोई उपकरण संशोधन नहीं, कोई अतिरिक्त चरण नहीं, कोई अतिरिक्त ऊर्जा नहीं।",
+    appFlexSubtitle:
+      "FUZE आपकी मौजूदा प्रक्रिया में एकीकृत होता है — कोई उपकरण संशोधन नहीं, कोई अतिरिक्त चरण नहीं, कोई अतिरिक्त ऊर्जा नहीं।",
 
     pricingLink: "मूल्य और पर्यावरण तुलना उपकरण →",
     exportReportTemplate: "{product} बनाम FUZE रिपोर्ट निर्यात करें",
@@ -4272,7 +4724,8 @@ const hi: Translations = {
     backLink: "← FUZE मूल बातें पर वापस",
     eyebrow: "आप क्या दावा कर सकते हैं",
     pageTitle: "FUZE-उपचारित फैब्रिक के लिए बचाव योग्य ब्रांड दावे",
-    pageIntro: "अनुपालन टीमों, ब्रांड मार्केटिंग, और हैंगटैग कॉपी के लिए एक संदर्भ। तीन श्रेणियां: उत्पाद दावे, स्थिरता दावे, और प्रमाणन दावे। प्रत्येक पंक्ति को रेट किया गया है",
+    pageIntro:
+      "अनुपालन टीमों, ब्रांड मार्केटिंग, और हैंगटैग कॉपी के लिए एक संदर्भ। तीन श्रेणियां: उत्पाद दावे, स्थिरता दावे, और प्रमाणन दावे। प्रत्येक पंक्ति को रेट किया गया है",
     introCiteFreely: "स्वतंत्र रूप से उद्धृत करें",
     introWithData: "टियर-विशिष्ट डेटा के साथ उद्धृत करें",
     introAvoid: "टालें",
@@ -4284,7 +4737,8 @@ const hi: Translations = {
     badgeWithData: "डेटा के साथ",
     badgeAvoid: "टालें",
     fifraTitle: "FIFRA पर एक नोट",
-    fifraBody: "FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) संयुक्त राज्य अमेरिका में एंटीमाइक्रोबियल दावों को नियंत्रित करता है। ट्रीटेड-आर्टिकल छूट अलग उत्पाद-स्तर EPA पंजीकरण के बिना \"एंटीमाइक्रोबियल-उपचारित\" जैसे वर्णनात्मक दावों की अनुमति देती है, लेकिन विशिष्ट रोगजनक दावे (\"E. coli के 99.9% को मारता है\") सक्रिय घटक के पंजीकरण से जुड़े समर्थन परीक्षण डेटा की आवश्यकता होती है। यह पृष्ठ मार्गदर्शन है, कानूनी सलाह नहीं — प्रस्तावित मार्केटिंग कॉपी को भेजने से पहले अपनी इन-हाउस अनुपालन टीम के साथ समीक्षा करें।",
+    fifraBody:
+      'FIFRA (Federal Insecticide, Fungicide, and Rodenticide Act) संयुक्त राज्य अमेरिका में एंटीमाइक्रोबियल दावों को नियंत्रित करता है। ट्रीटेड-आर्टिकल छूट अलग उत्पाद-स्तर EPA पंजीकरण के बिना "एंटीमाइक्रोबियल-उपचारित" जैसे वर्णनात्मक दावों की अनुमति देती है, लेकिन विशिष्ट रोगजनक दावे ("E. coli के 99.9% को मारता है") सक्रिय घटक के पंजीकरण से जुड़े समर्थन परीक्षण डेटा की आवश्यकता होती है। यह पृष्ठ मार्गदर्शन है, कानूनी सलाह नहीं — प्रस्तावित मार्केटिंग कॉपी को भेजने से पहले अपनी इन-हाउस अनुपालन टीम के साथ समीक्षा करें।',
     backToBasics: "FUZE मूल बातें पर वापस",
     seeCerts: "प्रमाणन स्टैक देखें",
   },
@@ -4293,12 +4747,14 @@ const hi: Translations = {
     backToFabric: "← फैब्रिक पर वापस",
     emailToCustomer: "ग्राहक को ईमेल करें",
     notSafeExternal: "⚠ बाहरी रूप से भेजने के लिए सुरक्षित नहीं",
-    notSafeBody: "इस रिपोर्ट में पहचान की जानकारी गायब है जो ग्राहक को सबमिशन को पहचानने के लिए आवश्यक है। ईमेल करने से पहले इन्हें फैब्रिक रिकॉर्ड पर भरें:",
+    notSafeBody:
+      "इस रिपोर्ट में पहचान की जानकारी गायब है जो ग्राहक को सबमिशन को पहचानने के लिए आवश्यक है। ईमेल करने से पहले इन्हें फैब्रिक रिकॉर्ड पर भरें:",
     editFabricRecord: "→ फैब्रिक रिकॉर्ड संपादित करें",
 
     coverEyebrow: "FUZE Biotech · अनुप्रयोग और सत्यापन रिपोर्ट",
     coverTitle: "FUZE ट्रीटमेंट रेसिपी और सत्यापन",
-    issuedTemplate: "जारी {date} · दस्तावेज़ अनुशंसित बाथ रेसिपी, इन-हाउस पैड/ड्राई सत्यापन, और स्वतंत्र लैब ICP सत्यापन को कवर करता है।",
+    issuedTemplate:
+      "जारी {date} · दस्तावेज़ अनुशंसित बाथ रेसिपी, इन-हाउस पैड/ड्राई सत्यापन, और स्वतंत्र लैब ICP सत्यापन को कवर करता है।",
 
     preparedForHeader: "के लिए तैयार",
     brandLabel: "ब्रांड",
@@ -4317,19 +4773,25 @@ const hi: Translations = {
     executiveSummaryHeader: "कार्यकारी सारांश",
     summaryValidatedPrefix: "FUZE Biotech ने सत्यापित किया है",
     summaryFuzeTier: "FUZE के साथ संगतता के लिए",
-    summaryTreatmentSuffix: "ट्रीटमेंट एक स्वामित्व वाली मेटामटीरियल एंटीमाइक्रोबियल फिनिशिंग प्रणाली का उपयोग करते हुए। नीचे की रेसिपी इस मापे गए लिकर पिकअप से प्राप्त की गई थी",
+    summaryTreatmentSuffix:
+      "ट्रीटमेंट एक स्वामित्व वाली मेटामटीरियल एंटीमाइक्रोबियल फिनिशिंग प्रणाली का उपयोग करते हुए। नीचे की रेसिपी इस मापे गए लिकर पिकअप से प्राप्त की गई थी",
     summaryOnBenchTest: "बेंच परीक्षण पर",
-    summaryApplicationDetails: "और मानक टेक्सटाइल फिनिशिंग उपकरण (पैड-ड्राई-क्योर) के माध्यम से कमरे के तापमान पर बिना किसी सहायक, बाइंडर, या रिंस चरण की आवश्यकता के लागू की जाती है।",
+    summaryApplicationDetails:
+      "और मानक टेक्सटाइल फिनिशिंग उपकरण (पैड-ड्राई-क्योर) के माध्यम से कमरे के तापमान पर बिना किसी सहायक, बाइंडर, या रिंस चरण की आवश्यकता के लागू की जाती है।",
     summaryBenchDepositPrefix: "इन-हाउस बेंच सत्यापन ने जमा किया",
     summaryBenchExpectedPrefix: "अपेक्षित लक्ष्य के विरुद्ध",
-    summaryBenchAffinityTemplate: "फैब्रिक पर ({n}% एफिनिटी), पुष्टि करते हुए कि रेसिपी मानक संचालन सहिष्णुता के भीतर टियर पर लैंड करती है।",
-    summaryThirdPartyLab: "एक तृतीय-पक्ष प्रयोगशाला ने स्वतंत्र रूप से उपचारित नमूने पर FUZE जमा को मापा, सत्यापित करते हुए कि रेसिपी उत्पादन-तैयार है (खंड 5 देखें)।",
-    summaryComplianceLine: "FUZE OEKO-TEX Standard 100 Class I, bluesign® अनुमोदित, EPA पंजीकृत, और PFAS-मुक्त है। FUZE मेटामटीरियल मानक टेक्सटाइल फिनिशिंग के दौरान फाइबर से तत्व रूप से बंधता है।",
+    summaryBenchAffinityTemplate:
+      "फैब्रिक पर ({n}% एफिनिटी), पुष्टि करते हुए कि रेसिपी मानक संचालन सहिष्णुता के भीतर टियर पर लैंड करती है।",
+    summaryThirdPartyLab:
+      "एक तृतीय-पक्ष प्रयोगशाला ने स्वतंत्र रूप से उपचारित नमूने पर FUZE जमा को मापा, सत्यापित करते हुए कि रेसिपी उत्पादन-तैयार है (खंड 5 देखें)।",
+    summaryComplianceLine:
+      "FUZE OEKO-TEX Standard 100 Class I, bluesign® अनुमोदित, EPA पंजीकृत, और PFAS-मुक्त है। FUZE मेटामटीरियल मानक टेक्सटाइल फिनिशिंग के दौरान फाइबर से तत्व रूप से बंधता है।",
 
     recommendedRecipeHeader: "अनुशंसित रेसिपी",
     recipeFor100L: "प्रत्येक के लिए",
     recipeMixIn: "बाथ का, मिलाएं",
-    recipeOfFuzeStockTemplate: "FUZE स्टॉक ({stock} mg/L) DI जल के साथ मात्रा तक। यह बाथ सांद्रता उत्पन्न करता है",
+    recipeOfFuzeStockTemplate:
+      "FUZE स्टॉक ({stock} mg/L) DI जल के साथ मात्रा तक। यह बाथ सांद्रता उत्पन्न करता है",
     recipeYieldTemplate: "जो जमा करता है",
     recipeOnFabricTemplate: "फैब्रिक पर — टियर",
     methodLabel: "विधि:",
@@ -4345,18 +4807,23 @@ const hi: Translations = {
     derivedFromBenchTemplate: "सत्यापित बेंच परीक्षण से प्राप्त",
     derivedPickupTemplate: "पिकअप",
     noBenchTestHeader: "इस फैब्रिक के लिए कोई सत्यापित बेंच परीक्षण फ़ाइल में नहीं।",
-    noBenchTestBody: "इस खंड को भरने से पहले मापे गए पिकअप % का उत्पादन करने के लिए रेसिपी कैलकुलेटर चलाएं।",
+    noBenchTestBody:
+      "इस खंड को भरने से पहले मापे गए पिकअप % का उत्पादन करने के लिए रेसिपी कैलकुलेटर चलाएं।",
 
     productionScaleHeader: "FUZE आवश्यक (उत्पादन बाथ आकार)",
-    productionScaleNoteTemplate: "FUZE स्टॉक {stock} mg/L पर। संख्याएं {pickup}% के मापे गए पिकअप के लिए सटीक हैं — यदि आपकी लाइन स्थितियां पिकअप को ±2 प्रतिशत बिंदुओं से अधिक बदलती हैं तो पुनः चलाएं।",
+    productionScaleNoteTemplate:
+      "FUZE स्टॉक {stock} mg/L पर। संख्याएं {pickup}% के मापे गए पिकअप के लिए सटीक हैं — यदि आपकी लाइन स्थितियां पिकअप को ±2 प्रतिशत बिंदुओं से अधिक बदलती हैं तो पुनः चलाएं।",
     colBathSize: "बाथ आकार",
     fuzeStockLabel: "FUZE स्टॉक",
     bathPpmLabel: "बाथ:",
     fabricPpmLabel: "फैब्रिक:",
-    bathTopupNote: "बाथ आकार कॉलम हेडर तक पहुंचने के लिए बाथ को DI जल के साथ टॉप-अप करें। उदाहरण: F1 पर 200 L बाथ के लिए, सूचीबद्ध mL FUZE स्टॉक को DI जल के साथ मिलाएं जब तक कि कुल मात्रा 200 L के बराबर न हो।",
+    bathTopupNote:
+      "बाथ आकार कॉलम हेडर तक पहुंचने के लिए बाथ को DI जल के साथ टॉप-अप करें। उदाहरण: F1 पर 200 L बाथ के लिए, सूचीबद्ध mL FUZE स्टॉक को DI जल के साथ मिलाएं जब तक कि कुल मात्रा 200 L के बराबर न हो।",
     unitReference: "इकाई संदर्भ:",
-    unitReferenceBody: "बाथ ppm = प्रति L बाथ जल FUZE मेटामटीरियल का mg। फैब्रिक ppm = प्रति kg सूखा फैब्रिक (OWF, फैब्रिक के वजन पर) mg। 1 ppm = 1 mg/kg = 0.0001%।",
-    matrixUnavailable: "FUZE आवश्यक मैट्रिक्स अनुपलब्ध — एक सत्यापित बेंच परीक्षण से मापे गए पिकअप % की आवश्यकता है।",
+    unitReferenceBody:
+      "बाथ ppm = प्रति L बाथ जल FUZE मेटामटीरियल का mg। फैब्रिक ppm = प्रति kg सूखा फैब्रिक (OWF, फैब्रिक के वजन पर) mg। 1 ppm = 1 mg/kg = 0.0001%।",
+    matrixUnavailable:
+      "FUZE आवश्यक मैट्रिक्स अनुपलब्ध — एक सत्यापित बेंच परीक्षण से मापे गए पिकअप % की आवश्यकता है।",
 
     inHouseValidationHeader: "इन-हाउस सत्यापन",
     benchTestLabel: "बेंच परीक्षण",
@@ -4380,8 +4847,10 @@ const hi: Translations = {
     colFuzeOnFabric: "फैब्रिक पर FUZE (ppm)",
     colMgKgOwf: "mg/kg OWF",
     colMethod: "विधि",
-    icpExplainer: "ICP-OES परिणाम तत्व FUZE मेटामटीरियल के रूप में व्यक्त किए गए। ठोस फैब्रिक पर, ppm और mg/kg संख्यात्मक रूप से बराबर हैं (1 ppm = 1 mg प्रति 1 kg फैब्रिक)।",
-    noLabResults: "इस फैब्रिक के लिए अभी कोई तृतीय-पक्ष लैब ICP परिणाम फ़ाइल में नहीं। बेंच सत्यापन (खंड 5) रेसिपी का वर्तमान प्रमाण है।",
+    icpExplainer:
+      "ICP-OES परिणाम तत्व FUZE मेटामटीरियल के रूप में व्यक्त किए गए। ठोस फैब्रिक पर, ppm और mg/kg संख्यात्मक रूप से बराबर हैं (1 ppm = 1 mg प्रति 1 kg फैब्रिक)।",
+    noLabResults:
+      "इस फैब्रिक के लिए अभी कोई तृतीय-पक्ष लैब ICP परिणाम फ़ाइल में नहीं। बेंच सत्यापन (खंड 5) रेसिपी का वर्तमान प्रमाण है।",
     antibacterialHeader: "एंटीबैक्टीरियल प्रभावकारिता (तृतीय-पक्ष)",
     reductionLabel: "कमी",
     activityLabel: "A =",
@@ -4393,23 +4862,30 @@ const hi: Translations = {
     myReports: "मेरी रिपोर्ट",
     portalStepsIntro: "इसे अगले महीने खोजने के लिए:",
     portalStep1: "खोलें",
-    portalStep2a: "उस ईमेल से साइन इन करें जिसे यह रिपोर्ट भेजी गई थी। यदि आपके पास अभी तक पासवर्ड नहीं है, तो क्लिक करें",
-    portalStep2b: "\"पासवर्ड भूल गए / पासवर्ड सेट करें\"",
+    portalStep2a:
+      "उस ईमेल से साइन इन करें जिसे यह रिपोर्ट भेजी गई थी। यदि आपके पास अभी तक पासवर्ड नहीं है, तो क्लिक करें",
+    portalStep2b: '"पासवर्ड भूल गए / पासवर्ड सेट करें"',
     portalStep2c: "और हम आपको एक बार का लिंक ईमेल करेंगे।",
     portalStep3: "साइडबार में, खोलें",
-    portalStep3Tail: "— आपकी रिपोर्ट नवीनतम-पहले क्रमबद्ध हैं और आपके ग्राहक संदर्भ, आइटम संख्या, या FUZE नंबर द्वारा खोजी जा सकती हैं।",
-    portalStep4: "इस रिपोर्ट को वितरित करने वाले ईमेल में डाउनलोड लिंक 90 दिनों तक लाइव रहता है; उसके बाद, किसी भी नए लैब परिणामों को शामिल करने वाली एक नई कॉपी प्राप्त करने के लिए साइन इन करें।",
-    troubleLoggingIn: "लॉग इन करने में समस्या? उस ईमेल का उत्तर दें जिससे यह रिपोर्ट आई थी — यह आपके FUZE खाता प्रबंधक को रूट करता है।",
+    portalStep3Tail:
+      "— आपकी रिपोर्ट नवीनतम-पहले क्रमबद्ध हैं और आपके ग्राहक संदर्भ, आइटम संख्या, या FUZE नंबर द्वारा खोजी जा सकती हैं।",
+    portalStep4:
+      "इस रिपोर्ट को वितरित करने वाले ईमेल में डाउनलोड लिंक 90 दिनों तक लाइव रहता है; उसके बाद, किसी भी नए लैब परिणामों को शामिल करने वाली एक नई कॉपी प्राप्त करने के लिए साइन इन करें।",
+    troubleLoggingIn:
+      "लॉग इन करने में समस्या? उस ईमेल का उत्तर दें जिससे यह रिपोर्ट आई थी — यह आपके FUZE खाता प्रबंधक को रूट करता है।",
 
     appendixHeader: "परिशिष्ट",
     fuzeCompliance: "FUZE अनुपालन",
-    fuzeComplianceBody: "OEKO-TEX Standard 100 Class I · bluesign® अनुमोदित · EPA पंजीकृत (संघीय) · California EPA अनुमोदित (Q1 2026) · PFAS-मुक्त।",
+    fuzeComplianceBody:
+      "OEKO-TEX Standard 100 Class I · bluesign® अनुमोदित · EPA पंजीकृत (संघीय) · California EPA अनुमोदित (Q1 2026) · PFAS-मुक्त।",
     testStandards: "परीक्षण मानक",
     testStandardsBody: "AATCC 100 · AATCC 30 · ISO 20743 · ISO 18184 · ICP-OES प्रति लैब विधि।",
     issuedBy: "जारीकर्ता",
-    issuedByBody: "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
+    issuedByBody:
+      "FUZE Biotech · 1895 West 2100 South, Salt Lake City, UT 84119 USA · andrew@fuze47.com",
     documentVersion: "दस्तावेज़ संस्करण",
-    documentVersionTemplate: "लाइव रिपोर्ट — Atlas डेटाबेस से हर डाउनलोड पर पुनः उत्पन्न। बेंच परीक्षण {testNum} · पिकअप {pickup}%।",
+    documentVersionTemplate:
+      "लाइव रिपोर्ट — Atlas डेटाबेस से हर डाउनलोड पर पुनः उत्पन्न। बेंच परीक्षण {testNum} · पिकअप {pickup}%।",
     footerTemplate: "FUZE Atlas · अनुप्रयोग रिपोर्ट ·",
     printedTemplate: "मुद्रित {date}",
   },
@@ -4436,7 +4912,8 @@ const hi: Translations = {
     step8Title: "समीक्षा और सहेजें → ICP",
     step8Desc: "रेसिपी की पुष्टि करें, सहेजें, ICP के लिए बैग और टैग करें",
 
-    step1Intro: "इस बेंच परीक्षण को Atlas में पहले से मौजूद फैब्रिक से लिंक करें। यदि यह यहां नहीं है, तो एक फ्री-टेक्स्ट लेबल दर्ज करें।",
+    step1Intro:
+      "इस बेंच परीक्षण को Atlas में पहले से मौजूद फैब्रिक से लिंक करें। यदि यह यहां नहीं है, तो एक फ्री-टेक्स्ट लेबल दर्ज करें।",
     linkedFabricLabel: "लिंक किया गया फैब्रिक",
     freeTextLabel: "या फ्री-टेक्स्ट लेबल *",
     freeTextPlaceholder: "जैसे 180 gsm French Terry · कपास",
@@ -4460,14 +4937,16 @@ const hi: Translations = {
     liquorRatioLabel: "लिकर अनुपात",
 
     pickupHeader: "💧 सूखे-से-गीले पिकअप — ट्रिपलिकेट में चलाएं",
-    pickupRunHelp: "* रन 1 आवश्यक। रन 2 और 3 दृढ़ता से अनुशंसित — औसत से >10% कोई भी रन नमूने को फ़्लैग करता है।",
+    pickupRunHelp:
+      "* रन 1 आवश्यक। रन 2 और 3 दृढ़ता से अनुशंसित — औसत से >10% कोई भी रन नमूने को फ़्लैग करता है।",
     meanPickupTemplate: "औसत पिकअप ({n} रन{s})",
     meanPickupNote: "सभी बाथ रेसिपी गणनाओं के लिए उपयोग",
     maxDeviationLabel: "अधिकतम रन विचलन",
 
     bathPrepHeader: "🧪 बेंच परीक्षण बाथ तैयार करें",
     bathReservoirNote: "विशिष्ट बेंच परीक्षण उपयोग करता है",
-    bathReservoirNoteAfter: "जलाशय के लिए। यदि आप नमूना सामग्री पर तंग हैं तो छोटे 0.5 L बैच ठीक हैं।",
+    bathReservoirNoteAfter:
+      "जलाशय के लिए। यदि आप नमूना सामग्री पर तंग हैं तो छोटे 0.5 L बैच ठीक हैं।",
     targetTierLabel: "लक्ष्य टियर",
     bathVolumeLabel: "बाथ मात्रा (जलाशय)",
     recipeMeasureLabel: "रेसिपी — इन्हें ठीक से मापें",
@@ -4518,7 +4997,8 @@ const hi: Translations = {
     skipBrand: "इस ब्रांड को छोड़ें →",
 
     setFromAddressHeader: "भेजने से पहले अपना आउटबाउंड प्रेषक: पता सेट करें",
-    setFromAddressBody: "इसके बिना, आउटबाउंड सामान्य FUZE Atlas सूचना पते से भेजा जाता है और उत्तर आपके इनबॉक्स में नहीं आएंगे।",
+    setFromAddressBody:
+      "इसके बिना, आउटबाउंड सामान्य FUZE Atlas सूचना पते से भेजा जाता है और उत्तर आपके इनबॉक्स में नहीं आएंगे।",
     currentlyLabel: "वर्तमान में:",
     openProfile: "प्रोफ़ाइल खोलें",
   },
@@ -4780,7 +5260,8 @@ const hi: Translations = {
     linkNone: "— कोई नहीं —",
 
     step2Heading: "2. डिवाइस सेटअप स्नैपशॉट",
-    step2Help: "ये माप परीक्षण के साथ कैप्चर किए जाते हैं ताकि हम यूनिटों में पुनरुत्पादन या तुलना कर सकें। डिफ़ॉल्ट मानक Solaris बेंच से हैं।",
+    step2Help:
+      "ये माप परीक्षण के साथ कैप्चर किए जाते हैं ताकि हम यूनिटों में पुनरुत्पादन या तुलना कर सकें। डिफ़ॉल्ट मानक Solaris बेंच से हैं।",
     deviceNameLabel: "डिवाइस नाम",
     bulbWattsLabel: "बल्ब वाट (W)",
     bulbTypeLabel: "बल्ब प्रकार",
@@ -4797,9 +5278,11 @@ const hi: Translations = {
     sampleIntervalLabel: "नमूना अंतराल (ms)",
 
     step3Heading: "3. बेसलाइन रन (अनुपचारित नियंत्रण)",
-    step3Help: "उसी कंस्ट्रक्शन/रंग के अनुपचारित फैब्रिक या बिना किसी फैब्रिक के डिवाइस चलाएं। यह हमारी तुलना रेखा है।",
+    step3Help:
+      "उसी कंस्ट्रक्शन/रंग के अनुपचारित फैब्रिक या बिना किसी फैब्रिक के डिवाइस चलाएं। यह हमारी तुलना रेखा है।",
     step4Heading: "4. उपचारित रन (FUZE लागू)",
-    step4Help: "चयनित टियर पर FUZE-उपचारित फैब्रिक के साथ डिवाइस चलाएं। सीरीज़ प्रारूप बेसलाइन से मेल खाता है।",
+    step4Help:
+      "चयनित टियर पर FUZE-उपचारित फैब्रिक के साथ डिवाइस चलाएं। सीरीज़ प्रारूप बेसलाइन से मेल खाता है।",
     csvFormatLine: "Pi से CSV पेस्ट करें या मैन्युअल रूप से दर्ज करें। प्रारूप:",
     csvFormatExample: "t_sec, plateA_C, plateB_C, air_C, humidity_pct",
     csvFormatHint: "हेडर पंक्ति वैकल्पिक। 10 मिनट के लिए 1 Hz पर Pi सैंपलिंग = 600 पंक्तियां।",
@@ -4834,7 +5317,8 @@ const hi: Translations = {
     crumbDashboard: "डैशबोर्ड",
     crumbHere: "वितरक दस्तावेज़",
     pageTitle: "वितरक दस्तावेज़ प्रबंधन",
-    pageSubtitle: "वितरकों के लिए C of A, BOL, सीमा शुल्क, और लॉजिस्टिक्स दस्तावेज़ बनाएं, अपलोड करें, और प्रबंधित करें",
+    pageSubtitle:
+      "वितरकों के लिए C of A, BOL, सीमा शुल्क, और लॉजिस्टिक्स दस्तावेज़ बनाएं, अपलोड करें, और प्रबंधित करें",
 
     btnNewDocument: "+ नया दस्तावेज़",
     btnCancel: "रद्द करें",
@@ -4846,7 +5330,8 @@ const hi: Translations = {
     errorFailedCreate: "दस्तावेज़ बनाने में विफल",
 
     formHeading: "दस्तावेज़ प्रविष्टि बनाएं",
-    formHelp: "सीधे दस्तावेज़ विवरण दर्ज करें। यह एक डेटाबेस रिकॉर्ड बनाता है जिसे वितरक देख सकता है। अपलोड की गई फ़ाइल के URL को संलग्न करें, या प्रिंट/ईमेल के लिए विवरण भरने के लिए खाली छोड़ दें।",
+    formHelp:
+      "सीधे दस्तावेज़ विवरण दर्ज करें। यह एक डेटाबेस रिकॉर्ड बनाता है जिसे वितरक देख सकता है। अपलोड की गई फ़ाइल के URL को संलग्न करें, या प्रिंट/ईमेल के लिए विवरण भरने के लिए खाली छोड़ दें।",
     labelDistributor: "वितरक *",
     placeholderDistributor: "वितरक चुनें...",
     labelDocType: "दस्तावेज़ प्रकार *",
@@ -4916,7 +5401,8 @@ const hi: Translations = {
   consumptionAdmin: {
     loading: "खपत डेटा लोड हो रहा है...",
     pageTitle: "खपत और पुनः ऑर्डर",
-    pageSubtitle: "कारखाना FUZE उपयोग, अनुमानित रन-आउट तिथियां, और स्वचालित पुनः ऑर्डर ट्रिगर ट्रैक करें",
+    pageSubtitle:
+      "कारखाना FUZE उपयोग, अनुमानित रन-आउट तिथियां, और स्वचालित पुनः ऑर्डर ट्रिगर ट्रैक करें",
 
     btnNewOrder: "+ नया ऑर्डर",
     btnLogUsage: "+ उपयोग लॉग करें",
@@ -5074,7 +5560,8 @@ const hi: Translations = {
     crumbWizard: "BD Wizard",
     crumbHere: "ब्रांड खोज",
     pageTitle: "🌎 विश्वव्यापी ब्रांड खोज",
-    pageSubtitle: "मल्टी-AI इंजन — Anthropic, OpenAI, और Grok में टेक्सटाइल ब्रांडों को ढूंढता और सत्यापित करता है, फिर हर नए ब्रांड में Apollo संपर्क स्वतः-संलग्न करता है ताकि BD Wizard उन्हें तुरंत उपयोग कर सके।",
+    pageSubtitle:
+      "मल्टी-AI इंजन — Anthropic, OpenAI, और Grok में टेक्सटाइल ब्रांडों को ढूंढता और सत्यापित करता है, फिर हर नए ब्रांड में Apollo संपर्क स्वतः-संलग्न करता है ताकि BD Wizard उन्हें तुरंत उपयोग कर सके।",
 
     statTotalLabel: "DB में कुल ब्रांड",
     backToWizard: "← Wizard पर वापस",
@@ -5085,7 +5572,8 @@ const hi: Translations = {
     statsNetworkError: "खोज आंकड़े लोड करते समय नेटवर्क त्रुटि।",
 
     autoEnrichTitle: "ऑटो-संवर्धन चालू है",
-    autoEnrichBody: "यहां बनाए गए हर नए ब्रांड को डोमेन द्वारा Apollo पीपल-सर्च के माध्यम से 8 तक वरिष्ठ संपर्क (founder / C-suite / VP / head / director) संलग्न मिलते हैं। BD Wizard का फ़िल्टर इन ब्रांडों को तुरंत अनुमति देता है — कोई अलग संवर्धन पास आवश्यक नहीं।",
+    autoEnrichBody:
+      "यहां बनाए गए हर नए ब्रांड को डोमेन द्वारा Apollo पीपल-सर्च के माध्यम से 8 तक वरिष्ठ संपर्क (founder / C-suite / VP / head / director) संलग्न मिलते हैं। BD Wizard का फ़िल्टर इन ब्रांडों को तुरंत अनुमति देता है — कोई अलग संवर्धन पास आवश्यक नहीं।",
 
     settingsHeading: "खोज सेटिंग्स",
     labelCategory: "श्रेणी",
@@ -5096,7 +5584,8 @@ const hi: Translations = {
     btnRunning: "चल रहा है...",
     btnAllCategories: "🌍 सभी श्रेणियां",
 
-    runningBanner: "⏳ Anthropic + OpenAI + Grok में मल्टी-AI खोज चल रही है... यह प्रति श्रेणी 30-60 सेकंड लेता है।",
+    runningBanner:
+      "⏳ Anthropic + OpenAI + Grok में मल्टी-AI खोज चल रही है... यह प्रति श्रेणी 30-60 सेकंड लेता है।",
     errorPrefix: "❌",
     errorDefault: "खोज विफल",
 
@@ -5149,9 +5638,11 @@ const hi: Translations = {
     labFallback: "CTLA Laboratories",
 
     requestedTestsLabel: "अनुरोधित परीक्षण",
-    requestedTestsBody: "उपचारित फैब्रिक पर FUZE मेटामटीरियल का ICP-MS मात्रात्मक निर्धारण। माइक्रोवेव-सहायता प्राप्त एक्वा रेजिया डाइजेस्ट। प्रति डाइजेस्ट रन 0.5 g। प्रति फैब्रिक जमा संख्या फैब्रिक वजन के आधार पर mg/kg (ppm) में FUZE सामग्री रिपोर्ट करें।",
+    requestedTestsBody:
+      "उपचारित फैब्रिक पर FUZE मेटामटीरियल का ICP-MS मात्रात्मक निर्धारण। माइक्रोवेव-सहायता प्राप्त एक्वा रेजिया डाइजेस्ट। प्रति डाइजेस्ट रन 0.5 g। प्रति फैब्रिक जमा संख्या फैब्रिक वजन के आधार पर mg/kg (ppm) में FUZE सामग्री रिपोर्ट करें।",
     billingLabel: "बिलिंग:",
-    billingBody: "कृपया प्रति फैब्रिक जमा संख्या के अनुसार चालान दें ताकि हम ऊपर Atlas PO लाइन आइटम के साथ मिलान कर सकें।",
+    billingBody:
+      "कृपया प्रति फैब्रिक जमा संख्या के अनुसार चालान दें ताकि हम ऊपर Atlas PO लाइन आइटम के साथ मिलान कर सकें।",
 
     manifestHeading: "नमूना मेनिफेस्ट",
     colIndex: "#",
@@ -5211,7 +5702,8 @@ const hi: Translations = {
 
   worldwideInventoryPage: {
     pageTitle: "विश्वव्यापी स्टॉक",
-    pageSubtitle: "वैश्विक FUZE स्टॉक स्तर, खपत रुझान, हैंगटैग स्टॉक, और शिपमेंट ट्रैकिंग — CFO/डैशबोर्ड दृश्य।",
+    pageSubtitle:
+      "वैश्विक FUZE स्टॉक स्तर, खपत रुझान, हैंगटैग स्टॉक, और शिपमेंट ट्रैकिंग — CFO/डैशबोर्ड दृश्य।",
     sidelineLead: "इसके बजाय यह जांचना चाहते हैं कि कौन ख़त्म होने वाला है?",
     sidelineLink: "बर्न-दर / स्टॉक-दिन दृश्य खोलें →",
     updatedPrefix: "अपडेट:",
@@ -5538,7 +6030,8 @@ const hi: Translations = {
     crumbPartners: "ब्रांड पार्टनर",
     crumbHere: "फैब्रिक पोर्टफोलियो",
     titleSuffix: "— फैब्रिक पोर्टफोलियो",
-    subtitle: "इस ब्रांड के लिए सभी मिलों में सभी फैब्रिक्स। {total} में से {shown} फैब्रिक्स दिखाए गए।",
+    subtitle:
+      "इस ब्रांड के लिए सभी मिलों में सभी फैब्रिक्स। {total} में से {shown} फैब्रिक्स दिखाए गए।",
     btnExportCsv: "⬇ CSV निर्यात करें",
 
     searchPlaceholder: "फैब्रिक #, ग्राहक कोड, सामग्री खोजें…",
@@ -5579,7 +6072,8 @@ const hi: Translations = {
   icpSamplePrepPage: {
     headerBadge: "FUZE Biotech · गुणवत्ता और लैब",
     headerTitle: "ICP नमूना तैयारी",
-    headerSubtitle: "एक या अधिक FUZE-उपचारित फैब्रिक नमूनों के साथ एक CTLA जमा पैकेट बनाएं। एक PO पूरे बैच को कवर करता है; CTLA प्रति फैब्रिक जमा संख्या के अनुसार बिल करता है।",
+    headerSubtitle:
+      "एक या अधिक FUZE-उपचारित फैब्रिक नमूनों के साथ एक CTLA जमा पैकेट बनाएं। एक PO पूरे बैच को कवर करता है; CTLA प्रति फैब्रिक जमा संख्या के अनुसार बिल करता है।",
     btnHowTo: "📋 कैसे करें (SOP)",
 
     stepPick: "फैब्रिक्स चुनें",
@@ -5597,7 +6091,8 @@ const hi: Translations = {
     btnContinue: "जारी रखें →",
 
     step2Heading: "2. लाइब्रेरी से खींचे गए फैब्रिक विवरण की पुष्टि करें",
-    step2Sub: "ये सीधे Atlas फैब्रिक रिकॉर्ड से आते हैं — कोई पुनः-टाइपिंग नहीं। कोई भी पंक्ति हटाएं जो वास्तव में बैग में नहीं है, या और जोड़ने के लिए वापस जाएं।",
+    step2Sub:
+      "ये सीधे Atlas फैब्रिक रिकॉर्ड से आते हैं — कोई पुनः-टाइपिंग नहीं। कोई भी पंक्ति हटाएं जो वास्तव में बैग में नहीं है, या और जोड़ने के लिए वापस जाएं।",
     colFuze: "FUZE #",
     colCustomerCode: "ग्राहक कोड",
     colFactoryCode: "कारखाना कोड",
@@ -5609,10 +6104,12 @@ const hi: Translations = {
     btnBack: "← वापस",
 
     step3Heading: "3. FUZE लगाएं — बाथ बनाएं, पैड करें, और सुखाएं",
-    step3Sub: "इस फैब्रिक के नवीनतम रेसिपी बेंच परीक्षण से सीधे रेसिपी खींचें। FUZE टियर और बाथ मात्रा चुनें — हम तुरंत 30 ppm FUZE स्टॉक का mL + DI जल का mL गणना करते हैं। सहेजी गई सेटिंग्स पर वर्टिकल माइक्रो-पैडर के माध्यम से पैड करें, चैंबर में सुखाएं, फिर SampleApplication रिकॉर्ड करने के लिए \"पैड + ड्राई पूर्ण\" दबाएं।",
+    step3Sub:
+      'इस फैब्रिक के नवीनतम रेसिपी बेंच परीक्षण से सीधे रेसिपी खींचें। FUZE टियर और बाथ मात्रा चुनें — हम तुरंत 30 ppm FUZE स्टॉक का mL + DI जल का mL गणना करते हैं। सहेजी गई सेटिंग्स पर वर्टिकल माइक्रो-पैडर के माध्यम से पैड करें, चैंबर में सुखाएं, फिर SampleApplication रिकॉर्ड करने के लिए "पैड + ड्राई पूर्ण" दबाएं।',
     sampleFallback: "नमूना",
     noRecipeTitle: "इस फैब्रिक से कोई रेसिपी बेंच परीक्षण लिंक नहीं।",
-    noRecipeBody: "आपको पहले रेसिपी कैलकुलेटर चलाना होगा — वहां हम पिकअप % मापते हैं और प्रति-टियर तनुकरण सहेजते हैं। इसके बिना हम बाथ नहीं बना सकते।",
+    noRecipeBody:
+      "आपको पहले रेसिपी कैलकुलेटर चलाना होगा — वहां हम पिकअप % मापते हैं और प्रति-टियर तनुकरण सहेजते हैं। इसके बिना हम बाथ नहीं बना सकते।",
     openRecipeCalc: "रेसिपी कैलकुलेटर खोलें →",
     labelRecipeBench: "रेसिपी बेंच परीक्षण",
     pickupPrefix: "पिकअप:",
@@ -5646,7 +6143,8 @@ const hi: Translations = {
     errorBathVolume: "बाथ मात्रा 0 L से अधिक होनी चाहिए।",
 
     step4Heading: "4. प्रत्येक नमूने को तौलें + टियर की पुष्टि करें",
-    step4SubTpl: "{wheel} cm² व्हील के साथ काटें, ~5 mm बिट्स में टुकड़े करें, और पूरे बैग को तौलें। हमें प्रति फैब्रिक {ship} g से अधिक की आवश्यकता है — CTLA एक बार में {digest} g डाइजेस्ट करता है।",
+    step4SubTpl:
+      "{wheel} cm² व्हील के साथ काटें, ~5 mm बिट्स में टुकड़े करें, और पूरे बैग को तौलें। हमें प्रति फैब्रिक {ship} g से अधिक की आवश्यकता है — CTLA एक बार में {digest} g डाइजेस्ट करता है।",
     labelSampleMass: "नमूना द्रव्यमान (g)",
     massBelow: "⚠ {ship} g शिप न्यूनतम से नीचे — और काटें।",
     labelTierLocked: "FUZE टियर (चरण 3 से लॉक)",
@@ -5658,7 +6156,8 @@ const hi: Translations = {
     underSummary: "नीचे",
 
     step5Heading: "5. समीक्षा और CTLA को जमा करें",
-    step5Sub: "जमा करना एक FUZE PO बनाता है, प्रति फैब्रिक एक लाइन स्वतः-जोड़ता है (ताकि CTLA प्रति जमा संख्या के अनुसार चालान कर सके), और शिपिंग बैग में डालने के लिए प्रिंट योग्य पैकेट खोलता है।",
+    step5Sub:
+      "जमा करना एक FUZE PO बनाता है, प्रति फैब्रिक एक लाइन स्वतः-जोड़ता है (ताकि CTLA प्रति जमा संख्या के अनुसार चालान कर सके), और शिपिंग बैग में डालने के लिए प्रिंट योग्य पैकेट खोलता है।",
     labelPriority: "प्राथमिकता",
     priorityNormal: "सामान्य",
     priorityHigh: "उच्च",
@@ -5673,7 +6172,8 @@ const hi: Translations = {
     colConstructionColor: "कंस्ट्रक्शन / रंग",
     totalRow: "कुल",
     warningShort: "नमूने नीचे",
-    warningShortTail: "g। CTLA को प्रति डाइजेस्ट रन कम से कम {digest} g चाहिए — अतिरिक्त भेजें ताकि आवश्यकता होने पर वे फिर से चला सकें।",
+    warningShortTail:
+      "g। CTLA को प्रति डाइजेस्ट रन कम से कम {digest} g चाहिए — अतिरिक्त भेजें ताकि आवश्यकता होने पर वे फिर से चला सकें।",
     btnSubmitting: "जमा हो रहा है…",
     btnCreatePo: "PO बनाएं और प्रिंट योग्य पैकेट खोलें →",
   },
@@ -5682,7 +6182,8 @@ const hi: Translations = {
     crumbAdmin: "एडमिन",
     crumbHere: "संपर्क स्वच्छता",
     pageTitle: "संपर्क स्वच्छता",
-    pageSubtitle: "प्लेसहोल्डर, भूमिका-मेलबॉक्स, और विकृत संपर्कों को फ़्लैग करता है ताकि रेप Jane Doe पर आउटरीच बर्बाद करना बंद करें। प्रतिवर्ती — संपर्क को विज़ार्ड में वापस लाने के लिए un-hide करें।",
+    pageSubtitle:
+      "प्लेसहोल्डर, भूमिका-मेलबॉक्स, और विकृत संपर्कों को फ़्लैग करता है ताकि रेप Jane Doe पर आउटरीच बर्बाद करना बंद करें। प्रतिवर्ती — संपर्क को विज़ार्ड में वापस लाने के लिए un-hide करें।",
 
     btnPreviewScan: "🔍 स्कैन पूर्वावलोकन",
     btnAutoHide: "🙈 स्कैन + ऑटो-छुपाएं",
@@ -5690,7 +6191,8 @@ const hi: Translations = {
     btnHiding: "छुपा रहे हैं…",
     titlePreviewScan: "दृश्यता बदले बिना हर संपर्क पर स्वच्छता स्नैपशॉट फिर से चलाएं",
     titleAutoHide: "BD Wizard से प्लेसहोल्डर संपर्क स्कैन और ऑटो-छुपाएं",
-    confirmAutoHide: "ऑटो-छुपाएं हर उस संपर्क के लिए hiddenFromWizard = true पलट देगा जिसे स्कैन प्लेसहोल्डर या अमान्य-ईमेल के रूप में फ़्लैग करता है। यह प्रतिवर्ती है (आप इस पृष्ठ से un-hide कर सकते हैं) लेकिन हर रेप के BD Wizard को तुरंत प्रभावित करता है। जारी रखें?",
+    confirmAutoHide:
+      "ऑटो-छुपाएं हर उस संपर्क के लिए hiddenFromWizard = true पलट देगा जिसे स्कैन प्लेसहोल्डर या अमान्य-ईमेल के रूप में फ़्लैग करता है। यह प्रतिवर्ती है (आप इस पृष्ठ से un-hide कर सकते हैं) लेकिन हर रेप के BD Wizard को तुरंत प्रभावित करता है। जारी रखें?",
     promptHide: "इस संपर्क को BD Wizard से छुपाएं? कारण (वैकल्पिक):",
     promptUnhide: "इस संपर्क को un-hide करें? कारण (वैकल्पिक, उनके नोट्स में लिखा गया):",
     failedPrefix: "विफल:",
@@ -5726,7 +6228,7 @@ const hi: Translations = {
     searchPlaceholder: "नाम या ईमेल खोजें…",
 
     emptyTitle: "वर्तमान फ़िल्टर से कोई संपर्क मेल नहीं खाता।",
-    emptyUnscannedTpl: "{n} संपर्क कभी स्कैन नहीं किए गए — भरने के लिए \"स्कैन पूर्वावलोकन\" दबाएं।",
+    emptyUnscannedTpl: '{n} संपर्क कभी स्कैन नहीं किए गए — भरने के लिए "स्कैन पूर्वावलोकन" दबाएं।',
 
     colContact: "संपर्क",
     colBrandFactory: "ब्रांड / कारखाना",
@@ -5745,7 +6247,8 @@ const hi: Translations = {
     actionHide: "छुपाएं",
     actionUnhide: "अनहाइड करें",
 
-    helpFooter: "स्कैन हर संपर्क पर चलता है और पंक्ति पर फैसला + फ़्लैग स्नैपशॉट करता है। पूर्वावलोकन केवल फैसला रिकॉर्ड करता है; स्कैन + ऑटो-छुपाएं प्लेसहोल्डर और अमान्य-ईमेल संपर्कों के लिए hiddenFromWizard भी पलटता है। दोनों प्रतिवर्ती हैं — संपर्क को पुनर्स्थापित करने के लिए \"अनहाइड\" क्लिक करें, जो डेटा ठीक हो जाने पर स्नैपशॉट को भी फिर से चलाता है।",
+    helpFooter:
+      'स्कैन हर संपर्क पर चलता है और पंक्ति पर फैसला + फ़्लैग स्नैपशॉट करता है। पूर्वावलोकन केवल फैसला रिकॉर्ड करता है; स्कैन + ऑटो-छुपाएं प्लेसहोल्डर और अमान्य-ईमेल संपर्कों के लिए hiddenFromWizard भी पलटता है। दोनों प्रतिवर्ती हैं — संपर्क को पुनर्स्थापित करने के लिए "अनहाइड" क्लिक करें, जो डेटा ठीक हो जाने पर स्नैपशॉट को भी फिर से चलाता है।',
 
     verdictReal: "वास्तविक",
     verdictSuspect: "संदिग्ध",
@@ -5757,12 +6260,13 @@ const hi: Translations = {
   settingsEmailTemplates: {
     backToSettings: "← सेटिंग्स",
     pageTitle: "ईमेल टेम्पलेट",
-    pageSubtitle: "आउटरीच के लिए पुन: उपयोग योग्य ईमेल स्कैफोल्ड। तुरंत वैयक्तिकृत करने के लिए {firstName}, {company}, आदि का उपयोग करें।",
+    pageSubtitle:
+      "आउटरीच के लिए पुन: उपयोग योग्य ईमेल स्कैफोल्ड। तुरंत वैयक्तिकृत करने के लिए {firstName}, {company}, आदि का उपयोग करें।",
     btnNew: "+ नया टेम्पलेट",
     errorRequired: "शीर्षक, विषय, और बॉडी आवश्यक हैं।",
     errorLoadUser: "उपयोगकर्ता लोड करने में विफल",
     errorLoadTemplates: "टेम्पलेट लोड करने में विफल",
-    confirmArchive: "\"{title}\" संग्रहित करें? यह पिकर में नहीं दिखेगा।",
+    confirmArchive: '"{title}" संग्रहित करें? यह पिकर में नहीं दिखेगा।',
 
     formHeadingEdit: "टेम्पलेट संपादित करें",
     formHeadingNew: "नया टेम्पलेट",
@@ -5788,7 +6292,8 @@ const hi: Translations = {
     previewBodyLabel: "बॉडी",
 
     slotsHeading: "BD Wizard त्वरित-चयन स्लॉट",
-    slotsHelp: "अपने 10 तक टेम्पलेट क्रमांकित स्लॉट पर पिन करें। विज़ार्ड ड्राफ्ट चरण पर, आपको 1-10 बटन स्ट्रिप दिखेगी जो एक-क्लिक से विषय और बॉडी भरती है।",
+    slotsHelp:
+      "अपने 10 तक टेम्पलेट क्रमांकित स्लॉट पर पिन करें। विज़ार्ड ड्राफ्ट चरण पर, आपको 1-10 बटन स्ट्रिप दिखेगी जो एक-क्लिक से विषय और बॉडी भरती है।",
     openBdWizard: "BD Wizard खोलें →",
     slotEmptyTitle: "खाली स्लॉट — नीचे असाइन करें।",
     slotEmpty: "खाली",
@@ -5852,7 +6357,8 @@ const hi: Translations = {
 
   fabricLibraryPage: {
     pageTitle: "FUZE फैब्रिक लाइब्रेरी",
-    pageSubtitle: "हमारे वैश्विक नेटवर्क में FUZE-उपचारित फैब्रिक्स और सत्यापित परीक्षण परिणाम ब्राउज़ करें। सभी डेटा अनाम है — कारखाना और ब्रांड पहचान गोपनीय हैं।",
+    pageSubtitle:
+      "हमारे वैश्विक नेटवर्क में FUZE-उपचारित फैब्रिक्स और सत्यापित परीक्षण परिणाम ब्राउज़ करें। सभी डेटा अनाम है — कारखाना और ब्रांड पहचान गोपनीय हैं।",
 
     statFabrics: "परीक्षण किए गए फैब्रिक्स",
     statTests: "कुल परीक्षण",
@@ -5975,25 +6481,37 @@ const hi: Translations = {
     backLink: "← FUZE मूल बातें पर वापस",
     kicker: "अनुप्रयोग विधियां",
     heroTitle: "FUZE आपकी मौजूदा फिनिशिंग लाइन में काम करता है",
-    heroBody: "FUZE लगाने के लिए आपको नया टैंक, नया ओवन, या नया उपकरण नहीं चाहिए। तीन अनुप्रयोग पथ आज परिचालन में हर टेक्सटाइल उत्पादन सेटअप को कवर करते हैं। F4 Essential Protection कई सब्सट्रेट्स पर बिल्कुल भी क्योरिंग ओवन की आवश्यकता नहीं है।",
+    heroBody:
+      "FUZE लगाने के लिए आपको नया टैंक, नया ओवन, या नया उपकरण नहीं चाहिए। तीन अनुप्रयोग पथ आज परिचालन में हर टेक्सटाइल उत्पादन सेटअप को कवर करते हैं। F4 Essential Protection कई सब्सट्रेट्स पर बिल्कुल भी क्योरिंग ओवन की आवश्यकता नहीं है।",
     methodExhaustName: "एग्जॉस्ट (डाईबाथ)",
-    methodExhaustDesc: "डाईबाथ में FUZE जोड़ें। मेटामटीरियल मौजूदा डाई एग्जॉस्ट प्रक्रिया के दौरान बंधता है। कोई नया टैंक नहीं, कोई नया वेसल नहीं, कोई नई लाइन नहीं।",
-    methodExhaustWhen: "उच्च-मात्रा सतत डाईंग के लिए सर्वश्रेष्ठ। मेटामटीरियल डाई-फिक्सेशन चरण के साथ एकीकृत होता है।",
+    methodExhaustDesc:
+      "डाईबाथ में FUZE जोड़ें। मेटामटीरियल मौजूदा डाई एग्जॉस्ट प्रक्रिया के दौरान बंधता है। कोई नया टैंक नहीं, कोई नया वेसल नहीं, कोई नई लाइन नहीं।",
+    methodExhaustWhen:
+      "उच्च-मात्रा सतत डाईंग के लिए सर्वश्रेष्ठ। मेटामटीरियल डाई-फिक्सेशन चरण के साथ एकीकृत होता है।",
     methodPdcName: "पैड-ड्राई-क्योर",
-    methodPdcDesc: "तनुकृत FUZE बाथ से भरे मानक पैडर के माध्यम से फैब्रिक चलाएं। स्क्वीज़ करें, सुखाएं, सामान्य की तरह क्योर करें। क्योर तापमान 150-170°C।",
+    methodPdcDesc:
+      "तनुकृत FUZE बाथ से भरे मानक पैडर के माध्यम से फैब्रिक चलाएं। स्क्वीज़ करें, सुखाएं, सामान्य की तरह क्योर करें। क्योर तापमान 150-170°C।",
     methodPdcWhen: "सबसे आम अनुप्रयोग पथ। आज परिचालन में हर टेक्सटाइल फिनिशिंग लाइन के साथ संगत।",
     methodSprayName: "स्प्रे (हेड-स्पेस्ड)",
-    methodSprayDesc: "6-इंच हेड स्पेसिंग, 15 m/min लाइन गति। फैब्रिक की सतह पर तनुकृत FUZE को परमाणुकृत करता है, फिर सुखाएं/क्योर करें। तैयार परिधानों या नॉन-वुवन सब्सट्रेट्स के लिए आदर्श।",
-    methodSprayWhen: "पहले से कटे/सिले परिधान, या विशेषता सब्सट्रेट्स जहां एग्जॉस्ट/PDC लागू नहीं होते।",
+    methodSprayDesc:
+      "6-इंच हेड स्पेसिंग, 15 m/min लाइन गति। फैब्रिक की सतह पर तनुकृत FUZE को परमाणुकृत करता है, फिर सुखाएं/क्योर करें। तैयार परिधानों या नॉन-वुवन सब्सट्रेट्स के लिए आदर्श।",
+    methodSprayWhen:
+      "पहले से कटे/सिले परिधान, या विशेषता सब्सट्रेट्स जहां एग्जॉस्ट/PDC लागू नहीं होते।",
     whenToUseLabel: "कब उपयोग करें",
     operatorTitle: "यह कारखाना ऑपरेटर के लिए क्यों मायने रखता है",
-    operatorBullet1: "✓ कोई नया कैपिटल उपकरण नहीं। FUZE आपकी मौजूदा पैड/डाई/स्प्रे लाइन में जुड़ जाता है।",
-    operatorBullet2: "✓ कोई बाइंडर नहीं, कोई क्रॉसलिंकर नहीं, कोई फॉर्मलडिहाइड नहीं। प्रबंधित करने के लिए कम स्टॉक, कोई कार्सिनोजेनिक-पदार्थ हैंडलिंग प्रोटोकॉल नहीं।",
-    operatorBullet3: "✓ F4 पर कोई क्योरिंग-ओवन निर्भरता नहीं। निचले-टियर अनुप्रयोग हवा में सूख सकते हैं; F1-F3 150-170°C का उपयोग करते हैं, जो मानक PDC फिनिशिंग की समान सीमा है।",
-    operatorBullet4: "✓ संग्रहीत FUZE पर कोई शेल्फ जीवन नहीं। ड्रम और कैरबॉय आपके फिनिशिंग कक्ष में अनिश्चित काल तक बिना खराब हुए बैठ सकते हैं।",
-    operatorBullet5: "✓ मानक 19L कैरबॉय सबसे छोटी ऑर्डर इकाई है। जब आपको सटीक मिलान की आवश्यकता हो तो कस्टम मात्रा (47L, 285L, 1300L) ऑर्डर करें।",
+    operatorBullet1:
+      "✓ कोई नया कैपिटल उपकरण नहीं। FUZE आपकी मौजूदा पैड/डाई/स्प्रे लाइन में जुड़ जाता है।",
+    operatorBullet2:
+      "✓ कोई बाइंडर नहीं, कोई क्रॉसलिंकर नहीं, कोई फॉर्मलडिहाइड नहीं। प्रबंधित करने के लिए कम स्टॉक, कोई कार्सिनोजेनिक-पदार्थ हैंडलिंग प्रोटोकॉल नहीं।",
+    operatorBullet3:
+      "✓ F4 पर कोई क्योरिंग-ओवन निर्भरता नहीं। निचले-टियर अनुप्रयोग हवा में सूख सकते हैं; F1-F3 150-170°C का उपयोग करते हैं, जो मानक PDC फिनिशिंग की समान सीमा है।",
+    operatorBullet4:
+      "✓ संग्रहीत FUZE पर कोई शेल्फ जीवन नहीं। ड्रम और कैरबॉय आपके फिनिशिंग कक्ष में अनिश्चित काल तक बिना खराब हुए बैठ सकते हैं।",
+    operatorBullet5:
+      "✓ मानक 19L कैरबॉय सबसे छोटी ऑर्डर इकाई है। जब आपको सटीक मिलान की आवश्यकता हो तो कस्टम मात्रा (47L, 285L, 1300L) ऑर्डर करें।",
     runNumbersTitle: "अपने नंबर चलाएं",
-    runNumbersBody: "अनुप्रयोग कैलकुलेटर आपकी पसंद के टियर पर फैब्रिक के प्रति वर्ग मीटर आवश्यक सटीक FUZE मात्रा की गणना करता है। फैब्रिक वजन (gsm), चौड़ाई, और लक्ष्य टियर डालें — FUZE बाथ के लीटर, स्टॉक सांद्रित के mL, और प्रति रैखिक मीटर डॉलर वापस पाएं।",
+    runNumbersBody:
+      "अनुप्रयोग कैलकुलेटर आपकी पसंद के टियर पर फैब्रिक के प्रति वर्ग मीटर आवश्यक सटीक FUZE मात्रा की गणना करता है। फैब्रिक वजन (gsm), चौड़ाई, और लक्ष्य टियर डालें — FUZE बाथ के लीटर, स्टॉक सांद्रित के mL, और प्रति रैखिक मीटर डॉलर वापस पाएं।",
     runNumbersCta: "अनुप्रयोग कैलकुलेटर खोलें →",
     backBasicsBtn: "FUZE मूल बातें पर वापस",
     seePricingBtn: "मूल्य और टियर देखें",
@@ -6004,8 +6522,10 @@ const hi: Translations = {
     crumbDistributors: "वितरक",
     crumbInventory: "स्टॉक",
     title: "वितरक स्टॉक और बर्न दर",
-    subtitle: "हाथ में स्टॉक, 90-दिन बर्न दर, अनुमानित रन-आउट — हर सक्रिय वितरक में क्रमबद्ध स्पॉट-चेक दृश्य।",
-    worldwideHintPrefix: "हैंगटैग स्टॉक, साप्ताहिक खपत चार्ट, या ट्रांज़िट-में शिपमेंट ट्रैकिंग की तलाश है? ",
+    subtitle:
+      "हाथ में स्टॉक, 90-दिन बर्न दर, अनुमानित रन-आउट — हर सक्रिय वितरक में क्रमबद्ध स्पॉट-चेक दृश्य।",
+    worldwideHintPrefix:
+      "हैंगटैग स्टॉक, साप्ताहिक खपत चार्ट, या ट्रांज़िट-में शिपमेंट ट्रैकिंग की तलाश है? ",
     worldwideHintLink: "विश्वव्यापी डैशबोर्ड दृश्य खोलें →",
     sumDistributors: "वितरक",
     sumTotalStock: "कुल स्टॉक",
@@ -6030,7 +6550,8 @@ const hi: Translations = {
     healthyBadge: "✓ स्वस्थ",
     neverLabel: "कभी नहीं",
     burnSuffix: "L/दिन",
-    footerNote: "क्रमबद्ध: पहले कम-स्टॉक, फिर निष्क्रिय, फिर शेष-दिनों के आधार पर बढ़ते क्रम में। \"दैनिक बर्न\" = कारखानों को भेजे गए लीटर का रोलिंग 90-दिन का औसत। \"शेष दिन\" = वर्तमान स्टॉक ÷ दैनिक बर्न। \"निष्क्रिय\" = पिछले 90 दिनों में कोई कारखाना ऑर्डर नहीं। \"कोई मूल्य नहीं\" का अर्थ है FUZE होलसेल दर अनसेट है; वितरक रिस्टॉक ऑर्डर नहीं दे सकता। प्रति-वितरक पृष्ठ पर संपादित करें।",
+    footerNote:
+      'क्रमबद्ध: पहले कम-स्टॉक, फिर निष्क्रिय, फिर शेष-दिनों के आधार पर बढ़ते क्रम में। "दैनिक बर्न" = कारखानों को भेजे गए लीटर का रोलिंग 90-दिन का औसत। "शेष दिन" = वर्तमान स्टॉक ÷ दैनिक बर्न। "निष्क्रिय" = पिछले 90 दिनों में कोई कारखाना ऑर्डर नहीं। "कोई मूल्य नहीं" का अर्थ है FUZE होलसेल दर अनसेट है; वितरक रिस्टॉक ऑर्डर नहीं दे सकता। प्रति-वितरक पृष्ठ पर संपादित करें।',
   },
 
   conversionTracking: {
@@ -6060,7 +6581,8 @@ const hi: Translations = {
 
   testCatalogAdmin: {
     title: "परीक्षण कैटलॉग और मूल्य",
-    subtitle: "परीक्षण प्रकार, मूल्य, टर्नअराउंड समय, और नमूना आवश्यकताओं को प्रबंधित करें। कारखाना परीक्षण अनुरोध फ़ॉर्म पर परिवर्तन तुरंत दिखाई देते हैं।",
+    subtitle:
+      "परीक्षण प्रकार, मूल्य, टर्नअराउंड समय, और नमूना आवश्यकताओं को प्रबंधित करें। कारखाना परीक्षण अनुरोध फ़ॉर्म पर परिवर्तन तुरंत दिखाई देते हैं।",
     sourcePrefix: "स्रोत:",
     sourceDb: "डेटाबेस (एडमिन-प्रबंधित)",
     sourceStatic: "स्थिर डिफ़ॉल्ट",
@@ -6201,7 +6723,8 @@ const hi: Translations = {
     failLabel: "फेल",
     emptyEmoji: "🔎",
     emptyTitle: "इन फ़िल्टर से कोई परीक्षण मेल नहीं खाता",
-    emptyBody: "तिथि सीमा को चौड़ा करने, टियर/पास फ़िल्टर साफ़ करने, या परीक्षण-प्रकार बाधा हटाने का प्रयास करें।",
+    emptyBody:
+      "तिथि सीमा को चौड़ा करने, टियर/पास फ़िल्टर साफ़ करने, या परीक्षण-प्रकार बाधा हटाने का प्रयास करें।",
     compareHeader: "तुलना",
     rowTestType: "परीक्षण प्रकार",
     rowDate: "तिथि",
@@ -6225,7 +6748,8 @@ const hi: Translations = {
 
   batchesAdmin: {
     title: "उत्पादन बैच",
-    subtitle: "प्रत्येक बैच को QR स्टिकर डिज़ाइन मिलता है जो उस बैच के प्रत्येक 19L कैरबॉय पर समान रूप से प्रिंट और लगाया जाता है।",
+    subtitle:
+      "प्रत्येक बैच को QR स्टिकर डिज़ाइन मिलता है जो उस बैच के प्रत्येक 19L कैरबॉय पर समान रूप से प्रिंट और लगाया जाता है।",
     newBatchBtn: "+ नया बैच",
     formTitle: "नया उत्पादन बैच लॉग करें",
     fProductionDate: "उत्पादन तिथि",
@@ -6261,7 +6785,8 @@ const hi: Translations = {
 
   competitorPricing: {
     title: "बाजार परिदृश्य",
-    subtitle: "एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट बाजार — प्रदाताओं में मूल्य, केमिस्ट्री, और उत्पाद तुलना।",
+    subtitle:
+      "एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट बाजार — प्रदाताओं में मूल्य, केमिस्ट्री, और उत्पाद तुलना।",
     legendVerified: "सत्यापित डेटा",
     legendEstimated: "अनुमानित",
     loading: "लोड हो रहा है...",
@@ -6303,9 +6828,10 @@ const hi: Translations = {
     crumbAdmin: "एडमिन",
     crumbCurrent: "डेटा प्रविष्टि",
     title: "डेटा प्रविष्टि हब",
-    subtitle: "सामान्य सेटअप कार्यों के लिए त्वरित मिनी-फॉर्म। प्रत्येक तेज़ पथ है; समृद्ध संपादन प्रति-इकाई पृष्ठ पर रहता है।",
+    subtitle:
+      "सामान्य सेटअप कार्यों के लिए त्वरित मिनी-फॉर्म। प्रत्येक तेज़ पथ है; समृद्ध संपादन प्रति-इकाई पृष्ठ पर रहता है।",
     toastSpecSavedTpl: "{name} के लिए विनिर्देश सहेजा गया",
-    toastPricingSavedTpl: "मूल्य टियर \"{label}\" सहेजा गया",
+    toastPricingSavedTpl: 'मूल्य टियर "{label}" सहेजा गया',
     toastLinkedTpl: "लिंक किया {brand} → {factory}",
     toastCatalogSavedTpl: "{test} के लिए कैटलॉग पंक्ति सहेजी गई",
     cliHeader: "या बल्क सीडिंग के लिए CLI का उपयोग करें:",
@@ -6313,7 +6839,8 @@ const hi: Translations = {
     fallbackFactory: "कारखाना",
     errSave: "सहेजना विफल",
     secSpecTitle: "ब्रांड विनिर्देश सेट करें",
-    secSpecHint: "टियर + ICP कैडेंस + प्रोटोकॉल दस्तावेज़। कैडेंस क्रॉन + सप्लाई चेन डैशबोर्ड को ट्रिगर करता है।",
+    secSpecHint:
+      "टियर + ICP कैडेंस + प्रोटोकॉल दस्तावेज़। कैडेंस क्रॉन + सप्लाई चेन डैशबोर्ड को ट्रिगर करता है।",
     secSpecDeepLinkPrefix: "या गहराई में जाएं: ",
     pickBrand: "— ब्रांड चुनें —",
     cadenceBatchesPlaceholder: "कैडेंस (बैच)",
@@ -6326,7 +6853,8 @@ const hi: Translations = {
     discountPlaceholder: "छूट %",
     pricingLabelPlaceholder: "लेबल (Bronze / Steel / Gold)",
     secLinkTitle: "ब्रांड को कारखाने से लिंक करें",
-    secLinkHint: "एक SupplyChainLink जोड़ता है — ब्रांड अपने सप्लाई चेन डैशबोर्ड में इस कारखाने को देखता है।",
+    secLinkHint:
+      "एक SupplyChainLink जोड़ता है — ब्रांड अपने सप्लाई चेन डैशबोर्ड में इस कारखाने को देखता है।",
     pickBrandShort: "— ब्रांड —",
     pickFactory: "— कारखाना —",
     linkBtn: "लिंक करें",
@@ -6356,15 +6884,18 @@ const hi: Translations = {
     kicker: "BD Wizard — उत्तर",
     draftTitleTpl: "{contact} को उत्तर का मसौदा तैयार करें",
     exitedRepliedBadge: "✓ सीक्वेंस बाहर — उत्तर दिया",
-    stillActiveBadge: "सीक्वेंस अभी भी सक्रिय — पहली स्वतः-पहचान पर इसे \"उत्तर दिया\" के रूप में बाहर किया जाएगा।",
+    stillActiveBadge:
+      'सीक्वेंस अभी भी सक्रिय — पहली स्वतः-पहचान पर इसे "उत्तर दिया" के रूप में बाहर किया जाएगा।',
     originalColdLabel: "मूल कोल्ड ईमेल",
     subjectPrefix: "विषय:",
     noSubject: "(कोई विषय नहीं)",
     sentAtTpl: "भेजा {when}",
     noPriorSent: "इस सीक्वेंस में कोई पूर्व भेजा ईमेल नहीं।",
     summaryLabel: "उन्होंने क्या कहा? (उत्तर का सारांश)",
-    summaryPlaceholder: "वे इच्छुक हैं लेकिन जानना चाहते हैं कि FUZE F1 उनके मौजूदा ट्रीटमेंट से कैसे तुलना करता है। नमूना रन के लिए MOQ के बारे में भी पूछा।",
-    summaryHint: "यह ड्राफ्ट जनरेटर को फीड करता है — ड्राफ्ट उनके उत्तर के साथ शुरू होगा, FUZE के साथ नहीं। इसे संवादात्मक रखें, 1-3 वाक्य।",
+    summaryPlaceholder:
+      "वे इच्छुक हैं लेकिन जानना चाहते हैं कि FUZE F1 उनके मौजूदा ट्रीटमेंट से कैसे तुलना करता है। नमूना रन के लिए MOQ के बारे में भी पूछा।",
+    summaryHint:
+      "यह ड्राफ्ट जनरेटर को फीड करता है — ड्राफ्ट उनके उत्तर के साथ शुरू होगा, FUZE के साथ नहीं। इसे संवादात्मक रखें, 1-3 वाक्य।",
     draftingBtn: "ड्राफ्ट हो रहा है…",
     regenerateBtn: "ड्राफ्ट पुनः उत्पन्न करें",
     generateBtn: "ड्राफ्ट उत्पन्न करें",
@@ -6372,7 +6903,8 @@ const hi: Translations = {
     reviewTitle: "समीक्षा और भेजें",
     subjectFieldLabel: "विषय",
     bodyFieldLabel: "बॉडी",
-    scrubberFlagTpl: "एंटी-AI स्क्रबर ने फ़्लैग किया: {list}। बॉडी स्कैन करें और किसी भी वाक्यांश को फिर से लिखें जो अभी भी कैन्ड लगता है।",
+    scrubberFlagTpl:
+      "एंटी-AI स्क्रबर ने फ़्लैग किया: {list}। बॉडी स्कैन करें और किसी भी वाक्यांश को फिर से लिखें जो अभी भी कैन्ड लगता है।",
     sendingBtn: "भेज रहे हैं…",
     sendBtnTpl: "{recipient} को भेजें",
     clearDraft: "ड्राफ्ट साफ़ करें",
@@ -6382,7 +6914,8 @@ const hi: Translations = {
 
   productDocumentsAdmin: {
     title: "उत्पाद दस्तावेज़",
-    introPrefix: "उत्पाद-व्यापी दस्तावेज़ (TDS, SDS, अनुप्रयोग गाइड)। ये स्थिर हैं और हर बैच पर लागू होते हैं। बैच-विशिष्ट COA प्रति बैच में अपलोड किए जाते हैं ",
+    introPrefix:
+      "उत्पाद-व्यापी दस्तावेज़ (TDS, SDS, अनुप्रयोग गाइड)। ये स्थिर हैं और हर बैच पर लागू होते हैं। बैच-विशिष्ट COA प्रति बैच में अपलोड किए जाते हैं ",
     introLink: "उत्पादन बैच",
     introSuffix: "।",
     docTypeTDSLabel: "तकनीकी डेटा शीट (TDS)",
@@ -6455,7 +6988,8 @@ const hi: Translations = {
     colPipeline: "पाइपलाइन $",
     colRefs: "रेफ",
     colWon: "जीते (90d)",
-    footerTpl: "विंडो {date} से शुरू होती है। हर 5 मिनट में रीफ्रेश होती है। \"ईमेल\" = रेप द्वारा भेजा गया हर आउटबाउंड ईमेल (विज़ार्ड + ब्रांड पृष्ठ + संपर्क पृष्ठ)। \"सीक्वेंस\" वह उपसमुच्चय है जो मल्टी-चरण कैडेंस के माध्यम से चला। \"संपर्क\" = वह विशिष्ट संख्या जो रेप ने ईमेल या LinkedIn के माध्यम से छुई। \"रूपांतरित\" = विंडो में PRESENTATION चरण से आगे बढ़े ब्रांड। ACM हैंड-ऑफ सोर्सिंग रेप को खाता प्रबंधक के रूप में रखता है — कमीशन एट्रिब्यूशन संरक्षित है।",
+    footerTpl:
+      'विंडो {date} से शुरू होती है। हर 5 मिनट में रीफ्रेश होती है। "ईमेल" = रेप द्वारा भेजा गया हर आउटबाउंड ईमेल (विज़ार्ड + ब्रांड पृष्ठ + संपर्क पृष्ठ)। "सीक्वेंस" वह उपसमुच्चय है जो मल्टी-चरण कैडेंस के माध्यम से चला। "संपर्क" = वह विशिष्ट संख्या जो रेप ने ईमेल या LinkedIn के माध्यम से छुई। "रूपांतरित" = विंडो में PRESENTATION चरण से आगे बढ़े ब्रांड। ACM हैंड-ऑफ सोर्सिंग रेप को खाता प्रबंधक के रूप में रखता है — कमीशन एट्रिब्यूशन संरक्षित है।',
   },
 
   brandPricingTiers: {
@@ -6465,9 +6999,11 @@ const hi: Translations = {
     backToBrandTpl: "← {name} पर वापस",
     titlePrefix: "मात्रा मूल्य",
     titleBrandSuffixTpl: " — {name}",
-    introPrefix: "संचयी खपत थ्रेशोल्ड और प्रत्येक स्तर पार करने के बाद ब्रांड को मिलने वाली छूट। ब्रांड के ",
+    introPrefix:
+      "संचयी खपत थ्रेशोल्ड और प्रत्येक स्तर पार करने के बाद ब्रांड को मिलने वाली छूट। ब्रांड के ",
     introLink: "/brand-portal/pricing",
-    introSuffix: " डैशबोर्ड पर दिखाई देता है। मूल्य परिवर्तन अनुबंधात्मक हैं — केवल ADMIN / EMPLOYEE / SALES_MANAGER संपादित कर सकते हैं।",
+    introSuffix:
+      " डैशबोर्ड पर दिखाई देता है। मूल्य परिवर्तन अनुबंधात्मक हैं — केवल ADMIN / EMPLOYEE / SALES_MANAGER संपादित कर सकते हैं।",
     formAddTitle: "नया मूल्य स्तर जोड़ें",
     formEditTitle: "मूल्य स्तर संपादित करें",
     fieldThresholdLabel: "थ्रेशोल्ड लीटर",
@@ -6501,7 +7037,8 @@ const hi: Translations = {
     configuredHintSuffix: " ऊपर के फॉर्म में पंक्ति लोड करने के लिए।",
     emptyEmoji: "📊",
     emptyTitle: "अभी कोई मात्रा मूल्य कॉन्फ़िगर नहीं",
-    emptyBody: "ऊपर पहला स्तर जोड़ें। बिना किसी सक्रिय मूल्य वाले ब्रांड अपने मूल्य पृष्ठ पर एक मित्रवत मानक-मूल्य संदेश देखते हैं।",
+    emptyBody:
+      "ऊपर पहला स्तर जोड़ें। बिना किसी सक्रिय मूल्य वाले ब्रांड अपने मूल्य पृष्ठ पर एक मित्रवत मानक-मूल्य संदेश देखते हैं।",
     colThreshold: "थ्रेशोल्ड",
     colDiscount: "छूट",
     colLabel: "लेबल",
@@ -6523,7 +7060,8 @@ const hi: Translations = {
     backShort: "← वापस",
     printButton: "🖨 प्रिंट करें / PDF के रूप में सहेजें",
     unsafeBadge: "⚠ बाहरी रूप से साझा करने के लिए सुरक्षित नहीं",
-    unsafeIntro: "इस रिपोर्ट में ग्राहक संदर्भ गायब है जिसे प्राप्तकर्ता को पहचानने की आवश्यकता है। भेजने से पहले फैब्रिक रिकॉर्ड पर निम्न भरें:",
+    unsafeIntro:
+      "इस रिपोर्ट में ग्राहक संदर्भ गायब है जिसे प्राप्तकर्ता को पहचानने की आवश्यकता है। भेजने से पहले फैब्रिक रिकॉर्ड पर निम्न भरें:",
     unsafeEditPrefix: "फैब्रिक संपादित करें → ",
     unsafeOpenLink: "फैब्रिक पृष्ठ खोलें",
     missingBrand: "ब्रांड",
@@ -6563,7 +7101,8 @@ const hi: Translations = {
     preWetLabel: "पूर्व-गीला नमूना",
     wetFromPreWetLabel: "पैड के बाद गीला (पूर्व-गीला से)",
     pickupWetWetLabel: "पिकअप (गीला → गीला)",
-    pickupUsedTpl: "तनुकरण गणना के लिए उपयोग किया गया पिकअप: {kind} ({pct} %) · स्टॉक FUZE: {stock} mg/L",
+    pickupUsedTpl:
+      "तनुकरण गणना के लिए उपयोग किया गया पिकअप: {kind} ({pct} %) · स्टॉक FUZE: {stock} mg/L",
     pickupWetToWet: "गीला-से-गीला",
     pickupDryToWet: "सूखा-से-गीला",
     bathRecipeTitle: "बाथ रेसिपी — सभी टियर",
@@ -6573,7 +7112,8 @@ const hi: Translations = {
     forKgPrefixTpl: "{kg} kg के लिए",
     targetProdTpl: "लक्ष्य उत्पादन: {kg} kg फैब्रिक · कुल बाथ मात्रा: {volume} L",
     quickBathTitle: "त्वरित बाथ संदर्भ — प्रति बाथ FUZE स्टॉक",
-    quickBathFootTpl: "पिकअप {pickup}% · स्टॉक {stock} mg/L · बाथ मात्रा तक पहुंचने के लिए पानी से टॉप करें।",
+    quickBathFootTpl:
+      "पिकअप {pickup}% · स्टॉक {stock} mg/L · बाथ मात्रा तक पहुंचने के लिए पानी से टॉप करें।",
     notesTitle: "नोट्स",
     footerCompany: "FUZE Biotech · Salt Lake City, UT · andrew@fuze47.com",
     footerPrintedTpl: "मुद्रित {when}",
@@ -6584,11 +7124,13 @@ const hi: Translations = {
     crumbAdmin: "एडमिन",
     crumbCurrent: "HubSpot आयात",
     title: "HubSpot → Atlas माइग्रेशन",
-    intro: "दिन 1 — अपने HubSpot खाते से हर कंपनी और संपर्क को Atlas में खींचें। आइडेम्पोटेंट: पुनः चलाना वहीं से उठाता है जहां छोड़ा था और डुप्लिकेट करने के बजाय मौजूदा पंक्तियों को अपडेट करता है। दिन 2 नोट्स + एंगेजमेंट जोड़ेगा।",
+    intro:
+      "दिन 1 — अपने HubSpot खाते से हर कंपनी और संपर्क को Atlas में खींचें। आइडेम्पोटेंट: पुनः चलाना वहीं से उठाता है जहां छोड़ा था और डुप्लिकेट करने के बजाय मौजूदा पंक्तियों को अपडेट करता है। दिन 2 नोट्स + एंगेजमेंट जोड़ेगा।",
     authChecking: "HubSpot कनेक्शन की जांच हो रही है…",
     authReady: "✓ HubSpot कुंजी काम करती है। आयात के लिए तैयार।",
     authFailed: "HubSpot कनेक्शन विफल:",
-    authHint: "Vercel सेटिंग्स → Environment Variables (Production स्कोप) में HUBSPOT_API_KEY सेट करें। टोकन एक Private App access token है (HubSpot में Settings → Integrations → Private Apps)। जोड़ने के बाद, पुनः डिप्लॉय करें या हार्ड-रीफ्रेश करें।",
+    authHint:
+      "Vercel सेटिंग्स → Environment Variables (Production स्कोप) में HUBSPOT_API_KEY सेट करें। टोकन एक Private App access token है (HubSpot में Settings → Integrations → Private Apps)। जोड़ने के बाद, पुनः डिप्लॉय करें या हार्ड-रीफ्रेश करें।",
     previewTitle: "स्रोत पूर्वावलोकन",
     previewRefresh: "↻ रीफ्रेश",
     previewRefreshing: "रीफ्रेश हो रहा है…",
@@ -6600,13 +7142,17 @@ const hi: Translations = {
     previewNoCompanies: "कोई कंपनी नहीं",
     previewMostRecent: "सबसे-हाल के 5",
     previewNoName: "(कोई नाम नहीं)",
-    previewFooter: "ये कुल हैं जो आपको नीचे दोनों चरणों को चलाने के बाद Atlas में आने की अपेक्षा करनी चाहिए। नमूना पंक्तियां सबसे हाल ही में संशोधित 5 हैं — फ़ील्ड ड्रिफ्ट (गायब ईमेल, जंक डोमेन, बासी फॉर्म-सबमिशन संपर्क) को पहचानने के लिए उपयोगी।",
+    previewFooter:
+      "ये कुल हैं जो आपको नीचे दोनों चरणों को चलाने के बाद Atlas में आने की अपेक्षा करनी चाहिए। नमूना पंक्तियां सबसे हाल ही में संशोधित 5 हैं — फ़ील्ड ड्रिफ्ट (गायब ईमेल, जंक डोमेन, बासी फॉर्म-सबमिशन संपर्क) को पहचानने के लिए उपयोगी।",
     apiPathLabel: "API पथ (विरासत — काम करने वाले HubSpot टोकन की आवश्यकता है)",
-    apiPathHint: "इसका उपयोग करें यदि आपके पास HUBSPOT_API_KEY में Private App access token है। यदि auth विफल होता है तो ऊपर CSV पथ पर गिर जाता है।",
+    apiPathHint:
+      "इसका उपयोग करें यदि आपके पास HUBSPOT_API_KEY में Private App access token है। यदि auth विफल होता है तो ऊपर CSV पथ पर गिर जाता है।",
     step1Title: "1. कंपनियों को खींचें → ब्रांड",
-    step1Description: "पहले चलता है। HubSpot कंपनियां LEAD चरण में Atlas Brand पंक्तियां बन जाती हैं। hubspotId → वेबसाइट डोमेन → नाम द्वारा मिलान। बाद के संपर्क इस मिलान के माध्यम से ब्रांडों से लिंक होंगे।",
+    step1Description:
+      "पहले चलता है। HubSpot कंपनियां LEAD चरण में Atlas Brand पंक्तियां बन जाती हैं। hubspotId → वेबसाइट डोमेन → नाम द्वारा मिलान। बाद के संपर्क इस मिलान के माध्यम से ब्रांडों से लिंक होंगे।",
     step2Title: "2. संपर्क खींचें",
-    step2Description: "कंपनियों के बाद चलता है ताकि प्रत्येक संपर्क अपने ब्रांड से HubSpot कंपनी एसोसिएशन के माध्यम से लिंक हो सके। hubspotId → ईमेल द्वारा मिलान। जिन संपर्कों की कंपनी आयात नहीं की गई वे अनलिंक्ड रहेंगे — ठीक करने के लिए कंपनियों को फिर चलाएं फिर संपर्कों को।",
+    step2Description:
+      "कंपनियों के बाद चलता है ताकि प्रत्येक संपर्क अपने ब्रांड से HubSpot कंपनी एसोसिएशन के माध्यम से लिंक हो सके। hubspotId → ईमेल द्वारा मिलान। जिन संपर्कों की कंपनी आयात नहीं की गई वे अनलिंक्ड रहेंगे — ठीक करने के लिए कंपनियों को फिर चलाएं फिर संपर्कों को।",
     pullNext50: "अगले 50 खींचें",
     pullUntilDone: "पूरा होने तक खींचें",
     pullingState: "⏳ खींच रहे हैं…",
@@ -6615,7 +7161,8 @@ const hi: Translations = {
     allPulled: "✓ सभी HubSpot पंक्तियां खींची गईं",
     resumeNote: "रिज़्यूम कर्सर सहेजा गया — अगला क्लिक वहीं से जारी रहता है जहां आपने छोड़ा था।",
     requireCompaniesFirst: "पहले कंपनियों को खींचें ताकि संपर्क अपने ब्रांड से लिंक हो सकें।",
-    day2Note: "दिन 2 (अगला शिप): नोट्स + एंगेजमेंट (कॉल, ईमेल, बैठकें) → सही brandId पर Atlas नोट पंक्तियां बन जाती हैं जिसमें मूल लेखक + टाइमस्टैम्प संरक्षित होते हैं।",
+    day2Note:
+      "दिन 2 (अगला शिप): नोट्स + एंगेजमेंट (कॉल, ईमेल, बैठकें) → सही brandId पर Atlas नोट पंक्तियां बन जाती हैं जिसमें मूल लेखक + टाइमस्टैम्प संरक्षित होते हैं।",
     statPulled: "खींचा",
     statBatches: "बैच",
     statBrandsCreated: "ब्रांड बनाए गए",
@@ -6653,7 +7200,8 @@ const hi: Translations = {
     triageNotesLabel: "ट्रायाज नोट्स (आंतरिक)",
     triageNotesPlaceholder: "केवल आंतरिक — यह क्यों मान्य है / क्या करना है / इसका मालिक कौन है",
     resolutionLabel: "समाधान (अधिसूचना ईमेल में उपयोगकर्ता को दिखाया गया)",
-    resolutionPlaceholder: 'जैसे \"कारखाना ड्रॉपडाउन अब सभी अनुमोदित कारखाने दिखाता है। उसी पृष्ठ पर पुनः प्रयास करें।\"',
+    resolutionPlaceholder:
+      'जैसे \"कारखाना ड्रॉपडाउन अब सभी अनुमोदित कारखाने दिखाता है। उसी पृष्ठ पर पुनः प्रयास करें।\"',
     changeStatusLabel: "स्थिति बदलें →",
     fixPromptMessage: "एक-पंक्ति समाधान नोट जोड़ें (ईमेल में उपयोगकर्ता को दिखाया गया):",
     catBroken: "टूटा",
@@ -6686,7 +7234,8 @@ const hi: Translations = {
     crumbDashboard: "डैशबोर्ड",
     crumbCurrent: "ब्रांड ऑडिट",
     title: "ब्रांड सत्यापन और सफाई",
-    subtitle: "AI-संचालित सत्यापन — क्या प्रत्येक ब्रांड वास्तविक, सक्रिय, और FUZE के लिए प्रासंगिक है?",
+    subtitle:
+      "AI-संचालित सत्यापन — क्या प्रत्येक ब्रांड वास्तविक, सक्रिय, और FUZE के लिए प्रासंगिक है?",
     totalBrandsLabel: "कुल ब्रांड",
     loadErrorContext: "ब्रांड ऑडिट लोड करें",
     loadErrorFallback: "ब्रांड सत्यापन आंकड़े लोड नहीं हो सके (HTTP {status})।",
@@ -6711,11 +7260,16 @@ const hi: Translations = {
     deleteIrrelevantTpl: "अप्रासंगिक ({count})",
     deleteUnknownTpl: "अज्ञात ({count})",
     deleteNote: "केवल शून्य गतिविधि वाले ब्रांड हटाए जाते हैं",
-    confirmDeleteDead: "बिना किसी गतिविधि के सभी मृत/गैर-मौजूद ब्रांडों को हटाएं? यह पूर्ववत नहीं किया जा सकता।",
-    confirmDeleteIrrelevant: "बिना किसी गतिविधि के सभी अप्रासंगिक ब्रांडों को हटाएं? यह पूर्ववत नहीं किया जा सकता।",
-    confirmDeleteUnknown: "बिना किसी गतिविधि के सभी अज्ञात ब्रांडों को हटाएं? यह पूर्ववत नहीं किया जा सकता।",
-    confirmArchiveIrrelevant: "सभी अप्रासंगिक LEAD ब्रांडों को संग्रहित करें? वे संग्रह चरण में चले जाएंगे।",
-    confirmArchiveUnknown: "सभी अज्ञात LEAD ब्रांडों को संग्रहित करें? वे संग्रह चरण में चले जाएंगे।",
+    confirmDeleteDead:
+      "बिना किसी गतिविधि के सभी मृत/गैर-मौजूद ब्रांडों को हटाएं? यह पूर्ववत नहीं किया जा सकता।",
+    confirmDeleteIrrelevant:
+      "बिना किसी गतिविधि के सभी अप्रासंगिक ब्रांडों को हटाएं? यह पूर्ववत नहीं किया जा सकता।",
+    confirmDeleteUnknown:
+      "बिना किसी गतिविधि के सभी अज्ञात ब्रांडों को हटाएं? यह पूर्ववत नहीं किया जा सकता।",
+    confirmArchiveIrrelevant:
+      "सभी अप्रासंगिक LEAD ब्रांडों को संग्रहित करें? वे संग्रह चरण में चले जाएंगे।",
+    confirmArchiveUnknown:
+      "सभी अज्ञात LEAD ब्रांडों को संग्रहित करें? वे संग्रह चरण में चले जाएंगे।",
     confirmGeneric: "सफाई क्रिया चलाएं: {action}?",
     validationLogTitle: "सत्यापन लॉग",
     validationLogClear: "साफ़ करें",
@@ -6740,7 +7294,8 @@ const hi: Translations = {
     colReason: "कारण",
     colStage: "चरण",
     statusPending: "लंबित",
-    truncatedNotice: "{total} में से पहले 100 ब्रांड दिखा रहे हैं। संकीर्ण करने के लिए फ़िल्टर का उपयोग करें।",
+    truncatedNotice:
+      "{total} में से पहले 100 ब्रांड दिखा रहे हैं। संकीर्ण करने के लिए फ़िल्टर का उपयोग करें।",
   },
 
   shipmentTrackerPage: {
@@ -6813,7 +7368,8 @@ const hi: Translations = {
     crumbInterLabVariance: "इंटर-लैब विचलन",
     title: "इंटर-लैब विचलन",
     subtitleBefore: "जहां पिछले",
-    subtitleAfter: "दिनों में एक ही फैब्रिक का ≥2 लैब द्वारा परीक्षण किया गया। रेंज (अधिकतम − न्यूनतम) के अनुसार घटते क्रम में।",
+    subtitleAfter:
+      "दिनों में एक ही फैब्रिक का ≥2 लैब द्वारा परीक्षण किया गया। रेंज (अधिकतम − न्यूनतम) के अनुसार घटते क्रम में।",
     colFabric: "फैब्रिक",
     colMethod: "विधि",
     colRange: "रेंज",
@@ -6821,9 +7377,11 @@ const hi: Translations = {
     colPerLab: "प्रति-लैब परिणाम",
     emptyTitle: "अभी कोई मल्टी-लैब फैब्रिक नहीं",
     emptyBodyBefore: "इंटर-लैब विचलन पिछले",
-    emptyBodyAfter: "दिनों में ≥2 लैब द्वारा परीक्षण किए गए फैब्रिक्स की तुलना करता है। जब आपके पास एक पार्टनर लैब और FUZE USA (या कोई 2-लैब जोड़ी) पर परीक्षण किया गया वही फैब्रिक हो, तो यह यहां दिखाई देगा।",
+    emptyBodyAfter:
+      "दिनों में ≥2 लैब द्वारा परीक्षण किए गए फैब्रिक्स की तुलना करता है। जब आपके पास एक पार्टनर लैब और FUZE USA (या कोई 2-लैब जोड़ी) पर परीक्षण किया गया वही फैब्रिक हो, तो यह यहां दिखाई देगा।",
     biasTitle: "प्रति-लैब कैलिब्रेशन बायस",
-    biasHint: "हर साझा फैब्रिक में (इस लैब का परिणाम − समूह औसत) का औसत। धनात्मक = सहकर्मी लैब से उच्चतर चलता है; ऋणात्मक = निम्नतर चलता है।",
+    biasHint:
+      "हर साझा फैब्रिक में (इस लैब का परिणाम − समूह औसत) का औसत। धनात्मक = सहकर्मी लैब से उच्चतर चलता है; ऋणात्मक = निम्नतर चलता है।",
     emptyBias: "अभी कोई बायस डेटा नहीं।",
   },
 
@@ -6852,7 +7410,8 @@ const hi: Translations = {
     crumbSalesPipeline: "बिक्री और पाइपलाइन",
     crumbBdFunnel: "BD फनल",
     title: "पाइपलाइन फनल",
-    subtitle: "पिछले 30 / 60 / 90 दिनों में इनफ्लो / आउटफ्लो, साथ ही चरण-से-चरण रूपांतरण दर। हर Brand.pipelineStage फ्लिप पर लिखे गए BrandStageTransition पंक्तियों से प्राप्त।",
+    subtitle:
+      "पिछले 30 / 60 / 90 दिनों में इनफ्लो / आउटफ्लो, साथ ही चरण-से-चरण रूपांतरण दर। हर Brand.pipelineStage फ्लिप पर लिखे गए BrandStageTransition पंक्तियों से प्राप्त।",
     colStage: "चरण",
     colCurrent: "वर्तमान",
     colIn30: "30d में",
@@ -6863,7 +7422,8 @@ const hi: Translations = {
     colOut90: "90d बाहर",
     colAvgDwell: "औसत ठहराव",
     colToNext: "→ अगला",
-    footerHint: "रूपांतरण = निकास जो कैनोनिकल अगले चरण पर उतरे / पिछले 90 दिनों में देखे गए कुल निकास। विंडो में कोई निकास नहीं वाले चरण n=0 दिखाते हैं — वे धीमे या स्थिर हैं, बुरे नहीं।",
+    footerHint:
+      "रूपांतरण = निकास जो कैनोनिकल अगले चरण पर उतरे / पिछले 90 दिनों में देखे गए कुल निकास। विंडो में कोई निकास नहीं वाले चरण n=0 दिखाते हैं — वे धीमे या स्थिर हैं, बुरे नहीं।",
     errLoadFailed: "फनल लोड करने में विफल",
   },
 
@@ -6903,7 +7463,8 @@ const hi: Translations = {
     brandLocation: "Salt Lake City, Utah USA",
     orderLabel: "ऑर्डर",
     scanToVerifyTitle: "सत्यापित करने के लिए स्कैन करें",
-    scanToVerifyBody: "शिपमेंट स्थिति, जीवनचक्र, SDS, और COA लोड करने के लिए इस लेबल को फ़ोन कैमरे पर खोलें।",
+    scanToVerifyBody:
+      "शिपमेंट स्थिति, जीवनचक्र, SDS, और COA लोड करने के लिए इस लेबल को फ़ोन कैमरे पर खोलें।",
     tierLabel: "टियर",
     volumeLabel: "मात्रा",
     bottlesSuffix: "बोतलें",
@@ -6920,7 +7481,8 @@ const hi: Translations = {
 
   pressKitAdmin: {
     title: "प्रेस किट",
-    subtitle: "प्रबंधित करें कि सार्वजनिक /press पृष्ठ पर क्या दिखाई देता है। सक्रिय टॉगल करना पंक्ति को हटाए बिना छुपाता है।",
+    subtitle:
+      "प्रबंधित करें कि सार्वजनिक /press पृष्ठ पर क्या दिखाई देता है। सक्रिय टॉगल करना पंक्ति को हटाए बिना छुपाता है।",
     addItemTitle: "आइटम जोड़ें",
     urlPlaceholder: "URL",
     captionPlaceholder: "कैप्शन",
@@ -6943,7 +7505,8 @@ const hi: Translations = {
 
   accountsAdmin: {
     title: "खाते",
-    subtitleBefore: "Lead चरण से आगे के ब्रांड — प्रस्तुति प्राप्त, परीक्षण में, उत्पादन में, या पहले से ग्राहक। नए प्रॉस्पेक्ट्स के लिए जाएं",
+    subtitleBefore:
+      "Lead चरण से आगे के ब्रांड — प्रस्तुति प्राप्त, परीक्षण में, उत्पादन में, या पहले से ग्राहक। नए प्रॉस्पेक्ट्स के लिए जाएं",
     brandPipelineLink: "ब्रांड पाइपलाइन",
     allFilter: "सभी",
     stagePresentation: "प्रस्तुति",
@@ -6969,7 +7532,8 @@ const hi: Translations = {
     title: "सप्लाई-चेन ग्लोब",
     emptyTitle: "अभी कोई जियो-कोडेड इकाई नहीं",
     emptyHint: "प्रत्येक इकाई के शहर + देश से lat/lng भरने के लिए जियो-कोडर चलाएं:",
-    emptyFooter: "Nominatim की 1 req/sec दर सीमा है — एक पूर्ण पास कुछ मिनट लेता है। पुनः-चालन उन पंक्तियों को छोड़ देता है जिनके पास पहले से निर्देशांक हैं।",
+    emptyFooter:
+      "Nominatim की 1 req/sec दर सीमा है — एक पूर्ण पास कुछ मिनट लेता है। पुनः-चालन उन पंक्तियों को छोड़ देता है जिनके पास पहले से निर्देशांक हैं।",
     factoriesLabel: "कारखाने",
     brandsLabel: "ब्रांड",
     labsLabel: "लैब",
@@ -6997,14 +7561,16 @@ const hi: Translations = {
     crumbDistributors: "वितरक",
     crumbTiers: "टियर",
     headerPrefix: "मूल्य टियर —",
-    subtitle: "इस वितरक के लिए 5 तक मूल्य टियर सेट करें। टियर नाम से सामान्य हैं (टियर 1…टियर 5); वितरक तय करता है कि प्रत्येक टियर का क्या मतलब है — भूगोल, शिपिंग/टैरिफ बैंड, अंत-उपयोग मार्जिन, श्रृंखला में स्थिति। इस वितरक को असाइन किए गए कारखाने नीचे एक टियर में रखे जाते हैं।",
+    subtitle:
+      "इस वितरक के लिए 5 तक मूल्य टियर सेट करें। टियर नाम से सामान्य हैं (टियर 1…टियर 5); वितरक तय करता है कि प्रत्येक टियर का क्या मतलब है — भूगोल, शिपिंग/टैरिफ बैंड, अंत-उपयोग मार्जिन, श्रृंखला में स्थिति। इस वितरक को असाइन किए गए कारखाने नीचे एक टियर में रखे जाते हैं।",
     subDistNoteBefore: "नोट: यह वितरक उप-वितरक है",
     subDistNoteAfter: "इनके रिस्टॉक मास्टर से ऑर्डर करते हैं, FUZE से नहीं।",
     distributorNotFound: "वितरक नहीं मिला।",
     savedMsg: "सहेजा गया।",
     saveBtn: "💾 टियर तालिका सहेजें",
     savingBtn: "सहेज रहे हैं...",
-    saveHint: "खाली $/L उस टियर को साफ़ करता है। साफ़ किए गए टियर को असाइन किए गए कारखाने डिफ़ॉल्ट मूल्य पंक्ति पर वापस आ जाएंगे।",
+    saveHint:
+      "खाली $/L उस टियर को साफ़ करता है। साफ़ किए गए टियर को असाइन किए गए कारखाने डिफ़ॉल्ट मूल्य पंक्ति पर वापस आ जाएंगे।",
     colTier: "टियर",
     colName: "नाम",
     colPricePerL: "$/L",
@@ -7016,7 +7582,8 @@ const hi: Translations = {
     colFactories: "कारखाने",
     optionalPlaceholder: "वैकल्पिक",
     assignTitle: "कारखानों को टियर में असाइन करें",
-    noFactoriesLinked: "अभी कोई कारखाना इस वितरक से लिंक नहीं — कारखाना संपादन पृष्ठ पर उन्हें असाइन करें।",
+    noFactoriesLinked:
+      "अभी कोई कारखाना इस वितरक से लिंक नहीं — कारखाना संपादन पृष्ठ पर उन्हें असाइन करें।",
     factorySingularPart: "कारखाना है",
     factoryPluralPart: "कारखाने हैं",
     linkedToPrefix: "से लिंक",
@@ -7036,7 +7603,8 @@ const hi: Translations = {
     crumbAdmin: "एडमिन",
     crumbSampleRequests: "नमूना अनुरोध",
     title: "कारखाना नमूना अनुरोध",
-    subtitle: "कारखानों से इनबाउंड FUZE नमूना / ट्रायल अनुरोध। क्रिया की आवश्यकता वाली पंक्तियां (SUBMITTED, UNDER_REVIEW, ICP_PENDING) ऊपर बबल होती हैं ताकि वे दरारों से न गिरें।",
+    subtitle:
+      "कारखानों से इनबाउंड FUZE नमूना / ट्रायल अनुरोध। क्रिया की आवश्यकता वाली पंक्तियां (SUBMITTED, UNDER_REVIEW, ICP_PENDING) ऊपर बबल होती हैं ताकि वे दरारों से न गिरें।",
     tileTotal: "कुल",
     tileSubmitted: "जमा",
     tileUnderReview: "समीक्षा में",
@@ -7074,7 +7642,8 @@ const hi: Translations = {
     crumbSOWs: "SOWs",
     crumbDashboard: "डैशबोर्ड",
     title: "SOW डैशबोर्ड",
-    subtitle: "ग्राहक पोर्टफोलियो में हर सक्रिय SOW। स्थगित और हस्ताक्षरित-लेकिन-कोई-प्रगति-नहीं एंगेजमेंट ऊपर बबल होते हैं ताकि वे फिसलें नहीं। क्रिया करने के लिए ब्रांड पर क्लिक करें।",
+    subtitle:
+      "ग्राहक पोर्टफोलियो में हर सक्रिय SOW। स्थगित और हस्ताक्षरित-लेकिन-कोई-प्रगति-नहीं एंगेजमेंट ऊपर बबल होते हैं ताकि वे फिसलें नहीं। क्रिया करने के लिए ब्रांड पर क्लिक करें।",
     cardTotal: "कुल SOWs",
     cardStale: "स्थगित 14+d",
     cardSignedNoProgress: "हस्ताक्षरित, कोई प्रगति नहीं",
@@ -7100,12 +7669,14 @@ const hi: Translations = {
     duePrefix: "देय",
     daysAgoSuffix: "d पहले",
     healthyLabel: "✓ स्वस्थ",
-    footerHint: "स्थगित = DRAFT/SENT/SIGNED/ACTIVE में रहते हुए 14+ दिन कोई गतिविधि नहीं। हस्ताक्षरित-कोई-प्रगति-नहीं = SIGNED या ACTIVE 30+ दिनों के लिए परिभाषित मील के पत्थरों के साथ लेकिन कोई पूर्ण नहीं। अंतिम गतिविधि SOW संपादन, मील का पत्थर पूर्णता, या परीक्षण अनुरोध जमा का सबसे हाल का है।",
+    footerHint:
+      "स्थगित = DRAFT/SENT/SIGNED/ACTIVE में रहते हुए 14+ दिन कोई गतिविधि नहीं। हस्ताक्षरित-कोई-प्रगति-नहीं = SIGNED या ACTIVE 30+ दिनों के लिए परिभाषित मील के पत्थरों के साथ लेकिन कोई पूर्ण नहीं। अंतिम गतिविधि SOW संपादन, मील का पत्थर पूर्णता, या परीक्षण अनुरोध जमा का सबसे हाल का है।",
   },
 
   acmTasks: {
     title: "🗓️ ACM कार्य",
-    subtitle: "सप्ताह-पहले + दिन-पहले अनुस्मारक बेल + ईमेल के माध्यम से Taipei सुबह 8 बजे स्वचालित रूप से जाते हैं।",
+    subtitle:
+      "सप्ताह-पहले + दिन-पहले अनुस्मारक बेल + ईमेल के माध्यम से Taipei सुबह 8 बजे स्वचालित रूप से जाते हैं।",
     tabOpen: "खुले",
     tabCompleted: "पूर्ण",
     onlyMine: "केवल मेरे",
@@ -7144,15 +7715,18 @@ const hi: Translations = {
     byLabel: "द्वारा",
     cadenceLabel: "कैडेंस:",
     replyReceivedBtn: "उत्तर मिला",
-    replyReceivedTitle: "प्रॉस्पेक्ट ने उत्तर दिया — इस सीक्वेंस से बाहर निकलें और एक प्रतिक्रिया का मसौदा तैयार करें",
+    replyReceivedTitle:
+      "प्रॉस्पेक्ट ने उत्तर दिया — इस सीक्वेंस से बाहर निकलें और एक प्रतिक्रिया का मसौदा तैयार करें",
     openReplyWizardBtn: "उत्तर विज़ार्ड खोलें",
     analyticsBtn: "📊 एनालिटिक्स",
     pauseBtn: "रोकें",
     exitBtn: "बाहर निकलें",
     resumeBtn: "फिर से शुरू करें",
-    exitPrompt: "बाहर निकलने का कारण (replied / meeting_booked / unqualified / manual_stop / replaced):",
+    exitPrompt:
+      "बाहर निकलने का कारण (replied / meeting_booked / unqualified / manual_stop / replaced):",
     replyPromptBefore: "क्या कहा",
-    replyPromptAfter: "ने? (संक्षिप्त सारांश — उत्तर विज़ार्ड एक प्रतिक्रिया का मसौदा तैयार करने के लिए इसका उपयोग करता है)",
+    replyPromptAfter:
+      "ने? (संक्षिप्त सारांश — उत्तर विज़ार्ड एक प्रतिक्रिया का मसौदा तैयार करने के लिए इसका उपयोग करता है)",
     statusLabel: "स्थिति:",
     progressLabel: "प्रगति:",
     sentLabel: "भेजा गया",
@@ -7191,15 +7765,20 @@ const hi: Translations = {
     printBtn: "🖨 प्रिंट करें",
     instructionsTitle: "दो 4×6 शीट प्रिंट होंगी:",
     page1TitleBold: "पृष्ठ 1 — कैरियर स्टिकर शीट:",
-    page1Body: "5 अलग-अलग लेबल लंबवत रूप से स्टैक्ड। बिंदीदार रेखाओं के साथ काटें और प्रत्येक कटे नमूने पर एक लगाएं।",
+    page1Body:
+      "5 अलग-अलग लेबल लंबवत रूप से स्टैक्ड। बिंदीदार रेखाओं के साथ काटें और प्रत्येक कटे नमूने पर एक लगाएं।",
     page2TitleBold: "पृष्ठ 2 — बैगी स्टिकर:",
-    page2Body: "एकल पूर्ण 4×6 फैब्रिक जानकारी + ICP अनुरोध डेटा (PO#, टियर, लैब) के साथ। कटे नमूनों को रखने वाले प्लास्टिक बैगी के बाहर चिपकाएं।",
-    paperHint: "दोनों पृष्ठ समान 4×6 कागज़ आकार का उपयोग करते हैं — अपने लेबल प्रिंटर को 4 × 6 इंच + स्केल वास्तविक आकार पर सेट करें और उन्हें एक एकल जॉब के रूप में चलाएं।",
+    page2Body:
+      "एकल पूर्ण 4×6 फैब्रिक जानकारी + ICP अनुरोध डेटा (PO#, टियर, लैब) के साथ। कटे नमूनों को रखने वाले प्लास्टिक बैगी के बाहर चिपकाएं।",
+    paperHint:
+      "दोनों पृष्ठ समान 4×6 कागज़ आकार का उपयोग करते हैं — अपने लेबल प्रिंटर को 4 × 6 इंच + स्केल वास्तविक आकार पर सेट करें और उन्हें एक एकल जॉब के रूप में चलाएं।",
     multiRequestsTitleBefore: "इस फैब्रिक के पास",
     multiRequestsTitleAfter: "फ़ाइल पर परीक्षण अनुरोध हैं",
-    multiRequestsBody: "बैगी स्टिकर चयनित अनुरोध से खींचता है। डिफ़ॉल्ट सबसे हाल का है। पिछले ICP रन के लिए लेबल पुनः-प्रिंट करने के लिए एक अलग चुनें:",
+    multiRequestsBody:
+      "बैगी स्टिकर चयनित अनुरोध से खींचता है। डिफ़ॉल्ट सबसे हाल का है। पिछले ICP रन के लिए लेबल पुनः-प्रिंट करने के लिए एक अलग चुनें:",
     noRequestWarn: "⚠ अभी तक कोई ICP अनुरोध इस फैब्रिक से लिंक नहीं।",
-    noRequestBody: "बैगी स्टिकर फैब्रिक पहचान प्रिंट करेगा लेकिन इसमें PO#, टियर, या लैब नहीं होगा। ICP Sample Prep विज़ार्ड चलाएं",
+    noRequestBody:
+      "बैगी स्टिकर फैब्रिक पहचान प्रिंट करेगा लेकिन इसमें PO#, टियर, या लैब नहीं होगा। ICP Sample Prep विज़ार्ड चलाएं",
     noRequestSuffix: "पहले यदि यह लैब में जा रहा है।",
     ofLabel: "का",
     icpSampleSubmission: "ICP नमूना जमा",
@@ -7208,7 +7787,8 @@ const hi: Translations = {
     appliedRecipePrefix: "लागू रेसिपी:",
     bathSuffix: "बाथ",
     driedPrefix: "सुखाया",
-    noIcpRequestBox: "कोई ICP अनुरोध लिंक नहीं। शिप करने से पहले Sample Prep विज़ार्ड चलाएं या इस लेबल पर हाथ से PO# लिखें।",
+    noIcpRequestBox:
+      "कोई ICP अनुरोध लिंक नहीं। शिप करने से पहले Sample Prep विज़ार्ड चलाएं या इस लेबल पर हाथ से PO# लिखें।",
     footerCompany: "FUZE Biotech · 1895 W 2100 S, SLC UT 84119 · andrew@fuze47.com",
     fieldBrand: "ब्रांड",
     fieldFactory: "कारखाना",
@@ -7261,7 +7841,8 @@ const hi: Translations = {
     resettingBtn: "रीसेट कर रहे हैं...",
     backToSignIn: "साइन इन पर वापस",
     successTitle: "पासवर्ड रीसेट सफल",
-    successBody: "आपका पासवर्ड सफलतापूर्वक रीसेट हो गया है। अब आप अपने नए पासवर्ड के साथ साइन इन कर सकते हैं।",
+    successBody:
+      "आपका पासवर्ड सफलतापूर्वक रीसेट हो गया है। अब आप अपने नए पासवर्ड के साथ साइन इन कर सकते हैं।",
     signInBtn: "साइन इन",
     invalidLinkTitle: "अमान्य रीसेट लिंक",
     invalidLinkBody: "रीसेट लिंक अमान्य है या समाप्त हो गया है। कृपया नया अनुरोध करें।",
@@ -7284,7 +7865,8 @@ const hi: Translations = {
     failedTitle: "सत्यापन विफल",
     resendVerificationBtn: "सत्यापन ईमेल पुनः भेजें",
     checkEmailTitle: "अपना ईमेल देखें",
-    checkEmailBody: "एक सत्यापन लिंक आपके ईमेल पते पर भेजा गया है। अपने खाते को सत्यापित करने के लिए लिंक पर क्लिक करें।",
+    checkEmailBody:
+      "एक सत्यापन लिंक आपके ईमेल पते पर भेजा गया है। अपने खाते को सत्यापित करने के लिए लिंक पर क्लिक करें।",
     resendEmailBtn: "ईमेल पुनः भेजें",
     sendingBtn: "भेज रहे हैं...",
     errVerifyFailed: "ईमेल सत्यापित करने में विफल",
@@ -7296,7 +7878,8 @@ const hi: Translations = {
     crumbPublicDocs: "सार्वजनिक दस्तावेज़",
     headerPrefix: "FUZE",
     headerLeadBefore: "FUZE के लिए सार्वजनिक संदर्भ दस्तावेज़",
-    headerLeadAfter: "उत्पाद लाइन। निजी दस्तावेज़ों (पूर्ण TDS/SDS, आंतरिक मूल्य, अनुप्रयोग गाइड) के लिए, अपनी भूमिका के लिए FUZE Atlas पोर्टल में लॉग इन करें।",
+    headerLeadAfter:
+      "उत्पाद लाइन। निजी दस्तावेज़ों (पूर्ण TDS/SDS, आंतरिक मूल्य, अनुप्रयोग गाइड) के लिए, अपनी भूमिका के लिए FUZE Atlas पोर्टल में लॉग इन करें।",
     catTdsSds: "TDS / SDS",
     catToxicology: "विष विज्ञान",
     catPricing: "मूल्य",
@@ -7346,21 +7929,31 @@ const hi: Translations = {
     backLink: "← FUZE मूल बातें पर वापस",
     kicker: "FUZE की कहानी",
     heroTitle: "पुनर्चक्रित इलेक्ट्रॉनिक्स से स्थायी एंटीमाइक्रोबियल तक",
-    heroBody: "FUZE मेटामटीरियल लिक्विड लेज़र एब्लेशन के माध्यम से उत्पादित किया जाता है: एक 30-amp लेज़र, एक 1m² उत्पादन टेबल, और पुनर्चक्रित इलेक्ट्रॉनिक्स का एक फीडस्टॉक। पूरी उत्पादन सेल सौर ऊर्जा से चलाई जा सकती है। हम केवल एंटीमाइक्रोबियल नहीं हैं — हम एक ई-वेस्ट अपसाइक्लिंग ऑपरेशन हैं जो आपके फैब्रिक में समाप्त होता है।",
+    heroBody:
+      "FUZE मेटामटीरियल लिक्विड लेज़र एब्लेशन के माध्यम से उत्पादित किया जाता है: एक 30-amp लेज़र, एक 1m² उत्पादन टेबल, और पुनर्चक्रित इलेक्ट्रॉनिक्स का एक फीडस्टॉक। पूरी उत्पादन सेल सौर ऊर्जा से चलाई जा सकती है। हम केवल एंटीमाइक्रोबियल नहीं हैं — हम एक ई-वेस्ट अपसाइक्लिंग ऑपरेशन हैं जो आपके फैब्रिक में समाप्त होता है।",
     card1Title: "पुनर्चक्रित फीडस्टॉक",
-    card1Body: "FUZE सक्रिय एजेंट का हर ग्राम जीवन-समाप्त इलेक्ट्रॉनिक्स से पुनर्प्राप्त तत्व मूल्यवान धातु से उत्पन्न होता है। हम खनन नहीं करते। हम वर्जिन सामग्री को परिष्कृत नहीं करते। हम वह धातु खींचते हैं जो अन्यथा लैंडफिल में बैठती या जलाई जाती।",
+    card1Body:
+      "FUZE सक्रिय एजेंट का हर ग्राम जीवन-समाप्त इलेक्ट्रॉनिक्स से पुनर्प्राप्त तत्व मूल्यवान धातु से उत्पन्न होता है। हम खनन नहीं करते। हम वर्जिन सामग्री को परिष्कृत नहीं करते। हम वह धातु खींचते हैं जो अन्यथा लैंडफिल में बैठती या जलाई जाती।",
     card2Title: "लिक्विड लेज़र एब्लेशन",
-    card2Body: "99.998% अल्ट्रा-शुद्ध 18-megaohm DI जल में डूबे धातु फीडस्टॉक को एक 30-amp लेज़र पल्स वाष्पीकृत करता है। जो संघनित होता है वह FUZE मेटामटीरियल है — एक हाई-डेंसिटी तत्व एलोट्रोप, वितरित स्टॉक सांद्रता में 20 ppm। कोई सॉल्वेंट नहीं। कोई पूर्ववर्ती केमिस्ट्री नहीं। कोई सर्फेक्टेंट नहीं।",
+    card2Body:
+      "99.998% अल्ट्रा-शुद्ध 18-megaohm DI जल में डूबे धातु फीडस्टॉक को एक 30-amp लेज़र पल्स वाष्पीकृत करता है। जो संघनित होता है वह FUZE मेटामटीरियल है — एक हाई-डेंसिटी तत्व एलोट्रोप, वितरित स्टॉक सांद्रता में 20 ppm। कोई सॉल्वेंट नहीं। कोई पूर्ववर्ती केमिस्ट्री नहीं। कोई सर्फेक्टेंट नहीं।",
     card3Title: "सौर-सक्षम उत्पादन",
-    card3Body: "1m² उत्पादन सेल मोटे तौर पर उतनी बिजली पर चलता है जितनी एक आवासीय सौर एरे एक धूप वाले दिन में उत्पादन करता है। FUZE के लिए प्रतिबद्ध ब्रांड एक एंटीमाइक्रोबियल सप्लाई चेन के लिए प्रतिबद्ध हो रहे हैं जो उत्पादन चरण पर नेट-ज़ीरो हो सकती है — कुछ ऐसा जिसका दावा कोई पारंपरिक धातु-आयन / जिंक / QAC प्रतिस्पर्धी नहीं कर सकता।",
+    card3Body:
+      "1m² उत्पादन सेल मोटे तौर पर उतनी बिजली पर चलता है जितनी एक आवासीय सौर एरे एक धूप वाले दिन में उत्पादन करता है। FUZE के लिए प्रतिबद्ध ब्रांड एक एंटीमाइक्रोबियल सप्लाई चेन के लिए प्रतिबद्ध हो रहे हैं जो उत्पादन चरण पर नेट-ज़ीरो हो सकती है — कुछ ऐसा जिसका दावा कोई पारंपरिक धातु-आयन / जिंक / QAC प्रतिस्पर्धी नहीं कर सकता।",
     esgTitle: "आपकी ESG रिपोर्ट में इसका क्या मतलब है",
-    esgBullet1: "✓ सर्कुलर फीडस्टॉक दावा — FUZE जीवन-समाप्त इलेक्ट्रॉनिक्स से उत्पादित होता है, जो आपकी सर्कुलर-इकोनॉमी प्रतिबद्धताओं का समर्थन करता है।",
-    esgBullet2: "✓ नेट-ज़ीरो-सक्षम उत्पादन — उत्पादन सेल सौर-संगत है। नवीकरणीय आपूर्ति अनुबंधों के साथ जोड़ें और एंटीमाइक्रोबियल चरण शून्य स्कोप-2 उत्सर्जन में योगदान देता है।",
-    esgBullet3: "✓ शून्य वर्जिन-खनन योगदान — संघर्ष-खनिज या खनन-व्युत्पन्न सप्लाई चेन के साथ कोई समन्वय आवश्यक नहीं।",
-    esgBullet4: "✓ PFAS-मुक्त, फॉर्मलडिहाइड-मुक्त, बाइंडर-मुक्त, क्योरिंग-ओवन-मुक्त — हर पेट्रोकेमिकल इनपुट जिसे प्रतिस्पर्धी को आवश्यकता है, FUZE उसे समाप्त करता है।",
-    esgBullet5: "✓ प्रलेखित जल स्वच्छता — FUZE वॉश जल में कुछ भी लीच नहीं करता। नगरपालिका जल उपचार बोझ में आपका डाउनस्ट्रीम योगदान = 0।",
+    esgBullet1:
+      "✓ सर्कुलर फीडस्टॉक दावा — FUZE जीवन-समाप्त इलेक्ट्रॉनिक्स से उत्पादित होता है, जो आपकी सर्कुलर-इकोनॉमी प्रतिबद्धताओं का समर्थन करता है।",
+    esgBullet2:
+      "✓ नेट-ज़ीरो-सक्षम उत्पादन — उत्पादन सेल सौर-संगत है। नवीकरणीय आपूर्ति अनुबंधों के साथ जोड़ें और एंटीमाइक्रोबियल चरण शून्य स्कोप-2 उत्सर्जन में योगदान देता है।",
+    esgBullet3:
+      "✓ शून्य वर्जिन-खनन योगदान — संघर्ष-खनिज या खनन-व्युत्पन्न सप्लाई चेन के साथ कोई समन्वय आवश्यक नहीं।",
+    esgBullet4:
+      "✓ PFAS-मुक्त, फॉर्मलडिहाइड-मुक्त, बाइंडर-मुक्त, क्योरिंग-ओवन-मुक्त — हर पेट्रोकेमिकल इनपुट जिसे प्रतिस्पर्धी को आवश्यकता है, FUZE उसे समाप्त करता है।",
+    esgBullet5:
+      "✓ प्रलेखित जल स्वच्छता — FUZE वॉश जल में कुछ भी लीच नहीं करता। नगरपालिका जल उपचार बोझ में आपका डाउनस्ट्रीम योगदान = 0।",
     differentTitle: "एक अलग तरह की एंटीमाइक्रोबियल कंपनी",
-    differentBody: "अधिकांश एंटीमाइक्रोबियल टेक्सटाइल कंपनियां रासायनिक कंपनियां हैं। वे संश्लेषित केमिस्ट्री के ड्रम को मिलाते, तनुकृत करते, सूत्रीकृत करते, और मिलों को भेजते हैं। हम एक सामग्री-विज्ञान ऑपरेशन हैं: हम पानी में धातु को ablate करते हैं और परिणाम भेजते हैं। सादगी ही अंतर है। फैब्रिक पर कम केमिस्ट्री। वॉश जल में कम केमिस्ट्री। उत्पादन लाइन में कम केमिस्ट्री। आपकी ESG रिपोर्ट में कम केमिस्ट्री।",
+    differentBody:
+      "अधिकांश एंटीमाइक्रोबियल टेक्सटाइल कंपनियां रासायनिक कंपनियां हैं। वे संश्लेषित केमिस्ट्री के ड्रम को मिलाते, तनुकृत करते, सूत्रीकृत करते, और मिलों को भेजते हैं। हम एक सामग्री-विज्ञान ऑपरेशन हैं: हम पानी में धातु को ablate करते हैं और परिणाम भेजते हैं। सादगी ही अंतर है। फैब्रिक पर कम केमिस्ट्री। वॉश जल में कम केमिस्ट्री। उत्पादन लाइन में कम केमिस्ट्री। आपकी ESG रिपोर्ट में कम केमिस्ट्री।",
     backBasicsBtn: "FUZE मूल बातें पर वापस",
     seeSustainabilityBtn: "स्थिरता प्रभाव देखें",
   },
@@ -7369,8 +7962,10 @@ const hi: Translations = {
     heroTitle: "प्रेस किट",
     heroSubtitle: "FUZE Biotech के लिए लोगो, इमेजरी, रिलीज़, और कंपनी पृष्ठभूमि।",
     aboutTitle: "FUZE Biotech के बारे में",
-    aboutBody1: "FUZE Biotech, जिसका मुख्यालय Salt Lake City, Utah में है, FUZE मेटामटीरियल के चारों ओर निर्मित एक स्वामित्व वाला एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट विकसित करता है। ट्रीटमेंट मानक टेक्सटाइल फिनिशिंग के दौरान फाइबर से स्थायी रूप से बंधता है — कोई PFAS नहीं, कोई बाइंडर नहीं, फैब्रिक की hand या सांस लेने की क्षमता में कोई केमिस्ट्री परिवर्तन नहीं।",
-    aboutBody2: "उत्पाद EPA पंजीकृत (संघीय), California EPA अनुमोदित (Q1 2026), OEKO-TEX Standard 100 Class I, और bluesign® अनुमोदित है। प्रदर्शन स्वतंत्र तृतीय-पक्ष लैब द्वारा ASTM E2149, AATCC 100, AATCC 30, ISO 18184, और ISO 20743 के लिए सत्यापित है।",
+    aboutBody1:
+      "FUZE Biotech, जिसका मुख्यालय Salt Lake City, Utah में है, FUZE मेटामटीरियल के चारों ओर निर्मित एक स्वामित्व वाला एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट विकसित करता है। ट्रीटमेंट मानक टेक्सटाइल फिनिशिंग के दौरान फाइबर से स्थायी रूप से बंधता है — कोई PFAS नहीं, कोई बाइंडर नहीं, फैब्रिक की hand या सांस लेने की क्षमता में कोई केमिस्ट्री परिवर्तन नहीं।",
+    aboutBody2:
+      "उत्पाद EPA पंजीकृत (संघीय), California EPA अनुमोदित (Q1 2026), OEKO-TEX Standard 100 Class I, और bluesign® अनुमोदित है। प्रदर्शन स्वतंत्र तृतीय-पक्ष लैब द्वारा ASTM E2149, AATCC 100, AATCC 30, ISO 18184, और ISO 20743 के लिए सत्यापित है।",
     foundedLabel: "स्थापित",
     foundedValue: "Salt Lake City, UT",
     addressLabel: "पता",
@@ -7389,7 +7984,8 @@ const hi: Translations = {
   changePassword: {
     titleDefault: "पासवर्ड बदलें",
     titleForced: "अपना नया पासवर्ड सेट करें",
-    forcedBanner: "आपको एक अस्थायी पासवर्ड दिया गया था। कृपया जारी रखने के लिए एक सुरक्षित पासवर्ड बनाएं।",
+    forcedBanner:
+      "आपको एक अस्थायी पासवर्ड दिया गया था। कृपया जारी रखने के लिए एक सुरक्षित पासवर्ड बनाएं।",
     currentPasswordLabel: "वर्तमान पासवर्ड",
     newPasswordLabel: "नया पासवर्ड",
     newPasswordPlaceholder: "न्यूनतम 8 वर्ण, 1 बड़े अक्षर, 1 संख्या",
@@ -7413,29 +8009,41 @@ const hi: Translations = {
 
   claimsLandingPage: {
     heroTitle: "दावे, प्रमाणन और कार्यप्रणाली",
-    heroSubtitle: "FUZE कैसे काम करता है, इसे किस लिए प्रमाणित किया गया है, और हम इसे इस तरह क्यों परीक्षण करते हैं।",
+    heroSubtitle:
+      "FUZE कैसे काम करता है, इसे किस लिए प्रमाणित किया गया है, और हम इसे इस तरह क्यों परीक्षण करते हैं।",
     techTitle: "FUZE प्रौद्योगिकी",
-    techBody1: "FUZE एक स्वामित्व वाला एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट है जो FUZE मेटामटीरियल के चारों ओर निर्मित है — हमारी Salt Lake City सुविधा में पुनर्चक्रित इलेक्ट्रॉनिक्स से लिक्विड लेज़र एब्लेशन के माध्यम से उत्पादित। ट्रीटमेंट मानक टेक्सटाइल फिनिशिंग (एग्जॉस्ट, पैड-ड्राई-क्योर, या स्प्रे अनुप्रयोग) के दौरान फाइबर से स्थायी रूप से बंधता है, फैब्रिक की hand, डाई, drape, या सांस लेने की क्षमता को बदले बिना।",
-    techBody2: "FUZE डिज़ाइन से गैर-लीचिंग है। बैक्टीरियल कमी फाइबर सतह पर बैक्टीरियल कोशिकाओं और बंधित FUZE मेटामटीरियल के बीच सीधे भौतिक संपर्क के माध्यम से होती है — वॉश जल में कोई केमिस्ट्री नहीं छोड़ी जाती, कोई PFAS नहीं, कोई बाइंडर नहीं, कोई क्योरिंग केमिस्ट्री नहीं। यह स्थिति FUZE को हर नियामक टेलविंड के सही पक्ष पर रखती है (Texas AG PFAS जांच, California SB-707)।",
-    techBody3: "ट्रीटमेंट टियर: F1 Full Spectrum (1.0 mg/kg, 100 वॉश सत्यापित) · F2 Advanced (0.75 mg/kg, 75 वॉश) · F3 Core (0.5 mg/kg, 50 वॉश) · F4 Foundation (0.25 mg/kg, 25 वॉश)। वॉश काउंट स्वतंत्र-लैब AATCC 100 + ISO 20743 परीक्षण के माध्यम से प्रलेखित हैं, अनुरोध पर प्रकाशित।",
+    techBody1:
+      "FUZE एक स्वामित्व वाला एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट है जो FUZE मेटामटीरियल के चारों ओर निर्मित है — हमारी Salt Lake City सुविधा में पुनर्चक्रित इलेक्ट्रॉनिक्स से लिक्विड लेज़र एब्लेशन के माध्यम से उत्पादित। ट्रीटमेंट मानक टेक्सटाइल फिनिशिंग (एग्जॉस्ट, पैड-ड्राई-क्योर, या स्प्रे अनुप्रयोग) के दौरान फाइबर से स्थायी रूप से बंधता है, फैब्रिक की hand, डाई, drape, या सांस लेने की क्षमता को बदले बिना।",
+    techBody2:
+      "FUZE डिज़ाइन से गैर-लीचिंग है। बैक्टीरियल कमी फाइबर सतह पर बैक्टीरियल कोशिकाओं और बंधित FUZE मेटामटीरियल के बीच सीधे भौतिक संपर्क के माध्यम से होती है — वॉश जल में कोई केमिस्ट्री नहीं छोड़ी जाती, कोई PFAS नहीं, कोई बाइंडर नहीं, कोई क्योरिंग केमिस्ट्री नहीं। यह स्थिति FUZE को हर नियामक टेलविंड के सही पक्ष पर रखती है (Texas AG PFAS जांच, California SB-707)।",
+    techBody3:
+      "ट्रीटमेंट टियर: F1 Full Spectrum (1.0 mg/kg) · F2 Advanced (0.75 mg/kg) · F3 Core (0.5 mg/kg) · F4 Foundation (0.25 mg/kg)। हर टियर फाइबर से स्थायी रूप से जुड़ता है; टियर फ़ैब्रिक पर लोडिंग तय करता है, वॉश की संख्या नहीं। धुले हुए फ़ैब्रिक पर स्वतंत्र लैब की AATCC 100 और ISO 20743 रिपोर्ट अनुरोध पर उपलब्ध हैं।",
     certsTitle: "प्रमाणन",
     certEpaTitle: "EPA पंजीकृत (संघीय)",
-    certEpaBody: "FUZE केमिस्ट्री U.S. Environmental Protection Agency के साथ एक एंटीमाइक्रोबियल कीटनाशक के रूप में पंजीकृत है।",
+    certEpaBody:
+      "FUZE केमिस्ट्री U.S. Environmental Protection Agency के साथ एक एंटीमाइक्रोबियल कीटनाशक के रूप में पंजीकृत है।",
     certCaEpaTitle: "California EPA अनुमोदित (Q1 2026)",
-    certCaEpaBody: "California के सख्त शासन के तहत एक्टिववियर, बेबी/बच्चों के टेक्सटाइल, और स्वास्थ्य सेवा उपयोग मामलों के लिए स्वीकृत।",
+    certCaEpaBody:
+      "California के सख्त शासन के तहत एक्टिववियर, बेबी/बच्चों के टेक्सटाइल, और स्वास्थ्य सेवा उपयोग मामलों के लिए स्वीकृत।",
     certOekoTitle: "OEKO-TEX Standard 100 Class I",
     certOekoBody: "बेबी और इंटिमेट परिधान सहित प्रत्यक्ष त्वचा संपर्क के लिए सुरक्षित प्रमाणित।",
     certBluesignTitle: "bluesign® अनुमोदित",
-    certBluesignBody: "bluesign मानदंडों के तहत श्रमिकों, उपभोक्ताओं, और पर्यावरण के लिए सुरक्षित केमिस्ट्री सत्यापित।",
+    certBluesignBody:
+      "bluesign मानदंडों के तहत श्रमिकों, उपभोक्ताओं, और पर्यावरण के लिए सुरक्षित केमिस्ट्री सत्यापित।",
     certPfasTitle: "PFAS-मुक्त",
-    certPfasBody: "फॉर्मूलेशन में कहीं भी शून्य per- और polyfluoroalkyl substances। कोई बाइंडर नहीं, कोई क्योरिंग सहायक नहीं।",
+    certPfasBody:
+      "फॉर्मूलेशन में कहीं भी शून्य per- और polyfluoroalkyl substances। कोई बाइंडर नहीं, कोई क्योरिंग सहायक नहीं।",
     certStandardsTitle: "मानक सत्यापित",
-    certStandardsBody: "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — तृतीय-पक्ष रिपोर्ट अनुरोध पर उपलब्ध।",
+    certStandardsBody:
+      "AATCC 100, ASTM E2149, AATCC 30, ISO 18184, ISO 20743 — तृतीय-पक्ष रिपोर्ट अनुरोध पर उपलब्ध।",
     standardsTitle: "परीक्षण मानक",
-    standardsBody: "टेक्सटाइल के लिए एंटीमाइक्रोबियल प्रदर्शन एक संख्या नहीं है — यह बहुत हद तक उस मानक पर निर्भर करता है जिस पर आपने परीक्षण चलाया, और क्या वह मानक केमिस्ट्री के अनुकूल है। यहां है कि FUZE विधियों पर कैसे मैप होता है।",
+    standardsBody:
+      "टेक्सटाइल के लिए एंटीमाइक्रोबियल प्रदर्शन एक संख्या नहीं है — यह बहुत हद तक उस मानक पर निर्भर करता है जिस पर आपने परीक्षण चलाया, और क्या वह मानक केमिस्ट्री के अनुकूल है। यहां है कि FUZE विधियों पर कैसे मैप होता है।",
     jabTitle: "हम ASTM E2149 के साथ क्यों आगे बढ़ते हैं",
-    jabBody: "हम ASTM E2149 पर परीक्षण करते हैं क्योंकि यह गैर-लीचिंग एंटीमाइक्रोबियल के लिए डिज़ाइन किया गया परीक्षण है। AATCC 100 पर निर्भर प्रतिस्पर्धी केमिस्ट्री ऐसा इसलिए करती है क्योंकि AATCC 100 की स्टैक्ड-लेयर ज्यामिति लीचिंग आयनों को इंटर-लेयर स्पेस को संतृप्त करने में मदद करती है — परीक्षण कंस्ट्रक्शन के अनुसार लीचिंग का पक्ष लेता है। FUZE डिज़ाइन से लीच नहीं करता। हमसे सही परीक्षण पर मिलें।",
-    jabFootnote: "(प्रतिस्पर्धी एट्रिब्यूशन: परतदार-परीक्षण कैविएट धातु-आयन और क्वाट-आधारित फिनिशर पर लागू होता है — FUZE पर नहीं।)",
+    jabBody:
+      "हम ASTM E2149 पर परीक्षण करते हैं क्योंकि यह गैर-लीचिंग एंटीमाइक्रोबियल के लिए डिज़ाइन किया गया परीक्षण है। AATCC 100 पर निर्भर प्रतिस्पर्धी केमिस्ट्री ऐसा इसलिए करती है क्योंकि AATCC 100 की स्टैक्ड-लेयर ज्यामिति लीचिंग आयनों को इंटर-लेयर स्पेस को संतृप्त करने में मदद करती है — परीक्षण कंस्ट्रक्शन के अनुसार लीचिंग का पक्ष लेता है। FUZE डिज़ाइन से लीच नहीं करता। हमसे सही परीक्षण पर मिलें।",
+    jabFootnote:
+      "(प्रतिस्पर्धी एट्रिब्यूशन: परतदार-परीक्षण कैविएट धातु-आयन और क्वाट-आधारित फिनिशर पर लागू होता है — FUZE पर नहीं।)",
     documentsTitle: "दस्तावेज़",
     pressKitLink: "प्रेस किट",
   },
@@ -7444,10 +8052,12 @@ const hi: Translations = {
     backLink: "← FUZE मूल बातें पर वापस",
     kicker: "अनुपालन और प्रमाणन",
     heroTitle: "हर प्रमाणन स्टैक जिसके बारे में एक ब्रांड पूछता है",
-    heroBody: "आपकी विक्रेता प्रश्नावली के लिए एक स्क्रीनशॉट। EPA संघीय + California, OEKO-TEX Standard 100 Class I, bluesign® अनुमोदित, PFAS-मुक्त, फॉर्मलडिहाइड-मुक्त, ZDHC-संरेखित। चार टियर में एंटीबैक्टीरियल / एंटीवायरल / एंटीफंगल परीक्षण डेटा — रिपोर्ट अनुरोध पर उपलब्ध।",
+    heroBody:
+      "आपकी विक्रेता प्रश्नावली के लिए एक स्क्रीनशॉट। EPA संघीय + California, OEKO-TEX Standard 100 Class I, bluesign® अनुमोदित, PFAS-मुक्त, फॉर्मलडिहाइड-मुक्त, ZDHC-संरेखित। चार टियर में एंटीबैक्टीरियल / एंटीवायरल / एंटीफंगल परीक्षण डेटा — रिपोर्ट अनुरोध पर उपलब्ध।",
     activeBadge: "सक्रिय ✓",
     docCopiesTitle: "वास्तविक दस्तावेज़ प्रतियां चाहिए?",
-    docCopiesBody: "दस्तावेज़ केंद्र हर प्रमाणन, SDS, TDS, और COA की लाइव PDF प्रतियां रखता है। अनुपालन टीमें उन्हें विक्रेता प्रश्नावली के लिए सीधे डाउनलोड कर सकती हैं।",
+    docCopiesBody:
+      "दस्तावेज़ केंद्र हर प्रमाणन, SDS, TDS, और COA की लाइव PDF प्रतियां रखता है। अनुपालन टीमें उन्हें विक्रेता प्रश्नावली के लिए सीधे डाउनलोड कर सकती हैं।",
     docCenterCta: "दस्तावेज़ केंद्र खोलें →",
     backBasicsBtn: "FUZE मूल बातें पर वापस",
     whatYouCanClaimBtn: "आप क्या दावा कर सकते हैं →",
@@ -7463,7 +8073,8 @@ const hi: Translations = {
     lastPassedLabel: "अंतिम पास",
     aboutSummaryTitle: "FUZE प्रौद्योगिकी के बारे में",
     verifyCtaTitle: "एक विशिष्ट उत्पाद सत्यापित करें",
-    verifyCtaBody: "हर प्रमाणित उत्पाद में एक अद्वितीय QR कोड होता है जो उसके उत्पादन बैच और परीक्षण इतिहास से लिंक होता है।",
+    verifyCtaBody:
+      "हर प्रमाणित उत्पाद में एक अद्वितीय QR कोड होता है जो उसके उत्पादन बैच और परीक्षण इतिहास से लिंक होता है।",
     verifyCtaBtn: "उत्पाद खोजें →",
     footerCertifiedBy: "FUZE Atlas द्वारा प्रमाणित",
     brandSiteLink: "ब्रांड साइट →",
@@ -7483,7 +8094,8 @@ const hi: Translations = {
     batchPlaceholder: "बैच कोड",
     mintBtn: "मिंट करें",
     mintingBusy: "मिंट कर रहे हैं…",
-    mintFootnote: "प्रति मिंट अधिकतम 500। अपनी पसंद के QR जनरेटर का उपयोग करके परिणामी टोकन को हैंगटैग पर QR कोड के रूप में प्रिंट करें (प्रत्येक URL ठीक verify-page URL है)।",
+    mintFootnote:
+      "प्रति मिंट अधिकतम 500। अपनी पसंद के QR जनरेटर का उपयोग करके परिणामी टोकन को हैंगटैग पर QR कोड के रूप में प्रिंट करें (प्रत्येक URL ठीक verify-page URL है)।",
     mintFailedError: "मिंट विफल",
     tokenSingular: "टोकन",
     tokenPlural: "टोकन",
@@ -7527,7 +8139,8 @@ const hi: Translations = {
     adminCrumb: "एडमिन",
     crumb: "ऑडिट लॉग",
     heading: "ऑडिट लॉग",
-    subtitle: "हर इकाई में पूर्ण ऑडिट ट्रेल। क्रिया, इकाई, या तिथि द्वारा फ़िल्टर करें। 90-दिन प्रतिधारण।",
+    subtitle:
+      "हर इकाई में पूर्ण ऑडिट ट्रेल। क्रिया, इकाई, या तिथि द्वारा फ़िल्टर करें। 90-दिन प्रतिधारण।",
     errorContext: "ऑडिट लॉग लोड करें",
     couldntLoadPrefix: "ऑडिट लॉग लोड नहीं हो सका",
     networkError: "ऑडिट लॉग लोड करते समय नेटवर्क त्रुटि।",
@@ -7550,17 +8163,21 @@ const hi: Translations = {
     loadingLabel: "एडमिन लोड हो रहा है",
     crumb: "एडमिन",
     heading: "एडमिन",
-    subtitle: "FUZE-Ops नियंत्रण सतह। डाइव इन करने के लिए एक मॉड्यूल चुनें, या पूर्ण नेव के लिए साइडबार का उपयोग करें।",
+    subtitle:
+      "FUZE-Ops नियंत्रण सतह। डाइव इन करने के लिए एक मॉड्यूल चुनें, या पूर्ण नेव के लिए साइडबार का उपयोग करें।",
     openPrefix: "खोलें",
     fastPathLabel: "तेज़ पथ",
     dataEntryHubTitle: "डेटा प्रविष्टि हब",
-    dataEntryHubBody: "ब्रांड विनिर्देश, मूल्य टियर, सप्लाई-चेन लिंक, लैब मूल्य सेट करें — सब एक पृष्ठ में।",
+    dataEntryHubBody:
+      "ब्रांड विनिर्देश, मूल्य टियर, सप्लाई-चेन लिंक, लैब मूल्य सेट करें — सब एक पृष्ठ में।",
     liveStateLabel: "लाइव स्थिति",
     commandCenterTitle: "कमांड सेंटर",
-    commandCenterBody: "छह मेट्रिक टाइल, ब्रांड × कारखाना कैडेंस मैट्रिक्स, हाल की गतिविधि, कतारें।",
+    commandCenterBody:
+      "छह मेट्रिक टाइल, ब्रांड × कारखाना कैडेंस मैट्रिक्स, हाल की गतिविधि, कतारें।",
     weeklyLabel: "साप्ताहिक",
     mondayReviewTitle: "सोमवार समीक्षा कतार",
-    mondayReviewBody: "AI-फ़्लैग किए गए परीक्षण रन + ब्रांड अस्वीकृति। रविवार 22:00 UTC ईमेल एजेंडा को सीड करता है।",
+    mondayReviewBody:
+      "AI-फ़्लैग किए गए परीक्षण रन + ब्रांड अस्वीकृति। रविवार 22:00 UTC ईमेल एजेंडा को सीड करता है।",
   },
 
   brandEngagement: {
@@ -7594,7 +8211,8 @@ const hi: Translations = {
     sendFailedError: "भेजना विफल",
     sentSuccessPrefix: "✓ रिपोर्ट भेजी गई को",
     directUrlLabel: "सीधा डाउनलोड URL:",
-    sentSuccessBody: "ग्राहक FUZE Atlas में साइन इन करने के बाद My Reports के तहत भी इसे एक्सेस कर सकता है।",
+    sentSuccessBody:
+      "ग्राहक FUZE Atlas में साइन इन करने के बाद My Reports के तहत भी इसे एक्सेस कर सकता है।",
     recipientEmailLabel: "प्राप्तकर्ता ईमेल",
     recipientNameLabel: "प्राप्तकर्ता नाम",
     optionalSuffix: "(वैकल्पिक)",
@@ -7636,7 +8254,8 @@ const hi: Translations = {
 
   recipeSearch: {
     heading: "रेसिपी खोज",
-    subtitle: "नेटवर्क-व्यापी FUZE रेसिपी लाइब्रेरी। Atlas में हर सत्यापित फैब्रिक में खोजें — आप जो काम कर रहे हैं उसे एक सिद्ध रेसिपी से मिलाएं, यहां तक कि जब फैब्रिक आपका नहीं है। आउट-ऑफ-स्कोप पंक्तियां अनाम हैं लेकिन रेसिपी भौतिकी दृश्यमान है।",
+    subtitle:
+      "नेटवर्क-व्यापी FUZE रेसिपी लाइब्रेरी। Atlas में हर सत्यापित फैब्रिक में खोजें — आप जो काम कर रहे हैं उसे एक सिद्ध रेसिपी से मिलाएं, यहां तक कि जब फैब्रिक आपका नहीं है। आउट-ऑफ-स्कोप पंक्तियां अनाम हैं लेकिन रेसिपी भौतिकी दृश्यमान है।",
     keywordPlaceholder: "कीवर्ड (कपास, जर्सी, ट्विल...)",
     anyCategory: "कोई भी श्रेणी",
     knit: "निट",
@@ -7650,12 +8269,14 @@ const hi: Translations = {
     searchingBtn: "खोज रहे हैं...",
     searchBtn: "खोजें",
     emptyTitle: "अभी कोई मेल खाने वाली रेसिपी नहीं।",
-    emptyBody: "फ़िल्टर को चौड़ा करने का प्रयास करें — या यदि आप ऐसे फैब्रिक्स देखना चाहते हैं जो अभी विकास के बीच में हैं तो \"सत्यापित बेंच परीक्षण\" फ़िल्टर हटा दें।",
+    emptyBody:
+      'फ़िल्टर को चौड़ा करने का प्रयास करें — या यदि आप ऐसे फैब्रिक्स देखना चाहते हैं जो अभी विकास के बीच में हैं तो "सत्यापित बेंच परीक्षण" फ़िल्टर हटा दें।',
   },
 
   importBrands: {
     title: "बल्क आयात — ब्रांड",
-    subtitle: "ट्रेड शो, सूची, या शोध डंप से ब्रांड उम्मीदवारों का CSV पेस्ट करें या अपलोड करें। हम कॉलम मैप करेंगे, सत्यापन का पूर्वावलोकन करेंगे, और CLI द्वारा उपयोग किए जाने वाले समान सीड-ब्रांड हेल्पर के माध्यम से आइडेम्पोटेंट रूप से लिखेंगे।",
+    subtitle:
+      "ट्रेड शो, सूची, या शोध डंप से ब्रांड उम्मीदवारों का CSV पेस्ट करें या अपलोड करें। हम कॉलम मैप करेंगे, सत्यापन का पूर्वावलोकन करेंगे, और CLI द्वारा उपयोग किए जाने वाले समान सीड-ब्रांड हेल्पर के माध्यम से आइडेम्पोटेंट रूप से लिखेंगे।",
     backLabel: "ब्रांड पाइपलाइन",
     brandNameLabel: "ब्रांड नाम",
     brandNameHint: "(प्राकृतिक कुंजी — अपसर्ट यहां कुंजीबद्ध है)",
@@ -7673,7 +8294,8 @@ const hi: Translations = {
 
   importContacts: {
     title: "बल्क आयात — संपर्क",
-    subtitle: "संपर्कों का CSV पेस्ट करें या अपलोड करें। ईमेल प्राकृतिक कुंजी है — मौजूद होने पर हम ईमेल द्वारा अपसर्ट करते हैं। बिना ईमेल लेकिन एक LinkedIn URL वाली पंक्तियां 'ईमेल गायब' के रूप में आयात की जाती हैं ताकि मौजूदा Apollo संवर्धन जॉब उनका पीछा कर सके। न तो वाली पंक्तियां अस्वीकृत हैं।",
+    subtitle:
+      "संपर्कों का CSV पेस्ट करें या अपलोड करें। ईमेल प्राकृतिक कुंजी है — मौजूद होने पर हम ईमेल द्वारा अपसर्ट करते हैं। बिना ईमेल लेकिन एक LinkedIn URL वाली पंक्तियां 'ईमेल गायब' के रूप में आयात की जाती हैं ताकि मौजूदा Apollo संवर्धन जॉब उनका पीछा कर सके। न तो वाली पंक्तियां अस्वीकृत हैं।",
     backLabel: "Lead प्रबंधन",
     firstNameLabel: "पहला नाम",
     lastNameLabel: "अंतिम नाम",
@@ -7691,7 +8313,8 @@ const hi: Translations = {
 
   importFactories: {
     title: "बल्क आयात — कारखाने",
-    subtitle: "कारखानों का CSV पेस्ट करें या अपलोड करें। हम नाम (प्राकृतिक कुंजी) द्वारा अपसर्ट करेंगे, यदि आप एक देते हैं तो वितरक से लिंक करेंगे, और प्रत्येक ब्रांड के लिए SupplyChainLink पंक्तियां स्टैम्प करेंगे जो Atlas में पहले से मौजूद हैं। जो ब्रांड अभी मौजूद नहीं हैं वे 'गायब' के रूप में रिपोर्ट किए जाते हैं ताकि आप पहले एक ब्रांड आयात चला सकें।",
+    subtitle:
+      "कारखानों का CSV पेस्ट करें या अपलोड करें। हम नाम (प्राकृतिक कुंजी) द्वारा अपसर्ट करेंगे, यदि आप एक देते हैं तो वितरक से लिंक करेंगे, और प्रत्येक ब्रांड के लिए SupplyChainLink पंक्तियां स्टैम्प करेंगे जो Atlas में पहले से मौजूद हैं। जो ब्रांड अभी मौजूद नहीं हैं वे 'गायब' के रूप में रिपोर्ट किए जाते हैं ताकि आप पहले एक ब्रांड आयात चला सकें।",
     backLabel: "कारखाने",
     factoryNameLabel: "कारखाने का नाम",
     factoryNameHint: "(प्राकृतिक कुंजी — अपसर्ट यहां कुंजीबद्ध है)",
@@ -7708,7 +8331,8 @@ const hi: Translations = {
     unavailableTitle: "रिपोर्ट अनुपलब्ध",
     unavailableBodyPrefix: "दीर्घकालिक एक्सेस के लिए, यहां साइन इन करें",
     fuzeAtlasLinkLabel: "FUZE Atlas",
-    unavailableBodySuffix: "और My Reports के तहत रिपोर्ट खोजें, या उस ईमेल का उत्तर दें जिससे यह आया।",
+    unavailableBodySuffix:
+      "और My Reports के तहत रिपोर्ट खोजें, या उस ईमेल का उत्तर दें जिससे यह आया।",
     backLink: "← FUZE Atlas",
     kicker: "FUZE Biotech · अनुप्रयोग और सत्यापन रिपोर्ट",
     heading: "FUZE ट्रीटमेंट रेसिपी और सत्यापन",
@@ -7750,7 +8374,8 @@ const hi: Translations = {
   bdSequencesList: {
     kicker: "BD Wizard",
     heading: "सीक्वेंस",
-    subtitlePrefix: "लंबी-फनल आउटबाउंड। क्रॉन प्रति घंटे चरण आगे बढ़ाता है। तैयार चरण इस पर पार्क होते हैं",
+    subtitlePrefix:
+      "लंबी-फनल आउटबाउंड। क्रॉन प्रति घंटे चरण आगे बढ़ाता है। तैयार चरण इस पर पार्क होते हैं",
     subtitleSuffix: "आपकी समीक्षा के लिए — कुछ भी ऑटो-नहीं भेजता।",
     openWizardBtn: "BD Wizard खोलें →",
     stepAwaitingSingular: "चरण आपकी समीक्षा प्रतीक्षित",
@@ -7761,7 +8386,8 @@ const hi: Translations = {
     emptyHeadSuffix: "सीक्वेंस नहीं",
     emptyBodyPrefix: "अपना पहला ईमेल भेजकर एक शुरू करें",
     emptyBodyLink: "BD Wizard",
-    emptyBodySuffix: " के माध्यम से। प्रत्येक पहला भेजना स्वचालित रूप से एक 6-चरण कैडेंस शुरू करता है।",
+    emptyBodySuffix:
+      " के माध्यम से। प्रत्येक पहला भेजना स्वचालित रूप से एक 6-चरण कैडेंस शुरू करता है।",
     colBrandContact: "ब्रांड / संपर्क",
     colProgress: "प्रगति",
     colNext: "अगला",
@@ -7792,10 +8418,13 @@ const hi: Translations = {
     afterWashesPrefix: "के बाद",
     afterWashesSuffix: "वॉश",
     whatDoesThisMean: "इसका क्या मतलब है?",
-    explainerP1: "FUZE एक स्वामित्व वाला एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट है। FUZE मेटामटीरियल मानक टेक्सटाइल फिनिशिंग के दौरान फाइबर सतह से स्थायी रूप से बंधता है — कोई लीचिंग नहीं, कोई PFAS नहीं, फैब्रिक की hand या सांस लेने की क्षमता में कोई केमिस्ट्री परिवर्तन नहीं।",
-    explainerP2: "बैक्टीरियल कमी बंधित मेटामटीरियल के साथ सीधे संपर्क के माध्यम से होती है — इसलिए FUZE ASTM E2149 (गैर-लीचिंग एंटीमाइक्रोबियल के लिए डिज़ाइन किया गया कॉन्टैक्ट-किल परीक्षण) के साथ अग्रणी है, परतदार ज्यामिति सत्यापन के लिए AATCC 100 के साथ।",
+    explainerP1:
+      "FUZE एक स्वामित्व वाला एंटीमाइक्रोबियल टेक्सटाइल ट्रीटमेंट है। FUZE मेटामटीरियल मानक टेक्सटाइल फिनिशिंग के दौरान फाइबर सतह से स्थायी रूप से बंधता है — कोई लीचिंग नहीं, कोई PFAS नहीं, फैब्रिक की hand या सांस लेने की क्षमता में कोई केमिस्ट्री परिवर्तन नहीं।",
+    explainerP2:
+      "बैक्टीरियल कमी बंधित मेटामटीरियल के साथ सीधे संपर्क के माध्यम से होती है — इसलिए FUZE ASTM E2149 (गैर-लीचिंग एंटीमाइक्रोबियल के लिए डिज़ाइन किया गया कॉन्टैक्ट-किल परीक्षण) के साथ अग्रणी है, परतदार ज्यामिति सत्यापन के लिए AATCC 100 के साथ।",
     certificationsLabel: "प्रमाणन:",
-    certificationsBody: "OEKO-TEX Standard 100 Class I, bluesign® अनुमोदित, EPA पंजीकृत, California EPA अनुमोदित (Q1 2026), PFAS-मुक्त।",
+    certificationsBody:
+      "OEKO-TEX Standard 100 Class I, bluesign® अनुमोदित, EPA पंजीकृत, California EPA अनुमोदित (Q1 2026), PFAS-मुक्त।",
     sustainabilityTitle: "स्थिरता",
     sustainabilityBody: "आज तक इस फैब्रिक में खपत FUZE।",
     seeMorePrefix: "और देखें",
@@ -7811,8 +8440,10 @@ const hi: Translations = {
     metaDescSuffix: "FUZE Atlas द्वारा प्रमाणित।",
     backArrowPrefix: "←",
     headingSuffix: "— ESG प्रभाव",
-    heroSubtitle: "FUZE-प्रमाणित फैब्रिक और एंटीमाइक्रोबियल परीक्षण परिणामों के त्रैमासिक स्नैपशॉट।",
-    emptyBody: "अभी कोई प्रकाशित स्नैपशॉट नहीं। त्रैमासिक रिपोर्ट अगली तिमाही की शुरुआत में प्रकाशित होती हैं।",
+    heroSubtitle:
+      "FUZE-प्रमाणित फैब्रिक और एंटीमाइक्रोबियल परीक्षण परिणामों के त्रैमासिक स्नैपशॉट।",
+    emptyBody:
+      "अभी कोई प्रकाशित स्नैपशॉट नहीं। त्रैमासिक रिपोर्ट अगली तिमाही की शुरुआत में प्रकाशित होती हैं।",
     statFabricsCertified: "प्रमाणित फैब्रिक्स",
     statTestsPassed: "पास परीक्षण",
     statFuzeLiters: "FUZE लीटर",
@@ -7835,7 +8466,8 @@ const hi: Translations = {
     failedFallback: "अनुरोध प्रसंस्करण विफल",
     networkError: "नेटवर्क त्रुटि",
     checkEmailTitle: "अपना ईमेल देखें",
-    checkEmailBody: "यदि उस ईमेल के साथ एक खाता मौजूद है, तो आपको शीघ्र ही एक पासवर्ड रीसेट लिंक प्राप्त होगा।",
+    checkEmailBody:
+      "यदि उस ईमेल के साथ एक खाता मौजूद है, तो आपको शीघ्र ही एक पासवर्ड रीसेट लिंक प्राप्त होगा।",
     backToSignIn: "साइन इन पर वापस",
     footerCompany: "FUZE Biotech Inc.",
   },
@@ -7847,8 +8479,10 @@ const hi: Translations = {
     chipLabel: "FUZE Atlas आमंत्रण",
     headingMiddle: "आमंत्रित",
     headingSuffix: "उनकी FUZE सप्लाई चेन में",
-    heroSubtitleFallbackPrefix: "अपनी सप्लाई चेन में एंटीमाइक्रोबियल टेक्सटाइल कार्यक्रमों को समन्वित करने के लिए FUZE Atlas का उपयोग करता है।",
-    heroSubtitleFallbackSuffix: "जुड़ने से कारखाना परीक्षण के लिए फैब्रिक्स जमा कर सकता है, FUZE ऑर्डर दे सकता है, और ICP परिणाम ट्रैक कर सकता है — सब सीधे ब्रांड से जुड़े हुए।",
+    heroSubtitleFallbackPrefix:
+      "अपनी सप्लाई चेन में एंटीमाइक्रोबियल टेक्सटाइल कार्यक्रमों को समन्वित करने के लिए FUZE Atlas का उपयोग करता है।",
+    heroSubtitleFallbackSuffix:
+      "जुड़ने से कारखाना परीक्षण के लिए फैब्रिक्स जमा कर सकता है, FUZE ऑर्डर दे सकता है, और ICP परिणाम ट्रैक कर सकता है — सब सीधे ब्रांड से जुड़े हुए।",
     notePrefix: "से नोट",
     closedPrefix: "यह आमंत्रण पहले से ही",
     closedReachOutPrefix: "संपर्क करें",
@@ -7868,7 +8502,8 @@ const hi: Translations = {
     bdCrumb: "BD",
     crumb: "प्लेबुक",
     heading: "BD प्लेबुक",
-    subtitle: "श्रेणी-टैग्ड आउटरीच मार्गदर्शन। आप जिनका उपयोग करते हैं उन्हें पसंदीदा करें; ब्रांड Brand.textileCategory के आधार पर एक सुझाई गई प्लेबुक दिखाते हैं।",
+    subtitle:
+      "श्रेणी-टैग्ड आउटरीच मार्गदर्शन। आप जिनका उपयोग करते हैं उन्हें पसंदीदा करें; ब्रांड Brand.textileCategory के आधार पर एक सुझाई गई प्लेबुक दिखाते हैं।",
     failedFallback: "विफल",
     emptyBody: "इस श्रेणी के लिए अभी कोई प्लेबुक नहीं।",
     emptySeedHint: "ट्रिगर",
@@ -7881,12 +8516,14 @@ const hi: Translations = {
     adminCrumb: "एडमिन",
     crumb: "ICP सहसंबंध",
     heading: "ICP × AB सहसंबंध",
-    subtitle: "वह चार्ट जिसके बारे में Joseph (KUIU) ने पूछा। Atlas में हर ब्रांड-दृश्य परीक्षण रन में फैब्रिक पर FUZE अवशेष (ICP-मापा) एंटीबैक्टीरियल किल दर के विरुद्ध प्लॉट किया गया। बेस्ट-फिट रेखा + R² ओवरले।",
+    subtitle:
+      "वह चार्ट जिसके बारे में Joseph (KUIU) ने पूछा। Atlas में हर ब्रांड-दृश्य परीक्षण रन में फैब्रिक पर FUZE अवशेष (ICP-मापा) एंटीबैक्टीरियल किल दर के विरुद्ध प्लॉट किया गया। बेस्ट-फिट रेखा + R² ओवरले।",
     errorContext: "ICP सहसंबंध लोड करें",
     couldntLoadPrefix: "सहसंबंध डेटा लोड नहीं हो सका",
     networkError: "नेटवर्क त्रुटि।",
     loadingState: "सहसंबंध डेटा लोड हो रहा है…",
-    footnote: "ग्राहक-सामना कॉपी \"FUZE अवशेष\" का उपयोग करती है — लैब की ICP रिपोर्ट से मेटामटीरियल माप। ग्राहक डिलीवरेबल्स में हमेशा FUZE / मेटामटीरियल के रूप में लेबल किया गया (CLAUDE.md ब्रांड-वॉइस नियम)।",
+    footnote:
+      'ग्राहक-सामना कॉपी "FUZE अवशेष" का उपयोग करती है — लैब की ICP रिपोर्ट से मेटामटीरियल माप। ग्राहक डिलीवरेबल्स में हमेशा FUZE / मेटामटीरियल के रूप में लेबल किया गया (CLAUDE.md ब्रांड-वॉइस नियम)।',
   },
 
   engagementDebug: {
@@ -7908,7 +8545,6 @@ const hi: Translations = {
     loading: "लोड हो रहा है…",
     failedToLoad: "लोड करने में विफल",
   },
-
 
   // Phase 16.5
   bdScoreboardCard: {
@@ -7991,9 +8627,11 @@ const hi: Translations = {
     summaryAmRows: "रोगाणुरोधी रिकॉर्ड",
     summaryAliases: "सीखे गए कारखाना उपनाम",
     unknownHeaderTitle: "अमिलित स्तंभ",
-    unknownHeaderBlurb: "ये स्तंभ पहचाने नहीं गए। मान प्रत्येक फैब्रिक पंक्ति पर नोट के रूप में सुरक्षित हैं।",
+    unknownHeaderBlurb:
+      "ये स्तंभ पहचाने नहीं गए। मान प्रत्येक फैब्रिक पंक्ति पर नोट के रूप में सुरक्षित हैं।",
     aliasesUnresolvedTitle: "प्रत्येक कारखाने को मौजूदा कारखाने से मैप करें",
-    aliasesUnresolvedBlurb: "हम इन कारखाना नामों का मिलान नहीं कर सके। प्रतिबद्ध करने से पहले मौजूदा चुनें या नया बनाएँ।",
+    aliasesUnresolvedBlurb:
+      "हम इन कारखाना नामों का मिलान नहीं कर सके। प्रतिबद्ध करने से पहले मौजूदा चुनें या नया बनाएँ।",
     aliasMillLabel: "CSV में कारखाना नाम",
     aliasFactoryPlaceholder: "एक कारखाना चुनें…",
     aliasFactorySearch: "कारखाने खोजें",
@@ -8005,7 +8643,8 @@ const hi: Translations = {
     successBlurb: "{n} फैब्रिक संसाधित। {created} बनाए, {updated} अद्यतित।",
     errorHeadline: "आयात विफल",
     errorBlurb: "नीचे की समस्याएँ ठीक करें और पुनः प्रयास करें।",
-    fetchTemplateError: "टेम्पलेट डाउनलोड नहीं हो सका — पुनः प्रयास करें या ऊपर के लिंक का उपयोग करें।",
+    fetchTemplateError:
+      "टेम्पलेट डाउनलोड नहीं हो सका — पुनः प्रयास करें या ऊपर के लिंक का उपयोग करें।",
   },
 };
 

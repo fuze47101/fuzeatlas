@@ -6,8 +6,8 @@
  * Honest framing:
  *   • FUZE and competitors are BOTH applied at the mill. Neither can be
  *     reapplied to a garment that has shipped to a customer.
- *   • FUZE flat per-meter cost across the tier's full wash life (e.g. F4
- *     = $0.07/m, validated by AATCC 100 third-party data through 25 washes).
+ *   • FUZE flat per-meter cost across the whole comparison range. Every
+ *     level is permanent; a level is a loading, not a wash count.
  *   • Competitor per-meter cost is the same shape — flat. The brand pays
  *     once. What ends at the competitor's wash claim is not "cost" but
  *     "validated coverage" — and that wash number is self-published
@@ -35,17 +35,22 @@ interface Props {
 }
 
 const COLORS = {
-  fuze: "#10b981",       // emerald-500
+  fuze: "#10b981", // emerald-500
   fuzeArea: "rgba(16, 185, 129, 0.15)",
-  comp: "#dc2626",       // red-600
+  comp: "#dc2626", // red-600
   compMarketing: "rgba(220, 38, 38, 0.4)",
   unprotected: "rgba(220, 38, 38, 0.10)",
-  axis: "#cbd5e1",       // slate-300
-  text: "#475569",       // slate-600
-  textBold: "#0f172a",   // slate-900
+  axis: "#cbd5e1", // slate-300
+  text: "#475569", // slate-600
+  textBold: "#0f172a", // slate-900
 };
 
-export default function WashProtectionChart({ comparison, competitor, fuzeLabel = "FUZE", className = "" }: Props) {
+export default function WashProtectionChart({
+  comparison,
+  competitor,
+  fuzeLabel = "FUZE",
+  className = "",
+}: Props) {
   const {
     curve,
     fuzeCostPerMeter,
@@ -69,7 +74,7 @@ export default function WashProtectionChart({ comparison, competitor, fuzeLabel 
 
   // Y range — $0 → $0.10 covers the realistic span; clamp to data max + 30% headroom.
   const allCosts = curve.flatMap((p) => [p.fuzeCostPerMeter, p.competitorCostPerMeter ?? 0]);
-  const yMaxRaw = Math.max(0.10, ...allCosts);
+  const yMaxRaw = Math.max(0.1, ...allCosts);
   const yMax = yMaxRaw * 1.3;
   const xMax = targetWashes;
 
@@ -97,7 +102,7 @@ export default function WashProtectionChart({ comparison, competitor, fuzeLabel 
 
   // Y-axis ticks
   const yTicks: number[] = [];
-  const tickStep = yMax > 0.10 ? 0.05 : 0.02;
+  const tickStep = yMax > 0.1 ? 0.05 : 0.02;
   for (let v = 0; v <= yMax; v += tickStep) yTicks.push(Number(v.toFixed(2)));
   // X-axis ticks every 25 washes
   const xTicks: number[] = [];
@@ -111,13 +116,19 @@ export default function WashProtectionChart({ comparison, competitor, fuzeLabel 
           Wash claim — what each side can actually defend
         </h3>
         <p className="text-xs text-slate-500 mt-1">
-          Both products are mill-applied; brand pays once. The difference isn&apos;t cost — it&apos;s whether the wash claim is third-party validated.
-          FUZE has documented AATCC 100 reports across all four tiers. {competitor.product}&apos;s {competitorMaxProtectedWashes}-wash number is self-published.
-          EPA does NOT validate any wash count.
+          Both products are mill-applied; brand pays once. The difference isn&apos;t cost —
+          it&apos;s whether the wash claim is third-party validated. FUZE has documented AATCC 100
+          reports across all four tiers. {competitor.product}&apos;s {competitorMaxProtectedWashes}
+          -wash number is self-published. EPA does NOT validate any wash count.
         </p>
       </div>
 
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label="Wash protection cost chart">
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        className="w-full h-auto"
+        role="img"
+        aria-label="Wash protection cost chart"
+      >
         {/* Y-axis grid + labels */}
         {yTicks.map((v) => (
           <g key={`y-${v}`}>
@@ -145,7 +156,14 @@ export default function WashProtectionChart({ comparison, competitor, fuzeLabel 
             </text>
           </g>
         ))}
-        <text x={PAD_L + innerW / 2} y={H - 8} textAnchor="middle" fontSize={12} fontWeight={600} fill={COLORS.textBold}>
+        <text
+          x={PAD_L + innerW / 2}
+          y={H - 8}
+          textAnchor="middle"
+          fontSize={12}
+          fontWeight={600}
+          fill={COLORS.textBold}
+        >
           Wash cycles
         </text>
         <text
@@ -287,21 +305,27 @@ export default function WashProtectionChart({ comparison, competitor, fuzeLabel 
       {/* Footer takeaway — three honest cards */}
       <div className="px-6 pb-5 pt-2 grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
         <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3">
-          <div className="font-bold text-emerald-700">{fuzeLabel} {fuzeTierLabel}</div>
+          <div className="font-bold text-emerald-700">
+            {fuzeLabel} {fuzeTierLabel}
+          </div>
           <div className="text-emerald-600 mt-1">
-            ${fuzeCostPerMeter.toFixed(2)}/m. {xMax}-wash claim backed by AATCC 100 reports we share with brands on request.
+            ${fuzeCostPerMeter.toFixed(2)}/m. {xMax}-wash claim backed by AATCC 100 reports we share
+            with brands on request.
           </div>
         </div>
         <div className="rounded-xl border border-red-200 bg-red-50 p-3">
           <div className="font-bold text-red-700">{competitor.product}</div>
           <div className="text-red-600 mt-1">
-            ${competitorCostPerApplication.toFixed(2)}/m. {competitorMaxProtectedWashes}-wash claim is {competitor.company.split(" ")[0]} marketing — no public third-party validation.
+            ${competitorCostPerApplication.toFixed(2)}/m. {competitorMaxProtectedWashes}-wash claim
+            is {competitor.company.split(" ")[0]} marketing — no public third-party validation.
           </div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
           <div className="font-bold text-slate-700">EPA reality check</div>
           <div className="text-slate-600 mt-1">
-            EPA registers active ingredients as pesticides. EPA does NOT validate or certify any wash count. Every wash number on a competitor data sheet comes from their own internal testing.
+            EPA registers active ingredients as pesticides. EPA does NOT validate or certify any
+            wash count. Every wash number on a competitor data sheet comes from their own internal
+            testing.
           </div>
         </div>
       </div>
