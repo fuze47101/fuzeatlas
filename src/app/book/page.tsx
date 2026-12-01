@@ -43,6 +43,42 @@ function MyBookInner() {
   const [moveKeep, setMoveKeep] = useState(false);
   const [moveBusy, setMoveBusy] = useState(false);
   const [moveMsg, setMoveMsg] = useState("");
+  // Archive: dead or stalled accounts leave the book and the Friday list; Restore brings them back.
+  const [archived, setArchived] = useState<any[]>([]);
+  const [showArchived, setShowArchived] = useState(false);
+
+  async function archiveAccounts(
+    items: { entityType: string; entityId: string }[],
+    restore = false,
+  ) {
+    setMoveBusy(true);
+    setMoveMsg("");
+    try {
+      const r = await fetch("/api/book/archive", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          items,
+          fromUserId: ownerId,
+          note: restore ? "" : moveNote,
+          restore,
+        }),
+      });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error || "Failed");
+      setMoveMsg(
+        `✓ ${d.done} ${restore ? b.restoredWord || "restored" : b.archivedWord || "archived"}` +
+          (d.skipped ? ` · ${d.skipped} ${b.skippedWord || "skipped"}` : ""),
+      );
+      setPicked([]);
+      setMoveNote("");
+      await load(ownerId);
+    } catch (e: any) {
+      setMoveMsg(e.message);
+    } finally {
+      setMoveBusy(false);
+    }
+  }
 
   async function moveAccounts() {
     setMoveBusy(true);
@@ -88,6 +124,10 @@ function MyBookInner() {
       setAccounts(r.accounts);
       setHelp(r.help || []);
       setOwnerId(r.userId);
+      fetch(`/api/book/archive?userId=${r.userId}`)
+        .then((x) => x.json())
+        .then((d) => setArchived(d.archived || []))
+        .catch(() => null);
     }
     setBusy(false);
   }, []);
@@ -429,6 +469,53 @@ function MyBookInner() {
           bookOwnerId={ownerId || user.id}
         />
       )}
+      {archived.length > 0 && (
+        <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-3">
+          <button
+            className="text-sm font-semibold text-slate-600"
+            onClick={() => setShowArchived((v) => !v)}
+          >
+            {showArchived ? "▾" : "▸"} {b.archivedTitle || "Archived"} ({archived.length})
+          </button>
+          {showArchived && (
+            <div className="mt-2 divide-y divide-slate-200">
+              {archived.map((a) => (
+                <div
+                  key={`${a.entityType}:${a.entityId}`}
+                  className="flex items-center justify-between gap-3 py-2 text-sm"
+                >
+                  <div className="min-w-0">
+                    <div className="truncate font-semibold text-slate-800">{a.name}</div>
+                    <div className="truncate text-xs text-slate-500">
+                      {[
+                        a.entityType === "BRAND"
+                          ? b.brandWord || "Brand"
+                          : b.factoryWord || "Factory",
+                        a.country,
+                        a.archivedAt ? new Date(a.archivedAt).toLocaleDateString() : null,
+                        a.archivedBy,
+                        a.note,
+                      ]
+                        .filter(Boolean)
+                        .join(" · ")}
+                    </div>
+                  </div>
+                  <button
+                    disabled={moveBusy}
+                    onClick={() =>
+                      archiveAccounts([{ entityType: a.entityType, entityId: a.entityId }], true)
+                    }
+                    className="shrink-0 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 disabled:opacity-40"
+                  >
+                    {b.restoreBtn || "Restore"}
+                  </button>
+                </div>
+              ))}
+            </div>
+          )}
+          {!selecting && moveMsg && <div className="mt-1 text-xs text-slate-800">{moveMsg}</div>}
+        </div>
+      )}
       {selecting && (
         <div className="sticky bottom-20 z-20 mt-3 rounded-2xl border border-amber-300 bg-amber-50 p-3 shadow-lg">
           <div className="flex items-center justify-between text-xs font-bold text-amber-900">
@@ -468,7 +555,8 @@ function MyBookInner() {
               value={moveNote}
               onChange={(e) => setMoveNote(e.target.value)}
               placeholder={
-                b.moveNotePh || "Handover note (goes to them and into each account's history)"
+                b.moveNotePh ||
+                "Note: handover note, or the reason for archiving (kept in each account's history)"
               }
               className="flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm"
             />
@@ -478,6 +566,24 @@ function MyBookInner() {
               className="rounded-lg bg-amber-600 px-4 py-2 text-sm font-bold text-white disabled:opacity-40"
             >
               {moveBusy ? "…" : b.handOverBtn || "Hand over"}
+            </button>
+            <button
+              disabled={!picked.length || moveBusy}
+              onClick={() =>
+                archiveAccounts(
+                  picked.map((k) => ({
+                    entityType: k.split(":")[0],
+                    entityId: k.slice(k.indexOf(":") + 1),
+                  })),
+                )
+              }
+              title={
+                b.archiveHint ||
+                "Takes the ticked accounts out of the book and the Friday list. Nothing is deleted."
+              }
+              className="rounded-lg border border-slate-400 bg-white px-4 py-2 text-sm font-bold text-slate-700 disabled:opacity-40"
+            >
+              {b.archiveBtn || "Archive"}
             </button>
           </div>
           <label className="mt-2 flex items-center gap-2 text-xs text-slate-700">

@@ -24,6 +24,8 @@ export type CheckinKind = "NONE" | "UPDATE" | "SUPER" | "HELP";
 /** Written when an account moves from one person to another. Carries the
  *  handover note; never counts as a weekly touch. */
 export const HANDOVER_KIND = "HANDOVER";
+/** Archive and restore are history too: taking an account out of every book, or putting it back. */
+export const ARCHIVE_KIND = "ARCHIVE";
 
 export const INTERNAL_ROLES: any[] = ["ADMIN", "EMPLOYEE", "SALES_MANAGER", "SALES_REP", "BD_REP"];
 export const MANAGER_ROLES: any[] = ["ADMIN", "EMPLOYEE", "SALES_MANAGER"];
@@ -160,7 +162,7 @@ export async function visibleBookOwners(viewer: SessionUser) {
  *  the account in that person's Friday queue. */
 export async function ownedEntityKeys(
   userId: string,
-  opts: { includeSupport?: boolean } = {},
+  opts: { includeSupport?: boolean; includeArchived?: boolean } = {},
 ): Promise<Array<{ entityType: EntityType; entityId: string; isPrimary: boolean }>> {
   const [em, brands, factories] = await Promise.all([
     prisma.entityManager.findMany({
@@ -173,7 +175,10 @@ export async function ownedEntityKeys(
     }),
     // Legacy claims count only once a brand is past LEAD — a LEAD enters a book when someone adds it on purpose.
     prisma.brand.findMany({
-      where: { salesRepId: userId, pipelineStage: { notIn: ["ARCHIVE", "LEAD"] } },
+      where: {
+        salesRepId: userId,
+        pipelineStage: { notIn: opts.includeArchived ? ["LEAD"] : ["ARCHIVE", "LEAD"] },
+      },
       select: { id: true },
     }),
     prisma.factory.findMany({ where: { salesRepId: userId }, select: { id: true } }),
@@ -192,6 +197,23 @@ export async function ownedEntityKeys(
     map.set(`BRAND:${b.id}`, { entityType: "BRAND", entityId: b.id, isPrimary: true });
   for (const f of factories)
     map.set(`FACTORY:${f.id}`, { entityType: "FACTORY", entityId: f.id, isPrimary: true });
+  // Archived accounts are out of every book until someone restores them.
+  if (!opts.includeArchived && map.size) {
+    const ids = (t: EntityType) =>
+      [...map.values()].filter((k) => k.entityType === t).map((k) => k.entityId);
+    const [ab, af] = await Promise.all([
+      prisma.brand.findMany({
+        where: { id: { in: ids("BRAND") }, pipelineStage: "ARCHIVE" },
+        select: { id: true },
+      }),
+      prisma.factory.findMany({
+        where: { id: { in: ids("FACTORY") }, pipelineStage: "ARCHIVE" },
+        select: { id: true },
+      }),
+    ]);
+    for (const x of ab) map.delete(`BRAND:${x.id}`);
+    for (const x of af) map.delete(`FACTORY:${x.id}`);
+  }
   return [...map.values()];
 }
 
@@ -341,7 +363,7 @@ export async function getBook(
     const own = keys.find((k) => k.entityType === entityType && k.entityId === id);
     const everything = byEntity.get(key) || [];
     // A handover is history, not a touch: the new owner is still asked this week.
-    const list = everything.filter((c) => c.kind !== HANDOVER_KIND);
+    const list = everything.filter((c) => c.kind !== HANDOVER_KIND && c.kind !== ARCHIVE_KIND);
     const handover = everything.find((c) => c.kind === HANDOVER_KIND) || null;
     const last = list[0] || null;
     const lastReal = list.find((c) => c.kind !== "NONE") || null;
@@ -477,6 +499,10 @@ export async function getUnassigned(): Promise<{
   const noActiveRep = {
     OR: [{ salesRepId: null }, { salesRep: { status: { not: "ACTIVE" as any } } }],
   };
+  // A factory's stage can be empty, so "not ARCHIVE" has to allow null explicitly.
+  const notArchived = {
+    OR: [{ pipelineStage: null }, { pipelineStage: { not: "ARCHIVE" as any } }],
+  };
   const [brands, factories, dists, hiddenLeads, hiddenMills] = await Promise.all([
     prisma.brand.findMany({
       where: {
@@ -495,7 +521,12 @@ export async function getUnassigned(): Promise<{
       orderBy: { name: "asc" },
     }),
     prisma.factory.findMany({
-      where: { ...noActiveRep, submissions: { some: {} }, id: { notIn: [...owned.FACTORY] } },
+      where: {
+        ...noActiveRep,
+        AND: [notArchived],
+        submissions: { some: {} },
+        id: { notIn: [...owned.FACTORY] },
+      },
       select: {
         id: true,
         name: true,
@@ -515,7 +546,12 @@ export async function getUnassigned(): Promise<{
       where: { ...noActiveRep, pipelineStage: "LEAD", id: { notIn: [...owned.BRAND] } },
     }),
     prisma.factory.count({
-      where: { ...noActiveRep, submissions: { none: {} }, id: { notIn: [...owned.FACTORY] } },
+      where: {
+        ...noActiveRep,
+        AND: [notArchived],
+        submissions: { none: {} },
+        id: { notIn: [...owned.FACTORY] },
+      },
     }),
   ]);
   const accounts: UnassignedAccount[] = [

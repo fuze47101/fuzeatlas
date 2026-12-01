@@ -298,13 +298,15 @@ export default function AccountCard({
                     <span>
                       {c.kind === "HANDOVER"
                         ? "⇄ Handover"
-                        : c.kind === "SUPER"
-                          ? "⭐ Super"
-                          : c.kind === "HELP"
-                            ? "🙋 Help"
-                            : c.kind === "NONE"
-                              ? "No update"
-                              : "Update"}{" "}
+                        : c.kind === "ARCHIVE"
+                          ? "🗄 Archive"
+                          : c.kind === "SUPER"
+                            ? "⭐ Super"
+                            : c.kind === "HELP"
+                              ? "🙋 Help"
+                              : c.kind === "NONE"
+                                ? "No update"
+                                : "Update"}{" "}
                       · {c.user?.name}
                     </span>
                     <span>{new Date(c.createdAt).toLocaleDateString()}</span>
