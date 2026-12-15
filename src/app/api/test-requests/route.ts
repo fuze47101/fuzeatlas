@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { PrismaClient } from "@prisma/client";
 import { recordTrackingEvent, ensureTrackingToken } from "@/lib/test-tracking";
 
+import { outsideScope } from "@/lib/outside-scope";
 const prisma = new PrismaClient();
 
 // ─── Auto PO Number Generation ─────────────────────────
@@ -40,6 +41,16 @@ export async function GET(request: Request) {
     const pageSize = 50;
 
     const where: any = {};
+    // Outside accounts: only requests for their own brand or sent to their
+    // own lab. This list used to answer any signed-in caller in full.
+    const scope = await outsideScope();
+    if (scope) {
+      const or: any[] = [];
+      if (scope.brandIds.length) or.push({ brandId: { in: scope.brandIds } });
+      if (scope.kind === "lab" && scope.labId) or.push({ labId: scope.labId });
+      if (!or.length) or.push({ id: "__none__" });
+      where.AND = [{ OR: or }];
+    }
     if (status) where.status = status;
     if (brandId) where.brandId = brandId;
     if (labId) where.labId = labId;
@@ -126,16 +137,27 @@ export async function POST(request: Request) {
   try {
     const body = await request.json();
     const {
-      brandId, fabricId, submissionId, projectId, sowId,
-      labId, specialInstructions, internalNotes, priority,
-      requestedCompletionDate, lines,
+      brandId,
+      fabricId,
+      submissionId,
+      projectId,
+      sowId,
+      labId,
+      specialInstructions,
+      internalNotes,
+      priority,
+      requestedCompletionDate,
+      lines,
     } = body;
 
     if (!labId) {
       return NextResponse.json({ ok: false, error: "Lab is required" }, { status: 400 });
     }
     if (!lines || !Array.isArray(lines) || lines.length === 0) {
-      return NextResponse.json({ ok: false, error: "At least one test line item is required" }, { status: 400 });
+      return NextResponse.json(
+        { ok: false, error: "At least one test line item is required" },
+        { status: 400 },
+      );
     }
 
     // Get the requesting user from headers
@@ -174,14 +196,17 @@ export async function POST(request: Request) {
     // Build line items with pricing
     const lineData = lines.map((line: any) => {
       const service = labServices.find(
-        (s) => s.testType === line.testType && (!line.testMethod || s.testMethod === line.testMethod)
+        (s) =>
+          s.testType === line.testType && (!line.testMethod || s.testMethod === line.testMethod),
       );
       const qty = line.quantity || 1;
       const isRush = line.rush === true;
       const unitPrice = line.unitPrice ?? service?.priceUSD ?? null;
       const rushPrice = isRush ? (line.rushPrice ?? service?.rushPriceUSD ?? null) : null;
       const totalPrice = unitPrice != null ? unitPrice * qty + (rushPrice || 0) : null;
-      const estimatedDays = isRush ? (service?.rushDays ?? service?.turnaroundDays ?? null) : (service?.turnaroundDays ?? null);
+      const estimatedDays = isRush
+        ? (service?.rushDays ?? service?.turnaroundDays ?? null)
+        : (service?.turnaroundDays ?? null);
 
       // Phase 10I — FUZE policy: ICP testing is always ICP-MS, never
       // ICP-OES. If a request line is testType=ICP, normalize the

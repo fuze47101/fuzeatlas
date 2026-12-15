@@ -105,6 +105,47 @@ const INTERNAL_ONLY_PATHS = [
   "/api/revenue",
   "/api/settings",
   "/api/invoices",
+  // Dec 2026: staff data endpoints and staff pages that answered any signed-in
+  // account. None is used by a portal or by a page an outside role can open.
+  "/contacts",
+  "/my-tasks",
+  "/meeting-notes",
+  "/acm",
+  "/crm",
+  "/ingest-csv",
+  "/api-docs",
+  "/api/contacts",
+  "/api/users",
+  "/api/notes",
+  "/api/crm",
+  "/api/acm",
+  "/api/action-items",
+  "/api/meetings",
+  "/api/meeting-notes",
+  "/api/meeting-series",
+  "/api/my-tasks",
+  "/api/projects",
+  "/api/dashboard",
+  "/api/db",
+  "/api/seed",
+  "/api/ingest",
+  "/api/campaigns",
+  "/api/consumption",
+  "/api/products",
+  "/api/shipments",
+  "/api/fabric-submissions",
+  "/api/submissions",
+  "/api/sow",
+  "/api/recipes",
+  "/api/brand-engagement",
+  "/api/brand-factory",
+  "/api/audit-log",
+  "/api/exchange-rates",
+  "/api/email-templates",
+  "/api/distributors",
+  "/api/util",
+  "/api/search",
+  "/api/reports",
 ];
 
 // Exemptions: internal paths that external users CAN access
@@ -121,6 +162,9 @@ const EXTERNAL_ALLOWED_PATHS = [
   // clicked the Report button on his own Penfabric fabric (May 12 2026).
   "/admin/recipe-calculator/",
   "/api/admin/recipe-bench-tests/",
+  // The Sustainability page is open to outside roles; the rest of /api/reports
+  // (the staff weekly summary) is not.
+  "/api/reports/sustainability-competitive",
 ];
 
 // Roles that are considered "external" (cannot access internal pages)

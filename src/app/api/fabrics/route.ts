@@ -2,6 +2,7 @@
 import { NextResponse } from "next/server";
 import { PrismaClient } from "@prisma/client";
 
+import { outsideScope } from "@/lib/outside-scope";
 const prisma = new PrismaClient();
 
 export async function GET(req: Request) {
@@ -15,8 +16,12 @@ export async function GET(req: Request) {
     // convention used by /factory-portal/orders pages). Audit caught
     // May 16 — /factory-portal/orders was passing `?limit=100` and the
     // server was silently ignoring it, returning the full table.
-    const pageSizeRaw = parseInt(searchParams.get("pageSize") || searchParams.get("limit") || "0", 10);
-    const take = Number.isFinite(pageSizeRaw) && pageSizeRaw > 0 ? Math.min(pageSizeRaw, 1000) : undefined;
+    const pageSizeRaw = parseInt(
+      searchParams.get("pageSize") || searchParams.get("limit") || "0",
+      10,
+    );
+    const take =
+      Number.isFinite(pageSizeRaw) && pageSizeRaw > 0 ? Math.min(pageSizeRaw, 1000) : undefined;
 
     // Build a broad OR filter. Ashlee types "2504" → we want that to match
     // fuzeNumber exactly AND customer/factory codes that contain "2504"
@@ -30,9 +35,8 @@ export async function GET(req: Request) {
       const asInt = /^\d+$/.test(q) ? parseInt(q, 10) : null;
       // Strip "FUZE-" / "FUZE " / "F-" prefixes the user might type.
       const stripped = q.replace(/^(?:FUZE[-\s]*|F[-\s]+)/i, "").trim();
-      const strippedAsInt = stripped !== q && /^\d+$/.test(stripped)
-        ? parseInt(stripped, 10)
-        : null;
+      const strippedAsInt =
+        stripped !== q && /^\d+$/.test(stripped) ? parseInt(stripped, 10) : null;
       const numericMatch = asInt ?? strippedAsInt;
 
       where = {
@@ -55,9 +59,7 @@ export async function GET(req: Request) {
             submissions: {
               some: {
                 OR: [
-                  ...(numericMatch !== null
-                    ? [{ fuzeFabricNumber: numericMatch }]
-                    : []),
+                  ...(numericMatch !== null ? [{ fuzeFabricNumber: numericMatch }] : []),
                   { customerFabricCode: { contains: q, mode: "insensitive" } },
                   { factoryFabricCode: { contains: q, mode: "insensitive" } },
                 ],
@@ -73,6 +75,23 @@ export async function GET(req: Request) {
     // top-200 window silently disappears from the picker. Same root cause as
     // ticket cmoam7lr4. Ignore the pageSize cap when q is set.
     const effectiveTake = q ? undefined : take;
+
+    // Outside accounts see only fabrics of their own brand or mill (a
+    // distributor: of the brands and mills it serves). A lab may look a fabric
+    // up by number or code to file a report, but cannot list them.
+    const scope = await outsideScope();
+    if (scope) {
+      if (scope.kind === "lab") {
+        if (!q) return NextResponse.json({ ok: true, fabrics: [], total: 0, page: 1, pageSize: 0 });
+      } else {
+        const or: any[] = [];
+        if (scope.brandIds.length) or.push({ brandId: { in: scope.brandIds } });
+        if (scope.factoryIds.length) or.push({ factoryId: { in: scope.factoryIds } });
+        if (!or.length)
+          return NextResponse.json({ ok: true, fabrics: [], total: 0, page: 1, pageSize: 0 });
+        where = where ? { AND: [where, { OR: or }] } : { OR: or };
+      }
+    }
 
     const fabrics = await prisma.fabric.findMany({
       where,
@@ -142,7 +161,9 @@ export async function GET(req: Request) {
         brandId: f.brandId,
         factory: f.factory?.name || null,
         factoryId: f.factoryId,
-        contents: f.contents.map((c: any) => `${c.material} ${c.percent ? c.percent + "%" : ""}`).join(", "),
+        contents: f.contents
+          .map((c: any) => `${c.material} ${c.percent ? c.percent + "%" : ""}`)
+          .join(", "),
         submissionCount: f._count.submissions,
         // Kept for any caller that still reads the nested shape.
         submission: sub
@@ -176,15 +197,53 @@ export async function GET(req: Request) {
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const { fuzeNumber, customerCode, factoryCode, customerReference, construction, color,
-      weightGsm, widthInches, yarnType, finishNote, note, brandId, factoryId, contents,
+    const {
+      fuzeNumber,
+      customerCode,
+      factoryCode,
+      customerReference,
+      construction,
+      color,
+      weightGsm,
+      widthInches,
+      yarnType,
+      finishNote,
+      note,
+      brandId,
+      factoryId,
+      contents,
       // v2 intake fields
-      fabricName, endUse, targetFuzeTier, annualVolume, quantityType, quantityUnit,
-      batchLotNumber, thickness, shrinkageLength, shrinkageWidth,
-      fabricCategory, knitStitchType, weavePattern, gauge, threadCountWarp, threadCountWeft,
-      pretreatment, fabricPh, dyeApplied, dyeStage, dyeClass, dyeDetails,
-      finishSoftener, finishRepellent, finishWicking, finishWrinkleFree, finishOther,
-      intakeFormId, intakeParsedAt, raw } = body;
+      fabricName,
+      endUse,
+      targetFuzeTier,
+      annualVolume,
+      quantityType,
+      quantityUnit,
+      batchLotNumber,
+      thickness,
+      shrinkageLength,
+      shrinkageWidth,
+      fabricCategory,
+      knitStitchType,
+      weavePattern,
+      gauge,
+      threadCountWarp,
+      threadCountWeft,
+      pretreatment,
+      fabricPh,
+      dyeApplied,
+      dyeStage,
+      dyeClass,
+      dyeDetails,
+      finishSoftener,
+      finishRepellent,
+      finishWicking,
+      finishWrinkleFree,
+      finishOther,
+      intakeFormId,
+      intakeParsedAt,
+      raw,
+    } = body;
 
     // Auto-assign FUZE number: find max and increment
     let assignedFuzeNumber = fuzeNumber ? parseInt(fuzeNumber) : null;
@@ -242,21 +301,28 @@ export async function POST(req: Request) {
         intakeFormId: intakeFormId || null,
         intakeParsedAt: intakeParsedAt ? new Date(intakeParsedAt) : null,
         raw: raw || null,
-        ...(contents && contents.length > 0 && {
-          contents: {
-            create: contents.filter((c: any) => c.material).map((c: any) => ({
-              material: c.material,
-              percent: c.percent ? parseFloat(c.percent) : null,
-              rawText: c.rawText || null,
-            })),
-          },
-        }),
+        ...(contents &&
+          contents.length > 0 && {
+            contents: {
+              create: contents
+                .filter((c: any) => c.material)
+                .map((c: any) => ({
+                  material: c.material,
+                  percent: c.percent ? parseFloat(c.percent) : null,
+                  rawText: c.rawText || null,
+                })),
+            },
+          }),
       },
     });
 
     return NextResponse.json({ ok: true, fabric, fuzeNumber: assignedFuzeNumber });
   } catch (e: any) {
-    if (e.code === "P2002") return NextResponse.json({ ok: false, error: "A fabric with this FUZE number already exists" }, { status: 409 });
+    if (e.code === "P2002")
+      return NextResponse.json(
+        { ok: false, error: "A fabric with this FUZE number already exists" },
+        { status: 409 },
+      );
     return NextResponse.json({ ok: false, error: e.message }, { status: 500 });
   }
 }

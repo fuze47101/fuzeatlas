@@ -2,10 +2,32 @@
 import { NextResponse } from "next/server";
 import { PrismaClient } from "@prisma/client";
 
+import { outsideScope } from "@/lib/outside-scope";
 const prisma = new PrismaClient();
 
-export async function GET() {
+export async function GET(req: Request) {
   try {
+    // Outside accounts: their own mills only, name and place only. A
+    // distributor may also find a mill by name (2+ letters) to add it to the
+    // roster. This endpoint used to return every mill to any signed-in caller.
+    const scope = await outsideScope();
+    if (scope) {
+      const q = (new URL(req.url).searchParams.get("q") || "").trim();
+      const or: any[] = [];
+      if (scope.factoryIds.length) or.push({ id: { in: scope.factoryIds } });
+      if (scope.kind === "distributor" && q.length >= 2)
+        or.push({ name: { contains: q, mode: "insensitive" } });
+      const mine = or.length
+        ? await prisma.factory.findMany({
+            where: { OR: or },
+            select: { id: true, name: true, chineseName: true, country: true, city: true },
+            orderBy: { name: "asc" },
+            take: 50,
+          })
+        : [];
+      return NextResponse.json({ ok: true, factories: mine, total: mine.length, byCountry: {} });
+    }
+
     const factories = await prisma.factory.findMany({
       include: {
         _count: { select: { brands: true, submissions: true, fabrics: true, contacts: true } },
@@ -13,7 +35,7 @@ export async function GET() {
       orderBy: { name: "asc" },
     });
 
-    const list = factories.map(f => ({
+    const list = factories.map((f) => ({
       id: f.id,
       name: f.name,
       chineseName: f.chineseName,
@@ -57,12 +79,37 @@ export async function GET() {
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const { name, chineseName, millType, specialty, purchasing, annualSales,
-      email, address, city, state, country, secondaryCountry, development,
-      customerType, brandNominated, salesRepId,
-      productTypes, capabilities, certifications, fabricTypes,
-      fuzeEnabled, fuzeApplications, moqMeters, leadTimeDays,
-      capacityMtMonth, yearEstablished, employeeCount, website, description } = body;
+    const {
+      name,
+      chineseName,
+      millType,
+      specialty,
+      purchasing,
+      annualSales,
+      email,
+      address,
+      city,
+      state,
+      country,
+      secondaryCountry,
+      development,
+      customerType,
+      brandNominated,
+      salesRepId,
+      productTypes,
+      capabilities,
+      certifications,
+      fabricTypes,
+      fuzeEnabled,
+      fuzeApplications,
+      moqMeters,
+      leadTimeDays,
+      capacityMtMonth,
+      yearEstablished,
+      employeeCount,
+      website,
+      description,
+    } = body;
 
     if (!name || !name.trim()) {
       return NextResponse.json({ ok: false, error: "Factory name is required" }, { status: 400 });

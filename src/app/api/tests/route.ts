@@ -31,6 +31,7 @@
 import { NextResponse } from "next/server";
 import { PrismaClient } from "@prisma/client";
 import { scoreTestRun, toBrandSafeView } from "@/lib/test-result-scoring";
+import { outsideScope } from "@/lib/outside-scope";
 import { getCurrentUser, hasMinRole } from "@/lib/auth";
 
 const prisma = new PrismaClient();
@@ -67,8 +68,7 @@ export async function GET(request: Request) {
     // what they put on the URL — never expose FAIL detail to brand users.
     const requestedProtect = searchParams.get("protectFails") === "true";
     const protectFails = callerIsAdmin ? requestedProtect : true;
-    const withResults =
-      searchParams.get("withResults") === "true" || sort === "fantastic";
+    const withResults = searchParams.get("withResults") === "true" || sort === "fantastic";
 
     // K (2026-07) — the "needs association" queue is scoped to runs
     // with testDate in the last 6 months. A legacy bulk import
@@ -84,6 +84,20 @@ export async function GET(request: Request) {
     if (filterType) where.testType = filterType;
     if (filterProject) where.projectId = filterProject;
     if (brandId) where.submission = { brandId };
+
+    // Outside accounts: results for their own brand, mill or lab only,
+    // whatever brandId the request names.
+    const scope = await outsideScope();
+    if (scope) {
+      const or: any[] = [];
+      if (scope.brandIds.length && scope.kind !== "mill")
+        or.push({ submission: { brandId: { in: scope.brandIds } } });
+      if (scope.factoryIds.length && scope.kind !== "brand")
+        or.push({ submission: { factoryId: { in: scope.factoryIds } } });
+      if (scope.kind === "lab" && scope.labId) or.push({ labId: scope.labId });
+      if (!or.length) or.push({ id: "__none__" });
+      where.AND = [...(where.AND || []), { OR: or }];
+    }
     if (brandVisible === "true") where.brandVisible = true;
     if (needsAssociationFilter) {
       where.testDate = { ...(where.testDate || {}), gte: sixMonthsAgo };
@@ -191,10 +205,7 @@ export async function GET(request: Request) {
         .count({
           where: {
             testDate: { gte: sixMonthsAgo },
-            OR: [
-              { submissionId: null },
-              { raw: { path: ["needsAssociation"], equals: true } },
-            ],
+            OR: [{ submissionId: null }, { raw: { path: ["needsAssociation"], equals: true } }],
           },
         })
         .catch(() => 0),

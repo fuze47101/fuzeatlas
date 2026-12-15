@@ -3,19 +3,14 @@ import { NextResponse } from "next/server";
 import { PrismaClient } from "@prisma/client";
 import { getCurrentUser } from "@/lib/auth";
 
+import { outsideScope } from "@/lib/outside-scope";
 const prisma = new PrismaClient();
 
 // BD-eligible roles that should auto-claim a brand on manual creation.
 // Mirrors the role gate in /api/admin/bd/wizard/send (#101).
 // Discovery / bulk-import paths (e.g. /api/brands/discover) intentionally
 // create unclaimed leads and don't go through this filter.
-const AUTO_CLAIM_ROLES = new Set([
-  "ADMIN",
-  "EMPLOYEE",
-  "SALES_MANAGER",
-  "SALES_REP",
-  "BD_REP",
-]);
+const AUTO_CLAIM_ROLES = new Set(["ADMIN", "EMPLOYEE", "SALES_MANAGER", "SALES_REP", "BD_REP"]);
 
 export async function GET(req: Request) {
   try {
@@ -25,10 +20,23 @@ export async function GET(req: Request) {
     // being silently ignored.
     const { searchParams } = new URL(req.url);
     const limitRaw = parseInt(searchParams.get("limit") || "0", 10);
-    const take =
-      Number.isFinite(limitRaw) && limitRaw > 0
-        ? Math.min(limitRaw, 5000)
-        : undefined;
+    const take = Number.isFinite(limitRaw) && limitRaw > 0 ? Math.min(limitRaw, 5000) : undefined;
+
+    // Outside accounts get only the brands tied to their own company, and
+    // only the name: this endpoint used to hand the whole brand list, with
+    // stage and background notes, to any signed-in caller.
+    const scope = await outsideScope();
+    if (scope) {
+      const mine = scope.brandIds.length
+        ? await prisma.brand.findMany({
+            where: { id: { in: scope.brandIds } },
+            select: { id: true, name: true },
+            orderBy: { name: "asc" },
+            take,
+          })
+        : [];
+      return NextResponse.json({ ok: true, grouped: {}, brands: mine, total: mine.length });
+    }
 
     const brands = await prisma.brand.findMany({
       include: {
@@ -45,8 +53,15 @@ export async function GET(req: Request) {
     // workflow — stalled brands needing re-engagement before re-entering
     // BRAND_TESTING. ARCHIVE moved to the end since it's terminal.
     const stages = [
-      "LEAD","PRESENTATION","BRAND_EXPANSION","BRAND_TESTING","FACTORY_ONBOARDING",
-      "FACTORY_TESTING","PRODUCTION","CUSTOMER_WON","ARCHIVE",
+      "LEAD",
+      "PRESENTATION",
+      "BRAND_EXPANSION",
+      "BRAND_TESTING",
+      "FACTORY_ONBOARDING",
+      "FACTORY_TESTING",
+      "PRODUCTION",
+      "CUSTOMER_WON",
+      "ARCHIVE",
     ];
 
     const grouped: Record<string, any[]> = {};
@@ -99,10 +114,20 @@ export async function POST(req: Request) {
 
     const body = await req.json();
     const {
-      name, pipelineStage, customerType, leadReferralSource,
-      website, linkedInProfile, backgroundInfo, projectType,
-      projectDescription, forecast, deliverables, salesRepId,
-      dateOfInitialContact, presentationDate,
+      name,
+      pipelineStage,
+      customerType,
+      leadReferralSource,
+      website,
+      linkedInProfile,
+      backgroundInfo,
+      projectType,
+      projectDescription,
+      forecast,
+      deliverables,
+      salesRepId,
+      dateOfInitialContact,
+      presentationDate,
     } = body;
 
     if (!name || !name.trim()) {
@@ -153,7 +178,10 @@ export async function POST(req: Request) {
   } catch (e: any) {
     console.error("Brand create error:", e);
     if (e.code === "P2002") {
-      return NextResponse.json({ ok: false, error: "A brand with this name already exists" }, { status: 409 });
+      return NextResponse.json(
+        { ok: false, error: "A brand with this name already exists" },
+        { status: 409 },
+      );
     }
     return NextResponse.json({ ok: false, error: e.message }, { status: 500 });
   }

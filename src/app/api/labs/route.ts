@@ -2,6 +2,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 
+import { outsideScope } from "@/lib/outside-scope";
 /* ── GET /api/labs ── list labs with optional filters ────────── */
 export async function GET(req: Request) {
   try {
@@ -80,6 +81,25 @@ export async function GET(req: Request) {
       countries[c] = g._count.id;
     });
 
+    // Outside accounts choose a lab by name and place; the address, phone and
+    // contact people stay with staff.
+    const scope = await outsideScope();
+    if (scope) {
+      const slim = labs.map((l: any) => ({
+        id: l.id,
+        name: l.name,
+        city: l.city,
+        country: l.country,
+        region: l.region,
+        icpApproved: l.icpApproved,
+        abApproved: l.abApproved,
+        fungalApproved: l.fungalApproved,
+        odorApproved: l.odorApproved,
+        uvApproved: l.uvApproved,
+      }));
+      return NextResponse.json({ ok: true, labs: slim, countries: [], total: slim.length });
+    }
+
     return NextResponse.json({
       ok: true,
       labs,
@@ -98,9 +118,21 @@ export async function POST(req: Request) {
   try {
     const body = await req.json();
     const {
-      name, address, city, state, country, region,
-      website, email, phone, accreditations,
-      icpApproved, abApproved, fungalApproved, odorApproved, uvApproved,
+      name,
+      address,
+      city,
+      state,
+      country,
+      region,
+      website,
+      email,
+      phone,
+      accreditations,
+      icpApproved,
+      abApproved,
+      fungalApproved,
+      odorApproved,
+      uvApproved,
       notes,
     } = body;
 
@@ -132,7 +164,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true, lab });
   } catch (e: any) {
     if (e.code === "P2002") {
-      return NextResponse.json({ ok: false, error: "A lab with this name already exists" }, { status: 409 });
+      return NextResponse.json(
+        { ok: false, error: "A lab with this name already exists" },
+        { status: 409 },
+      );
     }
     return NextResponse.json({ ok: false, error: e.message }, { status: 500 });
   }
