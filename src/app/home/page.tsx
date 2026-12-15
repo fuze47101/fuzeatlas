@@ -7,12 +7,13 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { MODULES, type ModuleDef } from "@/lib/modules";
+import { HOME_JOBS, defaultHomeJob, type HomeJobKey } from "@/lib/home-jobs";
 
 /**
- * Module Home — the "where do I want to go today" landing page for
- * admin / employee / sales users. Six big cards, each representing a
- * functional area. Clicking a card drops you into the module's
- * landing page, and the left sidebar scopes itself to that module.
+ * Home — a staff member lands on the links their job uses every day
+ * (see src/lib/home-jobs.ts). The full set of module cards sits below
+ * under "Everything else", closed until asked for. Clicking a module
+ * card drops you into the module and scopes the left sidebar to it.
  *
  * Card data is imported from `@/lib/modules` (shared with Sidebar).
  * Add a new page in ONE place (modules.ts) and it appears in both
@@ -45,6 +46,45 @@ export default function HomePage() {
     }
   }, [user]);
 
+  // Which job's home page to show, any live counts for its tiles, and
+  // whether the full module list is open.
+  const [job, setJob] = useState<HomeJobKey>(defaultHomeJob(user?.role));
+  const [counts, setCounts] = useState<Record<string, number>>({});
+  const [moreOpen, setMoreOpen] = useState(false);
+
+  useEffect(() => {
+    if (!user || !isInternal) return;
+    fetch("/api/me/home")
+      .then((r) => r.json())
+      .then((r) => r?.ok && setJob(r.job))
+      .catch(() => {});
+    if (isAdmin)
+      fetch("/api/admin/pending-counts")
+        .then((r) => r.json())
+        .then((r) => r && setCounts(r.counts || r))
+        .catch(() => {});
+    try {
+      setMoreOpen(window.localStorage.getItem("atlas-home-more") === "1");
+    } catch {}
+  }, [user?.id]);
+
+  const chooseJob = (key: HomeJobKey) => {
+    setJob(key);
+    fetch("/api/me/home", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ job: key }),
+    }).catch(() => {});
+  };
+  const toggleMore = () => {
+    setMoreOpen((v) => {
+      try {
+        window.localStorage.setItem("atlas-home-more", v ? "0" : "1");
+      } catch {}
+      return !v;
+    });
+  };
+
   const hour = time.getHours();
   const greeting =
     hour < 12 ? t.home.goodMorning : hour < 18 ? t.home.goodAfternoon : t.home.goodEvening;
@@ -73,112 +113,98 @@ export default function HomePage() {
 
   const modules = translatedModules.filter((m) => !m.adminOnly || isAdmin);
 
+  const jobDef = HOME_JOBS.find((j) => j.key === job) || HOME_JOBS[0];
+  const links = jobDef.links.filter((l) => !l.staffOnly || isAdmin);
+
   return (
     <div className="p-4 sm:p-8 max-w-7xl mx-auto">
       {/* Greeting */}
-      <div className="mb-8">
+      <div className="mb-6">
         <p className="text-sm text-slate-600">
           {time.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}
         </p>
         <h1 className="text-3xl sm:text-4xl font-black text-slate-900 mt-1">
           {greeting}
-          {firstName ? <>, <bdi>{firstName}</bdi></> : ""}
+          {firstName ? (
+            <>
+              , <bdi>{firstName}</bdi>
+            </>
+          ) : (
+            ""
+          )}
         </h1>
-        <p className="text-slate-600 mt-1">{t.home.subtitle}</p>
       </div>
 
-      {/* BD Scoreboard + HomeActivityFeed removed 2026-06-08 — Andrew
-          wants the module cards above the fold. BD Scoreboard remains
-          reachable from the Sales & Pipeline module; the activity feed
-          still renders inside the admin module. */}
-
-      {/* Module Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        {modules.map((m) => (
-          <ModuleCard key={m.key} module={m} />
+      {/* Home page per job (Dec 2026): the five to seven links this person
+          uses, with everything else one click down. The choice is saved on
+          the user, so it follows them to any device. */}
+      <div className="mb-3 flex flex-wrap items-center gap-2">
+        <span className="text-xs font-bold uppercase tracking-wide text-slate-400">
+          {(t.home as any).showMe || "Show me"}
+        </span>
+        {HOME_JOBS.filter((j) => j.key !== "admin" || isAdmin).map((j) => (
+          <button
+            key={j.key}
+            onClick={() => chooseJob(j.key)}
+            className={`rounded-full px-3 py-1.5 text-sm font-semibold transition ${
+              j.key === jobDef.key
+                ? "bg-[#00b4c3] text-white shadow"
+                : "bg-white border border-slate-200 text-slate-600 hover:border-[#00b4c3] hover:text-[#00b4c3]"
+            }`}
+          >
+            {j.label}
+          </button>
         ))}
       </div>
+      <p className="mb-4 text-sm text-slate-600">{jobDef.blurb}</p>
 
-      {/* Shortcut bar */}
-      <div className="mt-10 pt-6 border-t border-slate-200">
-        <p className="text-xs font-bold uppercase text-slate-400 tracking-wide mb-3">
-          {t.home.quickJump}
-        </p>
-        {/* Phase 3 — shortcut tiles reuse the modules: namespace so
-            every locale gets translated labels. Existing role gates
-            preserved from prior session. */}
-        <div className="flex flex-wrap gap-2">
-          {isInternal && (
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {links.map((l) => {
+          const n = l.countKey ? counts[l.countKey] : 0;
+          return (
             <Link
-              href="/admin/bd/wizard"
-              className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
+              key={l.href + l.label}
+              href={l.href}
+              className="group flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition-all hover:border-[#00b4c3] hover:shadow-lg"
             >
-              🪄 {(t as any).modules?.bdWizard || "BD Wizard"}
+              <span className="text-3xl leading-none">{l.icon}</span>
+              <span className="min-w-0 flex-1">
+                <span className="flex items-center gap-2">
+                  <span className="text-lg font-black text-slate-900 group-hover:text-[#00b4c3]">
+                    {l.label}
+                  </span>
+                  {n > 0 && (
+                    <span className="rounded-full bg-amber-500 px-2 py-0.5 text-xs font-bold text-white">
+                      {n}
+                    </span>
+                  )}
+                </span>
+                <span className="mt-0.5 block text-sm text-slate-500">{l.note}</span>
+              </span>
             </Link>
-          )}
-          {isInternal && (
-            <Link
-              href="/dashboard"
-              className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-            >
-              📊 {(t as any).modules?.kpiDashboard || "KPI Dashboard"}
-            </Link>
-          )}
-          {isInternal && (
-            <Link
-              href="/admin/orders-dashboard"
-              className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-            >
-              📦 {(t as any).modules?.orders || "Orders"}
-            </Link>
-          )}
-          {isInternal && (
-            <Link
-              href="/admin/brand-pipeline"
-              className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-            >
-              🔥 {(t as any).modules?.pipeline || "Pipeline"}
-            </Link>
-          )}
-          {isAdmin && (
-            <Link
-              href="/admin/icp-sample-prep"
-              className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-            >
-              ⚖️ {(t as any).modules?.icpSamplePrep || "ICP Sample Prep"}
-            </Link>
-          )}
-          <Link
-            href="/notifications"
-            className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-          >
-            🔔 {(t as any).modules?.notifications || "Notifications"}
-          </Link>
-          <Link
-            href="/compliance-library"
-            className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-          >
-            📋 {(t as any).modules?.documents || "Documents"}
-          </Link>
-          <Link
-            href="/education"
-            className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-          >
-            🎓 {(t as any).modules?.education || "Education"}
-          </Link>
-          <Link
-            href="/settings/profile"
-            className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-          >
-            👤 {(t as any).modules?.myProfile || "My Profile"}
-          </Link>
-          <Link
-            href="/settings/email-templates"
-            className="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:border-[#00b4c3] hover:text-[#00b4c3]"
-          >
-            ✉️ {(t as any).modules?.emailTemplates || "Email Templates"}
-          </Link>
-        </div>
+          );
+        })}
+      </div>
+
+      {/* Everything else: the full set of modules, closed until asked for. */}
+      <div className="mt-10 border-t border-slate-200 pt-5">
+        <button
+          onClick={toggleMore}
+          className="flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-[#00b4c3]"
+        >
+          <span>{moreOpen ? "▼" : "▶"}</span>
+          {(t.home as any).everythingElse || "Everything else"}
+          <span className="font-normal text-slate-400">
+            {modules.length} {(t.home as any).areasWord || "areas"}
+          </span>
+        </button>
+        {moreOpen && (
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {modules.map((m) => (
+              <ModuleCard key={m.key} module={m} />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );
@@ -191,7 +217,7 @@ function ModuleCard({ module: m }: { module: ModuleDef }) {
   // deepFallback handles language files that haven't been translated.
   const { t } = useI18n();
   const mods = (t as any).modules || {};
-  const visibleItems = m.items.filter((it) => !it.hideInCard);
+  const visibleItems = m.items.filter((it) => !it.hideInCard && !it.more);
   return (
     <Link
       href={m.landing}

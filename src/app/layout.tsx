@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { AuthProvider } from "@/lib/AuthContext";
+import UsageBeacon from "@/components/UsageBeacon";
 import I18nProvider from "@/i18n/I18nProvider";
 import { getServerLocale } from "@/i18n/server";
 import AuthLayout from "@/components/AuthLayout";
@@ -66,6 +67,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <ToastProvider>
               <AuthLayout>{children}</AuthLayout>
               <FeedbackButton />
+              {/* Usage tracking: one beacon per page a signed-in person opens. */}
+              <UsageBeacon />
               {/* NICE-4 — admin keyboard shortcuts. Self-gates by role,
                   no-op for non-internal users. */}
               <KeyboardShortcuts />

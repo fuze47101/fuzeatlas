@@ -66,6 +66,8 @@ interface NavItem {
 interface NavGroup {
   label: string;
   items: NavItem[];
+  /** Rarely used pages of a module, shown under a closed "More" toggle. */
+  moreItems?: NavItem[];
 }
 
 function NavLink({ item, pathname }: { item: NavItem; pathname: string }) {
@@ -670,17 +672,19 @@ export default function Sidebar() {
 
     // Turn a ModuleDef into a NavGroup, filtering admin-only pages for non-admins
     function moduleToGroup(m: ModuleDef): NavGroup {
+      const toNav = (it: ModuleItem) => ({
+        href: it.href,
+        label: it.label,
+        labelKey: it.labelKey,
+        icon: it.icon || "•",
+        badge: badgeFor(it),
+      });
+      const visible = m.items.filter((it) => !it.adminOnly || isAdmin);
       return {
         label: translateModuleLabel(m),
-        items: m.items
-          .filter((it) => !it.adminOnly || isAdmin)
-          .map((it) => ({
-            href: it.href,
-            label: it.label,
-            labelKey: it.labelKey,
-            icon: it.icon || "•",
-            badge: badgeFor(it),
-          })),
+        // Daily pages first; the rest sit under "More" (Dec 2026 review).
+        items: visible.filter((it) => !it.more).map(toNav),
+        moreItems: visible.filter((it) => it.more).map(toNav),
       };
     }
 
@@ -729,6 +733,16 @@ export default function Sidebar() {
     setExpandedGroups(newState);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);
+
+  // "More" inside a scoped module: closed unless the open page lives there.
+  const [moreOpen, setMoreOpen] = useState(false);
+  const scopedMore = groups.length === 1 ? groups[0].moreItems || [] : [];
+  const moreHasActive = scopedMore.some(
+    (item) => pathname === item.href || pathname.startsWith(item.href + "/"),
+  );
+  useEffect(() => {
+    if (moreHasActive) setMoreOpen(true);
+  }, [moreHasActive]);
 
   const toggleGroup = (label: string) => {
     setExpandedGroups((prev) => ({ ...prev, [label]: !prev[label] }));
@@ -876,6 +890,40 @@ export default function Sidebar() {
                   {groups[0].items.map((item) => (
                     <NavLink key={item.href} item={item} pathname={pathname} />
                   ))}
+                </div>
+              )}
+              {scopedMore.length > 0 && (
+                <div className="mt-2">
+                  <button
+                    onClick={() => setMoreOpen((v) => !v)}
+                    className={`w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider transition-colors ${
+                      moreHasActive ? "text-[#00b4c3]" : "text-slate-500 hover:text-slate-300"
+                    }`}
+                  >
+                    <span>
+                      {(t.nav as any).more || "More"} ({scopedMore.length})
+                    </span>
+                    <svg
+                      className={`w-3.5 h-3.5 transition-transform duration-200 ${moreOpen ? "rotate-180" : ""}`}
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M19 9l-7 7-7-7"
+                      />
+                    </svg>
+                  </button>
+                  {moreOpen && (
+                    <div className="mt-0.5 space-y-0.5">
+                      {scopedMore.map((item) => (
+                        <NavLink key={item.href} item={item} pathname={pathname} />
+                      ))}
+                    </div>
+                  )}
                 </div>
               )}
             </>

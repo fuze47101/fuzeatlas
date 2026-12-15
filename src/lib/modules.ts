@@ -37,6 +37,12 @@ export type ModuleItem = {
     | "pendingReports";
   adminOnly?: boolean;
   hideInCard?: boolean;
+  /**
+   * Rarely used. Listed under a closed "More" toggle in the module's
+   * sidebar and left out of the module card, so the daily pages come first.
+   * Flagged from the Dec 2026 usage review; nothing was removed.
+   */
+  more?: boolean;
   // Phase 16 i18n — points into t.modules[labelKey] for translation.
   // Consumers do `t.modules[labelKey] || label` so old call sites keep
   // working until they migrate.
@@ -72,17 +78,48 @@ export const MODULES: ModuleDef[] = [
       // Sort leads by country and hand them to an account manager (Tina, Dec 2026)
       { label: "Assign Accounts", href: "/admin/assign-accounts", icon: "🗂️", adminOnly: true },
       // BD execution surfaces
-      { label: "BD Wizard", labelKey: "bdWizard", href: "/admin/bd/wizard", icon: "🪄" },
-      { label: "BD Sequences", labelKey: "bdSequences", href: "/admin/bd/sequences", icon: "🔁" },
+      {
+        label: "BD Wizard",
+        labelKey: "bdWizard",
+        href: "/admin/bd/wizard",
+        more: true,
+        icon: "🪄",
+      },
+      {
+        label: "BD Sequences",
+        labelKey: "bdSequences",
+        href: "/admin/bd/sequences",
+        more: true,
+        icon: "🔁",
+      },
       {
         label: "BD Scoreboard",
         labelKey: "bdScoreboard",
         href: "/admin/bd/scoreboard",
+        more: true,
         icon: "📊",
       },
-      { label: "BD Funnel", labelKey: "bdFunnel", href: "/admin/bd/funnel", icon: "🪜" },
-      { label: "BD Calendar", labelKey: "bdCalendar", href: "/admin/bd/calendar", icon: "🗓️" },
-      { label: "BD Playbooks", labelKey: "bdPlaybooks", href: "/admin/bd/playbooks", icon: "📘" },
+      {
+        label: "BD Funnel",
+        labelKey: "bdFunnel",
+        href: "/admin/bd/funnel",
+        more: true,
+        icon: "🪜",
+      },
+      {
+        label: "BD Calendar",
+        labelKey: "bdCalendar",
+        href: "/admin/bd/calendar",
+        more: true,
+        icon: "🗓️",
+      },
+      {
+        label: "BD Playbooks",
+        labelKey: "bdPlaybooks",
+        href: "/admin/bd/playbooks",
+        more: true,
+        icon: "📘",
+      },
       // Unified pipeline
       {
         label: "Brand Pipeline",
@@ -94,12 +131,14 @@ export const MODULES: ModuleDef[] = [
         label: "Brand Discovery",
         labelKey: "brandDiscovery",
         href: "/admin/brand-discovery",
+        more: true,
         icon: "🌎",
       },
       {
         label: "Contact Hygiene",
         labelKey: "contactHygiene",
         href: "/admin/contact-hygiene",
+        more: true,
         icon: "🧽",
       },
       // Conversion + revenue
@@ -107,13 +146,14 @@ export const MODULES: ModuleDef[] = [
         label: "Conversion Tracking",
         labelKey: "conversionTracking",
         href: "/admin/conversion-tracking",
+        more: true,
         icon: "🔄",
       },
       { label: "Pricing & Volume", labelKey: "pricingVolume", href: "/pipeline", icon: "💰" },
-      { label: "Invoices", labelKey: "invoices", href: "/invoices", icon: "🧾" },
+      { label: "Invoices", labelKey: "invoices", href: "/invoices", more: true, icon: "🧾" },
       // ACM essentials folded in
-      { label: "My Tasks", labelKey: "myTasks", href: "/acm/tasks", icon: "✅" },
-      { label: "Meetings", labelKey: "meetings", href: "/meetings", icon: "📅" },
+      { label: "CRM Tasks", href: "/acm/tasks", more: true, icon: "✅" },
+      { label: "Meetings", labelKey: "meetings", href: "/meetings", more: true, icon: "📅" },
     ],
   },
 
@@ -178,6 +218,7 @@ export const MODULES: ModuleDef[] = [
         label: "Production Batches",
         labelKey: "productionBatches",
         href: "/admin/batches",
+        more: true,
         icon: "🏭",
       },
       {
@@ -190,12 +231,14 @@ export const MODULES: ModuleDef[] = [
         label: "Consumption & Reorder",
         labelKey: "consumptionReorder",
         href: "/admin/consumption",
+        more: true,
         icon: "📈",
       },
       {
         label: "Distributor Restocks",
         labelKey: "distributorRestocks",
         href: "/admin/distributor-restock",
+        more: true,
         icon: "💧",
       },
       { label: "Sample Tracking", labelKey: "sampleTracking", href: "/shipments", icon: "📮" },
@@ -204,6 +247,7 @@ export const MODULES: ModuleDef[] = [
         label: "Command Center",
         labelKey: "commandCenter",
         href: "/admin/command-center",
+        more: true,
         icon: "🛰️",
         adminOnly: true,
       },
@@ -211,6 +255,7 @@ export const MODULES: ModuleDef[] = [
         label: "Supply-chain Globe",
         labelKey: "supplyChainGlobe",
         href: "/admin/command-center/globe",
+        more: true,
         icon: "🌐",
         adminOnly: true,
       },
@@ -251,6 +296,7 @@ export const MODULES: ModuleDef[] = [
         label: "Recipe Bench SOP",
         labelKey: "recipeBenchSop",
         href: "/admin/recipe-calculator/sop",
+        more: true,
         icon: "📋",
       },
       // ICP sample prep
@@ -264,6 +310,7 @@ export const MODULES: ModuleDef[] = [
         label: "ICP Prep SOP",
         labelKey: "icpPrepSop",
         href: "/admin/icp-sample-prep/sop",
+        more: true,
         icon: "📋",
       },
       // Lab pipeline + analytics
@@ -285,6 +332,7 @@ export const MODULES: ModuleDef[] = [
         label: "Ongoing Tests",
         labelKey: "ongoingTests",
         href: "/admin/ongoing-tests",
+        more: true,
         icon: "🔬",
       },
       {
@@ -298,12 +346,14 @@ export const MODULES: ModuleDef[] = [
         label: "Sample Trials",
         labelKey: "sampleTrials",
         href: "/admin/sample-trials",
+        more: true,
         icon: "🧪",
       },
       {
         label: "Test Repository",
         labelKey: "testRepository",
         href: "/admin/test-repository",
+        more: true,
         icon: "🗂️",
         adminOnly: true,
       },
@@ -311,6 +361,7 @@ export const MODULES: ModuleDef[] = [
         label: "Inter-Lab Variance",
         labelKey: "interLabVariance",
         href: "/admin/inter-lab-variance",
+        more: true,
         icon: "📊",
         adminOnly: true,
       },
@@ -318,6 +369,7 @@ export const MODULES: ModuleDef[] = [
         label: "Lab Review Queue",
         labelKey: "labReviewQueue",
         href: "/admin/lab-review",
+        more: true,
         icon: "📋",
         adminOnly: true,
       },
@@ -325,6 +377,7 @@ export const MODULES: ModuleDef[] = [
         label: "Test Catalog & Pricing",
         labelKey: "testCatalogPricing",
         href: "/admin/test-catalog",
+        more: true,
         icon: "💲",
         adminOnly: true,
       },
@@ -333,6 +386,7 @@ export const MODULES: ModuleDef[] = [
         label: "Solaris IR Test (FZ-500)",
         labelKey: "solarisIrTest",
         href: "/admin/solaris-test",
+        more: true,
         icon: "☀️",
       },
     ],
@@ -357,6 +411,7 @@ export const MODULES: ModuleDef[] = [
         label: "Distributor Documents",
         labelKey: "distributorDocuments",
         href: "/admin/distributor-docs",
+        more: true,
         icon: "📂",
       },
       { label: "Labs", labelKey: "labs", href: "/labs", icon: "🏢" },
@@ -449,7 +504,7 @@ export const MODULES: ModuleDef[] = [
         href: "/admin/product-documents",
         icon: "📘",
       },
-      { label: "SOWs", labelKey: "sows", href: "/sow", icon: "📄" },
+      { label: "SOWs", labelKey: "sows", href: "/sow", more: true, icon: "📄" },
       { label: "Pricing Calculator", labelKey: "pricingCalculator", href: "/pricing", icon: "💰" },
       {
         label: "Application Calculator",
@@ -463,37 +518,49 @@ export const MODULES: ModuleDef[] = [
         label: "How FUZE Works",
         labelKey: "howFuzeWorks",
         href: "/education#mechanism",
+        more: true,
         icon: "⚛️",
       },
       {
         label: "Certified Testing Protocol",
         labelKey: "certifiedTestingProtocol",
         href: "/education/testing-protocol",
+        more: true,
         icon: "🧪",
       },
       {
         label: "Life Cycle Analysis",
         labelKey: "lifeCycleAnalysis",
         href: "/education/lifecycle",
+        more: true,
         icon: "♻️",
       },
       {
         label: "Testing & Validation",
         labelKey: "testingValidation",
         href: "/education#testing",
+        more: true,
         icon: "🧪",
       },
       {
         label: "Performance Stack (F1–F4)",
         labelKey: "performanceStack",
         href: "/education#performance-stack",
+        more: true,
         icon: "🪜",
       },
-      { label: "The FUZE Story", labelKey: "fuzeStory", href: "/education/story", icon: "🌍" },
+      {
+        label: "The FUZE Story",
+        labelKey: "fuzeStory",
+        href: "/education/story",
+        more: true,
+        icon: "🌍",
+      },
       {
         label: "Application Methods",
         labelKey: "applicationMethods",
         href: "/education/application",
+        more: true,
         icon: "🏭",
       },
       {
@@ -507,24 +574,33 @@ export const MODULES: ModuleDef[] = [
         label: "Press Kit (admin)",
         labelKey: "pressKit",
         href: "/admin/press-kit",
+        more: true,
         icon: "📰",
         adminOnly: true,
       },
-      { label: "Public Claims", labelKey: "publicClaims", href: "/claims", icon: "📜" },
+      { label: "Public Claims", labelKey: "publicClaims", href: "/claims", more: true, icon: "📜" },
       {
         label: "Compliance & Certifications",
         labelKey: "complianceCertifications",
         href: "/education/compliance",
+        more: true,
         icon: "✅",
       },
       {
         label: "Market Landscape",
         labelKey: "marketLandscape",
         href: "/admin/competitor-pricing",
+        more: true,
         icon: "📊",
       },
       // Reports
-      { label: "Weekly Summary", labelKey: "weeklySummary", href: "/reports", icon: "📈" },
+      {
+        label: "Weekly Summary",
+        labelKey: "weeklySummary",
+        href: "/reports",
+        more: true,
+        icon: "📈",
+      },
       {
         label: "Weekly Exec Review",
         labelKey: "weeklyExecReview",
@@ -532,7 +608,13 @@ export const MODULES: ModuleDef[] = [
         icon: "📊",
         adminOnly: true,
       },
-      { label: "FUZE FAQ", labelKey: "fuzeAiFaq", href: "/brand-portal/chat", icon: "💬" },
+      {
+        label: "FUZE FAQ",
+        labelKey: "fuzeAiFaq",
+        href: "/brand-portal/chat",
+        more: true,
+        icon: "💬",
+      },
     ],
   },
 
@@ -549,11 +631,13 @@ export const MODULES: ModuleDef[] = [
     items: [
       { label: "My Profile", labelKey: "myProfile", href: "/settings/profile", icon: "👤" },
       { label: "Notifications", labelKey: "notifications", href: "/notifications", icon: "🔔" },
+      { label: "Usage", href: "/admin/usage", icon: "📈", adminOnly: true },
       { label: "User Management", labelKey: "userManagement", href: "/settings/users", icon: "👥" },
       {
         label: "Suspect Email Typos",
         labelKey: "suspectEmailTypos",
         href: "/admin/users/suspect-email-typos",
+        more: true,
         icon: "📧",
         badgeKey: "suspectEmailTypos",
         adminOnly: true,
@@ -569,18 +653,21 @@ export const MODULES: ModuleDef[] = [
         label: "Availability Settings",
         labelKey: "availabilitySettings",
         href: "/settings/availability",
+        more: true,
         icon: "⏰",
       },
       {
         label: "Exchange Rates",
         labelKey: "exchangeRates",
         href: "/settings/exchange-rates",
+        more: true,
         icon: "💱",
       },
       {
         label: "Email Templates",
         labelKey: "emailTemplates",
         href: "/settings/email-templates",
+        more: true,
         icon: "✉️",
       },
       { label: "Audit Log", labelKey: "auditLog", href: "/settings/audit-log", icon: "📜" },

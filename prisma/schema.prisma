@@ -323,6 +323,13 @@ model User {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
+  // Usage tracking (Dec 2026): stamped by /api/auth/login and /api/usage.
+  lastLoginAt DateTime?
+  lastSeenAt  DateTime?
+  // Which job's home page this person lands on: sales | lab | operations |
+  // executive | admin. Null = pick from the role.
+  homeJob     String?
+
   @@index([role])
   @@index([email])
 }
@@ -5042,4 +5049,18 @@ model HelpRequest {
   @@index([requesterId, status])
   @@index([entityType, entityId])
   @@index([status, dueAt])
+}
+
+/// One row per sign-in and per page opened. Feeds /admin/usage: who used
+/// Atlas, how many days this week, and which areas. Not written while an
+/// admin is using View As.
+model UsageEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  kind      String // LOGIN | VIEW
+  path      String?
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+  @@index([createdAt])
 }
