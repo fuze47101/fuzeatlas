@@ -108,9 +108,7 @@ export default function DistributorTestRequestPage() {
       !newFabric.construction &&
       !newFabric.color
     ) {
-      setError(
-        "Provide at least one identifier — customer ref, code, construction, or color",
-      );
+      setError("Provide at least one identifier — customer ref, code, construction, or color");
       return;
     }
     setCreatingFabric(true);
@@ -136,8 +134,7 @@ export default function DistributorTestRequestPage() {
         setError(j.error || `HTTP ${res.status}`);
         return;
       }
-      const factoryName =
-        factoryOptions.find((f) => f.id === newFabric.factoryId)?.name || null;
+      const factoryName = factoryOptions.find((f) => f.id === newFabric.factoryId)?.name || null;
       setSelectedFabric({
         id: j.fabric.id,
         fuzeNumber: j.fabric.fuzeNumber ?? null,
@@ -336,9 +333,7 @@ export default function DistributorTestRequestPage() {
         {showNewFabric && (
           <div className="mb-4 p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
             <div className="flex items-center justify-between mb-3">
-              <h3 className="font-bold text-emerald-900 text-sm">
-                Onboard fabric for a mill
-              </h3>
+              <h3 className="font-bold text-emerald-900 text-sm">Onboard fabric for a mill</h3>
               <button
                 onClick={() => setShowNewFabric(false)}
                 className="text-xs text-slate-500 hover:text-slate-800 underline"
@@ -347,9 +342,8 @@ export default function DistributorTestRequestPage() {
               </button>
             </div>
             <p className="text-[11px] text-emerald-800 mb-3">
-              Use this for mills that haven't done a formal submission yet.
-              The fabric is stamped to both the mill and your distributor
-              account so it shows up everywhere it should.
+              Use this for mills that haven't done a formal submission yet. The fabric is stamped to
+              both the mill and your distributor account so it shows up everywhere it should.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="sm:col-span-2">
@@ -358,9 +352,7 @@ export default function DistributorTestRequestPage() {
                 </label>
                 <select
                   value={newFabric.factoryId}
-                  onChange={(e) =>
-                    setNewFabric({ ...newFabric, factoryId: e.target.value })
-                  }
+                  onChange={(e) => setNewFabric({ ...newFabric, factoryId: e.target.value })}
                   className="w-full px-3 py-2 border border-slate-300 rounded text-sm bg-white"
                 >
                   <option value="">Choose a mill…</option>
@@ -373,6 +365,16 @@ export default function DistributorTestRequestPage() {
                       </option>
                     ))}
                 </select>
+                <p className="mt-1 text-[11px] text-slate-500">
+                  Mill not listed?{" "}
+                  <Link
+                    href="/distributor-portal/factories"
+                    className="font-semibold text-[#00b4c3] underline"
+                  >
+                    Add it to your Factory Roster
+                  </Link>{" "}
+                  first, then come back.
+                </p>
               </div>
               <NewFabricField
                 label="Customer ref"
@@ -416,9 +418,7 @@ export default function DistributorTestRequestPage() {
                 </label>
                 <select
                   value={newFabric.fabricCategory}
-                  onChange={(e) =>
-                    setNewFabric({ ...newFabric, fabricCategory: e.target.value })
-                  }
+                  onChange={(e) => setNewFabric({ ...newFabric, fabricCategory: e.target.value })}
                   className="w-full px-3 py-2 border border-slate-300 rounded text-sm bg-white"
                 >
                   <option value="">—</option>
@@ -502,7 +502,10 @@ export default function DistributorTestRequestPage() {
             {factoryOptions.length > 0 && (
               <div className="mb-3">
                 <label className="block text-xs font-semibold text-slate-700 mb-1">
-                  Step 1 — Pick a factory <span className="text-slate-400 font-normal">(optional, narrows the fabric list)</span>
+                  Step 1 — Pick a factory{" "}
+                  <span className="text-slate-400 font-normal">
+                    (optional, narrows the fabric list)
+                  </span>
                 </label>
                 <select
                   value={factoryFilter}
@@ -543,8 +546,7 @@ export default function DistributorTestRequestPage() {
                 <span className="text-[#00b4c3] font-normal">
                   {" "}
                   · filtered to{" "}
-                  {factoryOptions.find((f) => f.id === factoryFilter)?.name ||
-                    "factory"}
+                  {factoryOptions.find((f) => f.id === factoryFilter)?.name || "factory"}
                 </span>
               )}
             </label>

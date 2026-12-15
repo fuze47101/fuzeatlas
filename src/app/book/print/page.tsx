@@ -182,7 +182,8 @@ function OneBook({ userId }: { userId: string }) {
           })}
           <div>
             {primary.length} accounts · {primary.filter((a) => a.checkedInThisWeek).length} touched
-            this week · {primary.filter((a) => a.attention === "red").length} cold
+            in the last 10 business days · {primary.filter((a) => a.attention === "red").length}{" "}
+            cold
           </div>
         </div>
       </div>
@@ -281,7 +282,7 @@ function MasterReport() {
           <tr className="border-b-2 border-slate-800 text-left text-[9px] uppercase tracking-wide text-slate-500">
             <th className="py-1 pr-2">Owner</th>
             <th className="py-1 pr-2 text-right">Accounts</th>
-            <th className="py-1 pr-2 text-right">Touched this week</th>
+            <th className="py-1 pr-2 text-right">Touched (10 business days)</th>
             <th className="py-1 text-right">Cold (4+ weeks)</th>
           </tr>
         </thead>
@@ -313,7 +314,8 @@ function MasterReport() {
             <span className="text-base font-bold">{o.name}</span>
             <span className="text-[10px] text-slate-500">
               {o.accounts.length} accounts · {o.accounts.filter((a) => a.checkedInThisWeek).length}{" "}
-              touched this week · {o.accounts.filter((a) => a.attention === "red").length} cold
+              touched in the last 10 business days ·{" "}
+              {o.accounts.filter((a) => a.attention === "red").length} cold
             </span>
           </h2>
           <BookTable list={[...o.accounts].sort((a, b) => a.name.localeCompare(b.name))} />

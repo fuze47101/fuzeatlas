@@ -29,7 +29,12 @@ export type ModuleItem = {
   label: string;
   href: string;
   icon?: string;
-  badgeKey?: "testRequests" | "accessRequests" | "suspectEmailTypos" | "openActionItems";
+  badgeKey?:
+    | "testRequests"
+    | "accessRequests"
+    | "suspectEmailTypos"
+    | "openActionItems"
+    | "pendingReports";
   adminOnly?: boolean;
   hideInCard?: boolean;
   // Phase 16 i18n — points into t.modules[labelKey] for translation.
@@ -279,6 +284,13 @@ export const MODULES: ModuleDef[] = [
         labelKey: "ongoingTests",
         href: "/admin/ongoing-tests",
         icon: "🔬",
+      },
+      {
+        label: "Reports to Import",
+        href: "/admin/pending-reports",
+        icon: "📥",
+        adminOnly: true,
+        badgeKey: "pendingReports",
       },
       {
         label: "Sample Trials",

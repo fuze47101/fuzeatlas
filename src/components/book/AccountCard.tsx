@@ -46,6 +46,7 @@ export default function AccountCard({
   team,
   onClose,
   onCheckedIn,
+  onAdvance,
   meId,
   bookOwnerId,
 }: {
@@ -53,6 +54,8 @@ export default function AccountCard({
   team: TeamUser[];
   onClose: () => void;
   onCheckedIn: () => void;
+  /** After a check-in is saved: move straight to the next account (or close). */
+  onAdvance?: () => void;
   meId?: string;
   /** whose book this card was opened from — the "from" side of a handover */
   bookOwnerId?: string;
@@ -282,8 +285,11 @@ export default function AccountCard({
                   team={team}
                   compact
                   onDone={() => {
-                    setDone(true);
                     onCheckedIn();
+                    // In the book the card does not linger on a "saved" screen:
+                    // it moves to the next account still waiting, or closes.
+                    if (onAdvance) onAdvance();
+                    else setDone(true);
                   }}
                 />
               </>

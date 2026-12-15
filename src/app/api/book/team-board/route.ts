@@ -16,11 +16,43 @@ export async function GET(req: Request) {
   since.setUTCDate(since.getUTCDate() - 7 * (weeks - 1));
   const ownerIds = owners.map((o) => o.id);
 
+  // Distributor names and team leads, so the board can group salespeople under
+  // their distributor and a manager can see (and set) who leads each team.
+  const distIds = [...new Set(owners.map((o) => o.distributorId).filter(Boolean))] as string[];
+  const [distRows, leadRows] = await Promise.all([
+    distIds.length
+      ? prisma.distributor.findMany({
+          where: { id: { in: distIds } },
+          select: { id: true, name: true },
+        })
+      : [],
+    distIds.length
+      ? prisma.entityManager.findMany({
+          where: {
+            entityType: "DISTRIBUTOR",
+            role: "DISTRIBUTOR_LEAD",
+            entityId: { in: distIds },
+            userId: { in: ownerIds },
+          },
+          select: { userId: true, entityId: true },
+        })
+      : [],
+  ]);
+  const distName = new Map(distRows.map((d) => [d.id, d.name]));
+  const leadKeys = new Set(leadRows.map((r) => `${r.userId}:${r.entityId}`));
+
   const people = await Promise.all(
     owners.map(async (o) => {
       const book = await getBook(o.id);
       return {
-        user: { id: o.id, name: o.name, role: o.role, distributorId: o.distributorId },
+        user: {
+          id: o.id,
+          name: o.name,
+          role: o.role,
+          distributorId: o.distributorId,
+          distributorName: o.distributorId ? distName.get(o.distributorId) || null : null,
+          teamLead: !!o.distributorId && leadKeys.has(`${o.id}:${o.distributorId}`),
+        },
         total: book.length,
         touched: book.filter((a) => a.checkedInThisWeek).length,
         cold: book.filter((a) => a.attention === "red").length,
@@ -81,8 +113,20 @@ export async function GET(req: Request) {
     entityName: names[`${x.entityType}:${x.entityId}`] || x.entityId,
   });
 
+  // A distributor lead sees their own company's book: name it, and list every
+  // salesperson (the lead included) even before they hold an account.
+  const distributor =
+    !MANAGER_ROLES.includes(user.role) && user.distributorId
+      ? await prisma.distributor.findUnique({
+          where: { id: user.distributorId },
+          select: { id: true, name: true },
+        })
+      : null;
+
   return NextResponse.json({
     weekOf: mondayOf(new Date()),
+    distributor,
+    canSetLeads: MANAGER_ROLES.includes(user.role),
     people,
     supers: supers.map(nm),
     help: helpOpen.map(nm),

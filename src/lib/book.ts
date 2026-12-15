@@ -51,6 +51,26 @@ export function fridayOf(d: Date): Date {
   return x;
 }
 
+/** How long a touch keeps an account green: 10 business days. */
+export const TOUCH_WINDOW_BUSINESS_DAYS = 10;
+
+/**
+ * Start of the touch window: 00:00 UTC on the day that is
+ * TOUCH_WINDOW_BUSINESS_DAYS weekdays before `now`. An account touched on or
+ * after this reads as touched. There is no weekly cut-off: a touch made on a
+ * Tuesday stays on the board through the next two Monday reviews.
+ */
+export function touchWindowStart(now: Date, businessDays = TOUCH_WINDOW_BUSINESS_DAYS): Date {
+  const x = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  let left = businessDays;
+  while (left > 0) {
+    x.setUTCDate(x.getUTCDate() - 1);
+    const dow = x.getUTCDay();
+    if (dow !== 0 && dow !== 6) left--;
+  }
+  return x;
+}
+
 /** The Friday 23:59 UTC that ends the week of `weekOf` + `weeks` ahead. */
 export function fridayAfter(weekOf: Date, weeks = 1): Date {
   const f = new Date(weekOf);
@@ -82,6 +102,8 @@ export interface BookAccount {
   /** consecutive weeks of NONE (or nothing) since the last real touch */
   silentWeeks: number;
   checkedInThisWeek: boolean;
+  /** a written touch (UPDATE/SUPER/HELP) in the touch window — "No Update" does not count */
+  updatedThisWeek: boolean;
   openHelp: number;
   attention: "ok" | "amber" | "red";
 }
@@ -171,7 +193,7 @@ export async function ownedEntityKeys(
         entityType: { in: ["BRAND", "FACTORY", "DISTRIBUTOR"] },
         ...(opts.includeSupport ? {} : { isPrimary: true }),
       },
-      select: { entityType: true, entityId: true, isPrimary: true },
+      select: { entityType: true, entityId: true, isPrimary: true, role: true },
     }),
     // Legacy claims count only once a brand is past LEAD — a LEAD enters a book when someone adds it on purpose.
     prisma.brand.findMany({
@@ -185,6 +207,10 @@ export async function ownedEntityKeys(
   ]);
   const map = new Map<string, { entityType: EntityType; entityId: string; isPrimary: boolean }>();
   for (const r of em) {
+    // A non-primary DISTRIBUTOR_LEAD row marks someone as the lead of their own
+    // distributor's team (it is what lets them open their salespeople's books).
+    // It is not an account they work, so it stays out of their book.
+    if (r.entityType === "DISTRIBUTOR" && !r.isPrimary && r.role === "DISTRIBUTOR_LEAD") continue;
     const k = `${r.entityType}:${r.entityId}`;
     const prev = map.get(k);
     map.set(k, {
@@ -229,7 +255,8 @@ export async function getBook(
   const keys = await ownedEntityKeys(userId, opts);
   if (!keys.length) return [];
   const thisWeek = mondayOf(now);
-  const cycleStart = fridayOf(now).getTime();
+  // Touched = checked in within the last 10 business days (rolling, no Friday reset).
+  const cycleStart = touchWindowStart(now).getTime();
 
   const brandIds = keys.filter((k) => k.entityType === "BRAND").map((k) => k.entityId);
   const factoryIds = keys.filter((k) => k.entityType === "FACTORY").map((k) => k.entityId);
@@ -396,6 +423,7 @@ export async function getBook(
       nextStepAt: withNext?.nextStepAt || null,
       silentWeeks,
       checkedInThisWeek: !!last && new Date(last.createdAt).getTime() >= cycleStart,
+      updatedThisWeek: !!lastReal && new Date(lastReal.createdAt).getTime() >= cycleStart,
       openHelp: helpMap.get(key) || 0,
       attention: silentWeeks >= 4 ? "red" : silentWeeks >= 2 ? "amber" : "ok",
     });

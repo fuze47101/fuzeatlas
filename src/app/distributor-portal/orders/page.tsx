@@ -17,7 +17,10 @@ const STATUS_COLORS: Record<string, { bg: string; text: string; label: string }>
   CANCELLED: { bg: "bg-red-100", text: "text-red-700", label: "Cancelled" },
 };
 
-const UNIT_META: Record<string, { label: string; liters: number; desc: string; icon: string; orderTypes: string[] }> = {
+const UNIT_META: Record<
+  string,
+  { label: string; liters: number; desc: string; icon: string; orderTypes: string[] }
+> = {
   // Sample sizes — for SAMPLE orders only. Decanted from carboy supply
   // at SLC HQ. Andrew added these so factories testing FUZE for new
   // accounts don't have to commit to a full 19L carboy.
@@ -457,8 +460,8 @@ export default function DistributorOrdersPage() {
                 </button>
               </div>
               <p className="text-sm text-slate-500 mt-1">
-                Record an order a factory has placed with you. The factory
-                is the buyer; you fulfill from your warehouse stock. Use{" "}
+                Record an order a factory has placed with you. The factory is the buyer; you fulfill
+                from your warehouse stock. Use{" "}
                 <a
                   href="/distributor-portal/restock"
                   className="text-[#00b4c3] underline font-semibold"
@@ -474,8 +477,8 @@ export default function DistributorOrdersPage() {
                 <div className="p-3 bg-cyan-50 border border-cyan-200 rounded-lg flex items-start justify-between gap-3">
                   <div className="text-xs text-slate-700">
                     <p className="font-semibold text-cyan-900">
-                      Pre-filled from your last {orderDefaults.lastOrderCount}{" "}
-                      order{orderDefaults.lastOrderCount === 1 ? "" : "s"}
+                      Pre-filled from your last {orderDefaults.lastOrderCount} order
+                      {orderDefaults.lastOrderCount === 1 ? "" : "s"}
                     </p>
                     <p className="mt-0.5 text-slate-600">
                       Suggested{" "}
@@ -544,8 +547,15 @@ export default function DistributorOrdersPage() {
                     empty dropdown the user can't act on. */}
                 {!factoryLoadError && factories.length === 0 ? (
                   <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 px-3 py-3 text-sm text-slate-600">
-                    No factories available to order from. This usually means your account hasn't
-                    been linked to a distributor yet — please contact your Atlas admin.
+                    No factories available to order from. Add your customer on the{" "}
+                    <a
+                      href="/distributor-portal/factories"
+                      className="font-semibold text-[#00b4c3] underline"
+                    >
+                      Factory Roster
+                    </a>{" "}
+                    page. If that page is empty too, your account is not linked to a distributor yet
+                    — please contact your Atlas admin.
                   </div>
                 ) : (
                   <select
@@ -612,8 +622,7 @@ export default function DistributorOrdersPage() {
                         // sensible default for that type so the user
                         // doesn't get stuck with GAYLORD selected on a
                         // SAMPLE order (or 500mL on a PRODUCTION order).
-                        const nextDefault =
-                          t.value === "SAMPLE" ? "SAMPLE_1L" : "GAYLORD";
+                        const nextDefault = t.value === "SAMPLE" ? "SAMPLE_1L" : "GAYLORD";
                         setCreateForm({
                           ...createForm,
                           orderType: t.value,
@@ -640,9 +649,8 @@ export default function DistributorOrdersPage() {
                 </label>
                 {createForm.orderType === "SAMPLE" && (
                   <p className="text-xs text-slate-500 mb-2">
-                    Sample sizes ship from carboy supply at SLC HQ. Pick
-                    a small volume for bench/lab trials, or a full
-                    carboy if you need standard packaging.
+                    Sample sizes ship from carboy supply at SLC HQ. Pick a small volume for
+                    bench/lab trials, or a full carboy if you need standard packaging.
                   </p>
                 )}
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-3">
@@ -687,27 +695,26 @@ export default function DistributorOrdersPage() {
                         <span className="text-sm text-slate-500">
                           ·{" "}
                           {createVolumeLiters < 19 ? (
-                            <strong>
-                              {(createVolumeLiters * 1000).toLocaleString()} mL
-                            </strong>
+                            <strong>{(createVolumeLiters * 1000).toLocaleString()} mL</strong>
                           ) : (
                             <>
-                              <strong>{createVolumeLiters.toLocaleString()}L</strong>{" "}
-                              ({createBottles} bottles)
+                              <strong>{createVolumeLiters.toLocaleString()}L</strong> (
+                              {createBottles} bottles)
                             </>
                           )}
                         </span>
                       )}
                     </div>
                     <p className="text-[11px] text-slate-400 mt-1">
-                      Order any specific volume — not bound to carboy
-                      multiples. Decanted to suit when not a 19L round
-                      number.
+                      Order any specific volume — not bound to carboy multiples. Decanted to suit
+                      when not a 19L round number.
                     </p>
                   </div>
                 ) : (
                   <div>
-                    <label className="block text-xs font-medium text-slate-500 mb-1">Quantity</label>
+                    <label className="block text-xs font-medium text-slate-500 mb-1">
+                      Quantity
+                    </label>
                     <div className="flex items-center gap-3">
                       <input
                         type="number"

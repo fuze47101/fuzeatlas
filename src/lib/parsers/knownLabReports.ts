@@ -1,0 +1,262 @@
+/**
+ * Parsers for lab report layouts FUZE receives often enough to read exactly.
+ *
+ * The generic regex parser in /api/tests/upload scores these reports low
+ * (no "ICP" keyword on the Formosa sheet, values on their own lines), so they
+ * were stored and never became test records. Each parser here keys on the
+ * lab's own letterhead and reads the fixed fields of that lab's template.
+ *
+ * Input is the text pdf-parse extracts. Output matches the shape the upload
+ * route already returns as `parsed`, plus `meta` with the client-supplied
+ * details (applicant, fabric code, color) a reviewer needs to assign the
+ * report to a brand, mill and fabric.
+ */
+
+export interface KnownLabSample {
+  sampleNo: string | null;
+  name: string | null;
+  ag: number | null;
+  agRaw: string | null;
+  au: number | null;
+  auRaw: string | null;
+}
+
+export interface KnownLabParse {
+  parser: "formosa-fpc" | "shanghai-wjzc";
+  testType: "ICP";
+  testReportNumber: string | null;
+  labName: string;
+  testDate: string | null;
+  testMethodStd: string | null;
+  fabricInfo: string | null;
+  washCount: number | null;
+  organisms: { name: string; result: string; reduction: number | null }[];
+  icpResults: { metal: string; value: number | null; unit: string }[];
+  fungalResult: null;
+  odorResult: null;
+  overallPass: null;
+  confidence: number;
+  rawText: string;
+  warnings: string[];
+  meta: {
+    applicant?: string | null;
+    fabricCode?: string | null;
+    sampleColor?: string | null;
+    sampleId?: string | null;
+    testNumber?: string | null;
+    notDetected?: boolean;
+    samples?: KnownLabSample[];
+  };
+}
+
+const clean = (s: string | null | undefined) => (s || "").replace(/\s+/g, " ").trim() || null;
+
+function isoDate(y: string, m: string, d: string): string {
+  return `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`;
+}
+
+function firstDate(text: string, label: RegExp): string | null {
+  const m = text.match(
+    new RegExp(label.source + "\\s*[:：]?\\s*(\\d{4})[./-](\\d{1,2})[./-](\\d{1,2})", "i"),
+  );
+  return m ? isoDate(m[1], m[2], m[3]) : null;
+}
+
+/** "16.4" → 16.4 · "N.D." / "ND" / "<0.1" → null with notDetected. */
+function readAmount(raw: string | null): { value: number | null; notDetected: boolean } {
+  const s = (raw || "").trim();
+  if (!s) return { value: null, notDetected: false };
+  if (/^n\.?\s?d\.?$/i.test(s) || /^[<＜]/.test(s) || /not\s+detected/i.test(s))
+    return { value: null, notDetected: true };
+  const n = parseFloat(s.replace(/,/g, ""));
+  return { value: Number.isFinite(n) ? n : null, notDetected: false };
+}
+
+function score(fields: (string | number | null | undefined)[]): number {
+  const got = fields.filter((f) => f !== null && f !== undefined && f !== "").length;
+  return Math.round((got / fields.length) * 100);
+}
+
+/* ── Formosa Plastics Corporation — FPC Testing Center (Taiwan) ───────── */
+
+export function isFormosaFpcReport(text: string): boolean {
+  return /Formosa Plastics Corporation/i.test(text) && /FPC Testing Center/i.test(text);
+}
+
+export function parseFormosaFpc(text: string): KnownLabParse {
+  const warnings: string[] = [];
+  const reportNo = clean(text.match(/Report No\.?\s*[:：]\s*([A-Z0-9][\w-]+)/i)?.[1]);
+  const testDate = firstDate(text, /Test Date/) || firstDate(text, /Report Date/);
+  const applicant = clean(text.match(/Applicant\s*[:：]\s*(.+?)\s*$/im)?.[1]);
+  const fabricCode = clean(text.match(/Fabric Code\s*[:：]\s*(.+?)\s*$/im)?.[1]);
+  const sampleColor = clean(
+    text.match(/Sample Color\s*[:：]\s*(.*?)(?:\s{2,}|\s*Test Number|\s*$)/im)?.[1],
+  );
+  const testNumber = clean(text.match(/Test Number\s*[:：]\s*(\S+)/i)?.[1]);
+  const sampleId = clean(text.match(/Sample ID\s*[:：]\s*(\S+)/i)?.[1]);
+  const method = clean(text.match(/\((NIEA\s*[\w.]+)\)/i)?.[1]);
+
+  // "1 Total Silver (Ag) \n General Guidelines… \n (NIEA M103.02C) \n 16.4 - \n"
+  const agRaw =
+    clean(
+      text.match(
+        /Total Silver\s*\(Ag\)[\s\S]{0,240}?\(NIEA[^)]*\)\s*\n\s*(N\.?\s?D\.?|Not Detected|[<＜]?\s*[\d,]+(?:\.\d+)?)/i,
+      )?.[1],
+    ) ||
+    clean(
+      text.match(
+        /Total Silver\s*\(Ag\)[^\n]*\n(?:[^\n]*\n){0,3}?\s*([<＜]?\s*[\d,]+(?:\.\d+)?)\s*(?:-|\d)/i,
+      )?.[1],
+    );
+  const { value, notDetected } = readAmount(agRaw);
+  if (!agRaw)
+    warnings.push("Could not read the Total Silver (Ag) result. Enter it from the report.");
+  if (notDetected)
+    warnings.push(`Silver reported as "${agRaw}" (not detected). Enter the value to record.`);
+
+  const fabricInfo =
+    [
+      fabricCode ? `Fabric code ${fabricCode}` : null,
+      sampleColor ? `Color ${sampleColor}` : null,
+      applicant ? `Applicant ${applicant}` : null,
+      testNumber ? `Test no. ${testNumber}` : null,
+      sampleId ? `Sample ID ${sampleId}` : null,
+    ]
+      .filter(Boolean)
+      .join(" · ") || null;
+
+  return {
+    parser: "formosa-fpc",
+    testType: "ICP",
+    testReportNumber: reportNo,
+    // Must equal the Lab row name in Atlas: /api/tests/confirm matches labs by
+    // exact name and would otherwise create a second lab.
+    labName: "Formosa plastics corporation",
+    testDate,
+    testMethodStd: method ? `ICP — ${method}` : "ICP",
+    fabricInfo,
+    washCount: null,
+    organisms: [],
+    icpResults: [{ metal: "Ag", value, unit: "ppm" }],
+    fungalResult: null,
+    odorResult: null,
+    overallPass: null,
+    confidence: score([reportNo, testDate, method, value, fabricCode]),
+    rawText: text,
+    warnings,
+    meta: { applicant, fabricCode, sampleColor, sampleId, testNumber, notDetected },
+  };
+}
+
+/* ── Shanghai Wei Jian Zhong Ce Testing Technology (VL reports) ───────── */
+// Some of these PDFs extract with every space dropped ("ReportNo.：VL2026-…"),
+// so each pattern tolerates missing whitespace.
+
+export function isShanghaiWjzcReport(text: string): boolean {
+  return /SHANGHAI\s*WEI\s*JIAN\s*ZHONG\s*CE\s*TESTING/i.test(text);
+}
+
+export function parseShanghaiWjzc(text: string): KnownLabParse {
+  const warnings: string[] = [];
+  const reportNo = clean(text.match(/Report\s*No\.?\s*[:：]\s*(VL[\w-]+)/i)?.[1]);
+  const testDate = firstDate(text, /Report\s*Date/) || firstDate(text, /Sample\s*Receiving\s*Date/);
+  const applicant = clean(text.match(/Client\s*Name[ \t]*\n?[ \t]*(.+?)\s*\n/i)?.[1]);
+  const methodRaw = clean(text.match(/Testing\s*Method\s*(.+?)\s*\n/i)?.[1]);
+  const method = methodRaw && /ICP-?MS/i.test(methodRaw) ? "ICP-MS" : methodRaw;
+
+  // Sample table: "VL2026-000172-001 001 \n CRA-7718 / 88% POLY… \n SPAN KNIT…"
+  const samples: KnownLabSample[] = [];
+  const block = text.match(/Sample\s*Name\s*\n([\s\S]*?)\n\s*Test\s*Results/i)?.[1] || "";
+  const parts = block.split(/(VL\d{4}-\d+-\d{3})\s*(\d{3})/);
+  for (let i = 1; i + 2 <= parts.length; i += 3) {
+    samples.push({
+      sampleNo: parts[i] || null,
+      name: clean(parts[i + 2]),
+      ag: null,
+      agRaw: null,
+      au: null,
+      auRaw: null,
+    });
+  }
+
+  // Results: "Testing Item 001 [002 …] Unit \n Ag 0.47 [0.52 …] mg/kg" — the
+  // metal is silver (Ag) on textiles and gold (Au) on down.
+  let found = 0;
+  for (const m of text.matchAll(
+    /^[ \t]*(Ag|Au)[ \t]*(.+?)[ \t]*(mg\/kg|ppm|μg\/g|ug\/g)[ \t]*$/gim,
+  )) {
+    const metal = m[1].toLowerCase() === "au" ? "au" : "ag";
+    const vals = m[2].trim().split(/\s+/);
+    if (samples.length > 1 && vals.length !== samples.length)
+      warnings.push(
+        `Read ${vals.length} ${m[1]} value(s) for ${samples.length} samples. Check each against the report.`,
+      );
+    vals.forEach((raw, i) => {
+      if (!samples[i])
+        samples[i] = { sampleNo: null, name: null, ag: null, agRaw: null, au: null, auRaw: null };
+      const { value } = readAmount(raw);
+      if (metal === "ag") {
+        samples[i].ag = value;
+        samples[i].agRaw = raw;
+      } else {
+        samples[i].au = value;
+        samples[i].auRaw = raw;
+      }
+      found++;
+    });
+  }
+  const first = samples[0] || null;
+  const notDetected =
+    readAmount(first?.agRaw || null).notDetected || readAmount(first?.auRaw || null).notDetected;
+  if (!found) warnings.push("Could not read the Ag or Au result. Enter it from the report.");
+  if (notDetected)
+    warnings.push("A result is reported as not detected. Enter the value to record.");
+  if (samples.length > 1)
+    warnings.push(
+      `This report covers ${samples.length} samples. The first is filled in; record the others as separate tests.`,
+    );
+
+  const icpResults: { metal: string; value: number | null; unit: string }[] = [];
+  if (first?.agRaw != null) icpResults.push({ metal: "Ag", value: first.ag, unit: "ppm" });
+  if (first?.auRaw != null) icpResults.push({ metal: "Au", value: first.au, unit: "ppm" });
+
+  const fabricInfo =
+    [first?.name ? `Sample ${first.name}` : null, applicant ? `Client ${applicant}` : null]
+      .filter(Boolean)
+      .join(" · ") || null;
+
+  return {
+    parser: "shanghai-wjzc",
+    testType: "ICP",
+    testReportNumber: reportNo,
+    // Must equal the Lab row name in Atlas (see the Formosa note above).
+    labName: "Shanghai Wei Jian Zhong Ce Testing Technology CO., Ltd",
+    testDate,
+    testMethodStd: method || "ICP-MS",
+    fabricInfo,
+    washCount: null,
+    organisms: [],
+    icpResults,
+    fungalResult: null,
+    odorResult: null,
+    overallPass: null,
+    confidence: score([reportNo, testDate, method, first?.ag ?? first?.au ?? null, first?.name]),
+    rawText: text,
+    warnings,
+    meta: {
+      applicant,
+      fabricCode: first?.name || null,
+      sampleId: first?.sampleNo || null,
+      notDetected,
+      samples,
+    },
+  };
+}
+
+/** Returns a parse when the text is one of the known lab layouts, else null. */
+export function parseKnownLabReport(text: string): KnownLabParse | null {
+  if (!text) return null;
+  if (isFormosaFpcReport(text)) return parseFormosaFpc(text);
+  if (isShanghaiWjzcReport(text)) return parseShanghaiWjzc(text);
+  return null;
+}

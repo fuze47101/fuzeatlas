@@ -20,6 +20,7 @@ export interface BookAccount {
   nextStepAt: string | null;
   silentWeeks: number;
   checkedInThisWeek: boolean;
+  updatedThisWeek?: boolean;
   openHelp: number;
   attention: "ok" | "amber" | "red";
 }

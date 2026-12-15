@@ -1,5 +1,5 @@
 "use client";
-import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState, useRef } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/AuthContext";
@@ -33,6 +33,9 @@ function MyBookInner() {
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<"all" | "todo" | "help" | "red" | "next" | "support">("all");
   const [open, setOpen] = useState<BookAccount | null>(null);
+  // Accounts checked in during this visit, so auto-advance never lands on one again
+  // before the reloaded list catches up.
+  const doneThisVisit = useRef<Set<string>>(new Set());
   const [busy, setBusy] = useState(false);
   const [adding, setAdding] = useState(false);
   // Move mode: tick accounts, pick a person, write one note, hand them all over.
@@ -152,6 +155,8 @@ function MyBookInner() {
       mine: mine.length,
       support: accounts.length - mine.length,
       todo: mine.filter((a) => !a.checkedInThisWeek).length,
+      touched: mine.filter((a) => a.checkedInThisWeek).length,
+      updated: mine.filter((a) => a.updatedThisWeek).length,
       red: mine.filter((a) => a.attention === "red").length,
       amber: mine.filter((a) => a.attention === "amber").length,
       helpForMe: help.filter((h) => h.assignee.id === ownerId && h.status !== "DONE").length,
@@ -197,6 +202,13 @@ function MyBookInner() {
             {counts.todo} {b.toTouch || "to touch this week"}
             {counts.red ? ` · ${counts.red} ${b.cold || "cold"}` : ""}
           </div>
+          {/* Week at a glance: the active book, and how much of it was touched this cycle. */}
+          <div className="mt-1 text-xs font-semibold text-slate-800">
+            {b.activeWorked || "Active accounts being worked"}: {counts.mine} ·{" "}
+            {b.touchedWeek || "Touched this week"}: {counts.touched} · {b.updatedWeek || "Updated"}:{" "}
+            {counts.updated} · {b.noUpdateWeek || "No update"}:{" "}
+            {Math.max(counts.touched - counts.updated, 0)}
+          </div>
         </div>
         <div className="flex items-center gap-2">
           {owners.length > 1 && (
@@ -215,7 +227,7 @@ function MyBookInner() {
               ))}
             </select>
           )}
-          {isManager && (
+          {(isManager || owners.length > 1) && (
             <Link
               href="/book/team"
               className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700"
@@ -465,6 +477,18 @@ function MyBookInner() {
           team={team}
           onClose={() => setOpen(null)}
           onCheckedIn={() => load(ownerId)}
+          onAdvance={() => {
+            // Saved: close this card and open the next account still waiting
+            // for this week's check-in, in list order. None left: just close.
+            const key = (x: BookAccount) => `${x.entityType}:${x.entityId}`;
+            doneThisVisit.current.add(key(open));
+            const i = list.findIndex((x) => key(x) === key(open));
+            const after = i >= 0 ? [...list.slice(i + 1), ...list.slice(0, i)] : list;
+            const next = after.find(
+              (x) => x.isPrimary && !x.checkedInThisWeek && !doneThisVisit.current.has(key(x)),
+            );
+            setOpen(next || null);
+          }}
           meId={user.id}
           bookOwnerId={ownerId || user.id}
         />

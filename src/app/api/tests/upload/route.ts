@@ -9,6 +9,15 @@ import { extractTestDataWithAIVision } from "@/lib/parsers/aiVisionExtractor";
 import type { AIExtractedTestData } from "@/lib/parsers/aiVisionExtractor";
 import { isS3Configured, downloadFromS3, getS3Bucket, getS3Region } from "@/lib/s3";
 import { uploadDocument } from "@/lib/upload";
+import { parseKnownLabReport } from "@/lib/parsers/knownLabReports";
+import {
+  PENDING_REPORT_WHERE,
+  buildParseSummary,
+  notifyReviewersOfUpload,
+  readDocumentBuffer,
+  saveParseSummary,
+} from "@/lib/pending-reports";
+import { keepAlive } from "@/lib/keep-alive";
 
 /* ── PDF text extraction (lightweight, no native deps) ────────── */
 async function extractPdfText(buffer: Buffer): Promise<string> {
@@ -528,61 +537,114 @@ export async function POST(req: Request) {
       key: string;
       url: string;
     } | null = null;
+    // Set when re-reading a stored report instead of taking a new upload.
+    let reread: {
+      id: string;
+      bucket: string | null;
+      key: string | null;
+      url: string | null;
+    } | null = null;
 
     if (isJsonBody) {
       // (A) Presigned-S3 path. File is already in S3; we read the
       // bytes back to parse, and skip the second upload to S3 since
       // the object key is the same one we'll record on Document.
       const body = await req.json().catch(() => ({}));
-      const key = String(body?.key || "").trim();
-      const filename = String(body?.filename || "").trim();
-      const fileSize = Number(body?.fileSize ?? 0);
-      const contentType = String(body?.contentType || "application/pdf").trim();
-      const bucket = String(body?.bucket || getS3Bucket()).trim();
 
-      if (!key || !filename) {
-        return NextResponse.json(
-          { ok: false, error: "key and filename are required in JSON body" },
-          { status: 400 },
-        );
-      }
-      if (contentType !== "application/pdf") {
-        return NextResponse.json(
-          { ok: false, error: "Only PDF files are accepted" },
-          { status: 400 },
-        );
-      }
-      if (Number.isFinite(fileSize) && fileSize > 25 * 1024 * 1024) {
-        return NextResponse.json(
-          { ok: false, error: "File too large (max 25MB)" },
-          { status: 400 },
-        );
-      }
-
-      let buffer: Buffer;
-      try {
-        buffer = await downloadFromS3(key);
-      } catch (e: any) {
-        return NextResponse.json(
-          {
-            ok: false,
-            error: `Could not retrieve uploaded file from S3 (key=${key}): ${e?.message || e}`,
+      // (C) Re-read a report that is already stored. The queue at
+      // /admin/pending-reports sends { documentId } so a reviewer gets the
+      // same parsed result and review form as a fresh upload, without a
+      // second Document row. Staff only; the report must still be waiting.
+      if (body?.documentId) {
+        if (!sessionUser || !["ADMIN", "EMPLOYEE"].includes(sessionUser.role)) {
+          return NextResponse.json({ ok: false, error: "Staff access required" }, { status: 403 });
+        }
+        const stored = await prisma.document.findFirst({
+          where: { id: String(body.documentId), ...PENDING_REPORT_WHERE },
+          select: {
+            id: true,
+            filename: true,
+            contentType: true,
+            bucket: true,
+            key: true,
+            url: true,
           },
-          { status: 502 },
-        );
-      }
+        });
+        if (!stored) {
+          return NextResponse.json(
+            {
+              ok: false,
+              error: "That report is no longer waiting. It may already be imported or dismissed.",
+            },
+            { status: 404 },
+          );
+        }
+        try {
+          const storedBuffer = await readDocumentBuffer(stored);
+          file = {
+            name: stored.filename || "report.pdf",
+            type: stored.contentType || "application/pdf",
+            size: storedBuffer.length,
+            buffer: storedBuffer,
+          };
+        } catch (e: any) {
+          return NextResponse.json(
+            { ok: false, error: `Could not open the stored file: ${e?.message || e}` },
+            { status: 502 },
+          );
+        }
+        reread = { id: stored.id, bucket: stored.bucket, key: stored.key, url: stored.url };
+      } else {
+        const key = String(body?.key || "").trim();
+        const filename = String(body?.filename || "").trim();
+        const fileSize = Number(body?.fileSize ?? 0);
+        const contentType = String(body?.contentType || "application/pdf").trim();
+        const bucket = String(body?.bucket || getS3Bucket()).trim();
 
-      file = {
-        name: filename,
-        type: contentType,
-        size: buffer.length,
-        buffer,
-      };
-      prefetchedS3 = {
-        bucket,
-        key,
-        url: `https://${bucket}.s3.${getS3Region()}.amazonaws.com/${key}`,
-      };
+        if (!key || !filename) {
+          return NextResponse.json(
+            { ok: false, error: "key and filename are required in JSON body" },
+            { status: 400 },
+          );
+        }
+        if (contentType !== "application/pdf") {
+          return NextResponse.json(
+            { ok: false, error: "Only PDF files are accepted" },
+            { status: 400 },
+          );
+        }
+        if (Number.isFinite(fileSize) && fileSize > 25 * 1024 * 1024) {
+          return NextResponse.json(
+            { ok: false, error: "File too large (max 25MB)" },
+            { status: 400 },
+          );
+        }
+
+        let buffer: Buffer;
+        try {
+          buffer = await downloadFromS3(key);
+        } catch (e: any) {
+          return NextResponse.json(
+            {
+              ok: false,
+              error: `Could not retrieve uploaded file from S3 (key=${key}): ${e?.message || e}`,
+            },
+            { status: 502 },
+          );
+        }
+
+        file = {
+          name: filename,
+          type: contentType,
+          size: buffer.length,
+          buffer,
+        };
+        prefetchedS3 = {
+          bucket,
+          key,
+          url: `https://${bucket}.s3.${getS3Region()}.amazonaws.com/${key}`,
+        };
+      }
     } else {
       // (B) Legacy multipart path — capped by Vercel at ~4.5 MB.
       let formData: FormData;
@@ -612,7 +674,10 @@ export async function POST(req: Request) {
       }
 
       if (rawFile.size > 25 * 1024 * 1024) {
-        return NextResponse.json({ ok: false, error: "File too large (max 25MB)" }, { status: 400 });
+        return NextResponse.json(
+          { ok: false, error: "File too large (max 25MB)" },
+          { status: 400 },
+        );
       }
 
       const arrayBuffer = await rawFile.arrayBuffer();
@@ -645,7 +710,9 @@ export async function POST(req: Request) {
     const uploaderFactoryId = (sessionUser as any)?.factoryId || null;
     const uploaderBrandId = (sessionUser as any)?.brandId || null;
     let document: any;
-    if (prefetchedS3) {
+    if (reread) {
+      document = reread;
+    } else if (prefetchedS3) {
       // Presigned-S3 path — file is already at prefetchedS3.key, so
       // skip the second uploadToS3() and just create the Document row
       // pointing at the existing object.
@@ -733,7 +800,7 @@ export async function POST(req: Request) {
     // D3 (Bureau Veritas) — always notify FUZE admins on any lab
     // upload, not only when the uploader has a labId. Lab managers
     // are still only pinged when a labId is present.
-    {
+    if (!reread) {
       const labRow = uploaderLabId
         ? await prisma.lab
             .findUnique({ where: { id: uploaderLabId }, select: { name: true } })
@@ -772,8 +839,9 @@ export async function POST(req: Request) {
             console.error("AI review failed (non-critical):", err);
           }
         } else {
-          // ── Other lab reports → use legacy flat parser
-          parsed = parseTestReport(pdfText);
+          // ── Labs whose layout we read exactly (Formosa FPC, Shanghai
+          // Wei Jian) → dedicated parser; everything else → flat parser.
+          parsed = parseKnownLabReport(pdfText) || parseTestReport(pdfText);
         }
       } catch (err: any) {
         parseError = `Report parsing failed: ${err.message}`;
@@ -858,46 +926,57 @@ export async function POST(req: Request) {
       existingTestIds = existingDocs.map((d) => d.testRunId).filter(Boolean) as string[];
     }
 
-    // Fire-and-forget admin notification for low-confidence uploads.
-    // Triggers if confidence is < 50, AI vision was used, or text
-    // extraction errored. Doesn't block the response — wrapped in
-    // void so the user gets their answer immediately.
+    // Keep what was read on the document, so the review queue at
+    // /admin/pending-reports can show it without opening the PDF again.
+    const parseSummary = buildParseSummary({ parsed, itsReport, parseError });
+    if (aiVision && parsed?.warnings?.[0]?.startsWith("Extracted via AI vision"))
+      parseSummary.parser = "ai-vision";
+    await saveParseSummary(document.id, parseSummary).catch((e) =>
+      console.error("[tests/upload] could not store the parse summary:", e),
+    );
+
+    // Tell the report reviewers. Every upload from outside FUZE staff (labs,
+    // distributors, mills, brands) is announced: those uploaders are told "an
+    // admin will review" and leave, and before Dec 2026 nobody was told.
+    // Staff uploads are announced only when the read was poor, since staff
+    // normally confirm on the spot; anything left behind is in the daily
+    // digest (/api/cron/pending-reports-digest).
     const notifyConfidence = parsed?.confidence ?? itsReport?.tests?.[0]?.confidence ?? 0;
-    const shouldNotify =
-      !!parseError || !!aiVision || (notifyConfidence < 50 && (parsed || itsReport));
-    if (shouldNotify) {
+    const poorRead =
+      !!parseError || !!aiVision || (notifyConfidence < 50 && !!(parsed || itsReport));
+    const uploaderIsStaff = ["ADMIN", "EMPLOYEE"].includes(sessionUser?.role || "");
+    if (!reread && (!uploaderIsStaff || poorRead)) {
       const reason = parseError
-        ? "PDF text extraction failed"
+        ? "The PDF text could not be extracted. Enter the values from the PDF."
         : aiVision
-          ? "AI vision used (image-based PDF)"
-          : `Parser confidence ${notifyConfidence}% — manual review needed`;
-      const appUrl =
-        process.env.NEXT_PUBLIC_APP_URL ||
-        (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://fuzeatlas.com");
-      const uploaderEmail = sessionUser?.email || null;
+          ? "Read with AI vision (image PDF). Check every value against the PDF."
+          : notifyConfidence < 50
+            ? `Only partly read (${Math.round(notifyConfidence)}%). Fill in the rest from the PDF.`
+            : null;
       const uploaderLabName = uploaderLabId
         ? await prisma.lab
             .findUnique({ where: { id: uploaderLabId }, select: { name: true } })
             .then((l) => l?.name || null)
             .catch(() => null)
         : null;
-      void notifyAdminOfPendingUpload({
-        documentId: document.id,
-        filename: file.name,
-        uploaderEmail,
-        uploaderLabName,
-        confidence: Math.round(notifyConfidence),
-        reason,
-        testType: parsed?.testType || itsReport?.tests?.[0]?.testMethod || null,
-        reportNumber: parsed?.testReportNumber || itsReport?.header?.reportNumber || null,
-        appUrl,
-      });
+      keepAlive(
+        notifyReviewersOfUpload({
+          documentId: document.id,
+          filename: file.name,
+          uploaderName: sessionUser?.name || null,
+          uploaderEmail: sessionUser?.email || null,
+          labName: uploaderLabName,
+          summary: parseSummary,
+          reason,
+        }),
+      );
     }
 
     return NextResponse.json({
       ok: true,
       documentId: document.id,
       filename: file.name,
+      reread: !!reread,
       sizeBytes: file.size,
       // Legacy flat result (for non-ITS reports)
       parsed: itsReport ? null : parsed,
@@ -930,63 +1009,5 @@ export async function POST(req: Request) {
   } catch (err: any) {
     console.error("Upload error:", err);
     return NextResponse.json({ ok: false, error: err.message }, { status: 500 });
-  }
-}
-
-/**
- * Async fire-and-forget admin notification for pending-review
- * uploads. Called after the upload returns OK (so the user
- * isn't waiting on Resend). Triggers when:
- *   - parser confidence is below 50, OR
- *   - AI vision was used as primary (image PDF), OR
- *   - parseError was non-null (text extraction failed entirely)
- *
- * Wrapped in a top-level try/catch so a failed email never breaks
- * the upload path. The handler that calls this should `void` it
- * — don't await.
- */
-async function notifyAdminOfPendingUpload(payload: {
-  documentId: string;
-  filename: string;
-  uploaderEmail: string | null;
-  uploaderLabName: string | null;
-  confidence: number;
-  reason: string;
-  testType: string | null;
-  reportNumber: string | null;
-  appUrl: string;
-}) {
-  try {
-    const { sendEmail } = await import("@/lib/email");
-    const adminEmails = (process.env.ADMIN_EMAILS || "andrew@fuze47.com")
-      .split(",")
-      .map((s) => s.trim())
-      .filter(Boolean);
-    if (adminEmails.length === 0) return;
-
-    const subject = `🔬 Pending review — ${payload.filename}`;
-    const reviewUrl = `${payload.appUrl}/tests/review`;
-    const html = `
-      <div style="font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 560px;">
-        <h2 style="margin: 0 0 8px; color: #0f172a;">Test report needs review</h2>
-        <p style="margin: 0 0 16px; color: #475569;">
-          Confidence too low for auto-confirmation. Please review and link to a brand/fabric.
-        </p>
-        <table style="border-collapse: collapse; width: 100%; font-size: 14px;">
-          <tr><td style="padding: 4px 8px; color: #64748b;">File</td><td style="padding: 4px 8px;"><strong>${payload.filename}</strong></td></tr>
-          <tr><td style="padding: 4px 8px; color: #64748b;">Uploaded by</td><td style="padding: 4px 8px;">${payload.uploaderEmail || "(unknown)"}${payload.uploaderLabName ? ` · ${payload.uploaderLabName}` : ""}</td></tr>
-          <tr><td style="padding: 4px 8px; color: #64748b;">Confidence</td><td style="padding: 4px 8px;"><strong>${payload.confidence}%</strong> — ${payload.reason}</td></tr>
-          ${payload.testType ? `<tr><td style="padding: 4px 8px; color: #64748b;">Test type</td><td style="padding: 4px 8px;">${payload.testType}</td></tr>` : ""}
-          ${payload.reportNumber ? `<tr><td style="padding: 4px 8px; color: #64748b;">Report #</td><td style="padding: 4px 8px;">${payload.reportNumber}</td></tr>` : ""}
-        </table>
-        <a href="${reviewUrl}" style="display: inline-block; margin-top: 16px; padding: 10px 18px; background: #00b4c3; color: white; text-decoration: none; border-radius: 6px; font-weight: bold;">Open review queue →</a>
-        <p style="margin-top: 16px; font-size: 12px; color: #94a3b8;">
-          Auto-sent from Atlas. Adjust recipients in <code>ADMIN_EMAILS</code> env var.
-        </p>
-      </div>
-    `;
-    await sendEmail({ to: adminEmails, subject, html });
-  } catch (e) {
-    console.error("notifyAdminOfPendingUpload failed:", e);
   }
 }

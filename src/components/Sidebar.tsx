@@ -175,8 +175,16 @@ export default function Sidebar() {
     testRequests: number;
     suspectEmailTypos: number;
     openActionItems: number;
+    pendingReports: number;
     total: number;
-  }>({ accessRequests: 0, testRequests: 0, suspectEmailTypos: 0, openActionItems: 0, total: 0 });
+  }>({
+    accessRequests: 0,
+    testRequests: 0,
+    suspectEmailTypos: 0,
+    openActionItems: 0,
+    pendingReports: 0,
+    total: 0,
+  });
 
   useEffect(() => {
     if (!isAdmin) return;
@@ -190,6 +198,7 @@ export default function Sidebar() {
               testRequests: d.testRequests || 0,
               suspectEmailTypos: d.suspectEmailTypos || 0,
               openActionItems: d.openActionItems || 0,
+              pendingReports: d.pendingReports || 0,
               total: d.total || 0,
             });
           }
@@ -440,6 +449,9 @@ export default function Sidebar() {
       {
         label: t.nav.groupDistributorPortal || "Distributor Portal",
         items: [
+          // The weekly account book. Until Dec 2026 distributor users could
+          // only reach it from the Friday email link, so they never saw it.
+          { href: "/book", label: "My Book", icon: "📒" },
           {
             href: "/distributor-portal/restock",
             label: "Restock from FUZE",
@@ -652,6 +664,7 @@ export default function Sidebar() {
       if (item.badgeKey === "accessRequests") return pendingCounts.accessRequests;
       if (item.badgeKey === "suspectEmailTypos") return pendingCounts.suspectEmailTypos;
       if (item.badgeKey === "openActionItems") return pendingCounts.openActionItems;
+      if (item.badgeKey === "pendingReports") return pendingCounts.pendingReports;
       return undefined;
     }
 

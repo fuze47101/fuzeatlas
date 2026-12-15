@@ -77,6 +77,16 @@ export default function TeamBoardPage() {
     loadAssign(assignFor);
     load();
   }
+  // FUZE managers: make a distributor's user the lead of that distributor's
+  // team (they can then open each of their salespeople's books), or undo it.
+  async function setLead(userId: string, lead: boolean) {
+    await fetch("/api/book/team-lead", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ userId, lead }),
+    });
+    load();
+  }
   async function helpAction(id: string, action: string) {
     await fetch(`/api/book/help/${id}`, {
       method: "POST",
@@ -92,7 +102,11 @@ export default function TeamBoardPage() {
     <div className="mx-auto max-w-5xl px-3 pb-24 pt-3 sm:px-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">{b.teamBoardTitle || "Team board"}</h1>
+          <h1 className="text-xl font-bold text-slate-900">
+            {data?.distributor?.name
+              ? `${data.distributor.name} · ${b.teamBook || "team book"}`
+              : b.teamBoardTitle || "Team board"}
+          </h1>
           <div className="text-xs text-slate-500">
             {b.weekOf || "Week of"} {data ? new Date(data.weekOf).toLocaleDateString() : "…"}
           </div>
@@ -144,16 +158,56 @@ export default function TeamBoardPage() {
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100">
+            {data?.distributor && data?.people?.length > 0 && (
+              <tr className="bg-slate-50">
+                <td className="px-3 py-2 font-bold text-slate-900">
+                  {data.distributor.name} · {b.everyone || "everyone"}
+                </td>
+                <td className="px-3 py-2 text-right font-bold">
+                  {data.people.reduce((s: number, p: any) => s + p.total, 0)}
+                </td>
+                <td className="px-3 py-2 text-right font-bold text-slate-700">
+                  {data.people.reduce((s: number, p: any) => s + p.touched, 0)}/
+                  {data.people.reduce((s: number, p: any) => s + p.total, 0)}
+                </td>
+                <td className="px-3 py-2 text-right text-slate-600">
+                  {data.people.reduce((s: number, p: any) => s + p.cold, 0)}
+                </td>
+                <td className="px-3 py-2 text-right">
+                  {data.people.reduce((s: number, p: any) => s + p.openHelp, 0) || ""}
+                </td>
+                <td className="px-3 py-2 text-right">
+                  <Link href="/book/print?all=1" className="text-xs text-sky-700 underline">
+                    {b.masterList || "Master list"}
+                  </Link>
+                </td>
+              </tr>
+            )}
             {data?.people
-              ?.filter((p: any) => p.total > 0)
+              ?.filter((p: any) => p.total > 0 || !!data?.distributor || !!p.user.distributorId)
               .map((p: any) => (
                 <tr key={p.user.id}>
                   <td className="px-3 py-2 font-semibold text-slate-800">
                     {p.user.name}
-                    {p.user.distributorId && (
-                      <span className="ml-1 rounded bg-slate-100 px-1 text-[10px] text-slate-500">
-                        dist
+                    {p.user.distributorId && !data?.distributor && (
+                      <span className="ml-1 rounded bg-slate-100 px-1 text-[10px] font-normal text-slate-500">
+                        {p.user.distributorName || "dist"}
                       </span>
+                    )}
+                    {p.user.teamLead && (
+                      <span className="ml-1 rounded bg-emerald-100 px-1 text-[10px] font-semibold text-emerald-700">
+                        {b.teamLead || "team lead"}
+                      </span>
+                    )}
+                    {data?.canSetLeads && p.user.distributorId && (
+                      <button
+                        onClick={() => setLead(p.user.id, !p.user.teamLead)}
+                        className="ml-2 text-[10px] font-normal text-sky-700 underline"
+                      >
+                        {p.user.teamLead
+                          ? b.removeTeamLead || "remove team lead"
+                          : b.makeTeamLead || "make team lead"}
+                      </button>
                     )}
                   </td>
                   <td className="px-3 py-2 text-right">{p.total}</td>

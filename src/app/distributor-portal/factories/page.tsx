@@ -30,6 +30,7 @@ export default function DistributorFactoriesPage() {
   const [rosterQ, setRosterQ] = useState("");
   const [candidates, setCandidates] = useState<any[]>([]);
   const [note, setNote] = useState("");
+  const [newCountry, setNewCountry] = useState("");
   const [error, setError] = useState("");
 
   const load = async () => {
@@ -88,6 +89,49 @@ export default function DistributorFactoriesPage() {
       setSearch("");
       setNote("");
       load();
+    } finally {
+      setAdding(false);
+    }
+  };
+
+  // A customer that is not in Atlas yet: create the factory (it lands in the
+  // creator's book as owner), then put it on this distributor's roster. Before
+  // Dec 2026 this was a dead end ("ask FUZE admin").
+  const createFactory = async () => {
+    const name = search.trim();
+    if (name.length < 2) return;
+    setAdding(true);
+    setError("");
+    try {
+      const r = await fetch("/api/book/assign", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          create: { type: "FACTORY", name, country: newCountry.trim() || undefined },
+        }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || !d.entityId) {
+        setError(d.error || "Could not add the factory");
+        return;
+      }
+      const r2 = await fetch("/api/distributor-portal/factories", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ factoryId: d.entityId, note: note || null }),
+      });
+      const d2 = await r2.json().catch(() => ({}));
+      if (!d2.ok) {
+        setError(d2.error || "The factory was created but could not be added to your roster");
+        return;
+      }
+      setShowAdd(false);
+      setSearch("");
+      setNote("");
+      setNewCountry("");
+      load();
+    } catch (e: any) {
+      setError(e?.message || "Could not add the factory");
     } finally {
       setAdding(false);
     }
@@ -197,10 +241,28 @@ export default function DistributorFactoriesPage() {
               ))}
             </div>
           )}
-          {search.length >= 2 && candidates.length === 0 && (
-            <p className="text-xs text-slate-500 mt-3">
-              No matching factories. Ask FUZE admin to invite a new factory into Atlas.
-            </p>
+          {search.trim().length >= 2 && candidates.length === 0 && (
+            <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-3">
+              <p className="text-xs text-slate-600">
+                No factory in Atlas matches &ldquo;{search.trim()}&rdquo;. You can add it as a new
+                customer. It goes on your roster and into your book.
+              </p>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <input
+                  value={newCountry}
+                  onChange={(e) => setNewCountry(e.target.value)}
+                  placeholder="Country (optional)"
+                  className="rounded-lg border border-slate-300 px-3 py-2 text-sm"
+                />
+                <button
+                  onClick={createFactory}
+                  disabled={adding}
+                  className="rounded-lg bg-[#00b4c3] px-4 py-2 text-sm font-bold text-white hover:bg-[#009aa8] disabled:opacity-50"
+                >
+                  {adding ? "Adding…" : `+ Add “${search.trim()}” as a new factory`}
+                </button>
+              </div>
+            </div>
           )}
         </div>
       )}
