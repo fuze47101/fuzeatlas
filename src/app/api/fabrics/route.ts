@@ -84,9 +84,13 @@ export async function GET(req: Request) {
       if (scope.kind === "lab") {
         if (!q) return NextResponse.json({ ok: true, fabrics: [], total: 0, page: 1, pageSize: 0 });
       } else {
+        // A brand sees its own fabrics, not other brands' fabrics made at the
+        // same mills; a mill and a distributor see what their mills make.
         const or: any[] = [];
-        if (scope.brandIds.length) or.push({ brandId: { in: scope.brandIds } });
-        if (scope.factoryIds.length) or.push({ factoryId: { in: scope.factoryIds } });
+        if (scope.kind === "brand" && scope.brandIds.length)
+          or.push({ brandId: { in: scope.brandIds } });
+        if (scope.kind !== "brand" && scope.factoryIds.length)
+          or.push({ factoryId: { in: scope.factoryIds } });
         if (!or.length)
           return NextResponse.json({ ok: true, fabrics: [], total: 0, page: 1, pageSize: 0 });
         where = where ? { AND: [where, { OR: or }] } : { OR: or };

@@ -90,9 +90,9 @@ export async function GET(request: Request) {
     const scope = await outsideScope();
     if (scope) {
       const or: any[] = [];
-      if (scope.brandIds.length && scope.kind !== "mill")
+      if (scope.kind === "brand" && scope.brandIds.length)
         or.push({ submission: { brandId: { in: scope.brandIds } } });
-      if (scope.factoryIds.length && scope.kind !== "brand")
+      if ((scope.kind === "mill" || scope.kind === "distributor") && scope.factoryIds.length)
         or.push({ submission: { factoryId: { in: scope.factoryIds } } });
       if (scope.kind === "lab" && scope.labId) or.push({ labId: scope.labId });
       if (!or.length) or.push({ id: "__none__" });
@@ -292,7 +292,8 @@ export async function GET(request: Request) {
 
     return NextResponse.json({
       ok: true,
-      total: testRuns,
+      // Outside accounts get their own count, not the size of the whole library.
+      total: scope ? filteredCount : testRuns,
       filteredCount,
       page,
       pageSize,
