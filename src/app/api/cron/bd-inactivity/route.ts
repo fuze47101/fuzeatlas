@@ -55,7 +55,7 @@ export async function GET(req: Request) {
 
   try {
     // ─── 1. WARN PASS — 75+ days dormant, not yet warned ────
-    const warnTargets = await prisma.brand.findMany({
+    const warnFound = await prisma.brand.findMany({
       where: {
         pipelineStage: { in: ["LEAD", "PRESENTATION"] as any },
         NOT: { salesRepId: null },
@@ -69,8 +69,16 @@ export async function GET(req: Request) {
         salesRepId: true,
         salesRep: { select: { id: true, name: true, email: true } },
       },
-      take: 200,
+      take: 500,
     });
+
+    // An account that was assigned in the last 75 days, or that its owner has
+    // checked in on in My Book (a "no change" check-in included), is being
+    // held on purpose. lastActivityAt does not move for either, so without
+    // this the job released accounts people review every week and would
+    // release a batch of leads the morning after a manager assigned them.
+    const heldWarn = await heldBrandIds(warnFound.map((b) => b.id));
+    const warnTargets = warnFound.filter((b) => !heldWarn.has(b.id));
 
     for (const b of warnTargets) {
       try {
@@ -87,7 +95,7 @@ export async function GET(req: Request) {
     }
 
     // ─── 2. RELEASE PASS — 90+ days dormant ────────────────
-    const releaseTargets = await prisma.brand.findMany({
+    const releaseFound = await prisma.brand.findMany({
       where: {
         pipelineStage: { in: ["LEAD", "PRESENTATION"] as any },
         NOT: { salesRepId: null },
@@ -100,8 +108,11 @@ export async function GET(req: Request) {
         salesRepId: true,
         salesRep: { select: { id: true, name: true, email: true } },
       },
-      take: 200,
+      take: 500,
     });
+
+    const heldRelease = await heldBrandIds(releaseFound.map((b) => b.id));
+    const releaseTargets = releaseFound.filter((b) => !heldRelease.has(b.id));
 
     for (const b of releaseTargets) {
       try {
@@ -121,6 +132,29 @@ export async function GET(req: Request) {
       { status: 500 },
     );
   }
+}
+
+/** Brands assigned or checked in on within the warning window. */
+async function heldBrandIds(ids: string[]): Promise<Set<string>> {
+  if (!ids.length) return new Set();
+  const since = daysAgo(WARN_DAYS);
+  const [assigned, checked] = await Promise.all([
+    prisma.entityManager.findMany({
+      where: {
+        entityType: "BRAND",
+        entityId: { in: ids },
+        isPrimary: true,
+        createdAt: { gt: since },
+      },
+      select: { entityId: true },
+    }),
+    prisma.accountCheckin.findMany({
+      where: { entityType: "BRAND", entityId: { in: ids }, createdAt: { gt: since } },
+      select: { entityId: true },
+      distinct: ["entityId"],
+    }),
+  ]);
+  return new Set([...assigned, ...checked].map((r) => r.entityId));
 }
 
 async function warnRep(brand: any, baseUrl: string) {

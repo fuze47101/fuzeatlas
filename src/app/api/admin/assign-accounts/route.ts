@@ -208,6 +208,13 @@ async function assign(
       });
     }
     await txDelegate.updateMany({ where: { id: { in: todo } }, data: { salesRepId: userId } });
+    // Being handed an account counts as activity: the BD inactivity job would
+    // otherwise release a long-dormant lead the morning after it was assigned.
+    if (userId && entityType === "BRAND")
+      await tx.brand.updateMany({
+        where: { id: { in: todo } },
+        data: { lastActivityAt: new Date(), inactivityWarnedAt: null },
+      });
   });
   return { changed: todo.length, skipped };
 }
