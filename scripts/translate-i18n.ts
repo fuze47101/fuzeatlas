@@ -31,7 +31,7 @@
 import { execSync } from "child_process";
 import * as fs from "fs";
 import * as path from "path";
-import { LOCALES, type Locale } from "../src/i18n/core";
+import { LOCALES, isFrozenLocale, type Locale } from "../src/i18n/core";
 import {
   diffLocale,
   groupByNamespace,
@@ -195,7 +195,7 @@ async function main(): Promise<void> {
   }
 
   const enMap = new Map(collectEnLeaves().map((l) => [l.path, l.enValue]));
-  const allLocales = LOCALES.map((l) => l.code).filter((c) => c !== "en") as Locale[];
+  const allLocales = LOCALES.map((l) => l.code).filter((c) => c !== "en" && !isFrozenLocale(c)) as Locale[];
   const targets = args.locales
     ? allLocales.filter((l) => args.locales!.includes(l))
     : allLocales;
@@ -203,7 +203,10 @@ async function main(): Promise<void> {
   if (args.locales && targets.length !== args.locales.length) {
     const missing = args.locales.filter((l) => !allLocales.includes(l));
     if (missing.length > 0) {
-      process.stderr.write(`Unknown locale(s): ${missing.join(", ")}\n`);
+      const frozen = missing.filter((l) => isFrozenLocale(l));
+      if (frozen.length > 0) process.stderr.write(`Frozen locale(s), not translated: ${frozen.join(", ")}\n`);
+      const unknown = missing.filter((l) => !isFrozenLocale(l));
+      if (unknown.length > 0) process.stderr.write(`Unknown locale(s): ${unknown.join(", ")}\n`);
       process.exit(2);
     }
   }

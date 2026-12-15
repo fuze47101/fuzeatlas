@@ -11,7 +11,7 @@
  */
 
 import en from "../i18n/en";
-import { getTranslations, type Locale, LOCALES } from "../i18n/core";
+import { getTranslations, type Locale, LOCALES, isFrozenLocale } from "../i18n/core";
 
 export interface LeafKey {
   /** Dot-path from root (e.g. "factoryPortal.intake.fieldLabel"). */
@@ -115,7 +115,9 @@ export async function diffLocale(locale: Locale): Promise<LocaleDiff> {
 }
 
 export async function diffAllLocales(): Promise<LocaleDiff[]> {
-  const targets = LOCALES.map((l) => l.code).filter((c) => c !== "en") as Locale[];
+  // Frozen locales are expected to drift (new keys show in English), so
+  // they are left out of the drift report.
+  const targets = LOCALES.map((l) => l.code).filter((c) => c !== "en" && !isFrozenLocale(c)) as Locale[];
   const results: LocaleDiff[] = [];
   for (const loc of targets) {
     results.push(await diffLocale(loc));

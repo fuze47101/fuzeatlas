@@ -1,7 +1,8 @@
 // @ts-nocheck
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import { getCurrentUser } from "@/lib/auth";
+import { getCurrentUser, getRealUser } from "@/lib/auth";
+import { isOrderApprover } from "@/lib/order-approver";
 
 /**
  * Admin: Manage distributor restock orders + FUZE→distributor pricing + stock editing.
@@ -113,6 +114,13 @@ export async function PATCH(req: Request) {
 
     if (action === "update-order-status") {
       const { orderId, status, trackingNumber, carrier, estimatedDelivery, adminNotes } = body;
+      // Andrew approves every distributor order (Dec 2026 review decision).
+      if (status === "APPROVED" && !isOrderApprover(await getRealUser())) {
+        return NextResponse.json(
+          { ok: false, error: "Andrew quotes and approves distributor orders" },
+          { status: 403 },
+        );
+      }
       const updateData: any = { status };
       if (trackingNumber !== undefined) updateData.trackingNumber = trackingNumber;
       if (carrier !== undefined) updateData.carrier = carrier;

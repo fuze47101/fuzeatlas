@@ -1,6 +1,7 @@
 // @ts-nocheck
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { getOrderApproverUserId } from "@/lib/order-approver";
 import { getCurrentUser } from "@/lib/auth";
 
 /**
@@ -284,10 +285,16 @@ export async function POST(req: Request) {
           });
         }
       } else {
-        const admins = await prisma.user.findMany({
-          where: { role: { in: ["ADMIN", "EMPLOYEE"] }, status: "ACTIVE" },
-          select: { id: true },
-        });
+        // Andrew quotes and approves every distributor order, so the
+        // restock goes to him (Dec 2026 review decision). Falls back to
+        // the active admins if his account can't be found.
+        const approverId = await getOrderApproverUserId();
+        const admins = approverId
+          ? [{ id: approverId }]
+          : await prisma.user.findMany({
+              where: { role: { in: ["ADMIN", "EMPLOYEE"] }, status: "ACTIVE" },
+              select: { id: true },
+            });
         await prisma.notification.createMany({
           data: admins.map((a: any) => ({
             userId: a.id,

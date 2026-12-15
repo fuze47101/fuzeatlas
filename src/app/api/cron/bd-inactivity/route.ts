@@ -134,7 +134,11 @@ export async function GET(req: Request) {
   }
 }
 
-/** Brands assigned or checked in on within the warning window. */
+/**
+ * Brands the cron must leave alone: any brand in someone's My Book (a
+ * primary EntityManager row, however old — Dec 2026 review decision), plus
+ * brands checked in on within the warning window.
+ */
 async function heldBrandIds(ids: string[]): Promise<Set<string>> {
   if (!ids.length) return new Set();
   const since = daysAgo(WARN_DAYS);
@@ -144,7 +148,6 @@ async function heldBrandIds(ids: string[]): Promise<Set<string>> {
         entityType: "BRAND",
         entityId: { in: ids },
         isPrimary: true,
-        createdAt: { gt: since },
       },
       select: { entityId: true },
     }),

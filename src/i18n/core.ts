@@ -52,6 +52,18 @@ export const LOCALES: { code: Locale; label: string; flag: string }[] = [
   { code: "km", label: "ខ្មែរ", flag: "🇰🇭" },
 ];
 
+/**
+ * Frozen locales (Dec 2026 review): no new machine translation runs for
+ * these. Their existing strings stay as they are, and any key added after
+ * the freeze falls back to English through getTranslations(). Users can
+ * still pick them in the language menu. Korean and Japanese stay active.
+ */
+export const FROZEN_LOCALES: Locale[] = ["it", "tr", "th", "km", "ms", "bn", "ta"];
+
+export function isFrozenLocale(code: string): boolean {
+  return (FROZEN_LOCALES as string[]).includes(code);
+}
+
 const ALL_LOCALE_CODES = LOCALES.map((l) => l.code);
 
 export function isValidLocale(code: string): code is Locale {

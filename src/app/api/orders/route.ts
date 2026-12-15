@@ -1,7 +1,8 @@
 // @ts-nocheck
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import { getCurrentUser } from "@/lib/auth";
+import { getCurrentUser, getRealUser } from "@/lib/auth";
+import { isOrderApprover, isDistributorOrder, getOrderApproverUserId, ORDER_APPROVER_EMAILS } from "@/lib/order-approver";
 import { notifyNewOrder, notifyOrderStatusChange, notifyLowInventory } from "@/lib/notify";
 import { sendNewOrderEmail, sendOrderStatusEmail, sendDistributorOrderEmail } from "@/lib/email";
 import { validateOrderApplication, summariseValidation } from "@/lib/order-validation";
@@ -357,8 +358,15 @@ export async function POST(req: Request) {
       subsidyAmount = totalPrice * 0.5; // 50% subsidy on samples
     }
 
-    // Resolve account manager
-    const accountManagerId = await resolveAccountManager(targetFactoryId);
+    // Resolve account manager. Distributor orders belong to Andrew, who
+    // quotes and approves every one of them (Dec 2026 review decision).
+    const distributorOrder = isDistributorOrder(
+      { distributorId: pricingInfo.distributorId || null },
+      user.role,
+    );
+    const accountManagerId = distributorOrder
+      ? (await getOrderApproverUserId()) || (await resolveAccountManager(targetFactoryId))
+      : await resolveAccountManager(targetFactoryId);
 
     // Generate numbers
     const [orderNumber, quoteNumber] = await Promise.all([
@@ -637,8 +645,8 @@ export async function POST(req: Request) {
       // was the only recipient, so orders from factories without an assigned
       // AM (or whose AM missed the mail) rotted silently in QUOTED status.
       // This guarantees the order hits Andrew's inbox the moment it's placed.
-      if (isFactory) {
-        const FOUNDERS = ["andrew@801inc.com", "andrew@fuze47.com"];
+      if (isFactory || distributorOrder) {
+        const FOUNDERS = ORDER_APPROVER_EMAILS;
         sendNewOrderEmail({
           email: FOUNDERS as any, // sendEmail accepts string | string[] at the transport layer
           managerName: "Andrew",
@@ -712,14 +720,93 @@ export async function PATCH(req: Request) {
       return NextResponse.json({ ok: false, error: "orderId and action required" }, { status: 400 });
     }
 
-    const order = await prisma.fuzeOrder.findUnique({ where: { id: orderId } });
+    const order = await prisma.fuzeOrder.findUnique({
+      where: { id: orderId },
+      include: {
+        factory: { select: { distributorId: true } },
+        orderedBy: { select: { role: true } },
+      },
+    });
     if (!order) {
       return NextResponse.json({ ok: false, error: "Order not found" }, { status: 404 });
+    }
+
+    // ─── Who may act on this order ───
+    // Staff may act on any order. A mill acts only on its own orders; a
+    // distributor only on orders in its territory or that it entered.
+    const isInternal = ["ADMIN", "EMPLOYEE", "SALES_MANAGER", "SALES_REP"].includes(user.role);
+    const isFactoryUser = ["FACTORY_USER", "FACTORY_MANAGER"].includes(user.role);
+    const isDistributorUser = user.role === "DISTRIBUTOR_USER";
+    const inScope =
+      isInternal ||
+      (isFactoryUser && !!user.factoryId && order.factoryId === user.factoryId) ||
+      (isDistributorUser &&
+        (order.orderedById === user.id ||
+          (!!user.distributorId &&
+            (order.distributorId === user.distributorId ||
+              order.factory?.distributorId === user.distributorId))));
+    if (!inScope) {
+      return NextResponse.json({ ok: false, error: "Access denied" }, { status: 403 });
+    }
+
+    const allowedActions: Record<string, boolean> = {
+      accept_quote: isInternal || isFactoryUser || isDistributorUser,
+      requote: isInternal,
+      approve: isInternal,
+      process: isInternal || isDistributorUser,
+      ship: isInternal || isDistributorUser,
+      deliver: isInternal || isDistributorUser,
+      cancel: true,
+    };
+    if (action in allowedActions && !allowedActions[action]) {
+      return NextResponse.json({ ok: false, error: "You can't do that on this order" }, { status: 403 });
+    }
+
+    // Andrew quotes and approves every distributor order. View As passes
+    // the real (signed-in) user here, never the impersonated one.
+    const distributorOrder = isDistributorOrder(order, order.orderedBy?.role);
+    if (distributorOrder && (action === "approve" || action === "requote")) {
+      const realUser = await getRealUser();
+      if (!isOrderApprover(realUser)) {
+        return NextResponse.json(
+          { ok: false, error: "Andrew quotes and approves distributor orders" },
+          { status: 403 },
+        );
+      }
+    }
+    // A distributor starts fulfilling only after the order is approved.
+    if (isDistributorUser && action === "process" && order.status !== "APPROVED") {
+      return NextResponse.json({ ok: false, error: "This order isn't approved yet" }, { status: 409 });
     }
 
     let data: any = {};
 
     switch (action) {
+      case "requote": {
+        const ppl = Number(updateData.pricePerLiter);
+        const total = Number(updateData.totalPrice);
+        if (!(ppl > 0) && !(total > 0)) {
+          return NextResponse.json({ ok: false, error: "Enter a price per liter or a total" }, { status: 400 });
+        }
+        if (!["DRAFT", "QUOTED", "PENDING_APPROVAL"].includes(order.status)) {
+          return NextResponse.json({ ok: false, error: "This order is past the quote stage" }, { status: 409 });
+        }
+        const discount = order.discountPct || 0;
+        data = {
+          status: "QUOTED",
+          quoteAccepted: false,
+          quoteAcceptedAt: null,
+          quoteExpiresAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000),
+        };
+        if (ppl > 0) {
+          data.pricePerLiter = ppl;
+          data.totalPrice = total > 0 ? total : (order.volumeLiters || 0) * ppl * (1 - discount / 100);
+        } else {
+          data.totalPrice = total;
+        }
+        break;
+      }
+
       case "accept_quote":
         data = { status: "PENDING_APPROVAL", quoteAccepted: true, quoteAcceptedAt: new Date() };
         break;

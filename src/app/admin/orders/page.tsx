@@ -46,6 +46,7 @@ export default function AdminOrdersPage() {
   const [error, setError] = useState("");
   const [adminNotes, setAdminNotes] = useState("");
   const [shipForm, setShipForm] = useState({ trackingNumber: "", carrier: "" });
+  const [quotePrice, setQuotePrice] = useState("");
 
   const isInternal = ["ADMIN", "EMPLOYEE", "SALES_MANAGER", "SALES_REP"].includes(user?.role || "");
 
@@ -85,12 +86,13 @@ export default function AdminOrdersPage() {
       const data = await res.json();
       if (data.ok) {
         const labels: Record<string, string> = {
-          approve: "approved", process: "marked as processing",
+          approve: "approved", requote: "quoted", process: "marked as processing",
           ship: "shipped", deliver: "delivered", cancel: "cancelled",
         };
         setSuccess(`Order ${labels[action] || "updated"} successfully!`);
         setAdminNotes("");
         setShipForm({ trackingNumber: "", carrier: "" });
+        setQuotePrice("");
         loadOrders();
         setSelectedOrder(null);
         setTimeout(() => setSuccess(""), 4000);
@@ -445,6 +447,31 @@ export default function AdminOrdersPage() {
 
               {/* Actions by Status */}
               <div className="space-y-3">
+                {["DRAFT", "QUOTED", "PENDING_APPROVAL"].includes(selectedOrder.status) && (
+                  <div className="border border-slate-200 rounded-lg p-3">
+                    <p className="text-sm font-medium text-slate-700 mb-2">
+                      Quote{selectedOrder.distributorId ? " (distributor orders are quoted and approved by Andrew)" : ""}
+                    </p>
+                    <div className="flex gap-2">
+                      <input
+                        type="number"
+                        min="0"
+                        step="0.01"
+                        value={quotePrice}
+                        onChange={(e) => setQuotePrice(e.target.value)}
+                        placeholder={selectedOrder.pricePerLiter ? `Price per liter (now ${selectedOrder.pricePerLiter})` : "Price per liter"}
+                        className="flex-1 px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#00b4c3] outline-none text-sm"
+                      />
+                      <button
+                        onClick={() => handleAction(selectedOrder.id, "requote", { pricePerLiter: quotePrice })}
+                        disabled={updating || !quotePrice}
+                        className="px-4 py-2 bg-[#00b4c3] text-white rounded-lg font-semibold hover:opacity-90 disabled:opacity-50 text-sm"
+                      >
+                        {updating ? "..." : "Update quote"}
+                      </button>
+                    </div>
+                  </div>
+                )}
                 {selectedOrder.status === "PENDING_APPROVAL" && (
                   <div className="flex gap-3">
                     <button

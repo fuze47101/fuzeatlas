@@ -12,7 +12,7 @@
 
 import { execSync } from "child_process";
 import * as path from "path";
-import { LOCALES, type Locale } from "../src/i18n/core";
+import { LOCALES, isFrozenLocale, type Locale } from "../src/i18n/core";
 import { diffLocale, groupByNamespace, collectEnLeaves } from "../src/lib/i18n-diff";
 import { translateBatch } from "../src/lib/i18n-translate";
 import { writeTranslatedKeys } from "../src/lib/i18n-writer";
@@ -49,7 +49,7 @@ async function main() {
   log("en.ts is staged — diffing locales");
 
   const enMap = new Map(collectEnLeaves().map((l) => [l.path, l.enValue]));
-  const targets = LOCALES.map((l) => l.code).filter((c) => c !== "en") as Locale[];
+  const targets = LOCALES.map((l) => l.code).filter((c) => c !== "en" && !isFrozenLocale(c)) as Locale[];
   let totalTranslated = 0;
   let totalRetries = 0;
   let totalCost = 0;
