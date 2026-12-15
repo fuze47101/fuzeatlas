@@ -39,6 +39,7 @@ interface BrandEntry {
   fuzeRelevance: string | null;
   textileCategory: string | null;
   salesRep: string | null;
+  country: string | null;
   engagementScore: number | null;
   engagementTrend: string | null;
   primaryContact: Contact | null;
@@ -89,14 +90,14 @@ const STAGE_COLORS: Record<string, string> = {
 function potentialChipClass(stageProbability: number | undefined | null): string {
   const p = typeof stageProbability === "number" ? stageProbability : 0;
   if (p >= 0.65) return "bg-emerald-100 text-emerald-700"; // FACTORY_TESTING+
-  if (p >= 0.30) return "bg-amber-100 text-amber-700"; // BRAND_TESTING / FACTORY_ONBOARDING
+  if (p >= 0.3) return "bg-amber-100 text-amber-700"; // BRAND_TESTING / FACTORY_ONBOARDING
   return "bg-slate-100 text-slate-600"; // LEAD / PRESENTATION
 }
 
 function potentialTooltip(b: BrandEntry): string {
   const f = (b.predictedValueFactors || {}) as any;
   const parts = [
-    `$${Math.round((b.predictedValueUSD || 0)).toLocaleString()} predicted (12mo)`,
+    `$${Math.round(b.predictedValueUSD || 0).toLocaleString()} predicted (12mo)`,
     `Stage: ${f.pipelineStage || b.stage} (${Math.round((f.stageProbability || 0) * 100)}%)`,
     f.matchedVertical ? `Vertical: ${f.matchedVertical}` : "Vertical: default",
     `Base annual: ${Math.round(f.verticalBaseAnnualL || 0).toLocaleString()} L`,
@@ -133,7 +134,11 @@ function othersChecked(checks: OutreachCheck[], type: string, userId: string): O
 export default function BrandPipelinePage() {
   const { t } = useI18n();
   const T = t.brandPipelineAdmin;
-  const STAGES = STAGES_BASE.map(s => ({ key: s.key, label: (T as any)[s.labelKey], color: s.color }));
+  const STAGES = STAGES_BASE.map((s) => ({
+    key: s.key,
+    label: (T as any)[s.labelKey],
+    color: s.color,
+  }));
   const [loading, setLoading] = useState(true);
   const [pipeline, setPipeline] = useState<BrandEntry[]>([]);
   const [stageSummary, setStageSummary] = useState<Record<string, number>>({});
@@ -152,14 +157,14 @@ export default function BrandPipelinePage() {
   // so he typed True Classic into the search box and the row was
   // invisible. When a search query is present we always run against
   // "everything" — search-with-a-hidden-filter is a UX trap.
-  const initialView = typeof window !== "undefined"
-    && new URLSearchParams(window.location.search).get("search")
-    ? "everything"
-    : "actionable";
+  const initialView =
+    typeof window !== "undefined" && new URLSearchParams(window.location.search).get("search")
+      ? "everything"
+      : "actionable";
   const [viewFilter, setViewFilter] = useState(initialView);
-  const [sortBy, setSortBy] = useState<"relevance" | "stage" | "name" | "activity" | "contacts" | "potential">(
-    "relevance",
-  );
+  const [sortBy, setSortBy] = useState<
+    "relevance" | "stage" | "name" | "activity" | "contacts" | "potential" | "country" | "manager"
+  >("relevance");
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   // Quick note form
@@ -263,6 +268,18 @@ export default function BrandPipelinePage() {
       return a.name.localeCompare(b.name);
     }
     if (sortBy === "name") return a.name.localeCompare(b.name);
+    // Tina ticket cmxo3xa3t — group the leads by country or by account
+    // manager; leads with neither sort to the bottom of their group.
+    if (sortBy === "country") {
+      const ca = a.country || "\uffff";
+      const cb = b.country || "\uffff";
+      return ca.localeCompare(cb) || a.name.localeCompare(b.name);
+    }
+    if (sortBy === "manager") {
+      const ma = a.salesRep || "\uffff";
+      const mb = b.salesRep || "\uffff";
+      return ma.localeCompare(mb) || a.name.localeCompare(b.name);
+    }
     if (sortBy === "activity") return (a.daysSinceActivity ?? 999) - (b.daysSinceActivity ?? 999);
     if (sortBy === "contacts") return b.contactCount - a.contactCount;
     if (sortBy === "potential") {
@@ -300,7 +317,8 @@ export default function BrandPipelinePage() {
               {T.pageDescriptionStage}
             </span>{" "}
             {T.pageDescriptionPart2}{" "}
-            <span className="text-slate-700 font-semibold">{T.pageDescriptionPresentation}</span> {T.pageDescriptionPart3}{" "}
+            <span className="text-slate-700 font-semibold">{T.pageDescriptionPresentation}</span>{" "}
+            {T.pageDescriptionPart3}{" "}
             <Link href="/admin/accounts" className="text-cyan-700 hover:underline font-semibold">
               {T.pageDescriptionAccounts}
             </Link>{" "}
@@ -309,6 +327,12 @@ export default function BrandPipelinePage() {
         </div>
         <div className="flex flex-wrap gap-2 items-center">
           <BulkEnrichButton variant="compact" onPipelineReady={loadData} />
+          <Link
+            href="/admin/assign-accounts?type=brand&stage=lead"
+            className="px-3 py-2 text-xs font-bold rounded-lg bg-emerald-100 text-emerald-700 hover:bg-emerald-200 transition"
+          >
+            {(T as any).btnAssignManagers || "Assign account managers"}
+          </Link>
           <Link
             href="/admin/brand-discovery"
             className="px-3 py-2 text-xs font-bold rounded-lg bg-cyan-100 text-cyan-700 hover:bg-cyan-200 transition"
@@ -403,6 +427,8 @@ export default function BrandPipelinePage() {
           <option value="name">{T.sortName}</option>
           <option value="activity">{T.sortActivity}</option>
           <option value="contacts">{T.sortContacts}</option>
+          <option value="country">{(T as any).sortCountry || "Sort: Country"}</option>
+          <option value="manager">{(T as any).sortManager || "Sort: Account manager"}</option>
         </select>
         <button
           type="button"
@@ -415,7 +441,9 @@ export default function BrandPipelinePage() {
             params.set("mode", "pipeline");
             window.location.href = `/api/admin/brand-pipeline/export?${params.toString()}`;
           }}
-          title={T.exportExcelHint || "Downloads the brand list as Excel with current filters applied"}
+          title={
+            T.exportExcelHint || "Downloads the brand list as Excel with current filters applied"
+          }
           className="px-3 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-sm font-medium whitespace-nowrap inline-flex items-center gap-1.5"
         >
           <svg
@@ -542,13 +570,24 @@ export default function BrandPipelinePage() {
                           className={`px-1.5 py-0.5 rounded text-[9px] font-bold shrink-0 ${potentialChipClass(b.predictedValueFactors?.stageProbability)}`}
                           title={potentialTooltip(b)}
                         >
-                          ${Math.round(b.predictedValueUSD / 1000)}{T.potentialChipSuffix}
+                          ${Math.round(b.predictedValueUSD / 1000)}
+                          {T.potentialChipSuffix}
                         </span>
                       )}
                     </div>
-                    {b.salesRep && (
-                      <span className="text-[10px] text-slate-400">{T.repPrefix} {b.salesRep}</span>
-                    )}
+                    <span className="text-[10px] text-slate-400">
+                      {b.country || (T as any).noCountry || "No country"}
+                      {" · "}
+                      {b.salesRep ? (
+                        <>
+                          {T.repPrefix} {b.salesRep}
+                        </>
+                      ) : (
+                        <span className="text-amber-600">
+                          {(T as any).noManager || "No account manager"}
+                        </span>
+                      )}
+                    </span>
                   </div>
 
                   {/* Primary Contact + Outreach Checkmarks */}
@@ -805,7 +844,8 @@ export default function BrandPipelinePage() {
                                             : "bg-slate-50 text-slate-400 border border-slate-200 hover:border-blue-300 hover:text-blue-500"
                                       }`}
                                     >
-                                      {liMe ? "✓ " : ""}{T.linkedInSentLabel}
+                                      {liMe ? "✓ " : ""}
+                                      {T.linkedInSentLabel}
                                       {liOthers.length > 0 && !liMe && (
                                         <span className="text-[8px] ml-1">
                                           ({liOthers[0].user.name})
@@ -822,7 +862,8 @@ export default function BrandPipelinePage() {
                                             : "bg-slate-50 text-slate-400 border border-slate-200 hover:border-violet-300 hover:text-violet-500"
                                       }`}
                                     >
-                                      {emMe ? "✓ " : ""}{T.emailSentLabel}
+                                      {emMe ? "✓ " : ""}
+                                      {T.emailSentLabel}
                                       {emOthers.length > 0 && !emMe && (
                                         <span className="text-[8px] ml-1">
                                           ({emOthers[0].user.name})
@@ -881,9 +922,7 @@ export default function BrandPipelinePage() {
                             </p>
                           </div>
                         ) : (
-                          <p className="text-xs text-slate-400 italic p-2">
-                            {T.noActivityLogged}
-                          </p>
+                          <p className="text-xs text-slate-400 italic p-2">{T.noActivityLogged}</p>
                         )}
                       </div>
 
@@ -911,7 +950,9 @@ export default function BrandPipelinePage() {
                             </p>
                           )}
                           {b.validationStatus && (
-                            <p className="text-slate-600">{T.validationLabel} {b.validationStatus}</p>
+                            <p className="text-slate-600">
+                              {T.validationLabel} {b.validationStatus}
+                            </p>
                           )}
                           <div className="flex flex-wrap gap-1 mt-2">
                             {b.counts.fabrics > 0 && (

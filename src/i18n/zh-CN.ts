@@ -5644,6 +5644,11 @@ const zhCN: Translations = {
     sortName: "排序:A-Z",
     sortActivity: "排序:最近活动",
     sortContacts: "排序:联系人最多",
+    sortCountry: "排序:国家",
+    sortManager: "排序:客户经理",
+    btnAssignManagers: "分配客户经理",
+    noCountry: "未填国家",
+    noManager: "未分配客户经理",
 
     emptyBrands: "无品牌匹配筛选条件",
 

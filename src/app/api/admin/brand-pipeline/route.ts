@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/auth";
 import { buildBrandPipelineWhere } from "@/lib/brand-pipeline-where";
+import { brandCountry } from "@/lib/account-country";
 
 /**
  * GET /api/admin/brand-pipeline
@@ -45,6 +46,7 @@ export async function GET(req: Request) {
         textileCategory: true,
         companyStatus: true,
         salesRep: { select: { id: true, name: true } },
+        researchData: true,
         contacts: {
           select: {
             id: true,
@@ -97,9 +99,7 @@ export async function GET(req: Request) {
         createdAt: true,
         dateOfInitialContact: true,
       },
-      orderBy: [
-        { name: "asc" },
-      ],
+      orderBy: [{ name: "asc" }],
     });
 
     // Build per-stage summary (across ALL returned results)
@@ -107,7 +107,17 @@ export async function GET(req: Request) {
     // the workflow — stalled brands needing re-engagement before
     // re-entering BRAND_TESTING.
     const stageSummary: Record<string, number> = {};
-    const STAGES = ["LEAD", "PRESENTATION", "BRAND_EXPANSION", "BRAND_TESTING", "FACTORY_ONBOARDING", "FACTORY_TESTING", "PRODUCTION", "CUSTOMER_WON", "ARCHIVE"];
+    const STAGES = [
+      "LEAD",
+      "PRESENTATION",
+      "BRAND_EXPANSION",
+      "BRAND_TESTING",
+      "FACTORY_ONBOARDING",
+      "FACTORY_TESTING",
+      "PRODUCTION",
+      "CUSTOMER_WON",
+      "ARCHIVE",
+    ];
     for (const s of STAGES) stageSummary[s] = 0;
 
     // Build enriched brand list and sort: brands with contacts first, then by stage priority.
@@ -116,9 +126,15 @@ export async function GET(req: Request) {
     // stalled relationships needing reach-out, less actionable than
     // active customers but more actionable than fresh leads.
     const STAGE_ORDER: Record<string, number> = {
-      PRODUCTION: 0, CUSTOMER_WON: 1,
-      FACTORY_TESTING: 2, FACTORY_ONBOARDING: 3, BRAND_TESTING: 4,
-      PRESENTATION: 5, BRAND_EXPANSION: 6, LEAD: 7, ARCHIVE: 8,
+      PRODUCTION: 0,
+      CUSTOMER_WON: 1,
+      FACTORY_TESTING: 2,
+      FACTORY_ONBOARDING: 3,
+      BRAND_TESTING: 4,
+      PRESENTATION: 5,
+      BRAND_EXPANSION: 6,
+      LEAD: 7,
+      ARCHIVE: 8,
     };
 
     const pipeline = brands.map((b) => {
@@ -144,6 +160,7 @@ export async function GET(req: Request) {
         textileCategory: b.textileCategory,
         salesRep: b.salesRep?.name || null,
         salesRepId: b.salesRep?.id || null,
+        country: brandCountry(b.researchData),
         engagementScore: b.engagement?.overallScore || null,
         engagementTrend: b.engagement?.engagementTrend || null,
         primaryContact,
@@ -181,9 +198,13 @@ export async function GET(req: Request) {
     const totalBrands = pipeline.length;
     const enriched = pipeline.filter((b) => b.hasEnrichedContacts).length;
     const withContacts = pipeline.filter((b) => b.contactCount > 0).length;
-    const contacted = pipeline.filter((b) => b.contacts.some((c: any) => c.outreachStatus && c.outreachStatus !== "not_contacted")).length;
+    const contacted = pipeline.filter((b) =>
+      b.contacts.some((c: any) => c.outreachStatus && c.outreachStatus !== "not_contacted"),
+    ).length;
     const verified = pipeline.filter((b) => b.validationStatus === "verified").length;
-    const stale = pipeline.filter((b) => b.daysSinceActivity !== null && b.daysSinceActivity > 30).length;
+    const stale = pipeline.filter(
+      (b) => b.daysSinceActivity !== null && b.daysSinceActivity > 30,
+    ).length;
     const noActivity = pipeline.filter((b) => b.daysSinceActivity === null).length;
 
     return NextResponse.json({

@@ -69,6 +69,8 @@ export const MODULES: ModuleDef[] = [
       // My Book — weekly account check-in (Nov 2026)
       { label: "My Book", labelKey: "myBook", href: "/book", icon: "📒" },
       { label: "Team Board", labelKey: "teamBoard", href: "/book/team", icon: "🧭" },
+      // Sort leads by country and hand them to an account manager (Tina, Dec 2026)
+      { label: "Assign Accounts", href: "/admin/assign-accounts", icon: "🗂️", adminOnly: true },
       // BD execution surfaces
       { label: "BD Wizard", labelKey: "bdWizard", href: "/admin/bd/wizard", icon: "🪄" },
       { label: "BD Sequences", labelKey: "bdSequences", href: "/admin/bd/sequences", icon: "🔁" },
