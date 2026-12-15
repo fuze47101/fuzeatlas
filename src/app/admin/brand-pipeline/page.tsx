@@ -165,6 +165,8 @@ export default function BrandPipelinePage() {
   const [sortBy, setSortBy] = useState<
     "relevance" | "stage" | "name" | "activity" | "contacts" | "potential" | "country" | "manager"
   >("relevance");
+  const [countryFilter, setCountryFilter] = useState("");
+  const [managerFilter, setManagerFilter] = useState("");
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   // Quick note form
@@ -292,6 +294,14 @@ export default function BrandPipelinePage() {
       return a.name.localeCompare(b.name);
     }
     return 0;
+  });
+
+  const displayed = sorted.filter((b) => {
+    if (countryFilter && !(b.country || "").toLowerCase().includes(countryFilter.toLowerCase()))
+      return false;
+    if (managerFilter && !(b.salesRep || "").toLowerCase().includes(managerFilter.toLowerCase()))
+      return false;
+    return true;
   });
 
   if (loading) {
@@ -430,6 +440,20 @@ export default function BrandPipelinePage() {
           <option value="country">{(T as any).sortCountry || "Sort: Country"}</option>
           <option value="manager">{(T as any).sortManager || "Sort: Account manager"}</option>
         </select>
+        <input
+          type="text"
+          placeholder={(T as any).filterCountryPlaceholder || "Filter by country…"}
+          value={countryFilter}
+          onChange={(e) => setCountryFilter(e.target.value)}
+          className="px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-36"
+        />
+        <input
+          type="text"
+          placeholder={(T as any).filterManagerPlaceholder || "Filter by manager…"}
+          value={managerFilter}
+          onChange={(e) => setManagerFilter(e.target.value)}
+          className="px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-36"
+        />
         <button
           type="button"
           onClick={() => {
@@ -489,12 +513,12 @@ export default function BrandPipelinePage() {
 
       {/* Brand List */}
       <div className="space-y-1">
-        {sorted.length === 0 ? (
+        {displayed.length === 0 ? (
           <div className="text-center py-16 bg-white border rounded-xl">
             <p className="text-slate-400">{T.emptyBrands}</p>
           </div>
         ) : (
-          sorted.map((b) => {
+          displayed.map((b) => {
             const isExpanded = expanded.has(b.id);
             const isNoting = noteTarget === b.id;
             const activityColor =
@@ -1006,9 +1030,9 @@ export default function BrandPipelinePage() {
         )}
       </div>
 
-      {sorted.length > 0 && (
+      {displayed.length > 0 && (
         <p className="text-xs text-slate-400 text-center mt-4">
-          {T.showingFooterPrefix} {sorted.length} {T.showingFooterSuffix}
+          {T.showingFooterPrefix} {displayed.length} {T.showingFooterSuffix}
         </p>
       )}
     </div>
