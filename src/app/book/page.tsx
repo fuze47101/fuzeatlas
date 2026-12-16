@@ -31,7 +31,7 @@ function MyBookInner() {
   const [help, setHelp] = useState<HelpItem[]>([]);
   const [team, setTeam] = useState<TeamUser[]>([]);
   const [q, setQ] = useState("");
-  const [filter, setFilter] = useState<"all" | "todo" | "help" | "red" | "next" | "support">("all");
+  const [filter, setFilter] = useState<"all" | "todo" | "help" | "red" | "next" | "support" | "noupdate">("all");
   const [open, setOpen] = useState<BookAccount | null>(null);
   // Accounts checked in during this visit, so auto-advance never lands on one again
   // before the reloaded list catches up.
@@ -159,6 +159,7 @@ function MyBookInner() {
       updated: mine.filter((a) => a.updatedThisWeek).length,
       red: mine.filter((a) => a.attention === "red").length,
       amber: mine.filter((a) => a.attention === "amber").length,
+      noupdate: mine.filter((a) => a.checkedInThisWeek && !a.updatedThisWeek).length,
       helpForMe: help.filter((h) => h.assignee.id === ownerId && h.status !== "DONE").length,
       next: accounts.filter(
         (a) => a.nextStepAt && new Date(a.nextStepAt) <= new Date(Date.now() + 7 * 86400000),
@@ -182,6 +183,7 @@ function MyBookInner() {
       if (filter === "red") return a.isPrimary && a.attention !== "ok";
       if (filter === "next")
         return !!a.nextStepAt && new Date(a.nextStepAt) <= new Date(Date.now() + 7 * 86400000);
+      if (filter === "noupdate") return a.isPrimary && !!a.checkedInThisWeek && !a.updatedThisWeek;
       return true;
     });
   }, [accounts, q, filter]);
@@ -377,6 +379,7 @@ function MyBookInner() {
             [
               ["all", b.fAll || "All", counts.total],
               ["todo", b.fTodo || "To touch", counts.todo],
+              ["noupdate", b.fNoUpdate || "No update", counts.noupdate],
               ["next", b.fNext || "Due soon", counts.next],
               ["help", b.fHelp || "Help", accounts.filter((a) => a.openHelp > 0).length],
               ["support", b.fSupport || "Supporting", counts.support],
