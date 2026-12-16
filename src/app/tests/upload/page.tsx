@@ -313,7 +313,15 @@ export default function TestUploadPage() {
             const factoryCode = f.factoryCode || sub?.factoryFabricCode || null;
             const fuzeStr = fuzeNumber ? `FUZE ${fuzeNumber}` : null;
             const labelParts = [fuzeStr, customerCode, factoryCode].filter(Boolean);
-            const detailParts = [f.brand, f.factory, f.construction, f.color].filter(Boolean);
+            // Tina ticket cmxpqxfyb: content and weight help tell fabrics apart.
+            const detailParts = [
+              f.brand,
+              f.factory,
+              f.construction,
+              f.color,
+              f.contents ? String(f.contents).trim() : null,
+              f.weightGsm ? `${f.weightGsm} gsm` : null,
+            ].filter(Boolean);
             // Last-resort label so we never show a bare cuid: include the
             // brand/factory name (also searchable) so Kaylee can find a
             // bare-code fabric by typing the brand.
@@ -428,6 +436,30 @@ export default function TestUploadPage() {
   /* ── Open a report that is already stored (from /admin/pending-reports?…) ── */
   const [fromQueue, setFromQueue] = useState(false);
   const [queueHint, setQueueHint] = useState<Record<string, any> | null>(null);
+  // Tina ticket cmxpv4dnz: a stored report that turns out to be a duplicate (or
+  // not a report) is taken out of the queue from here. It can be restored there.
+  const [dismissing, setDismissing] = useState(false);
+  const dismissFromQueue = async (reason: string) => {
+    if (!documentId) return;
+    setDismissing(true);
+    try {
+      const res = await fetch("/api/admin/pending-reports", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "dismiss", ids: [documentId], reason }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.ok) {
+        setUploadError(data?.error || `Could not remove the report (HTTP ${res.status})`);
+        return;
+      }
+      router.push("/admin/pending-reports?dismissed=1");
+    } catch (e: any) {
+      setUploadError(e?.message || "Could not remove the report");
+    } finally {
+      setDismissing(false);
+    }
+  };
   useEffect(() => {
     if (typeof window === "undefined") return;
     const doc = new URLSearchParams(window.location.search).get("doc");
@@ -863,6 +895,32 @@ export default function TestUploadPage() {
               <p className="mt-1 text-xs text-slate-600">
                 Use it to pick the brand, mill and fabric below, then save.
               </p>
+            </div>
+          )}
+          {fromQueue && (
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white p-3 text-sm">
+              <span className="text-slate-600">
+                Not a report to import? Take it out of the queue. It can be put back from the
+                Reports to Import page.
+              </span>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  disabled={dismissing}
+                  onClick={() => dismissFromQueue("Duplicate of a report already in Atlas")}
+                  className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-800 hover:bg-amber-100 disabled:opacity-50"
+                >
+                  Duplicate, remove it
+                </button>
+                <button
+                  type="button"
+                  disabled={dismissing}
+                  onClick={() => dismissFromQueue("Not a test report")}
+                  className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-50"
+                >
+                  Not a test report, remove it
+                </button>
+              </div>
             </div>
           )}
           {/* Upload success banner */}
@@ -1604,6 +1662,8 @@ export default function TestUploadPage() {
                   <CreateInlineForm
                     entityType={creating}
                     prefillName={createPrefill}
+                    brandId={brandId}
+                    factoryId={factoryId}
                     onCreated={(entity) => handleEntityCreated(creating, entity)}
                     onCancel={() => setCreating(null)}
                   />
@@ -1674,6 +1734,16 @@ export default function TestUploadPage() {
                             </a>
                           ))}
                         </div>
+                      )}
+                      {fromQueue && (
+                        <button
+                          type="button"
+                          disabled={dismissing}
+                          onClick={() => dismissFromQueue("Duplicate of a report already in Atlas")}
+                          className="mt-3 rounded-lg border border-amber-400 bg-white px-3 py-1.5 text-xs font-bold text-amber-800 hover:bg-amber-100 disabled:opacity-50"
+                        >
+                          Yes, it is a duplicate. Remove it from the queue
+                        </button>
                       )}
                       <label className="mt-3 flex items-center gap-2 cursor-pointer">
                         <input
@@ -1918,6 +1988,8 @@ export default function TestUploadPage() {
                       <CreateInlineForm
                         entityType={creating}
                         prefillName={createPrefill}
+                        brandId={brandId}
+                        factoryId={factoryId}
                         onCreated={(entity) => handleEntityCreated(creating, entity)}
                         onCancel={() => setCreating(null)}
                       />
@@ -2200,6 +2272,18 @@ export default function TestUploadPage() {
                               </a>
                             ))}
                           </div>
+                        )}
+                        {fromQueue && (
+                          <button
+                            type="button"
+                            disabled={dismissing}
+                            onClick={() =>
+                              dismissFromQueue("Duplicate of a report already in Atlas")
+                            }
+                            className="mt-3 rounded-lg border border-amber-400 bg-white px-3 py-1.5 text-xs font-bold text-amber-800 hover:bg-amber-100 disabled:opacity-50"
+                          >
+                            Yes, it is a duplicate. Remove it from the queue
+                          </button>
                         )}
                         <label className="mt-3 flex items-center gap-2 cursor-pointer">
                           <input

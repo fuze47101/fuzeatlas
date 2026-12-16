@@ -25,9 +25,7 @@ async function resolveScope(req: Request, user: any) {
     return { error: "Access denied", status: 403 as const };
   }
   const url = new URL(req.url);
-  const distributorId = isDistributor
-    ? user.distributorId
-    : url.searchParams.get("distributorId");
+  const distributorId = isDistributor ? user.distributorId : url.searchParams.get("distributorId");
   if (!distributorId) {
     return {
       error: isDistributor
@@ -127,6 +125,7 @@ export async function POST(req: Request) {
       fabricCategory,
       brandId,
       factoryId,
+      contents,
     } = body;
 
     // At minimum, give us SOMETHING to identify the fabric — either
@@ -161,6 +160,18 @@ export async function POST(req: Request) {
     if (fabricCategory) data.fabricCategory = String(fabricCategory).trim();
     if (brandId) data.brandId = String(brandId);
     if (factoryId) data.factoryId = String(factoryId);
+    // Fabric content rows ({ material, percent, rawText }) typed with the fabric.
+    const contentRows = Array.isArray(contents)
+      ? contents
+          .filter((c: any) => c && c.material)
+          .slice(0, 12)
+          .map((c: any) => ({
+            material: String(c.material).trim().slice(0, 120),
+            percent: c.percent != null && !isNaN(Number(c.percent)) ? Number(c.percent) : null,
+            rawText: c.rawText ? String(c.rawText).slice(0, 200) : null,
+          }))
+      : [];
+    if (contentRows.length) data.contents = { create: contentRows };
 
     const fabric = await prisma.fabric.create({ data });
 
@@ -221,10 +232,7 @@ export async function DELETE(req: Request) {
     if (!fabric) {
       return NextResponse.json({ ok: false, error: "Fabric not found" }, { status: 404 });
     }
-    if (
-      scope.isDistributor &&
-      fabric.distributorId !== scope.distributorId
-    ) {
+    if (scope.isDistributor && fabric.distributorId !== scope.distributorId) {
       return NextResponse.json(
         { ok: false, error: "Cannot delete a fabric not in your portfolio" },
         { status: 403 },

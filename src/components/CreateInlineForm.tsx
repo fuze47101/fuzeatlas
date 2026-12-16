@@ -1,9 +1,13 @@
 "use client";
 import { useState } from "react";
+import { parseFabricContent } from "@/lib/fabric-content";
 
 interface CreateInlineFormProps {
   entityType: "brand" | "factory" | "fabric";
   prefillName?: string;
+  /** For a fabric: the brand and mill already chosen on the page, so the new fabric belongs to them. */
+  brandId?: string | null;
+  factoryId?: string | null;
   onCreated: (entity: { id: string; name: string }) => void;
   onCancel: () => void;
 }
@@ -11,6 +15,8 @@ interface CreateInlineFormProps {
 export default function CreateInlineForm({
   entityType,
   prefillName = "",
+  brandId = null,
+  factoryId = null,
   onCreated,
   onCancel,
 }: CreateInlineFormProps) {
@@ -24,6 +30,8 @@ export default function CreateInlineForm({
   const [customerType, setCustomerType] = useState("");
   const [construction, setConstruction] = useState("");
   const [color, setColor] = useState("");
+  const [content, setContent] = useState("");
+  const [gsm, setGsm] = useState("");
 
   const handleSave = async () => {
     if (!name.trim()) {
@@ -57,6 +65,10 @@ export default function CreateInlineForm({
           customerCode: name.trim(),
           construction: construction || undefined,
           color: color || undefined,
+          weightGsm: gsm.trim() || undefined,
+          contents: parseFabricContent(content),
+          brandId: brandId || undefined,
+          factoryId: factoryId || undefined,
         };
       }
 
@@ -76,9 +88,10 @@ export default function CreateInlineForm({
       const created = data.brand || data.factory || data.fabric || data;
       onCreated({
         id: created.id,
-        name: entityType === "fabric"
-          ? (created.customerCode || created.fuzeNumber || name.trim())
-          : (created.name || name.trim()),
+        name:
+          entityType === "fabric"
+            ? created.customerCode || created.fuzeNumber || name.trim()
+            : created.name || name.trim(),
       });
     } catch (e: any) {
       setError(e.message || "Network error");
@@ -103,9 +116,7 @@ export default function CreateInlineForm({
 
   return (
     <div className={`mt-3 p-4 rounded-lg border ${theme.bg} ${theme.border}`}>
-      <h4 className={`text-sm font-semibold ${theme.title} mb-3`}>
-        {titles[entityType]}
-      </h4>
+      <h4 className={`text-sm font-semibold ${theme.title} mb-3`}>{titles[entityType]}</h4>
 
       {error && (
         <div className="mb-3 px-3 py-2 bg-red-50 border border-red-200 rounded text-sm text-red-700">
@@ -123,7 +134,9 @@ export default function CreateInlineForm({
             type="text"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder={entityType === "fabric" ? "e.g. FZ-1234 or Jersey Knit" : `Enter ${entityType} name`}
+            placeholder={
+              entityType === "fabric" ? "e.g. FZ-1234 or Jersey Knit" : `Enter ${entityType} name`
+            }
             className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
             autoFocus
           />
@@ -132,9 +145,7 @@ export default function CreateInlineForm({
         {/* Type-specific fields */}
         {entityType === "brand" && (
           <div>
-            <label className="block text-xs font-medium text-slate-600 mb-1">
-              Customer Type
-            </label>
+            <label className="block text-xs font-medium text-slate-600 mb-1">Customer Type</label>
             <select
               value={customerType}
               onChange={(e) => setCustomerType(e.target.value)}
@@ -152,9 +163,7 @@ export default function CreateInlineForm({
         {entityType === "factory" && (
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
-                Country
-              </label>
+              <label className="block text-xs font-medium text-slate-600 mb-1">Country</label>
               <input
                 type="text"
                 value={country}
@@ -164,9 +173,7 @@ export default function CreateInlineForm({
               />
             </div>
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
-                Mill Type
-              </label>
+              <label className="block text-xs font-medium text-slate-600 mb-1">Mill Type</label>
               <input
                 type="text"
                 value={millType}
@@ -181,9 +188,7 @@ export default function CreateInlineForm({
         {entityType === "fabric" && (
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
-                Construction
-              </label>
+              <label className="block text-xs font-medium text-slate-600 mb-1">Construction</label>
               <input
                 type="text"
                 value={construction}
@@ -193,14 +198,34 @@ export default function CreateInlineForm({
               />
             </div>
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
-                Color
-              </label>
+              <label className="block text-xs font-medium text-slate-600 mb-1">Color</label>
               <input
                 type="text"
                 value={color}
                 onChange={(e) => setColor(e.target.value)}
                 placeholder="e.g. White, Navy"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-medium text-slate-600 mb-1">Content</label>
+              <input
+                type="text"
+                value={content}
+                onChange={(e) => setContent(e.target.value)}
+                placeholder="e.g. 92% polyester / 8% spandex"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-medium text-slate-600 mb-1">Weight (gsm)</label>
+              <input
+                type="number"
+                min="0"
+                step="any"
+                value={gsm}
+                onChange={(e) => setGsm(e.target.value)}
+                placeholder="e.g. 180"
                 className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
               />
             </div>
@@ -216,7 +241,9 @@ export default function CreateInlineForm({
           disabled={saving || !name.trim()}
           className="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed"
         >
-          {saving ? "Creating..." : `Create ${entityType.charAt(0).toUpperCase() + entityType.slice(1)}`}
+          {saving
+            ? "Creating..."
+            : `Create ${entityType.charAt(0).toUpperCase() + entityType.slice(1)}`}
         </button>
         <button
           type="button"

@@ -22,7 +22,9 @@ export async function GET(req: Request) {
   const limit = parseInt(url.searchParams.get("limit") || "200", 10);
 
   const where: any = {};
-  if (status) where.status = status;
+  // OPEN = everything still waiting on someone (the page's default view).
+  if (status === "OPEN") where.status = { in: ["NEW", "TRIAGED", "ACCEPTED", "IN_PROGRESS"] };
+  else if (status) where.status = status;
   if (category) where.category = category;
 
   const reports = await prisma.feedbackReport.findMany({

@@ -165,6 +165,9 @@ export default function BrandPipelinePage() {
   const [sortBy, setSortBy] = useState<
     "relevance" | "stage" | "name" | "activity" | "contacts" | "potential" | "country" | "manager"
   >("relevance");
+  // Tina ticket cmxoadsuk: pick a country or an account manager to see only those leads.
+  const [countryFilter, setCountryFilter] = useState("all");
+  const [managerFilter, setManagerFilter] = useState("all");
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   // Quick note form
@@ -258,7 +261,28 @@ export default function BrandPipelinePage() {
 
   // Sort
   const RELEVANCE_ORDER: Record<string, number> = { high: 0, medium: 1, low: 2, none: 3 };
-  const sorted = [...pipeline].sort((a, b) => {
+  const countryOptions = Array.from(
+    new Set(pipeline.map((b) => b.country).filter(Boolean) as string[]),
+  ).sort((a, b) => a.localeCompare(b));
+  const managerOptions = Array.from(
+    new Set(pipeline.map((b) => b.salesRep).filter(Boolean) as string[]),
+  ).sort((a, b) => a.localeCompare(b));
+  const visible = pipeline.filter((b) => {
+    if (
+      countryFilter === "none"
+        ? !!b.country
+        : countryFilter !== "all" && b.country !== countryFilter
+    )
+      return false;
+    if (
+      managerFilter === "none"
+        ? !!b.salesRep
+        : managerFilter !== "all" && b.salesRep !== managerFilter
+    )
+      return false;
+    return true;
+  });
+  const sorted = [...visible].sort((a, b) => {
     if (sortBy === "relevance") {
       const relA = RELEVANCE_ORDER[a.fuzeRelevance || "none"] ?? 3;
       const relB = RELEVANCE_ORDER[b.fuzeRelevance || "none"] ?? 3;
@@ -415,6 +439,34 @@ export default function BrandPipelinePage() {
           <option value="verified">{T.viewVerified}</option>
           <option value="all">{T.viewAll}</option>
           <option value="everything">{T.viewEverything}</option>
+        </select>
+        <select
+          value={countryFilter}
+          onChange={(e) => setCountryFilter(e.target.value)}
+          className="px-3 py-2 border border-slate-300 rounded-lg text-sm"
+          aria-label="Country"
+        >
+          <option value="all">{(T as any).filterAllCountries || "All countries"}</option>
+          <option value="none">{(T as any).noCountry || "No country"}</option>
+          {countryOptions.map((c) => (
+            <option key={c} value={c}>
+              {c}
+            </option>
+          ))}
+        </select>
+        <select
+          value={managerFilter}
+          onChange={(e) => setManagerFilter(e.target.value)}
+          className="px-3 py-2 border border-slate-300 rounded-lg text-sm"
+          aria-label="Account manager"
+        >
+          <option value="all">{(T as any).filterAllManagers || "All account managers"}</option>
+          <option value="none">{(T as any).noManager || "No account manager"}</option>
+          {managerOptions.map((m) => (
+            <option key={m} value={m}>
+              {m}
+            </option>
+          ))}
         </select>
         <select
           value={sortBy}

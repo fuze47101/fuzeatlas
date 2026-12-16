@@ -86,7 +86,9 @@ export default function AdminFeedbackPage() {
   const [reports, setReports] = useState<FeedbackReport[]>([]);
   const [byStatus, setByStatus] = useState<Record<string, number>>({});
   const [loading, setLoading] = useState(true);
-  const [statusFilter, setStatusFilter] = useState<string>("");
+  // Opens on what still needs work. Fixed and closed tickets are history,
+  // one click away under their own chips or "All".
+  const [statusFilter, setStatusFilter] = useState<string>("OPEN");
   const [categoryFilter, setCategoryFilter] = useState<string>("");
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [saving, setSaving] = useState<string | null>(null);
@@ -145,6 +147,8 @@ export default function AdminFeedbackPage() {
     (byStatus.ACCEPTED || 0) +
     (byStatus.IN_PROGRESS || 0);
 
+  const totalCount = Object.values(byStatus).reduce((a, b) => a + (b || 0), 0);
+
   const statusChips = useMemo(
     () =>
       STATUS_ORDER.map((s) => ({
@@ -187,6 +191,16 @@ export default function AdminFeedbackPage() {
       {/* Status filter chips */}
       <div className="flex flex-wrap gap-2 mb-3">
         <button
+          onClick={() => setStatusFilter("OPEN")}
+          className={`px-3 py-1.5 rounded-full text-xs font-semibold border ${
+            statusFilter === "OPEN"
+              ? "bg-slate-900 text-white border-slate-900"
+              : "bg-white text-slate-600 border-slate-300 hover:bg-slate-50"
+          }`}
+        >
+          {((T as any).openCountTpl || "Open ({count})").replace("{count}", String(openCount))}
+        </button>
+        <button
           onClick={() => setStatusFilter("")}
           className={`px-3 py-1.5 rounded-full text-xs font-semibold border ${
             statusFilter === ""
@@ -194,7 +208,7 @@ export default function AdminFeedbackPage() {
               : "bg-white text-slate-600 border-slate-300 hover:bg-slate-50"
           }`}
         >
-          {T.allCountTpl.replace("{count}", String(reports.length))}
+          {T.allCountTpl.replace("{count}", String(totalCount || reports.length))}
         </button>
         {statusChips.map((c) => (
           <button
@@ -288,15 +302,18 @@ export default function AdminFeedbackPage() {
                     {r.screenshotUrl && <span className="text-xs text-slate-400">📎</span>}
                     <span className="text-slate-400 text-sm">{expanded ? "▾" : "▸"}</span>
                   </button>
-                  {r.status !== "FIXED" && r.status !== "CLOSED" && r.status !== "REJECTED" && r.status !== "DUPLICATE" && (
-                    <button
-                      onClick={() => setResolveTarget(r)}
-                      disabled={saving === r.id}
-                      className="shrink-0 px-3 py-1.5 bg-emerald-600 text-white text-xs font-bold rounded-lg hover:bg-emerald-700 disabled:opacity-50"
-                    >
-                      {T.resolveBtn}
-                    </button>
-                  )}
+                  {r.status !== "FIXED" &&
+                    r.status !== "CLOSED" &&
+                    r.status !== "REJECTED" &&
+                    r.status !== "DUPLICATE" && (
+                      <button
+                        onClick={() => setResolveTarget(r)}
+                        disabled={saving === r.id}
+                        className="shrink-0 px-3 py-1.5 bg-emerald-600 text-white text-xs font-bold rounded-lg hover:bg-emerald-700 disabled:opacity-50"
+                      >
+                        {T.resolveBtn}
+                      </button>
+                    )}
                 </div>
 
                 {/* Expanded body */}
@@ -315,11 +332,15 @@ export default function AdminFeedbackPage() {
                     {/* Context */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                       <div className="bg-white border border-slate-200 rounded-lg p-2.5">
-                        <p className="text-[10px] font-bold text-slate-400 uppercase">{T.ctxPageUrl}</p>
+                        <p className="text-[10px] font-bold text-slate-400 uppercase">
+                          {T.ctxPageUrl}
+                        </p>
                         <p className="text-slate-700 break-all mt-0.5">{r.url || "—"}</p>
                       </div>
                       <div className="bg-white border border-slate-200 rounded-lg p-2.5">
-                        <p className="text-[10px] font-bold text-slate-400 uppercase">{T.ctxReporter}</p>
+                        <p className="text-[10px] font-bold text-slate-400 uppercase">
+                          {T.ctxReporter}
+                        </p>
                         <p className="text-slate-700 mt-0.5">
                           {r.userName || "—"}
                           {r.userEmail ? ` · ${r.userEmail}` : ""}
@@ -420,9 +441,7 @@ export default function AdminFeedbackPage() {
                             key={s}
                             onClick={() => {
                               if (isFix && !r.resolution) {
-                                const note = window.prompt(
-                                  T.fixPromptMessage,
-                                );
+                                const note = window.prompt(T.fixPromptMessage);
                                 if (note === null) return;
                                 updateReport(r.id, {
                                   status: s,
@@ -497,9 +516,7 @@ function ResolveModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="p-5 border-b border-slate-200">
-          <p className="text-[10px] uppercase tracking-widest text-slate-500">
-            {T.modalKicker}
-          </p>
+          <p className="text-[10px] uppercase tracking-widest text-slate-500">{T.modalKicker}</p>
           <p className="text-sm font-bold text-slate-900 mt-1 line-clamp-2">{report.title}</p>
           <p className="text-[11px] text-slate-500 mt-0.5">
             {report.userName || report.userEmail || T.anonymous} ·{" "}

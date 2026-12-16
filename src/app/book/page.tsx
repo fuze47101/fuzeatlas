@@ -31,7 +31,9 @@ function MyBookInner() {
   const [help, setHelp] = useState<HelpItem[]>([]);
   const [team, setTeam] = useState<TeamUser[]>([]);
   const [q, setQ] = useState("");
-  const [filter, setFilter] = useState<"all" | "todo" | "help" | "red" | "next" | "support">("all");
+  const [filter, setFilter] = useState<
+    "all" | "todo" | "updated" | "noupdate" | "help" | "red" | "next" | "support"
+  >("all");
   const [open, setOpen] = useState<BookAccount | null>(null);
   // Accounts checked in during this visit, so auto-advance never lands on one again
   // before the reloaded list catches up.
@@ -177,6 +179,9 @@ function MyBookInner() {
       )
         return false;
       if (filter === "todo") return a.isPrimary && !a.checkedInThisWeek;
+      // Barth ticket cmxp6bb2b: reach the accounts marked No Update, to go back and update them.
+      if (filter === "updated") return a.isPrimary && a.updatedThisWeek;
+      if (filter === "noupdate") return a.isPrimary && a.checkedInThisWeek && !a.updatedThisWeek;
       if (filter === "support") return !a.isPrimary;
       if (filter === "help") return a.openHelp > 0;
       if (filter === "red") return a.isPrimary && a.attention !== "ok";
@@ -205,9 +210,22 @@ function MyBookInner() {
           {/* Week at a glance: the active book, and how much of it was touched this cycle. */}
           <div className="mt-1 text-xs font-semibold text-slate-800">
             {b.activeWorked || "Active accounts being worked"}: {counts.mine} ·{" "}
-            {b.touchedWeek || "Touched this week"}: {counts.touched} · {b.updatedWeek || "Updated"}:{" "}
-            {counts.updated} · {b.noUpdateWeek || "No update"}:{" "}
-            {Math.max(counts.touched - counts.updated, 0)}
+            {b.touchedWeek || "Touched this week"}: {counts.touched} ·{" "}
+            <button
+              type="button"
+              onClick={() => setFilter("updated")}
+              className="underline decoration-dotted underline-offset-2"
+            >
+              {b.updatedWeek || "Updated"}: {counts.updated}
+            </button>{" "}
+            ·{" "}
+            <button
+              type="button"
+              onClick={() => setFilter("noupdate")}
+              className="underline decoration-dotted underline-offset-2"
+            >
+              {b.noUpdateWeek || "No update"}: {Math.max(counts.touched - counts.updated, 0)}
+            </button>
           </div>
         </div>
         <div className="flex items-center gap-2">
@@ -377,6 +395,12 @@ function MyBookInner() {
             [
               ["all", b.fAll || "All", counts.total],
               ["todo", b.fTodo || "To touch", counts.todo],
+              [
+                "noupdate",
+                b.noUpdateWeek || "No update",
+                Math.max(counts.touched - counts.updated, 0),
+              ],
+              ["updated", b.updatedWeek || "Updated", counts.updated],
               ["next", b.fNext || "Due soon", counts.next],
               ["help", b.fHelp || "Help", accounts.filter((a) => a.openHelp > 0).length],
               ["support", b.fSupport || "Supporting", counts.support],

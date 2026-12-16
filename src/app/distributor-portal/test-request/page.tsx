@@ -5,6 +5,7 @@ import { useI18n } from "@/i18n";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { parseFabricContent } from "@/lib/fabric-content";
 
 interface Fabric {
   id: string;
@@ -94,13 +95,10 @@ export default function DistributorTestRequestPage() {
     yarnType: "",
     weightGsm: "",
     fabricCategory: "",
+    content: "",
   });
 
   async function handleCreateNewFabric() {
-    if (!newFabric.factoryId) {
-      setError("Pick a mill before adding a fabric");
-      return;
-    }
     if (
       !newFabric.customerReference &&
       !newFabric.customerCode &&
@@ -118,7 +116,8 @@ export default function DistributorTestRequestPage() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          factoryId: newFabric.factoryId,
+          factoryId: newFabric.factoryId || undefined,
+          contents: parseFabricContent(newFabric.content),
           customerReference: newFabric.customerReference || undefined,
           customerCode: newFabric.customerCode || undefined,
           factoryCode: newFabric.factoryCode || undefined,
@@ -158,6 +157,7 @@ export default function DistributorTestRequestPage() {
         yarnType: "",
         weightGsm: "",
         fabricCategory: "",
+        content: "",
       });
     } catch (e: any) {
       setError(e?.message || "Failed to create fabric");
@@ -319,7 +319,7 @@ export default function DistributorTestRequestPage() {
       <section className="bg-white border border-slate-200 rounded-xl p-5 mb-5">
         <div className="flex items-center justify-between mb-3">
           <h2 className="font-bold text-slate-900">1. Choose fabric</h2>
-          {!selectedFabric && !showNewFabric && factoryOptions.some((f) => f.assigned) && (
+          {!selectedFabric && !showNewFabric && (
             <button
               onClick={() => setShowNewFabric(true)}
               className="text-xs px-2.5 py-1 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 rounded font-bold border border-emerald-200"
@@ -333,7 +333,7 @@ export default function DistributorTestRequestPage() {
         {showNewFabric && (
           <div className="mb-4 p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
             <div className="flex items-center justify-between mb-3">
-              <h3 className="font-bold text-emerald-900 text-sm">Onboard fabric for a mill</h3>
+              <h3 className="font-bold text-emerald-900 text-sm">Add a fabric</h3>
               <button
                 onClick={() => setShowNewFabric(false)}
                 className="text-xs text-slate-500 hover:text-slate-800 underline"
@@ -342,20 +342,19 @@ export default function DistributorTestRequestPage() {
               </button>
             </div>
             <p className="text-[11px] text-emerald-800 mb-3">
-              Use this for mills that haven't done a formal submission yet. The fabric is stamped to
-              both the mill and your distributor account so it shows up everywhere it should.
+              Add the fabric you want tested. Pick its mill if the mill is on your Factory Roster;
+              the fabric then shows under the mill as well as under your account. With no mill
+              chosen it is kept under your account only.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="sm:col-span-2">
-                <label className="block text-[11px] font-semibold text-slate-700 mb-1">
-                  Mill <span className="text-red-500">*</span>
-                </label>
+                <label className="block text-[11px] font-semibold text-slate-700 mb-1">Mill</label>
                 <select
                   value={newFabric.factoryId}
                   onChange={(e) => setNewFabric({ ...newFabric, factoryId: e.target.value })}
                   className="w-full px-3 py-2 border border-slate-300 rounded text-sm bg-white"
                 >
-                  <option value="">Choose a mill…</option>
+                  <option value="">No mill yet</option>
                   {factoryOptions
                     .filter((f) => f.assigned)
                     .map((f) => (
@@ -405,6 +404,11 @@ export default function DistributorTestRequestPage() {
                 label="Yarn type"
                 value={newFabric.yarnType}
                 onChange={(v) => setNewFabric({ ...newFabric, yarnType: v })}
+              />
+              <NewFabricField
+                label="Content (e.g. 92% polyester / 8% spandex)"
+                value={newFabric.content}
+                onChange={(v) => setNewFabric({ ...newFabric, content: v })}
               />
               <NewFabricField
                 label="Weight (gsm)"
