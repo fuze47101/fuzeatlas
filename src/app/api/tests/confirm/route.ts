@@ -86,10 +86,7 @@ export async function POST(req: Request) {
     } = body;
 
     if (!testType) {
-      return NextResponse.json(
-        { ok: false, error: "Test type is required" },
-        { status: 400 }
-      );
+      return NextResponse.json({ ok: false, error: "Test type is required" }, { status: 400 });
     }
 
     // ── Duplicate Gate ────────────────────────────────────────
@@ -105,12 +102,15 @@ export async function POST(req: Request) {
         select: { id: true, testType: true, createdAt: true },
       });
       if (existing) {
-        return NextResponse.json({
-          ok: false,
-          error: `Duplicate detected: a test with report number "${testReportNumber}"${testNumberInReport ? ` (test #${testNumberInReport})` : ""} already exists (ID: ${existing.id}, created ${new Date(existing.createdAt).toLocaleDateString()}). To override, check "Allow duplicate" and resubmit.`,
-          duplicate: true,
-          existingTestId: existing.id,
-        }, { status: 409 });
+        return NextResponse.json(
+          {
+            ok: false,
+            error: `Duplicate detected: a test with report number "${testReportNumber}"${testNumberInReport ? ` (test #${testNumberInReport})` : ""} already exists (ID: ${existing.id}, created ${new Date(existing.createdAt).toLocaleDateString()}). To override, check "Allow duplicate" and resubmit.`,
+            duplicate: true,
+            existingTestId: existing.id,
+          },
+          { status: 409 },
+        );
       }
     }
 
@@ -183,10 +183,7 @@ export async function POST(req: Request) {
     let resolvedSubmissionId = submissionId || null;
     let resolvedBrandId: string | null = effectiveBrandId;
     let resolvedFactoryId: string | null = effectiveFactoryId;
-    if (
-      !resolvedSubmissionId &&
-      (effectiveBrandId || effectiveFactoryId || effectiveFabricId)
-    ) {
+    if (!resolvedSubmissionId && (effectiveBrandId || effectiveFactoryId || effectiveFabricId)) {
       const where: any = {};
       if (effectiveBrandId) where.brandId = effectiveBrandId;
       else where.brandId = null;
@@ -201,6 +198,14 @@ export async function POST(req: Request) {
         if (effectiveBrandId) data.brandId = effectiveBrandId;
         if (effectiveFactoryId) data.factoryId = effectiveFactoryId;
         if (effectiveFabricId) data.fabricId = effectiveFabricId;
+        // Carry the fabric's FUZE number so the submission can be found by it.
+        if (effectiveFabricId) {
+          const fab = await prisma.fabric.findUnique({
+            where: { id: effectiveFabricId },
+            select: { fuzeNumber: true },
+          });
+          if (fab?.fuzeNumber) data.fuzeFabricNumber = fab.fuzeNumber;
+        }
         // Phase 60 — stamp lot/wash/storage on first create.
         if (submissionLotNumber) data.lotNumber = String(submissionLotNumber);
         if (submissionWashStatus) data.washStatus = String(submissionWashStatus);
@@ -210,9 +215,12 @@ export async function POST(req: Request) {
         // Existing submission — backfill any provided fields that
         // aren't already set so re-uploads don't overwrite curated data.
         const patch: any = {};
-        if (submissionLotNumber && !(submission as any).lotNumber) patch.lotNumber = String(submissionLotNumber);
-        if (submissionWashStatus && !(submission as any).washStatus) patch.washStatus = String(submissionWashStatus);
-        if (submissionStorage && !(submission as any).storageLocation) patch.storageLocation = String(submissionStorage);
+        if (submissionLotNumber && !(submission as any).lotNumber)
+          patch.lotNumber = String(submissionLotNumber);
+        if (submissionWashStatus && !(submission as any).washStatus)
+          patch.washStatus = String(submissionWashStatus);
+        if (submissionStorage && !(submission as any).storageLocation)
+          patch.storageLocation = String(submissionStorage);
         if (Object.keys(patch).length > 0) {
           await prisma.fabricSubmission.update({ where: { id: submission.id }, data: patch });
         }
@@ -256,17 +264,16 @@ export async function POST(req: Request) {
       // D1 — flag orphan runs for the "Needs association" filter and
       // stamp whether the fabric/brand/factory came from auto-match so
       // ops can audit.
-      raw: needsAssociation || autoMatched || parsedFz != null
-        ? {
-            ...(needsAssociation ? { needsAssociation: true } : {}),
-            ...(autoMatched ? { autoMatchedFuzeNumber: parsedFz } : {}),
-            ...(parsedFz != null ? { parsedFuzeNumber: parsedFz } : {}),
-          }
-        : undefined,
+      raw:
+        needsAssociation || autoMatched || parsedFz != null
+          ? {
+              ...(needsAssociation ? { needsAssociation: true } : {}),
+              ...(autoMatched ? { autoMatchedFuzeNumber: parsedFz } : {}),
+              ...(parsedFz != null ? { parsedFuzeNumber: parsedFz } : {}),
+            }
+          : undefined,
       // Link document
-      documents: documentId
-        ? { connect: { id: documentId } }
-        : undefined,
+      documents: documentId ? { connect: { id: documentId } } : undefined,
     };
 
     const testRun = await prisma.testRun.create({ data: testRunData });
@@ -275,46 +282,53 @@ export async function POST(req: Request) {
     // as the submission resolves, not only on the later brand-visible
     // stamp. Fire-and-forget; a notify failure must not block the save.
     if (resolvedBrandId || resolvedFactoryId) {
-      const testName = testReportNumber
-        ? `${testType} · ${testReportNumber}`
-        : `${testType} run`;
+      const testName = testReportNumber ? `${testType} · ${testReportNumber}` : `${testType} run`;
       const overallResult =
         methodPass === true || abPass === true || overallPass === true
           ? "PASS"
           : methodPass === false || abPass === false || overallPass === false
-          ? "FAIL"
-          : "recorded";
+            ? "FAIL"
+            : "recorded";
       void notifyTestResult({
         testId: testRun.id,
         testName,
         result: overallResult,
         brandId: resolvedBrandId || undefined,
         factoryId: resolvedFactoryId || undefined,
-      }).catch((e) =>
-        console.error("[confirm] notifyTestResult failed:", e?.message),
-      );
+      }).catch((e) => console.error("[confirm] notifyTestResult failed:", e?.message));
     }
 
     // Create type-specific result
     if (testType === "ANTIBACTERIAL") {
       // Check if we have rich ITS data or legacy flat data
-      const hasRichData = organism || strainNumber || brothMedia || inoculumCFU != null || activityValue != null;
+      const hasRichData =
+        organism || strainNumber || brothMedia || inoculumCFU != null || activityValue != null;
 
       const abData: any = {
         testRunId: testRun.id,
         // Legacy fields (always populated for backward compat)
         organism1: organism || organism1 || null,
         organism2: organism2 || null,
-        result1: percentReduction != null ? percentReduction : (result1 ? parseFloat(String(result1)) : null),
+        result1:
+          percentReduction != null
+            ? percentReduction
+            : result1
+              ? parseFloat(String(result1))
+              : null,
         result2: result2 ? parseFloat(String(result2)) : null,
         organism1Raw: organism || organism1 || null,
         organism2Raw: organism2 || null,
-        result1Raw: percentReduction != null ? String(percentReduction) : (result1 ? String(result1) : null),
+        result1Raw:
+          percentReduction != null ? String(percentReduction) : result1 ? String(result1) : null,
         result2Raw: result2 ? String(result2) : null,
-        pass: methodPass != null ? Boolean(methodPass)
-            : abPass != null ? Boolean(abPass)
-            : overallPass != null ? Boolean(overallPass)
-            : null,
+        pass:
+          methodPass != null
+            ? Boolean(methodPass)
+            : abPass != null
+              ? Boolean(abPass)
+              : overallPass != null
+                ? Boolean(overallPass)
+                : null,
       };
 
       // Rich fields (from ITS parser)
@@ -331,7 +345,8 @@ export async function POST(req: Request) {
         abData.inoculumCFU = inoculumCFU != null ? parseFloat(String(inoculumCFU)) : null;
         abData.controlCFU = controlCFU != null ? parseFloat(String(controlCFU)) : null;
         abData.treatedCFU = treatedCFU != null ? parseFloat(String(treatedCFU)) : null;
-        abData.percentReduction = percentReduction != null ? parseFloat(String(percentReduction)) : null;
+        abData.percentReduction =
+          percentReduction != null ? parseFloat(String(percentReduction)) : null;
         abData.growthValue = growthValue != null ? parseFloat(String(growthValue)) : null;
         abData.activityValue = activityValue != null ? parseFloat(String(activityValue)) : null;
         abData.methodPass = methodPass != null ? Boolean(methodPass) : null;
@@ -360,7 +375,12 @@ export async function POST(req: Request) {
         data: {
           testRunId: testRun.id,
           writtenResult: fungalWrittenResult || null,
-          pass: fungalPass != null ? Boolean(fungalPass) : overallPass != null ? Boolean(overallPass) : null,
+          pass:
+            fungalPass != null
+              ? Boolean(fungalPass)
+              : overallPass != null
+                ? Boolean(overallPass)
+                : null,
           raw: fungalWrittenResult || null,
         },
       });
@@ -372,7 +392,12 @@ export async function POST(req: Request) {
           testRunId: testRun.id,
           testedOdor: testedOdor || null,
           result: odorResult || null,
-          pass: odorPass != null ? Boolean(odorPass) : overallPass != null ? Boolean(overallPass) : null,
+          pass:
+            odorPass != null
+              ? Boolean(odorPass)
+              : overallPass != null
+                ? Boolean(overallPass)
+                : null,
         },
       });
     }
@@ -396,8 +421,12 @@ export async function POST(req: Request) {
         const tr = await prisma.testRequest.findUnique({
           where: { id: String(testRequestId) },
           select: {
-            id: true, poNumber: true, status: true, brandId: true,
-            requestedById: true, factoryId: true,
+            id: true,
+            poNumber: true,
+            status: true,
+            brandId: true,
+            requestedById: true,
+            factoryId: true,
             submission: { select: { factoryId: true, brandId: true } },
           },
         });
@@ -422,7 +451,15 @@ export async function POST(req: Request) {
           // Status transition. Pre-results states flip to COMPLETE in
           // a single step (we have the result on hand). Already-COMPLETE
           // or CANCELLED requests stay where they are.
-          const preResults = ["DRAFT", "PENDING_APPROVAL", "APPROVED", "ASSIGNED_TO_LAB", "SUBMITTED", "IN_PROGRESS", "RESULTS_RECEIVED"];
+          const preResults = [
+            "DRAFT",
+            "PENDING_APPROVAL",
+            "APPROVED",
+            "ASSIGNED_TO_LAB",
+            "SUBMITTED",
+            "IN_PROGRESS",
+            "RESULTS_RECEIVED",
+          ];
           if (preResults.includes(tr.status)) {
             await prisma.testRequest.update({
               where: { id: tr.id },

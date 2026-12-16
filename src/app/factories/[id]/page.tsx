@@ -170,6 +170,12 @@ export default function FactoryDetailPage() {
     } catch {}
   };
 
+  // Load the tests with the page: the header tile read "0 Test Results" until
+  // the Tests tab was opened, which made a mill with results look untested.
+  useEffect(() => {
+    if (id) loadTests();
+  }, [id]);
+
   useEffect(() => {
     if (tab === "tests" && testRuns.length === 0) loadTests();
     if (tab === "brands") loadBrands();
@@ -320,13 +326,30 @@ export default function FactoryDetailPage() {
               <p className="text-sm text-slate-600 mt-1 max-w-xl">{t.factories.interestedBlurb}</p>
               <div className="flex flex-wrap gap-x-6 gap-y-1 mt-3 text-sm">
                 {factory.specialty && (
-                  <div><span className="text-slate-500">{t.factories.specialty}:</span> <span className="font-medium text-slate-800">{factory.specialty}</span></div>
+                  <div>
+                    <span className="text-slate-500">{t.factories.specialty}:</span>{" "}
+                    <span className="font-medium text-slate-800">{factory.specialty}</span>
+                  </div>
                 )}
                 {factory.category && CATEGORY_LABELS[factory.category] && (
-                  <div><span className="text-slate-500">{t.factories.categoryLabel}:</span> <span className="font-medium text-slate-800">{CATEGORY_LABELS[factory.category]}</span></div>
+                  <div>
+                    <span className="text-slate-500">{t.factories.categoryLabel}:</span>{" "}
+                    <span className="font-medium text-slate-800">
+                      {CATEGORY_LABELS[factory.category]}
+                    </span>
+                  </div>
                 )}
                 {factory.website && (
-                  <a href={factory.website.startsWith("http") ? factory.website : `https://${factory.website}`} target="_blank" rel="noopener noreferrer" className="text-[#00b4c3] hover:underline font-medium">
+                  <a
+                    href={
+                      factory.website.startsWith("http")
+                        ? factory.website
+                        : `https://${factory.website}`
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#00b4c3] hover:underline font-medium"
+                  >
                     {t.factories.websiteLabel} ↗
                   </a>
                 )}
@@ -426,7 +449,9 @@ export default function FactoryDetailPage() {
 
             {/* Contact Email */}
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">{t.factories.contactEmail}</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">
+                {t.factories.contactEmail}
+              </label>
               {editing ? (
                 <input
                   type="email"
@@ -435,7 +460,12 @@ export default function FactoryDetailPage() {
                   className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               ) : factory.email ? (
-                <a href={`mailto:${factory.email}`} className="text-sm text-[#00b4c3] hover:underline break-all">{factory.email}</a>
+                <a
+                  href={`mailto:${factory.email}`}
+                  className="text-sm text-[#00b4c3] hover:underline break-all"
+                >
+                  {factory.email}
+                </a>
               ) : (
                 <div className="text-sm text-slate-900">—</div>
               )}
@@ -443,7 +473,9 @@ export default function FactoryDetailPage() {
 
             {/* Website */}
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">{t.factories.websiteLabel}</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">
+                {t.factories.websiteLabel}
+              </label>
               {editing ? (
                 <input
                   type="text"
@@ -452,7 +484,18 @@ export default function FactoryDetailPage() {
                   className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               ) : factory.website ? (
-                <a href={factory.website.startsWith("http") ? factory.website : `https://${factory.website}`} target="_blank" rel="noopener noreferrer" className="text-sm text-[#00b4c3] hover:underline break-all">{factory.website} ↗</a>
+                <a
+                  href={
+                    factory.website.startsWith("http")
+                      ? factory.website
+                      : `https://${factory.website}`
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-[#00b4c3] hover:underline break-all"
+                >
+                  {factory.website} ↗
+                </a>
               ) : (
                 <div className="text-sm text-slate-900">—</div>
               )}
@@ -460,7 +503,9 @@ export default function FactoryDetailPage() {
 
             {/* Country + secondary country as selects */}
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">{t.factories.country}</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">
+                {t.factories.country}
+              </label>
               {editing ? (
                 <select
                   value={form.country || ""}
@@ -468,14 +513,20 @@ export default function FactoryDetailPage() {
                   className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                   <option value="">—</option>
-                  {FACTORY_COUNTRIES.map((c) => (<option key={c} value={c}>{c}</option>))}
+                  {FACTORY_COUNTRIES.map((c) => (
+                    <option key={c} value={c}>
+                      {c}
+                    </option>
+                  ))}
                 </select>
               ) : (
                 <div className="text-sm text-slate-900">{factory.country || "—"}</div>
               )}
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">{t.factories.secondaryCountry}</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">
+                {t.factories.secondaryCountry}
+              </label>
               {editing ? (
                 <select
                   value={form.secondaryCountry || ""}
@@ -483,7 +534,11 @@ export default function FactoryDetailPage() {
                   className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                   <option value="">—</option>
-                  {FACTORY_COUNTRIES.map((c) => (<option key={c} value={c}>{c}</option>))}
+                  {FACTORY_COUNTRIES.map((c) => (
+                    <option key={c} value={c}>
+                      {c}
+                    </option>
+                  ))}
                 </select>
               ) : (
                 <div className="text-sm text-slate-900">{factory.secondaryCountry || "—"}</div>
@@ -504,7 +559,9 @@ export default function FactoryDetailPage() {
                   >
                     <option value="">—</option>
                     {users.map((u) => (
-                      <option key={u.id} value={u.id}>{u.name}</option>
+                      <option key={u.id} value={u.id}>
+                        {u.name}
+                      </option>
                     ))}
                   </select>
                 ) : (
@@ -516,7 +573,9 @@ export default function FactoryDetailPage() {
 
           {/* Full address — single textarea */}
           <div>
-            <label className="block text-xs font-semibold text-slate-500 mb-1">{t.factories.fullAddress}</label>
+            <label className="block text-xs font-semibold text-slate-500 mb-1">
+              {t.factories.fullAddress}
+            </label>
             {editing ? (
               <textarea
                 value={form.address || ""}
@@ -525,25 +584,34 @@ export default function FactoryDetailPage() {
                 className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             ) : (
-              <div className="text-sm text-slate-900 whitespace-pre-line">{factory.address || "—"}</div>
+              <div className="text-sm text-slate-900 whitespace-pre-line">
+                {factory.address || "—"}
+              </div>
             )}
           </div>
 
           {/* Capabilities */}
           <div className="border-t pt-4">
-            <h3 className="text-sm font-bold text-slate-800 mb-1">{t.factories.capabilitiesTitle}</h3>
+            <h3 className="text-sm font-bold text-slate-800 mb-1">
+              {t.factories.capabilitiesTitle}
+            </h3>
             {editing ? (
               <>
                 <p className="text-xs text-slate-500 mb-3">{t.factories.capabilitiesHint}</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {CAPABILITY_GROUPS.map((g) => (
                     <div key={g.key} className="rounded-lg border border-slate-200 p-3">
-                      <div className="text-xs font-bold text-slate-700 mb-2">{g.icon} {g.label}</div>
+                      <div className="text-xs font-bold text-slate-700 mb-2">
+                        {g.icon} {g.label}
+                      </div>
                       <div className="space-y-1">
                         {g.options.map((o) => {
                           const checked = (form.capabilities || []).includes(o.id);
                           return (
-                            <label key={o.id} className="flex items-center gap-2 text-sm text-slate-700 cursor-pointer">
+                            <label
+                              key={o.id}
+                              className="flex items-center gap-2 text-sm text-slate-700 cursor-pointer"
+                            >
                               <input
                                 type="checkbox"
                                 checked={checked}
@@ -569,15 +637,23 @@ export default function FactoryDetailPage() {
             ) : (
               (() => {
                 const grouped = groupCapabilities(parseCapabilities(factory.capabilities));
-                if (grouped.length === 0) return <div className="text-sm text-slate-500">{t.factories.noCapabilities}</div>;
+                if (grouped.length === 0)
+                  return <div className="text-sm text-slate-500">{t.factories.noCapabilities}</div>;
                 return (
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
                     {grouped.map((g) => (
                       <div key={g.key}>
-                        <div className="text-xs font-bold text-slate-700 mb-1">{g.icon} {g.label}</div>
+                        <div className="text-xs font-bold text-slate-700 mb-1">
+                          {g.icon} {g.label}
+                        </div>
                         <div className="flex flex-wrap gap-1.5">
                           {g.options.map((o) => (
-                            <span key={o.id} className="px-2 py-0.5 rounded-full bg-[#00b4c3]/10 text-[#00b4c3] text-xs font-medium">{o.label}</span>
+                            <span
+                              key={o.id}
+                              className="px-2 py-0.5 rounded-full bg-[#00b4c3]/10 text-[#00b4c3] text-xs font-medium"
+                            >
+                              {o.label}
+                            </span>
                           ))}
                         </div>
                       </div>

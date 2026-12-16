@@ -126,7 +126,14 @@ export async function GET(request: Request) {
         { lab: { name: { contains: q, mode: "insensitive" } } },
         { submission: { factory: { name: { contains: q, mode: "insensitive" } } } },
         { submission: { brand: { name: { contains: q, mode: "insensitive" } } } },
-        ...(numericFuze ? [{ submission: { fuzeFabricNumber: numericFuze } }] : []),
+        ...(numericFuze
+          ? [
+              { submission: { fuzeFabricNumber: numericFuze } },
+              // Imported reports create a submission without its own number;
+              // the number lives on the fabric.
+              { submission: { fabric: { fuzeNumber: numericFuze } } },
+            ]
+          : []),
       ];
     }
 
@@ -159,6 +166,12 @@ export async function GET(request: Request) {
       },
       project: { select: { id: true, name: true } },
     };
+    // Always carry the ICP value and which result types exist: the Tests list
+    // showed an empty Result column because these were only loaded on request.
+    includeShape.icpResult = { select: { agValue: true, auValue: true, unit: true } };
+    includeShape.abResult = { select: { id: true } };
+    includeShape.fungalResult = { select: { id: true } };
+    includeShape.odorResult = { select: { id: true } };
     if (withResults) {
       includeShape.icpResult = true;
       includeShape.abResult = true;
@@ -225,11 +238,17 @@ export async function GET(request: Request) {
         testReportNumber: r.testReportNumber || null,
         testDate: r.testDate || null,
         testMethodStd: r.testMethodStd || null,
-        washCount: r.washCount || null,
+        // 0 is a real wash count (the unwashed sample); do not blank it.
+        washCount: r.washCount ?? null,
+        // Raw ICP figures are for staff; outside callers get the scored view.
+        icp:
+          !scope && r.icpResult
+            ? { ag: r.icpResult.agValue, au: r.icpResult.auValue, unit: r.icpResult.unit || "ppm" }
+            : null,
         lab: r.lab?.name || null,
         brand: r.submission?.brand?.name || null,
         factory: r.submission?.factory?.name || null,
-        fuzeNumber: r.submission?.fuzeFabricNumber || null,
+        fuzeNumber: r.submission?.fuzeFabricNumber || r.submission?.fabric?.fuzeNumber || null,
         fabricId: r.submission?.fabric?.id || null,
         fabricCategory: r.submission?.fabric?.fabricCategory || null,
         projectId: r.project?.id || null,

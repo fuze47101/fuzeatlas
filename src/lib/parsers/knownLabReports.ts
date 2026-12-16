@@ -22,7 +22,7 @@ export interface KnownLabSample {
 }
 
 export interface KnownLabParse {
-  parser: "formosa-fpc" | "shanghai-wjzc";
+  parser: "formosa-fpc" | "shanghai-wjzc" | "ctla-coa";
   testType: "ICP";
   testReportNumber: string | null;
   labName: string;
@@ -46,6 +46,10 @@ export interface KnownLabParse {
     testNumber?: string | null;
     notDetected?: boolean;
     samples?: KnownLabSample[];
+    /** CTLA: the sample name as the lab typed it, and what it names. */
+    sampleName?: string | null;
+    fuzeNumber?: number | null;
+    outOfSpec?: boolean;
   };
 }
 
@@ -253,10 +257,111 @@ export function parseShanghaiWjzc(text: string): KnownLabParse {
   };
 }
 
+// ─────────────────────────────────────────────────────────────────────────────
+// CTLA (Spanish Fork, Utah) — "Certificate of Analysis", one sample per page:
+//
+//   CTLA ID:        189497
+//   Date Received:  11/18/2026
+//   Sample Name:    U-Long High Tech UL - 26R718-Fuze #2631 ICP Ag 0w
+//   Mineral Analysis   ICP   .001 0.1-1   Silver 0.789   ppm
+//   11/30/2026  (signed date, above "DATE … Quality Manager")
+//
+// The sample name is typed by FUZE when the sample is sent, so it usually
+// carries the FUZE fabric number and the wash count ("0w", "ICP5W", "30W").
+// An asterisk after the value means the result is outside the specification
+// printed on the certificate.
+// ─────────────────────────────────────────────────────────────────────────────
+export function isCtlaCoa(text: string): boolean {
+  return /CTLA ID\s*:/i.test(text) && /Certificate of Analysis/i.test(text);
+}
+
+export function parseCtlaCoa(text: string): KnownLabParse {
+  const warnings: string[] = [];
+  const ctlaId = clean(text.match(/CTLA ID\s*:\s*(\d{4,})/i)?.[1]);
+  const sampleName = clean(text.match(/Sample Name\s*:\s*(.+?)\s*$/im)?.[1]);
+  const lot = clean(text.match(/Lot Number\s*:[ \t]*(\S.*?)\s*$/im)?.[1]);
+
+  const usDate = (m: RegExpMatchArray | null) => (m ? isoDate(m[3], m[1], m[2]) : null);
+  const received = usDate(text.match(/Date Received\s*:\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/i));
+  // The signed date is the last date on the page that is not the received line.
+  const afterHeader = text.replace(/Date Received\s*:.*$/im, "");
+  const allDates = [...afterHeader.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})/g)];
+  const signed = allDates.length ? usDate(allDates[allDates.length - 1]) : null;
+  const testDate = signed || received;
+
+  const icpResults: { metal: string; value: number | null; unit: string }[] = [];
+  let outOfSpec = false;
+  for (const m of text.matchAll(
+    /\b(Silver|Gold)\s+([<＜]?\s*\d*\.?\d+)\s*(\*)?\s*(ppm|ppb|mg\/kg)?/gi,
+  )) {
+    const { value } = readAmount(m[2]);
+    if (m[3]) outOfSpec = true;
+    if (/[<＜]/.test(m[2]))
+      warnings.push(
+        `${m[1]} is reported as "${m[2].replace(/\s+/g, "")}", below the detection limit. Enter the value to record.`,
+      );
+    icpResults.push({
+      metal: /gold/i.test(m[1]) ? "Au" : "Ag",
+      value,
+      unit: (m[4] || "ppm").toLowerCase(),
+    });
+  }
+  if (!icpResults.length)
+    warnings.push("Could not read a Silver or Gold result. Enter it from the certificate.");
+  if (outOfSpec)
+    warnings.push(
+      "The lab marked this result with an asterisk: it is outside the specification printed on the certificate.",
+    );
+
+  // Wash count and FUZE number from the sample name FUZE typed.
+  let washCount: number | null = null;
+  if (sampleName) {
+    const w =
+      sampleName.match(/ICP\s*(?:Ag|Au)?\s*(\d{1,3})\s*W/i) ||
+      sampleName.match(/(\d{1,3})\s*W\s*(?:Fuze\s*)?ICP/i) ||
+      sampleName.match(/(?:^|[\s\-_])(\d{1,3})\s*w(?:ash(?:es)?)?(?=$|[\s\-_,.)])/i);
+    if (w) washCount = parseInt(w[1], 10);
+  }
+  // "Lot# 9075-0226" is a lot, not a FUZE number: drop it before looking.
+  const nameNoLot = sampleName?.replace(/Lot\s*[:#]*\s*#?\s*[\w-]+/gi, " ") || "";
+  const fz = nameNoLot.match(/Fuze\s*#\s*(\d{3,5})/i) || nameNoLot.match(/#\s*(\d{4})\b/);
+  const fuzeNumber = fz ? parseInt(fz[1], 10) : null;
+  if (washCount == null)
+    warnings.push(
+      "The sample name does not state a wash count. Enter it if this is a washed sample.",
+    );
+
+  const first = icpResults[0]?.value ?? null;
+  return {
+    parser: "ctla-coa",
+    testType: "ICP",
+    testReportNumber: ctlaId ? `COA_${ctlaId}` : null,
+    // Must equal the Lab row name in Atlas (see the Formosa note above).
+    labName: "CTLA",
+    testDate,
+    testMethodStd: "ICP",
+    fabricInfo:
+      [sampleName ? `Sample: ${sampleName}` : null, lot ? `Lot ${lot}` : null]
+        .filter(Boolean)
+        .join(" · ") || null,
+    washCount,
+    organisms: [],
+    icpResults,
+    fungalResult: null,
+    odorResult: null,
+    overallPass: null,
+    confidence: score([ctlaId, testDate, first, sampleName, "ICP"]),
+    rawText: text,
+    warnings,
+    meta: { sampleName, fuzeNumber, outOfSpec, applicant: null },
+  };
+}
+
 /** Returns a parse when the text is one of the known lab layouts, else null. */
 export function parseKnownLabReport(text: string): KnownLabParse | null {
   if (!text) return null;
   if (isFormosaFpcReport(text)) return parseFormosaFpc(text);
   if (isShanghaiWjzcReport(text)) return parseShanghaiWjzc(text);
+  if (isCtlaCoa(text)) return parseCtlaCoa(text);
   return null;
 }

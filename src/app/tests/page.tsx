@@ -11,6 +11,7 @@ interface TestRun {
   testMethodStd?: string;
   testDate?: string;
   washCount?: number;
+  icp?: { ag: number | null; au: number | null; unit: string } | null;
   lab?: string;
   brand?: string;
   factory?: string;
@@ -148,7 +149,10 @@ export default function TestsPage() {
         }),
       });
       const d = await res.json();
-      if (!d.ok) { setEditError(d.error || "Save failed"); return; }
+      if (!d.ok) {
+        setEditError(d.error || "Save failed");
+        return;
+      }
       setEditingTest(null);
       loadData(filterType, filterProject, filterNeedsAssociation);
     } catch (e: any) {
@@ -163,6 +167,9 @@ export default function TestsPage() {
     if (type) params.set("type", type);
     if (project) params.set("project", project);
     if (needs) params.set("needsAssociation", "true");
+    // Search the whole library on the server. The box used to filter only
+    // the 50 newest rows already on the page.
+    if (search.trim().length >= 2) params.set("q", search.trim());
     fetch(`/api/tests?${params.toString()}`)
       .then((r) => r.json())
       .then((d) => {
@@ -198,9 +205,17 @@ export default function TestsPage() {
     loadData(filterType, filterProject, filterNeedsAssociation);
   }, [filterType, filterProject, filterNeedsAssociation]);
 
+  // Typing in the search box searches every test, after a short pause.
+  useEffect(() => {
+    const id = setTimeout(() => loadData(filterType, filterProject, filterNeedsAssociation), 350);
+    return () => clearTimeout(id);
+  }, [search]);
+
   const filtered = data?.runs.filter((r) => {
     const q = search.toLowerCase();
     if (!q) return true;
+    // 2+ characters are searched on the server; show what it returned.
+    if (q.trim().length >= 2) return true;
     try {
       return (
         (r.testType || "").toLowerCase().includes(q) ||
@@ -210,7 +225,9 @@ export default function TestsPage() {
         (r.brand || "").toLowerCase().includes(q) ||
         (r.factory || "").toLowerCase().includes(q) ||
         (r.project || "").toLowerCase().includes(q) ||
-        (r.fuzeNumber || "").toLowerCase().includes(q)
+        String(r.fuzeNumber || "")
+          .toLowerCase()
+          .includes(q)
       );
     } catch {
       return false;
@@ -230,7 +247,8 @@ export default function TestsPage() {
       {/* Success banner */}
       {savedBanner && (
         <div className="mb-4 p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-700 text-sm font-medium flex items-center gap-2">
-          <span className="text-emerald-500">&#10003;</span> {t.tests.saveTest} {t.common.save}d successfully
+          <span className="text-emerald-500">&#10003;</span> {t.tests.saveTest} {t.common.save}d
+          successfully
         </div>
       )}
 
@@ -239,7 +257,9 @@ export default function TestsPage() {
         <div>
           <h1 className="text-xl sm:text-2xl font-bold text-slate-900">{t.tests.title}</h1>
           <p className="text-slate-500 text-sm mt-0.5">
-            {data?.total || 0} test runs — {data?.resultCounts?.antibacterial || 0} {t.tests.antibacterial}, {data?.resultCounts?.icp || 0} {t.tests.icp}, {data?.resultCounts?.fungal || 0} {t.tests.fungal}
+            {data?.total || 0} test runs — {data?.resultCounts?.antibacterial || 0}{" "}
+            {t.tests.antibacterial}, {data?.resultCounts?.icp || 0} {t.tests.icp},{" "}
+            {data?.resultCounts?.fungal || 0} {t.tests.fungal}
           </p>
         </div>
         <Link
@@ -247,7 +267,12 @@ export default function TestsPage() {
           className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-medium text-sm whitespace-nowrap"
         >
           <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"
+            />
           </svg>
           {t.nav.testUpload}
         </Link>
@@ -319,7 +344,8 @@ export default function TestsPage() {
             <option value="">{t.tests.project}</option>
             {projectOptions.map((p) => (
               <option key={p.id} value={p.id}>
-                {p.name}{p.brandName ? ` (${p.brandName})` : ""} — {p.testCount}
+                {p.name}
+                {p.brandName ? ` (${p.brandName})` : ""} — {p.testCount}
               </option>
             ))}
           </select>
@@ -359,12 +385,21 @@ export default function TestsPage() {
         {filtered?.map((run) => {
           const colors = TYPE_COLORS[run.testType] || TYPE_COLORS.OTHER;
           return (
-            <div key={run.id} className="bg-white border border-slate-200 rounded-xl p-4 space-y-2 cursor-pointer" onClick={() => window.location.href = `/tests/${run.id}`}>
+            <div
+              key={run.id}
+              className="bg-white border border-slate-200 rounded-xl p-4 space-y-2 cursor-pointer"
+              onClick={() => (window.location.href = `/tests/${run.id}`)}
+            >
               <div className="flex items-center justify-between">
-                <span className={`px-2 py-0.5 rounded-full text-xs font-medium ${colors.bg} ${colors.text}`}>
+                <span
+                  className={`px-2 py-0.5 rounded-full text-xs font-medium ${colors.bg} ${colors.text}`}
+                >
                   {run.testType}
                   {run.needsAssociation && (
-                    <span className="ml-1 px-1 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold rounded border border-amber-300" title="Needs association">
+                    <span
+                      className="ml-1 px-1 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold rounded border border-amber-300"
+                      title="Needs association"
+                    >
                       ⚠
                     </span>
                   )}
@@ -381,7 +416,9 @@ export default function TestsPage() {
                     onClick={() => setAssigningTest(run)}
                     className="px-2 py-1 text-xs font-medium text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50"
                   >
-                    {run.brand || run.factory || run.project ? t.tests.assignTest : t.tests.assignTest}
+                    {run.brand || run.factory || run.project
+                      ? t.tests.assignTest
+                      : t.tests.assignTest}
                   </button>
                 </div>
               </div>
@@ -389,17 +426,55 @@ export default function TestsPage() {
                 <p className="text-sm font-medium text-slate-900">{run.testReportNumber}</p>
               )}
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500">
-                {run.project && <span>{t.tests.project}: <span className="text-amber-700 font-medium">{run.project}</span></span>}
-                {run.lab && <span>{t.tests.lab}: {run.lab}</span>}
-                {run.brand && <span>{t.tests.brand}: <span className="text-slate-700 font-medium">{run.brand}</span></span>}
-                {run.factory && <span>{t.tests.factory}: <span className="text-slate-700 font-medium">{run.factory}</span></span>}
-                {run.washCount && <span>{t.tests.washCount}: {run.washCount}</span>}
+                {run.project && (
+                  <span>
+                    {t.tests.project}:{" "}
+                    <span className="text-amber-700 font-medium">{run.project}</span>
+                  </span>
+                )}
+                {run.lab && (
+                  <span>
+                    {t.tests.lab}: {run.lab}
+                  </span>
+                )}
+                {run.brand && (
+                  <span>
+                    {t.tests.brand}: <span className="text-slate-700 font-medium">{run.brand}</span>
+                  </span>
+                )}
+                {run.factory && (
+                  <span>
+                    {t.tests.factory}:{" "}
+                    <span className="text-slate-700 font-medium">{run.factory}</span>
+                  </span>
+                )}
+                {run.washCount && (
+                  <span>
+                    {t.tests.washCount}: {run.washCount}
+                  </span>
+                )}
               </div>
               <div className="flex gap-2 mt-1">
-                {run.hasIcp && <span className="px-1.5 py-0.5 bg-blue-50 text-blue-600 text-xs rounded">ICP</span>}
-                {run.hasAb && <span className="px-1.5 py-0.5 bg-purple-50 text-purple-600 text-xs rounded">AB</span>}
-                {run.hasFungal && <span className="px-1.5 py-0.5 bg-orange-50 text-orange-600 text-xs rounded">FNG</span>}
-                {run.hasOdor && <span className="px-1.5 py-0.5 bg-rose-50 text-rose-600 text-xs rounded">ODR</span>}
+                {run.hasIcp && (
+                  <span className="px-1.5 py-0.5 bg-blue-50 text-blue-600 text-xs rounded">
+                    ICP
+                  </span>
+                )}
+                {run.hasAb && (
+                  <span className="px-1.5 py-0.5 bg-purple-50 text-purple-600 text-xs rounded">
+                    AB
+                  </span>
+                )}
+                {run.hasFungal && (
+                  <span className="px-1.5 py-0.5 bg-orange-50 text-orange-600 text-xs rounded">
+                    FNG
+                  </span>
+                )}
+                {run.hasOdor && (
+                  <span className="px-1.5 py-0.5 bg-rose-50 text-rose-600 text-xs rounded">
+                    ODR
+                  </span>
+                )}
               </div>
             </div>
           );
@@ -415,19 +490,29 @@ export default function TestsPage() {
                 <th className="px-3 py-3 w-10">
                   <input
                     type="checkbox"
-                    checked={filtered ? selectedIds.size === filtered.length && filtered.length > 0 : false}
+                    checked={
+                      filtered ? selectedIds.size === filtered.length && filtered.length > 0 : false
+                    }
                     onChange={selectAll}
                     className="w-4 h-4 rounded border-slate-300 text-[#00b4c3] focus:ring-[#00b4c3]"
                   />
                 </th>
                 <th className="text-left px-4 py-3 font-medium text-slate-600">{t.common.type}</th>
-                <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.testReport}</th>
+                <th className="text-left px-4 py-3 font-medium text-slate-600">
+                  {t.tests.testReport}
+                </th>
                 <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.lab}</th>
-                <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.project}</th>
+                <th className="text-left px-4 py-3 font-medium text-slate-600">
+                  {t.tests.project}
+                </th>
                 <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.brand}</th>
-                <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.factory}</th>
+                <th className="text-left px-4 py-3 font-medium text-slate-600">
+                  {t.tests.factory}
+                </th>
                 <th className="text-left px-4 py-3 font-medium text-slate-600">{t.common.date}</th>
-                <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.washCount}</th>
+                <th className="text-left px-4 py-3 font-medium text-slate-600">
+                  {t.tests.washCount}
+                </th>
                 <th className="text-left px-4 py-3 font-medium text-slate-600">{t.tests.result}</th>
                 <th className="text-left px-4 py-3 font-medium text-slate-600 w-24"></th>
               </tr>
@@ -436,7 +521,11 @@ export default function TestsPage() {
               {filtered?.map((run) => {
                 const colors = TYPE_COLORS[run.testType] || TYPE_COLORS.OTHER;
                 return (
-                  <tr key={run.id} className={`border-b border-slate-100 hover:bg-slate-50 cursor-pointer ${selectedIds.has(run.id) ? "bg-[#00b4c3]/5" : ""}`} onClick={() => window.location.href = `/tests/${run.id}`}>
+                  <tr
+                    key={run.id}
+                    className={`border-b border-slate-100 hover:bg-slate-50 cursor-pointer ${selectedIds.has(run.id) ? "bg-[#00b4c3]/5" : ""}`}
+                    onClick={() => (window.location.href = `/tests/${run.id}`)}
+                  >
                     <td className="px-3 py-3" onClick={(e) => e.stopPropagation()}>
                       <input
                         type="checkbox"
@@ -447,11 +536,16 @@ export default function TestsPage() {
                     </td>
                     <td className="px-4 py-3">
                       <div className="flex items-center gap-1.5">
-                        <span className={`px-2 py-0.5 rounded-full text-xs font-medium ${colors.bg} ${colors.text}`}>
+                        <span
+                          className={`px-2 py-0.5 rounded-full text-xs font-medium ${colors.bg} ${colors.text}`}
+                        >
                           {run.testType}
                         </span>
                         {run.brandVisible && (
-                          <span className="px-1.5 py-0.5 bg-[#00b4c3]/10 text-[#00b4c3] text-[10px] font-bold rounded" title="Visible to brand portal">
+                          <span
+                            className="px-1.5 py-0.5 bg-[#00b4c3]/10 text-[#00b4c3] text-[10px] font-bold rounded"
+                            title="Visible to brand portal"
+                          >
                             BP
                           </span>
                         )}
@@ -465,7 +559,9 @@ export default function TestsPage() {
                         )}
                       </div>
                     </td>
-                    <td className="px-4 py-3 text-slate-900 font-medium">{run.testReportNumber || "—"}</td>
+                    <td className="px-4 py-3 text-slate-900 font-medium">
+                      {run.testReportNumber || "—"}
+                    </td>
                     <td className="px-4 py-3 text-slate-600">{run.lab || "—"}</td>
                     <td className="px-4 py-3">
                       {run.project ? (
@@ -494,29 +590,64 @@ export default function TestsPage() {
                     <td className="px-4 py-3 text-slate-500">{run.washCount ?? "—"}</td>
                     <td className="px-4 py-3">
                       <div className="flex gap-1.5">
-                        {run.hasIcp && <span className="px-1.5 py-0.5 bg-blue-50 text-blue-600 text-xs rounded">ICP</span>}
-                        {run.hasAb && <span className="px-1.5 py-0.5 bg-purple-50 text-purple-600 text-xs rounded">AB</span>}
-                        {run.hasFungal && <span className="px-1.5 py-0.5 bg-orange-50 text-orange-600 text-xs rounded">FNG</span>}
-                        {run.hasOdor && <span className="px-1.5 py-0.5 bg-rose-50 text-rose-600 text-xs rounded">ODR</span>}
+                        {run.icp && (run.icp.ag != null || run.icp.au != null) && (
+                          <span className="whitespace-nowrap text-xs font-semibold text-slate-800">
+                            {[
+                              run.icp.ag != null ? `Ag ${run.icp.ag}` : null,
+                              run.icp.au != null ? `Au ${run.icp.au}` : null,
+                            ]
+                              .filter(Boolean)
+                              .join(" · ")}{" "}
+                            {run.icp.unit}
+                          </span>
+                        )}
+                        {run.hasIcp && !run.icp && (
+                          <span className="px-1.5 py-0.5 bg-blue-50 text-blue-600 text-xs rounded">
+                            ICP
+                          </span>
+                        )}
+                        {run.hasAb && (
+                          <span className="px-1.5 py-0.5 bg-purple-50 text-purple-600 text-xs rounded">
+                            AB
+                          </span>
+                        )}
+                        {run.hasFungal && (
+                          <span className="px-1.5 py-0.5 bg-orange-50 text-orange-600 text-xs rounded">
+                            FNG
+                          </span>
+                        )}
+                        {run.hasOdor && (
+                          <span className="px-1.5 py-0.5 bg-rose-50 text-rose-600 text-xs rounded">
+                            ODR
+                          </span>
+                        )}
                       </div>
                     </td>
                     <td className="px-4 py-3">
                       <div className="flex gap-1.5">
                         <button
-                          onClick={(e) => { e.stopPropagation(); openEdit(run); }}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            openEdit(run);
+                          }}
                           className="px-2 py-1 text-xs font-medium text-slate-600 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors"
                         >
                           {t.common.edit}
                         </button>
                         <button
-                          onClick={(e) => { e.stopPropagation(); setAssigningTest(run); }}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setAssigningTest(run);
+                          }}
                           className={`px-2.5 py-1 text-xs font-medium rounded-lg border transition-colors ${
                             run.brand || run.factory || run.project
                               ? "text-green-700 border-green-200 hover:bg-green-50"
                               : "text-blue-600 border-blue-200 hover:bg-blue-50"
                           }`}
                         >
-                          {run.brand || run.factory || run.project ? t.tests.assignTest : t.tests.assignTest}
+                          {run.brand || run.factory || run.project
+                            ? t.tests.assignTest
+                            : t.tests.assignTest}
                         </button>
                       </div>
                     </td>
@@ -546,9 +677,12 @@ export default function TestsPage() {
             setAssigningTest(null);
             loadData(filterType, filterProject, filterNeedsAssociation);
             // Refresh project list in case new one was created
-            fetch("/api/projects").then(r => r.json()).then(d => {
-              if (d.ok && d.projects) setProjectOptions(d.projects);
-            }).catch(() => {});
+            fetch("/api/projects")
+              .then((r) => r.json())
+              .then((d) => {
+                if (d.ok && d.projects) setProjectOptions(d.projects);
+              })
+              .catch(() => {});
           }}
         />
       )}
@@ -560,14 +694,23 @@ export default function TestsPage() {
           <div className="relative bg-white rounded-xl shadow-2xl w-full max-w-md max-h-[calc(100vh-2rem)] overflow-y-auto my-auto">
             <div className="px-6 py-4 border-b border-slate-200 flex items-center justify-between">
               <h2 className="text-lg font-semibold text-slate-900">{t.tests.editTest}</h2>
-              <button onClick={() => setEditingTest(null)} className="text-slate-400 hover:text-slate-600 text-2xl leading-none">×</button>
+              <button
+                onClick={() => setEditingTest(null)}
+                className="text-slate-400 hover:text-slate-600 text-2xl leading-none"
+              >
+                ×
+              </button>
             </div>
             <div className="px-6 py-5 space-y-4">
               {editError && (
-                <div className="px-3 py-2 bg-red-50 border border-red-200 rounded-lg text-sm text-red-700">{editError}</div>
+                <div className="px-3 py-2 bg-red-50 border border-red-200 rounded-lg text-sm text-red-700">
+                  {editError}
+                </div>
               )}
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">{t.tests.testType}</label>
+                <label className="block text-sm font-medium text-slate-700 mb-1">
+                  {t.tests.testType}
+                </label>
                 <select
                   value={editForm.testType}
                   onChange={(e) => setEditForm({ ...editForm, testType: e.target.value })}
@@ -582,7 +725,9 @@ export default function TestsPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">{t.tests.testReport}</label>
+                <label className="block text-sm font-medium text-slate-700 mb-1">
+                  {t.tests.testReport}
+                </label>
                 <input
                   type="text"
                   value={editForm.testReportNumber}
@@ -592,7 +737,9 @@ export default function TestsPage() {
                 />
               </div>
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">{t.tests.lab}</label>
+                <label className="block text-sm font-medium text-slate-700 mb-1">
+                  {t.tests.lab}
+                </label>
                 <input
                   type="text"
                   value={editForm.lab}
@@ -603,7 +750,9 @@ export default function TestsPage() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1">{t.tests.testDate}</label>
+                  <label className="block text-sm font-medium text-slate-700 mb-1">
+                    {t.tests.testDate}
+                  </label>
                   <input
                     type="text"
                     value={editForm.testDate}
@@ -613,7 +762,9 @@ export default function TestsPage() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1">{t.tests.washCount}</label>
+                  <label className="block text-sm font-medium text-slate-700 mb-1">
+                    {t.tests.washCount}
+                  </label>
                   <input
                     type="number"
                     value={editForm.washCount}
@@ -624,7 +775,9 @@ export default function TestsPage() {
                 </div>
               </div>
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">{t.tests.methodStd}</label>
+                <label className="block text-sm font-medium text-slate-700 mb-1">
+                  {t.tests.methodStd}
+                </label>
                 <input
                   type="text"
                   value={editForm.testMethodStd}

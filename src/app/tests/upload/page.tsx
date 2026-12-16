@@ -216,6 +216,19 @@ export default function TestUploadPage() {
   const [factoryName, setFactoryName] = useState<string | null>(null);
   const [fabricId, setFabricId] = useState<string | null>(null);
   const [fabricName, setFabricName] = useState<string | null>(null);
+
+  // When the report names a FUZE fabric number (CTLA sample names do), select
+  // that fabric so the reviewer only has to confirm it.
+  useEffect(() => {
+    const n = (parsed as any)?.meta?.fuzeNumber;
+    if (!n || fabricId || !fabrics.length) return;
+    const label = `FUZE ${n}`;
+    const m = fabrics.find((f) => f.name === label || f.name.startsWith(label + " ·"));
+    if (m) {
+      setFabricId(m.id);
+      setFabricName(m.name);
+    }
+  }, [parsed, fabrics]);
   // Phase 60 (Kaylee tickets cmpoerqbi/cmpoevbni/cmprcqqy3) — per-submission
   // lot number + wash status + storage location captured at upload time
   // and stamped onto the FabricSubmission row.
