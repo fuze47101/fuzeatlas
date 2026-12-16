@@ -24,6 +24,8 @@ export default function CreateInlineForm({
   const [customerType, setCustomerType] = useState("");
   const [construction, setConstruction] = useState("");
   const [color, setColor] = useState("");
+  const [yarnType, setYarnType] = useState("");
+  const [weightGsm, setWeightGsm] = useState("");
 
   const handleSave = async () => {
     if (!name.trim()) {
@@ -57,6 +59,8 @@ export default function CreateInlineForm({
           customerCode: name.trim(),
           construction: construction || undefined,
           color: color || undefined,
+          yarnType: yarnType || undefined,
+          weightGsm: weightGsm ? parseFloat(weightGsm) : undefined,
         };
       }
 
@@ -179,32 +183,61 @@ export default function CreateInlineForm({
         )}
 
         {entityType === "fabric" && (
-          <div className="grid grid-cols-2 gap-3">
-            <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
-                Construction
-              </label>
-              <input
-                type="text"
-                value={construction}
-                onChange={(e) => setConstruction(e.target.value)}
-                placeholder="e.g. Jersey, Twill"
-                className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
-              />
+          <>
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label className="block text-xs font-medium text-slate-600 mb-1">
+                  Construction
+                </label>
+                <input
+                  type="text"
+                  value={construction}
+                  onChange={(e) => setConstruction(e.target.value)}
+                  placeholder="e.g. Jersey, Twill"
+                  className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-medium text-slate-600 mb-1">
+                  Color
+                </label>
+                <input
+                  type="text"
+                  value={color}
+                  onChange={(e) => setColor(e.target.value)}
+                  placeholder="e.g. White, Navy"
+                  className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
             </div>
-            <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
-                Color
-              </label>
-              <input
-                type="text"
-                value={color}
-                onChange={(e) => setColor(e.target.value)}
-                placeholder="e.g. White, Navy"
-                className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
-              />
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label className="block text-xs font-medium text-slate-600 mb-1">
+                  Fiber Content
+                </label>
+                <input
+                  type="text"
+                  value={yarnType}
+                  onChange={(e) => setYarnType(e.target.value)}
+                  placeholder="e.g. 100% Cotton"
+                  className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-medium text-slate-600 mb-1">
+                  GSM
+                </label>
+                <input
+                  type="number"
+                  value={weightGsm}
+                  onChange={(e) => setWeightGsm(e.target.value)}
+                  placeholder="e.g. 180"
+                  min="1"
+                  className="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
             </div>
-          </div>
+          </>
         )}
       </div>
 
