@@ -277,12 +277,27 @@ export function isCtlaCoa(text: string): boolean {
 
 export function parseCtlaCoa(text: string): KnownLabParse {
   const warnings: string[] = [];
-  const ctlaId = clean(text.match(/CTLA ID\s*:\s*(\d{4,})/i)?.[1]);
-  const sampleName = clean(text.match(/Sample Name\s*:\s*(.+?)\s*$/im)?.[1]);
+  // Two text shapes reach this function. A layout-preserving extract keeps
+  // "CTLA ID:   189497" on one line. The extractor Atlas runs on the server
+  // (pdf-parse) emits the five labels first and then their values, one per
+  // line, and glues the result to the detection limit: "ICPSilver 0.789.001".
+  let ctlaId = clean(text.match(/CTLA ID\s*:[ \t]*(\d{4,})/i)?.[1]);
+  let sampleName = clean(text.match(/Sample Name\s*:[ \t]*(\S.*?)\s*$/im)?.[1]);
   const lot = clean(text.match(/Lot Number\s*:[ \t]*(\S.*?)\s*$/im)?.[1]);
+  let receivedRaw = text.match(/Date Received\s*:[ \t]*(\d{1,2})\/(\d{1,2})\/(\d{4})/i);
+  const block = text.match(
+    /Customer\s*:\s*\n\s*(\d{4,})\s*\n\s*((\d{1,2})\/(\d{1,2})\/(\d{4}))\s*\n\s*([^\n]+)\n/i,
+  );
+  if (!ctlaId && block) {
+    ctlaId = clean(block[1]);
+    receivedRaw = [block[2], block[3], block[4], block[5]] as any;
+    const third = clean(block[6]);
+    // With no sample name the third line is already the customer address.
+    sampleName = third && !/^Fuze Biotech\b/i.test(third) ? third : null;
+  }
 
   const usDate = (m: RegExpMatchArray | null) => (m ? isoDate(m[3], m[1], m[2]) : null);
-  const received = usDate(text.match(/Date Received\s*:\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/i));
+  const received = usDate(receivedRaw);
   // The signed date is the last date on the page that is not the received line.
   const afterHeader = text.replace(/Date Received\s*:.*$/im, "");
   const allDates = [...afterHeader.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})/g)];
@@ -292,7 +307,8 @@ export function parseCtlaCoa(text: string): KnownLabParse {
   const icpResults: { metal: string; value: number | null; unit: string }[] = [];
   let outOfSpec = false;
   for (const m of text.matchAll(
-    /\b(Silver|Gold)\s+([<＜]?\s*\d*\.?\d+)\s*(\*)?\s*(ppm|ppb|mg\/kg)?/gi,
+    // No word boundary before the metal: pdf-parse glues it to "ICP".
+    /(Silver|Gold)\s+([<＜]?\s*\d*\.?\d+)\s*(\*)?\s*(ppm|ppb|mg\/kg)?/gi,
   )) {
     const { value } = readAmount(m[2]);
     if (m[3]) outOfSpec = true;
@@ -303,7 +319,7 @@ export function parseCtlaCoa(text: string): KnownLabParse {
     icpResults.push({
       metal: /gold/i.test(m[1]) ? "Au" : "Ag",
       value,
-      unit: (m[4] || "ppm").toLowerCase(),
+      unit: (m[4] || text.match(/^\s*(ppm|ppb|mg\/kg)\s*$/im)?.[1] || "ppm").toLowerCase(),
     });
   }
   if (!icpResults.length)
