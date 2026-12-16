@@ -342,9 +342,8 @@ export default function DistributorTestRequestPage() {
               </button>
             </div>
             <p className="text-[11px] text-emerald-800 mb-3">
-              Add the fabric you want tested. Pick its mill if the mill is on your Factory Roster;
-              the fabric then shows under the mill as well as under your account. With no mill
-              chosen it is kept under your account only.
+              Add the fabric you want tested. Pick its mill and the fabric shows under the mill as
+              well as under your account. With no mill chosen it is kept under your account only.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="sm:col-span-2">
@@ -355,14 +354,29 @@ export default function DistributorTestRequestPage() {
                   className="w-full px-3 py-2 border border-slate-300 rounded text-sm bg-white"
                 >
                   <option value="">No mill yet</option>
-                  {factoryOptions
-                    .filter((f) => f.assigned)
-                    .map((f) => (
-                      <option key={f.id} value={f.id}>
-                        {f.name}
-                        {f.country ? ` · ${f.country}` : ""}
-                      </option>
-                    ))}
+                  {/* Andrew, 16 Dec 2026: distributors may pick any mill FUZE lists, their own roster first. */}
+                  {factoryOptions.filter((f) => f.assigned).length > 0 && (
+                    <optgroup label="Your Factory Roster">
+                      {factoryOptions
+                        .filter((f) => f.assigned)
+                        .map((f) => (
+                          <option key={f.id} value={f.id}>
+                            {f.name}
+                            {f.country ? ` · ${f.country}` : ""}
+                          </option>
+                        ))}
+                    </optgroup>
+                  )}
+                  <optgroup label="All mills">
+                    {factoryOptions
+                      .filter((f) => !f.assigned)
+                      .map((f) => (
+                        <option key={f.id} value={f.id}>
+                          {f.name}
+                          {f.country ? ` · ${f.country}` : ""}
+                        </option>
+                      ))}
+                  </optgroup>
                 </select>
                 <p className="mt-1 text-[11px] text-slate-500">
                   Mill not listed?{" "}
