@@ -10,9 +10,17 @@
  */
 
 export interface NextAction {
-  kind: "set_spec" | "set_pricing_tiers" | "link_factory" | "submit_fabric"
-    | "confirm_application" | "configure_test_pricing" | "run_geocoder"
-    | "approve_pending" | "schedule_retest" | "review_anomalies"
+  kind:
+    | "set_spec"
+    | "set_pricing_tiers"
+    | "link_factory"
+    | "submit_fabric"
+    | "confirm_application"
+    | "configure_test_pricing"
+    | "run_geocoder"
+    | "approve_pending"
+    | "schedule_retest"
+    | "review_anomalies"
     | "complete_onboarding";
   title: string;
   body: string;
@@ -35,9 +43,7 @@ interface BrandState {
 export function nextActionsForBrand(b: BrandState): NextAction[] {
   const out: NextAction[] = [];
   const specMissing =
-    !b.requiredFuzeTier &&
-    !b.icpCadenceEveryNBatches &&
-    !b.icpCadenceEveryLitersConsumed;
+    !b.requiredFuzeTier && !b.icpCadenceEveryNBatches && !b.icpCadenceEveryLitersConsumed;
   if (specMissing) {
     out.push({
       kind: "set_spec",
@@ -152,7 +158,7 @@ export function nextActionsForLab(l: LabState): NextAction[] {
       kind: "submit_fabric",
       title: `${l.pendingTestRequests} pending test request${l.pendingTestRequests === 1 ? "" : "s"} in your queue`,
       body: "Triage by priority + SLA. Higher priority = pin.",
-      href: "/lab-portal/queue",
+      href: "/lab-portal/requests",
       severity: "info",
     });
   }
@@ -188,10 +194,7 @@ export function nextActionsForDistributor(d: DistributorState): NextAction[] {
       severity: "warn",
     });
   }
-  if (
-    d.reorderPointLiters != null &&
-    d.stockLitersOnHand <= d.reorderPointLiters
-  ) {
+  if (d.reorderPointLiters != null && d.stockLitersOnHand <= d.reorderPointLiters) {
     out.push({
       kind: "submit_fabric",
       title: "FUZE stock at reorder threshold",

@@ -144,13 +144,13 @@ export const ONBOARDING_CHECKLISTS: Record<Surface, ChecklistItem[]> = {
       id: "pick-up-request",
       label: "Pick up your first test request",
       hint: "Triage by priority + SLA from the queue.",
-      href: "/lab-portal/queue",
+      href: "/lab-portal/requests",
     },
     {
       id: "first-result",
       label: "Submit your first result with raw data",
       hint: "Drag-drop the PDF; AI auto-extracts the result fields.",
-      href: "/lab-portal/upload",
+      href: "/lab-portal/requests",
     },
     {
       id: "set-timezone",
@@ -193,11 +193,18 @@ export const ONBOARDING_CHECKLISTS: Record<Surface, ChecklistItem[]> = {
   ],
 };
 
-export function checklistForRole(role: string): { surface: Surface; items: ChecklistItem[] } | null {
-  if (role === "BRAND_USER" || role === "BRAND_MANAGER") return { surface: "brand-portal", items: ONBOARDING_CHECKLISTS["brand-portal"] };
-  if (role === "FACTORY_USER" || role === "FACTORY_MANAGER") return { surface: "factory-portal", items: ONBOARDING_CHECKLISTS["factory-portal"] };
-  if (role === "DISTRIBUTOR_USER") return { surface: "distributor-portal", items: ONBOARDING_CHECKLISTS["distributor-portal"] };
-  if (role === "LAB_USER" || role === "LAB_MANAGER") return { surface: "lab-portal", items: ONBOARDING_CHECKLISTS["lab-portal"] };
-  if (role === "ADMIN" || role === "EMPLOYEE") return { surface: "admin", items: ONBOARDING_CHECKLISTS.admin };
+export function checklistForRole(
+  role: string,
+): { surface: Surface; items: ChecklistItem[] } | null {
+  if (role === "BRAND_USER" || role === "BRAND_MANAGER")
+    return { surface: "brand-portal", items: ONBOARDING_CHECKLISTS["brand-portal"] };
+  if (role === "FACTORY_USER" || role === "FACTORY_MANAGER")
+    return { surface: "factory-portal", items: ONBOARDING_CHECKLISTS["factory-portal"] };
+  if (role === "DISTRIBUTOR_USER")
+    return { surface: "distributor-portal", items: ONBOARDING_CHECKLISTS["distributor-portal"] };
+  if (role === "LAB_USER" || role === "LAB_MANAGER")
+    return { surface: "lab-portal", items: ONBOARDING_CHECKLISTS["lab-portal"] };
+  if (role === "ADMIN" || role === "EMPLOYEE")
+    return { surface: "admin", items: ONBOARDING_CHECKLISTS.admin };
   return null;
 }

@@ -100,7 +100,7 @@ const STEPS: Record<RoleKey, Step[]> = {
       key: "first-upload",
       title: "Upload your first test report",
       body: "Drag-drop the PDF. Atlas auto-parses the result fields.",
-      cta: { label: "Upload →", href: "/lab-portal/upload" },
+      cta: { label: "Upload →", href: "/lab-portal/requests" },
     },
   ],
   ADMIN: [
@@ -136,12 +136,17 @@ export default function OnboardingWizard({
   const [stepIdx, setStepIdx] = useState(0);
 
   const roleKey: RoleKey | null =
-    role === "BRAND_USER" || role === "BRAND_MANAGER" ? "BRAND" :
-    role === "FACTORY_USER" || role === "FACTORY_MANAGER" ? "FACTORY" :
-    role === "DISTRIBUTOR_USER" ? "DISTRIBUTOR" :
-    role === "LAB_USER" || role === "LAB_MANAGER" ? "LAB" :
-    role === "ADMIN" || role === "EMPLOYEE" ? "ADMIN" :
-    null;
+    role === "BRAND_USER" || role === "BRAND_MANAGER"
+      ? "BRAND"
+      : role === "FACTORY_USER" || role === "FACTORY_MANAGER"
+        ? "FACTORY"
+        : role === "DISTRIBUTOR_USER"
+          ? "DISTRIBUTOR"
+          : role === "LAB_USER" || role === "LAB_MANAGER"
+            ? "LAB"
+            : role === "ADMIN" || role === "EMPLOYEE"
+              ? "ADMIN"
+              : null;
 
   if (dismissed || !roleKey) return null;
   const steps = STEPS[roleKey];

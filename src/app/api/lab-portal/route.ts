@@ -2,6 +2,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/auth";
+import { LAB_REQUEST_INCLUDE, labStage, requestView } from "@/lib/lab-requests";
 
 /* ── GET /api/lab-portal ── Lab user: get their lab + services + incoming requests */
 export async function GET() {
@@ -38,7 +39,15 @@ export async function GET() {
       where: { labId: user.labId },
       include: {
         brand: { select: { id: true, name: true } },
-        fabric: { select: { id: true, fuzeNumber: true, customerCode: true, construction: true, weightGsm: true } },
+        fabric: {
+          select: {
+            id: true,
+            fuzeNumber: true,
+            customerCode: true,
+            construction: true,
+            weightGsm: true,
+          },
+        },
         requestedBy: { select: { id: true, name: true } },
         lines: true,
       },
@@ -46,14 +55,40 @@ export async function GET() {
       take: 50,
     });
 
-    // Stats
+    // Stats use the four statuses a lab sees (Pending Approval, In Progress,
+    // Completed, Rejected), counted over every request the lab has, not the
+    // latest 50.
+    const byStatus = await prisma.testRequest.groupBy({
+      by: ["status"],
+      where: { labId: user.labId },
+      _count: { _all: true },
+    });
+    const stageCount = { PENDING_APPROVAL: 0, IN_PROGRESS: 0, COMPLETED: 0, REJECTED: 0 };
+    for (const g of byStatus) {
+      const st = labStage({ status: g.status });
+      if (st) stageCount[st] += g._count._all;
+    }
     const stats = {
       totalServices: lab.services.length,
       totalTestRuns: lab._count.testRuns,
-      pendingRequests: testRequests.filter((r) => ["PENDING_APPROVAL", "APPROVED", "SUBMITTED"].includes(r.status)).length,
-      activeRequests: testRequests.filter((r) => r.status === "IN_PROGRESS").length,
-      completedRequests: testRequests.filter((r) => ["RESULTS_RECEIVED", "COMPLETE"].includes(r.status)).length,
+      pendingApproval: stageCount.PENDING_APPROVAL,
+      inProgress: stageCount.IN_PROGRESS,
+      completed: stageCount.COMPLETED,
+      rejected: stageCount.REJECTED,
+      // Older names, kept for anything still reading them.
+      pendingRequests: stageCount.PENDING_APPROVAL,
+      activeRequests: stageCount.IN_PROGRESS,
+      completedRequests: stageCount.COMPLETED,
     };
+
+    // The dashboard's Recent Test Requests table, in the Test Requests columns.
+    const recentRows = await prisma.testRequest.findMany({
+      where: { labId: user.labId, status: { notIn: ["DRAFT", "CANCELLED"] } },
+      include: LAB_REQUEST_INCLUDE,
+      orderBy: { createdAt: "desc" },
+      take: 10,
+    });
+    const recent = recentRows.map(requestView);
 
     return NextResponse.json({
       ok: true,
@@ -104,11 +139,15 @@ export async function GET() {
         lines: r.lines,
         createdAt: r.createdAt,
       })),
+      recent,
       stats,
     });
   } catch (e: any) {
     console.error("Lab portal GET error:", e);
-    return NextResponse.json({ ok: false, error: "Failed to load lab portal data" }, { status: 500 });
+    return NextResponse.json(
+      { ok: false, error: "Failed to load lab portal data" },
+      { status: 500 },
+    );
   }
 }
 
@@ -136,19 +175,33 @@ export async function PUT(req: Request) {
           ...(profile.website !== undefined && { website: profile.website || null }),
           ...(profile.email !== undefined && { email: profile.email || null }),
           ...(profile.phone !== undefined && { phone: profile.phone || null }),
-          ...(profile.accreditations !== undefined && { accreditations: profile.accreditations || null }),
+          ...(profile.accreditations !== undefined && {
+            accreditations: profile.accreditations || null,
+          }),
           // Phase 10A — self-service profile fields
-          ...(profile.opsContactName !== undefined && { opsContactName: profile.opsContactName || null }),
-          ...(profile.opsContactEmail !== undefined && { opsContactEmail: profile.opsContactEmail || null }),
-          ...(profile.opsContactPhone !== undefined && { opsContactPhone: profile.opsContactPhone || null }),
+          ...(profile.opsContactName !== undefined && {
+            opsContactName: profile.opsContactName || null,
+          }),
+          ...(profile.opsContactEmail !== undefined && {
+            opsContactEmail: profile.opsContactEmail || null,
+          }),
+          ...(profile.opsContactPhone !== undefined && {
+            opsContactPhone: profile.opsContactPhone || null,
+          }),
           ...(profile.timezone !== undefined && { timezone: profile.timezone || null }),
           ...(profile.websiteUrl !== undefined && { websiteUrl: profile.websiteUrl || null }),
           ...(profile.notes !== undefined && { notes: profile.notes || null }),
           ...(profile.certifications !== undefined && { certifications: profile.certifications }),
-          ...(profile.accreditationsJson !== undefined && { accreditationsJson: profile.accreditationsJson }),
+          ...(profile.accreditationsJson !== undefined && {
+            accreditationsJson: profile.accreditationsJson,
+          }),
           ...(profile.instrumentList !== undefined && { instrumentList: profile.instrumentList }),
-          ...(profile.servicesOffered !== undefined && { servicesOffered: profile.servicesOffered }),
-          ...(profile.defaultLanguage !== undefined && { defaultLanguage: profile.defaultLanguage || "en" }),
+          ...(profile.servicesOffered !== undefined && {
+            servicesOffered: profile.servicesOffered,
+          }),
+          ...(profile.defaultLanguage !== undefined && {
+            defaultLanguage: profile.defaultLanguage || "en",
+          }),
         },
       });
     }

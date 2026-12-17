@@ -29,16 +29,13 @@ interface StartPayload {
 
 function confidenceBadge(c: number | undefined) {
   if (c == null) return { label: "blank", cls: "bg-slate-100 text-slate-600 border-slate-200" };
-  if (c >= 0.95) return { label: "auto", cls: "bg-emerald-100 text-emerald-800 border-emerald-200" };
+  if (c >= 0.95)
+    return { label: "auto", cls: "bg-emerald-100 text-emerald-800 border-emerald-200" };
   if (c >= 0.7) return { label: "review", cls: "bg-amber-100 text-amber-800 border-amber-200" };
   return { label: "guess", cls: "bg-red-100 text-red-800 border-red-200" };
 }
 
-export default function LabWizardPage({
-  params,
-}: {
-  params: Promise<{ formTemplateId: string }>;
-}) {
+export default function LabWizardPage({ params }: { params: Promise<{ formTemplateId: string }> }) {
   const { formTemplateId } = use(params);
   const { t } = useI18n();
   const tx = t.labPortal.wizardPage;
@@ -99,12 +96,10 @@ export default function LabWizardPage({
 
   return (
     <div className="max-w-3xl mx-auto p-4 sm:p-6">
-      <h1 className="text-2xl font-black text-slate-900 mb-2">
-        {tx.pageTitle}
-      </h1>
+      <h1 className="text-2xl font-black text-slate-900 mb-2">{tx.pageTitle}</h1>
       <p className="text-sm text-slate-500 mb-6">
-        Step {step} of 3. The AI auto-fills fields from what Atlas already
-        knows about the fabric / brand / factory; you review + edit.
+        Step {step} of 3. The AI auto-fills fields from what Atlas already knows about the fabric /
+        brand / factory; you review + edit.
       </p>
 
       {error && <div className="mb-4 p-3 bg-red-50 text-red-700 rounded">{error}</div>}
@@ -122,7 +117,9 @@ export default function LabWizardPage({
             />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-500 mb-1">Brand ID (optional)</label>
+            <label className="block text-xs font-bold text-slate-500 mb-1">
+              Brand ID (optional)
+            </label>
             <input
               type="text"
               value={brandId}
@@ -131,7 +128,9 @@ export default function LabWizardPage({
             />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-500 mb-1">Factory ID (optional)</label>
+            <label className="block text-xs font-bold text-slate-500 mb-1">
+              Factory ID (optional)
+            </label>
             <input
               type="text"
               value={factoryId}
@@ -215,7 +214,7 @@ export default function LabWizardPage({
         <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-8 text-center">
           <p className="text-lg font-bold text-emerald-900">✓ Submitted</p>
           <p className="text-sm text-emerald-800 mt-2">
-            Test request created. Check /lab-portal/queue for status.
+            Test request created. Check /lab-portal/requests for status.
           </p>
         </div>
       )}

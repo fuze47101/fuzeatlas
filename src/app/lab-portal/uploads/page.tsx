@@ -1,368 +1,540 @@
-// @ts-nocheck
 "use client";
-import { useCallback, useEffect, useState } from "react";
-import { useAuth } from "@/lib/AuthContext";
+import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import ErrorPanel from "@/components/ErrorPanel";
-import { useI18n } from "@/i18n";
+import { dash, day } from "@/lib/lab-format";
 
-interface UploadDoc {
+/**
+ * Lab portal › Upload History (Tina Hong's change request, Dec 2026).
+ * Completed and Rejected tests, one line each, with the result summary that
+ * opens to the full result table. Reports filed before serial numbers existed
+ * stay in the list without a serial. Reports linked to nothing sit in
+ * "Unlinked Reports" at the foot of the page until the lab assigns each one.
+ */
+type ResultRow = {
   id: string;
-  filename: string;
-  contentType: string;
-  sizeBytes: number;
-  url: string;
-  createdAt: string;
-  testRun?: {
-    id: string;
-    testType: string;
-    reportNumber: string;
-    testDate: string;
-    washCount?: number;
-    result?: string;
-    status: string;
-    lab?: { name: string };
-    brand?: { name: string };
-    factory?: { name: string };
-    fabric?: { fuzeNumber?: number; customerCode?: string };
-  };
+  method: string;
+  condition: string | null;
+  value: number | null;
+  valueText: string | null;
+  unit: string | null;
+  verdict: string | null;
+};
+type Row = {
+  key: string;
+  kind: "request" | "earlier";
+  id: string;
+  serialNumber: string | null;
+  rejected: boolean;
+  reason: string | null;
+  reportNumber: string | null;
+  test: string | null;
+  summary: { text: string; tone: "pass" | "fail" | "value" | "none" };
+  results: ResultRow[];
+  brand: string | null;
+  mill: string | null;
+  fabric: string | null;
+  lab: string | null;
+  reportDate: string | null;
+  reports: { id: string; filename: string | null }[];
+};
+type Unlinked = {
+  id: string;
+  filename: string | null;
+  uploadedAt: string;
+  lab: string | null;
+  readReportNumber: string | null;
+  readTestType: string | null;
+};
+type Assignable = {
+  id: string;
+  serialNumber: string;
+  stage: string;
+  lab: string | null;
+  brand: string | null;
+  fabric: string | null;
+  tests: string;
+  reportNumber: string | null;
+  ready: boolean;
+};
+type Stats = {
+  reports: number;
+  completed: number;
+  earlier: number;
+  rejected: number;
+  unlinked: number;
+  open: number;
+};
+
+const stageWord: Record<string, string> = {
+  PENDING_APPROVAL: "Pending Approval",
+  IN_PROGRESS: "In Progress",
+  COMPLETED: "Completed",
+};
+
+function ResultTable({ rows }: { rows: ResultRow[] }) {
+  if (!rows.length) return <p className="text-xs text-slate-500">No result rows were entered.</p>;
+  return (
+    <table className="w-full max-w-3xl text-xs">
+      <thead>
+        <tr className="text-left uppercase tracking-wider text-slate-400">
+          <th className="py-1 pr-4 font-semibold">Test method</th>
+          <th className="py-1 pr-4 font-semibold">Condition / organism</th>
+          <th className="py-1 pr-4 font-semibold">Value</th>
+          <th className="py-1 pr-4 font-semibold">Unit</th>
+          <th className="py-1 font-semibold">Verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr key={r.id} className="border-t border-slate-200 text-slate-700">
+            <td className="py-1.5 pr-4">{r.method || dash}</td>
+            <td className="py-1.5 pr-4">{r.condition || dash}</td>
+            <td className="py-1.5 pr-4 font-semibold">
+              {r.valueText || (r.value != null ? String(r.value) : dash)}
+            </td>
+            <td className="py-1.5 pr-4">{r.unit || dash}</td>
+            <td className="py-1.5">
+              {r.verdict === "PASS" ? (
+                <span className="font-bold text-emerald-700">Pass</span>
+              ) : r.verdict === "FAIL" ? (
+                <span className="font-bold text-red-700">Fail</span>
+              ) : (
+                <span className="text-slate-400">N/A</span>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
 }
 
-interface Stats {
-  totalUploads: number;
-  linkedToTests: number;
-  testTypes: Record<string, number>;
-  brands: Record<string, number>;
-}
-
-export default function LabUploadsPage() {
-  const { user } = useAuth();
-  const { t } = useI18n();
-  const tx = t.labPortal.uploadsPage;
-  const [documents, setDocuments] = useState<UploadDoc[]>([]);
+export default function LabUploadHistoryPage() {
+  const [rows, setRows] = useState<Row[]>([]);
+  const [unlinked, setUnlinked] = useState<Unlinked[]>([]);
+  const [assignable, setAssignable] = useState<Assignable[]>([]);
   const [stats, setStats] = useState<Stats | null>(null);
+  const [staff, setStaff] = useState(false);
   const [loading, setLoading] = useState(true);
-  // Silent-zero sweep — explicit retry banner instead of zeros.
-  const [loadError, setLoadError] = useState<string | null>(null);
+  const [error, setError] = useState("");
+  const [flash, setFlash] = useState("");
+  const [filter, setFilter] = useState<"ALL" | "COMPLETED" | "REJECTED">("ALL");
+  const [open, setOpen] = useState<Record<string, boolean>>({});
+  const [showUnlinked, setShowUnlinked] = useState(false);
+  const [choice, setChoice] = useState<Record<string, string>>({});
+  const [busy, setBusy] = useState("");
+  const [rowError, setRowError] = useState<Record<string, { text: string; needs?: string }>>({});
+  const unlinkedRef = useRef<HTMLDivElement>(null);
 
-  const load = useCallback(async () => {
-    setLoading(true);
-    setLoadError(null);
+  const load = useCallback(async (first = false) => {
     try {
-      const res = await fetch("/api/lab-portal/uploads?limit=200");
-      const data = await res.json().catch(() => null);
-      if (!res.ok || !data || data.ok === false) {
-        setLoadError(
-          (data && (data.error || data.message)) ||
-            `Couldn't load upload history (HTTP ${res.status}).`,
-        );
-        return;
-      }
-      setDocuments(data.documents || []);
-      setStats(data.stats || null);
+      const res = await fetch("/api/lab-portal/uploads");
+      const j = await res.json().catch(() => null);
+      if (!res.ok || !j?.ok) throw new Error(j?.error || "Could not load the upload history");
+      setRows(j.rows || []);
+      setUnlinked(j.unlinked || []);
+      setAssignable(j.assignable || []);
+      setStats(j.stats || null);
+      setStaff(!!j.staff);
+      if (first) setShowUnlinked((j.unlinked || []).length > 0 && (j.unlinked || []).length <= 10);
+      setError("");
     } catch (e: any) {
-      setLoadError(e?.message || "Network error while loading uploads.");
+      setError(e?.message || "Could not load the upload history");
     } finally {
       setLoading(false);
     }
   }, []);
 
   useEffect(() => {
-    load();
+    const p = new URLSearchParams(window.location.search);
+    if (p.get("filter") === "rejected") setFilter("REJECTED");
+    if (p.get("filter") === "completed") setFilter("COMPLETED");
+    if (p.get("view") === "rejected") {
+      setFilter("REJECTED");
+      setFlash("The request was rejected and is listed here with its reason.");
+    }
+    const done = p.get("done");
+    if (done) setFlash(`Report filed. ${done} is now Completed.`);
+    load(true);
   }, [load]);
 
-  if (loading) {
-    return (
-      <div className="p-4 sm:p-8 flex items-center justify-center min-h-[50vh]">
-        <div className="w-8 h-8 border-4 border-[#00b4c3] border-t-transparent rounded-full animate-spin" />
-      </div>
-    );
-  }
+  const shown = rows.filter((r) =>
+    filter === "ALL" ? true : filter === "REJECTED" ? r.rejected : !r.rejected,
+  );
+  const cols = staff ? 10 : 9;
+
+  const assign = async (docId: string) => {
+    const testRequestId = choice[docId];
+    if (!testRequestId) {
+      setRowError((m) => ({ ...m, [docId]: { text: "Choose the test this report belongs to." } }));
+      return;
+    }
+    setBusy(docId);
+    setRowError((m) => ({ ...m, [docId]: undefined as any }));
+    try {
+      const res = await fetch("/api/lab-portal/uploads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ documentId: docId, testRequestId }),
+      });
+      const j = await res.json().catch(() => null);
+      if (!res.ok || !j?.ok) {
+        setRowError((m) => ({
+          ...m,
+          [docId]: { text: j?.error || "The report could not be assigned.", needs: j?.needs },
+        }));
+        return;
+      }
+      setFlash(
+        j.completed
+          ? `Report assigned. ${j.serialNumber} is now Completed.`
+          : `Report added to ${j.serialNumber}.`,
+      );
+      await load();
+    } finally {
+      setBusy("");
+    }
+  };
+
+  const openUnlinked = () => {
+    setShowUnlinked(true);
+    setTimeout(() => unlinkedRef.current?.scrollIntoView({ behavior: "smooth" }), 50);
+  };
 
   return (
-    <div className="p-4 sm:p-8 max-w-6xl mx-auto">
-      {/* Header */}
-      <div className="flex items-center justify-between mb-6">
+    <div className="mx-auto max-w-[1400px] pb-28 pr-0 xl:pr-16">
+      <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
         <div>
-          <div className="flex items-center gap-2 text-sm text-slate-500 mb-1">
-            <Link href="/lab-portal" className="hover:text-[#00b4c3]">
-              {t.labPortal.crumb}
-            </Link>
-            <span>/</span>
-            <span>{tx.crumbCurrent}</span>
-          </div>
-          <h1 className="text-2xl font-bold text-slate-900">{tx.pageTitle}</h1>
-          <p className="text-slate-500 text-sm mt-1">
-            View all reports uploaded and verify their status
+          <h1 className="text-2xl font-black text-slate-900">Upload History</h1>
+          <p className="mt-1 text-sm text-slate-500">
+            Completed and rejected tests. Open a serial number for the full record and its report.
           </p>
         </div>
         <Link
-          href="/lab-portal/upload"
-          className="px-5 py-2.5 bg-[#00b4c3] text-white rounded-lg text-sm font-semibold hover:bg-[#009ba8] flex items-center gap-2"
+          href="/lab-portal/requests?from=upload&tab=in-progress"
+          className="whitespace-nowrap rounded-lg bg-[#00b4c3] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#009ba8]"
         >
-          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"
-            />
-          </svg>
           Upload Report
         </Link>
       </div>
 
-      {loadError && (
-        <div className="mb-4">
-          <ErrorPanel context="Load lab uploads" error={loadError} onRetry={load} />
+      {flash && (
+        <div className="mb-4 rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
+          {flash}
+        </div>
+      )}
+      {error && (
+        <div className="mb-4 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-sm text-red-700">
+          {error}
         </div>
       )}
 
-      {/* Stats Cards */}
       {stats && (
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
-          <div className="bg-white border border-slate-200 rounded-xl p-4">
-            <p className="text-2xl font-black text-slate-900">{stats.totalUploads}</p>
-            <p className="text-xs text-slate-500 font-medium">Total Uploads</p>
-          </div>
-          <div className="bg-white border border-slate-200 rounded-xl p-4">
-            <p className="text-2xl font-black text-emerald-600">{stats.linkedToTests}</p>
-            <p className="text-xs text-slate-500 font-medium">Linked to Tests</p>
-          </div>
-          <div className="bg-white border border-slate-200 rounded-xl p-4">
-            <p className="text-2xl font-black text-blue-600">
-              {Object.keys(stats.testTypes).length}
-            </p>
-            <p className="text-xs text-slate-500 font-medium">Test Types</p>
-          </div>
-          <div className="bg-white border border-slate-200 rounded-xl p-4">
-            <p className="text-2xl font-black text-purple-600">
-              {Object.keys(stats.brands).length}
-            </p>
-            <p className="text-xs text-slate-500 font-medium">Brands Served</p>
-          </div>
+        <div className="mb-5 grid grid-cols-2 gap-4 md:grid-cols-4">
+          {(
+            [
+              [stats.reports, "Reports on file", "text-slate-900"],
+              [stats.completed, "Completed tests", "text-emerald-600"],
+              [stats.rejected, "Rejected", "text-red-600"],
+              [stats.unlinked, "Unlinked reports", "text-amber-600"],
+            ] as const
+          ).map(([n, label, color]) => (
+            <div key={label} className="rounded-xl border border-slate-200 bg-white p-4">
+              <p className={`text-2xl font-black ${color}`}>{n}</p>
+              <p className="text-xs font-medium text-slate-500">{label}</p>
+            </div>
+          ))}
         </div>
       )}
 
-      {/* Business breakdown */}
-      {stats && Object.keys(stats.brands).length > 0 && (
-        <div className="bg-white border border-slate-200 rounded-xl p-5 mb-6">
-          <h3 className="text-sm font-bold text-slate-700 mb-3">Reports by Brand</h3>
-          <div className="flex flex-wrap gap-2">
-            {Object.entries(stats.brands)
-              .sort(([, a], [, b]) => b - a)
-              .map(([brand, count]) => (
-                <span
-                  key={brand}
-                  className="px-3 py-1.5 bg-purple-50 text-purple-700 text-xs font-semibold rounded-full"
-                >
-                  {brand}: {count}
-                </span>
-              ))}
-          </div>
-        </div>
-      )}
-
-      {/* Banner for orphan (unlinked) reports */}
-      {documents.filter((d) => !d.testRun).length > 0 && (
-        <div className="mb-5 p-4 bg-amber-50 border-2 border-amber-300 rounded-xl flex items-start gap-3">
-          <span className="text-2xl">⚠️</span>
-          <div className="flex-1">
-            <p className="font-bold text-amber-900 text-sm">
-              {documents.filter((d) => !d.testRun).length} report
-              {documents.filter((d) => !d.testRun).length === 1 ? "" : "s"} need
-              {documents.filter((d) => !d.testRun).length === 1 ? "s" : ""} review
+      {unlinked.length > 0 && (
+        <div className="mb-5 flex flex-wrap items-center gap-3 rounded-xl border-2 border-amber-300 bg-amber-50 p-4">
+          <div className="min-w-0 flex-1">
+            <p className="text-sm font-bold text-amber-900">
+              {unlinked.length} {unlinked.length === 1 ? "report is" : "reports are"} not linked to
+              a test
             </p>
-            <p className="text-xs text-amber-800 mt-0.5">
-              These reports were uploaded but haven&apos;t been saved to a test run yet. Click any
-              row marked &ldquo;Pending Review&rdquo; below, or re-upload through the upload page to
-              complete the link.
+            <p className="mt-0.5 text-xs text-amber-800">
+              Assign each one to its FUZE test serial number under Unlinked Reports at the foot of
+              this page.
             </p>
           </div>
-          <Link
-            href="/lab-portal/upload"
-            className="px-3 py-1.5 bg-amber-600 text-white rounded-lg text-xs font-bold hover:bg-amber-700 whitespace-nowrap"
+          <button
+            onClick={openUnlinked}
+            className="whitespace-nowrap rounded-lg bg-amber-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-amber-700"
           >
-            Upload Page →
-          </Link>
+            Go to Unlinked Reports
+          </button>
         </div>
       )}
 
-      {/* Upload List */}
-      {documents.length === 0 ? (
-        <div className="text-center py-16 bg-slate-50 rounded-xl border border-dashed border-slate-300">
-          <p className="text-slate-500 text-lg mb-2">No uploads found</p>
-          <p className="text-slate-400 text-sm mb-4">
-            Upload your first test report to start tracking
-          </p>
-          <Link
-            href="/lab-portal/upload"
-            className="inline-block px-5 py-2.5 bg-[#00b4c3] text-white rounded-lg text-sm font-semibold hover:bg-[#009ba8]"
+      <div className="mb-4 flex gap-2">
+        {(
+          [
+            ["ALL", `All (${rows.length})`],
+            ["COMPLETED", `Completed (${rows.filter((r) => !r.rejected).length})`],
+            ["REJECTED", `Rejected (${rows.filter((r) => r.rejected).length})`],
+          ] as const
+        ).map(([k, label]) => (
+          <button
+            key={k}
+            onClick={() => setFilter(k)}
+            className={`whitespace-nowrap rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+              filter === k
+                ? "bg-slate-900 text-white"
+                : "border bg-white text-slate-600 hover:bg-slate-50"
+            }`}
           >
-            Upload Report
-          </Link>
-        </div>
-      ) : (
-        <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
+            {label}
+          </button>
+        ))}
+      </div>
+
+      <div className="overflow-x-auto rounded-xl border bg-white shadow-sm">
+        {loading ? (
+          <div className="py-12 text-center text-sm text-slate-400">Loading history…</div>
+        ) : shown.length === 0 ? (
+          <div className="py-12 text-center text-sm text-slate-400">
+            {filter === "REJECTED" ? "No rejected tests." : "No completed tests yet."}
+          </div>
+        ) : (
           <table className="w-full text-sm">
             <thead>
-              <tr className="bg-slate-50 border-b border-slate-200">
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  File
-                </th>
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Report #
-                </th>
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Test Type
-                </th>
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Brand / Factory
-                </th>
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Fabric
-                </th>
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Date Uploaded
-                </th>
-                <th className="text-left px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Status
-                </th>
-                <th className="text-right px-4 py-3 text-xs font-bold text-slate-500 uppercase">
-                  Actions
-                </th>
+              <tr className="border-b bg-slate-50 text-left text-xs uppercase tracking-wider text-slate-500">
+                <th className="px-4 py-3">FUZE Test Serial No.</th>
+                {staff && <th className="px-4 py-3">Lab</th>}
+                <th className="px-4 py-3">Report #</th>
+                <th className="px-4 py-3">Test</th>
+                <th className="px-4 py-3">Result</th>
+                <th className="px-4 py-3">Brand</th>
+                <th className="px-4 py-3">Mill</th>
+                <th className="px-4 py-3">Fabric</th>
+                <th className="px-4 py-3">Report Date</th>
+                <th className="w-8 px-2 py-3" />
               </tr>
             </thead>
             <tbody>
-              {documents.map((doc) => {
-                const linked = !!doc.testRun;
-                const sizeKB = Math.round((doc.sizeBytes || 0) / 1024);
-
+              {shown.map((r) => {
+                const isOpen = !!open[r.key];
+                const toggle = () => setOpen((o) => ({ ...o, [r.key]: !o[r.key] }));
                 return (
-                  <tr key={doc.id} className="border-b border-slate-100 hover:bg-slate-50">
-                    <td className="px-4 py-3">
-                      <div>
-                        <p className="font-medium text-slate-900 text-xs truncate max-w-[200px]">
-                          {doc.filename}
-                        </p>
-                        <p className="text-[10px] text-slate-400">{sizeKB} KB</p>
-                      </div>
-                    </td>
-                    <td className="px-4 py-3">
-                      <span className="font-mono text-xs text-slate-700">
-                        {doc.testRun?.reportNumber || "—"}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3">
-                      {doc.testRun?.testType ? (
-                        <span className="px-2 py-0.5 bg-blue-50 text-blue-700 text-[10px] font-bold rounded-full">
-                          {doc.testRun.testType}
-                        </span>
-                      ) : (
-                        <span className="text-slate-400 text-xs">—</span>
-                      )}
-                    </td>
-                    <td className="px-4 py-3">
-                      <div className="text-xs">
-                        {doc.testRun?.brand?.name && (
-                          <p className="text-slate-900">{doc.testRun.brand.name}</p>
-                        )}
-                        {doc.testRun?.factory?.name && (
-                          <p className="text-slate-500">{doc.testRun.factory.name}</p>
-                        )}
-                        {!doc.testRun?.brand?.name && !doc.testRun?.factory?.name && (
-                          <span className="text-slate-400">—</span>
-                        )}
-                      </div>
-                    </td>
-                    <td className="px-4 py-3">
-                      {doc.testRun?.fabric ? (
-                        <span className="text-xs text-slate-700">
-                          FUZE-{doc.testRun.fabric.fuzeNumber || "—"}
-                          {doc.testRun.fabric.customerCode
-                            ? ` (${doc.testRun.fabric.customerCode})`
-                            : ""}
-                        </span>
-                      ) : (
-                        <span className="text-slate-400 text-xs">—</span>
-                      )}
-                    </td>
-                    <td className="px-4 py-3">
-                      <span className="text-xs text-slate-600">
-                        {new Date(doc.createdAt).toLocaleDateString("en-US", {
-                          month: "short",
-                          day: "numeric",
-                          year: "numeric",
-                        })}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3">
-                      {linked ? (
-                        <span className="px-2 py-0.5 bg-emerald-50 text-emerald-700 text-[10px] font-bold rounded-full flex items-center gap-1 w-fit">
-                          <svg
-                            className="w-3 h-3"
-                            fill="none"
-                            viewBox="0 0 24 24"
-                            stroke="currentColor"
+                  <Fragment key={r.key}>
+                    <tr className="border-t border-slate-100 align-top hover:bg-cyan-50/40">
+                      <td className="whitespace-nowrap px-4 py-3">
+                        {r.kind === "request" ? (
+                          <Link
+                            href={`/lab-portal/requests/${r.id}`}
+                            className="font-mono text-sm font-bold text-[#0092a0] underline-offset-2 hover:underline"
                           >
-                            <path
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                              strokeWidth={2}
-                              d="M5 13l4 4L19 7"
-                            />
-                          </svg>
-                          Linked
-                        </span>
-                      ) : (
-                        <span className="px-2 py-0.5 bg-amber-50 text-amber-700 text-[10px] font-bold rounded-full">
-                          Pending Review
-                        </span>
-                      )}
-                    </td>
-                    <td className="px-4 py-3 text-right">
-                      <button
-                        onClick={async () => {
-                          if (
-                            !confirm(
-                              `Delete "${doc.filename}"?\n\n` +
-                                (linked
-                                  ? "This is linked to a test run — server will refuse and explain why.\n\n"
-                                  : "Cannot be undone. ") +
-                                "Use this for duplicate uploads of the same report.",
-                            )
-                          )
-                            return;
-                          try {
-                            const res = await fetch(`/api/documents/${doc.id}`, {
-                              method: "DELETE",
-                            });
-                            const j = await res.json();
-                            if (!res.ok || !j.ok) {
-                              alert(`Delete failed: ${j.error || res.status}`);
-                              return;
-                            }
-                            // Optimistic remove
-                            setDocuments((prev) => prev.filter((d) => d.id !== doc.id));
-                          } catch (e: any) {
-                            alert(`Delete failed: ${e?.message || "network error"}`);
-                          }
-                        }}
-                        className="text-xs px-2 py-1 bg-red-50 hover:bg-red-100 text-red-700 rounded font-bold border border-red-200"
-                        title={
-                          linked
-                            ? "Linked to test run — admin must delete the test first"
-                            : "Delete this duplicate upload"
-                        }
-                      >
-                        🗑
-                      </button>
-                    </td>
-                  </tr>
+                            {r.serialNumber}
+                          </Link>
+                        ) : (
+                          <button
+                            onClick={toggle}
+                            title="Filed before FUZE test serial numbers were issued"
+                            className="text-left text-xs text-slate-500 underline-offset-2 hover:underline"
+                          >
+                            No serial
+                          </button>
+                        )}
+                        {r.rejected && (
+                          <span className="ml-2 rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-700">
+                            Rejected
+                          </span>
+                        )}
+                      </td>
+                      {staff && <td className="px-4 py-3 text-slate-700">{r.lab || dash}</td>}
+                      <td className="px-4 py-3 text-slate-700">{r.reportNumber || dash}</td>
+                      <td className="px-4 py-3 text-slate-700">{r.test || dash}</td>
+                      <td className="max-w-[260px] px-4 py-3">
+                        {r.rejected ? (
+                          <span className="block truncate text-red-700" title={r.reason || ""}>
+                            {r.reason || dash}
+                          </span>
+                        ) : r.summary.tone === "none" ? (
+                          <span className="text-slate-400">{dash}</span>
+                        ) : (
+                          <button
+                            onClick={toggle}
+                            className={`whitespace-nowrap rounded px-2 py-0.5 text-xs font-bold ${
+                              r.summary.tone === "pass"
+                                ? "bg-emerald-100 text-emerald-800"
+                                : r.summary.tone === "fail"
+                                  ? "bg-red-100 text-red-800"
+                                  : "bg-slate-100 text-slate-800"
+                            }`}
+                          >
+                            {r.summary.text}
+                          </button>
+                        )}
+                      </td>
+                      <td className="px-4 py-3 text-slate-700">{r.brand || dash}</td>
+                      <td className="px-4 py-3 text-slate-700">{r.mill || dash}</td>
+                      <td className="px-4 py-3 font-semibold text-slate-700">{r.fabric || dash}</td>
+                      <td className="whitespace-nowrap px-4 py-3 text-slate-700">
+                        {day(r.reportDate)}
+                      </td>
+                      <td className="px-2 py-3 text-right">
+                        <button
+                          onClick={toggle}
+                          aria-label={isOpen ? "Hide results" : "Show results"}
+                          className="rounded px-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700"
+                        >
+                          {isOpen ? "▾" : "▸"}
+                        </button>
+                      </td>
+                    </tr>
+                    {isOpen && (
+                      <tr className="border-t border-slate-100 bg-slate-50/70">
+                        <td colSpan={cols} className="px-4 py-3">
+                          {r.rejected ? (
+                            <p className="max-w-3xl whitespace-pre-wrap text-sm text-red-800">
+                              <span className="font-bold">Rejection reason: </span>
+                              {r.reason || dash}
+                            </p>
+                          ) : (
+                            <ResultTable rows={r.results} />
+                          )}
+                          {r.reports.length > 0 && (
+                            <div className="mt-3 flex flex-wrap gap-3 text-xs">
+                              {r.reports.map((d) => (
+                                <a
+                                  key={d.id}
+                                  href={`/api/documents/${d.id}/download`}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="font-semibold text-[#0092a0] underline-offset-2 hover:underline"
+                                >
+                                  Download {d.filename || "report"}
+                                </a>
+                              ))}
+                            </div>
+                          )}
+                        </td>
+                      </tr>
+                    )}
+                  </Fragment>
                 );
               })}
             </tbody>
           </table>
+        )}
+      </div>
+
+      {unlinked.length > 0 && (
+        <div ref={unlinkedRef} className="mt-8 rounded-xl border bg-white shadow-sm">
+          <button
+            onClick={() => setShowUnlinked((v) => !v)}
+            className="flex w-full items-center justify-between px-4 py-3 text-left"
+          >
+            <span className="text-sm font-bold text-slate-900">
+              Unlinked Reports ({unlinked.length})
+            </span>
+            <span className="text-slate-400">{showUnlinked ? "▾" : "▸"}</span>
+          </button>
+          {showUnlinked && (
+            <div className="border-t px-4 py-3">
+              <p className="mb-3 max-w-3xl text-xs text-slate-500">
+                These files were uploaded without a test request. Choose the FUZE test serial number
+                each one belongs to and assign it. A test In Progress needs its Report No. and
+                results entered first. If a report has no matching test here, leave it: FUZE reviews
+                those and files them.
+              </p>
+              {assignable.length === 0 && (
+                <p className="mb-3 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
+                  There are no test requests to assign these to yet.
+                </p>
+              )}
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="text-left text-xs uppercase tracking-wider text-slate-500">
+                      <th className="py-2 pr-4">File</th>
+                      {staff && <th className="py-2 pr-4">Lab</th>}
+                      <th className="py-2 pr-4">Uploaded</th>
+                      <th className="py-2 pr-4">Assign to</th>
+                      <th className="py-2" />
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {unlinked.map((d) => {
+                      const err = rowError[d.id];
+                      const options = staff
+                        ? assignable.filter((a) => !d.lab || a.lab === d.lab)
+                        : assignable;
+                      return (
+                        <tr key={d.id} className="border-t border-slate-100 align-top">
+                          <td className="py-2 pr-4">
+                            <a
+                              href={`/api/documents/${d.id}/download`}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="break-all font-semibold text-[#0092a0] underline-offset-2 hover:underline"
+                            >
+                              {d.filename || "Report"}
+                            </a>
+                            {d.readReportNumber && (
+                              <div className="text-xs text-slate-500">
+                                Report no. read from the file: {d.readReportNumber}
+                              </div>
+                            )}
+                          </td>
+                          {staff && <td className="py-2 pr-4 text-slate-700">{d.lab || dash}</td>}
+                          <td className="whitespace-nowrap py-2 pr-4 text-slate-700">
+                            {day(d.uploadedAt)}
+                          </td>
+                          <td className="py-2 pr-4">
+                            <select
+                              value={choice[d.id] || ""}
+                              onChange={(e) => setChoice((c) => ({ ...c, [d.id]: e.target.value }))}
+                              className="w-full max-w-md rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-sm"
+                            >
+                              <option value="">Choose a serial number…</option>
+                              {options.map((a) => (
+                                <option key={a.id} value={a.id}>
+                                  {[
+                                    a.serialNumber,
+                                    a.brand,
+                                    a.fabric,
+                                    a.tests,
+                                    stageWord[a.stage] || a.stage,
+                                  ]
+                                    .filter(Boolean)
+                                    .join(" · ")}
+                                </option>
+                              ))}
+                            </select>
+                            {err && (
+                              <div className="mt-1 text-xs text-red-700">
+                                {err.text}{" "}
+                                {err.needs && (
+                                  <Link
+                                    href={`/lab-portal/requests/${err.needs}`}
+                                    className="font-semibold underline"
+                                  >
+                                    Open the test
+                                  </Link>
+                                )}
+                              </div>
+                            )}
+                          </td>
+                          <td className="py-2 text-right">
+                            <button
+                              onClick={() => assign(d.id)}
+                              disabled={busy === d.id || options.length === 0}
+                              className="whitespace-nowrap rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-bold text-white hover:bg-slate-700 disabled:opacity-40"
+                            >
+                              {busy === d.id ? "Assigning…" : "Assign"}
+                            </button>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>

@@ -26,6 +26,7 @@ export const PENDING_REPORT_WHERE = {
   submissionId: null,
   sowId: null,
   redRoverTargetId: null,
+  testRequestId: null,
   deletedAt: null,
 };
 

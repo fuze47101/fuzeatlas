@@ -169,7 +169,7 @@ export const ROLE_EDUCATION: Record<RoleKey, EducationCard[]> = {
     },
     {
       title: "Uploading test reports to Atlas",
-      url: "/lab-portal/upload",
+      url: "/lab-portal/requests",
       summary:
         "Drag-drop the PDF. Atlas auto-parses the result fields. Files saved even on 0% parse confidence — you can confirm later.",
       audience: ["LAB"],

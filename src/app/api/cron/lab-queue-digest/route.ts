@@ -32,8 +32,7 @@ import { sendEmail } from "@/lib/email";
 const CRON_SECRET = process.env.CRON_SECRET;
 const TARGET_LOCAL_HOUR = 7;
 const FAN_OUT_SUPPRESSION_HOURS = 22;
-const APP_URL =
-  process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://fuzeatlas.com";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://fuzeatlas.com";
 
 function escape(s: any): string {
   return String(s ?? "")
@@ -94,15 +93,7 @@ interface QueuePayload {
 
 async function gatherQueue(labId: string): Promise<QueuePayload> {
   const now = new Date();
-  const endOfToday = new Date(
-    now.getFullYear(),
-    now.getMonth(),
-    now.getDate(),
-    23,
-    59,
-    59,
-    999,
-  );
+  const endOfToday = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59, 999);
 
   const [testsToStart, testsDueToday, rawUploadsPending] = await Promise.all([
     prisma.testRequest.findMany({
@@ -198,14 +189,10 @@ function composeEmail(
           ${items
             .map((it: any) => {
               const fuzeNum =
-                it.submission?.fabric?.fuzeNumber ??
-                it.submission?.fuzeFabricNumber ??
-                null;
-              const brandName =
-                it.brand?.name || it.submission?.brand?.name || "—";
+                it.submission?.fabric?.fuzeNumber ?? it.submission?.fuzeFabricNumber ?? null;
+              const brandName = it.brand?.name || it.submission?.brand?.name || "—";
               const label =
-                it.poNumber ||
-                (it.testType ? it.testType.replace(/_/g, " ") : "Test run");
+                it.poNumber || (it.testType ? it.testType.replace(/_/g, " ") : "Test run");
               const status = it.status || "";
               const due = it.estimatedCompletionDate
                 ? `due ${fmtDate(it.estimatedCompletionDate)}`
@@ -241,7 +228,7 @@ function composeEmail(
       ${renderRow("Tests due today", queue.testsDueToday, "#dc2626")}
       ${renderRow("Raw uploads pending review", queue.rawUploadsPending, "#f59e0b")}
       <div style="margin-top:24px;text-align:center;">
-        <a href="${link("/lab-portal/queue")}" style="display:inline-block;padding:10px 22px;background:#00b4c3;color:white;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;">
+        <a href="${link("/lab-portal/requests")}" style="display:inline-block;padding:10px 22px;background:#00b4c3;color:white;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;">
           Open lab queue →
         </a>
       </div>
@@ -257,8 +244,7 @@ function composeEmail(
     "",
     `Tests to start (${queue.testsToStart.length}):`,
     ...queue.testsToStart.map(
-      (it: any) =>
-        `  - ${it.poNumber || "TR-" + it.id.slice(0, 8)} (${it.brand?.name || "—"})`,
+      (it: any) => `  - ${it.poNumber || "TR-" + it.id.slice(0, 8)} (${it.brand?.name || "—"})`,
     ),
     "",
     `Tests due today (${queue.testsDueToday.length}):`,
@@ -269,11 +255,10 @@ function composeEmail(
     "",
     `Raw uploads pending review (${queue.rawUploadsPending.length}):`,
     ...queue.rawUploadsPending.map(
-      (it: any) =>
-        `  - ${it.testType.replace(/_/g, " ")} — ${it.submission?.brand?.name || "—"}`,
+      (it: any) => `  - ${it.testType.replace(/_/g, " ")} — ${it.submission?.brand?.name || "—"}`,
     ),
     "",
-    `Open the full queue: ${link("/lab-portal/queue")}`,
+    `Open the full queue: ${link("/lab-portal/requests")}`,
   ].join("\n");
 
   return { subject, html, text };
@@ -351,7 +336,7 @@ async function handle(req: Request) {
           type: "SYSTEM",
           title: `Lab queue digest sent — ${lab.name}`,
           message: `Daily 07:00 digest fired. ${emailedCount} recipient${emailedCount === 1 ? "" : "s"} · ${queue.testsToStart.length} start · ${queue.testsDueToday.length} due · ${queue.rawUploadsPending.length} raw.`,
-          link: "/lab-portal/queue",
+          link: "/lab-portal/requests",
           metadata: {
             kind: "lab-queue-digest",
             scopeId: lab.id,

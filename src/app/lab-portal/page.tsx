@@ -1,10 +1,12 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { useI18n } from "@/i18n";
 import PortalActivityFeed from "@/components/PortalActivityFeed";
 import OnboardingChecklist from "@/components/OnboardingChecklist";
 import { ONBOARDING_CHECKLISTS } from "@/lib/onboarding-checklists";
+import { dash, day } from "@/lib/lab-format";
 
 export default function LabPortalDashboard() {
   const router = useRouter();
@@ -23,70 +25,81 @@ export default function LabPortalDashboard() {
   }, []);
 
   if (loading)
-    return (
-      <div className="flex items-center justify-center h-64 text-slate-400">{tx.loading}</div>
-    );
+    return <div className="flex items-center justify-center h-64 text-slate-400">{tx.loading}</div>;
   if (!data)
     return (
       <div className="flex items-center justify-center h-64 text-red-400">{tx.unableToLoad}</div>
     );
 
-  const { lab, stats, testRequests } = data;
+  const { lab, stats } = data;
+  const recent: any[] = data.recent || [];
 
   return (
-    <div className="max-w-[1400px] mx-auto px-4 sm:px-0">
-      <OnboardingChecklist
-        surface="lab-portal"
-        items={ONBOARDING_CHECKLISTS["lab-portal"]}
-      />
+    <div className="max-w-[1400px] mx-auto px-4 sm:px-0 pb-28 xl:pr-16">
+      <OnboardingChecklist surface="lab-portal" items={ONBOARDING_CHECKLISTS["lab-portal"]} />
       <div className="mb-6">
         <h1 className="text-2xl font-black text-slate-900">{tx.pageTitle}</h1>
-        <p className="text-sm text-slate-600 mt-1">
-          {tx.pageSubtitle.replace("{lab}", lab.name)}
-        </p>
+        <p className="text-sm text-slate-600 mt-1">{tx.pageSubtitle.replace("{lab}", lab.name)}</p>
       </div>
 
-      {/* Stats */}
-      <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-8">
-        <div className="bg-white rounded-xl p-4 shadow-sm border text-center">
-          <div className="text-2xl font-black text-[#00b4c3]">{stats.totalServices}</div>
-          <div className="text-xs text-slate-600">{tx.statTotalServices}</div>
-        </div>
-        <div className="bg-white rounded-xl p-4 shadow-sm border text-center">
-          <div className="text-2xl font-black text-amber-500">{stats.pendingRequests}</div>
-          <div className="text-xs text-slate-600">{tx.statPendingRequests}</div>
-        </div>
-        <div className="bg-white rounded-xl p-4 shadow-sm border text-center">
-          <div className="text-2xl font-black text-blue-600">{stats.activeRequests}</div>
-          <div className="text-xs text-slate-600">{tx.statActiveRequests}</div>
-        </div>
-        <div className="bg-white rounded-xl p-4 shadow-sm border text-center">
-          <div className="text-2xl font-black text-emerald-600">{stats.completedRequests}</div>
-          <div className="text-xs text-slate-600">{tx.statCompletedRequests}</div>
-        </div>
-        <div className="bg-white rounded-xl p-4 shadow-sm border text-center">
-          <div className="text-2xl font-black text-slate-700">{stats.totalTestRuns}</div>
-          <div className="text-xs text-slate-600">{tx.statTotalTestRuns}</div>
-        </div>
+      {/* Stats: the four statuses a lab works with */}
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+        {[
+          {
+            n: stats.pendingApproval,
+            label: tx.statPendingApproval,
+            color: "text-amber-500",
+            href: "/lab-portal/requests",
+          },
+          {
+            n: stats.inProgress,
+            label: tx.statActiveRequests,
+            color: "text-blue-600",
+            href: "/lab-portal/requests?tab=in-progress",
+          },
+          {
+            n: stats.completed,
+            label: tx.statCompletedRequests,
+            color: "text-emerald-600",
+            href: "/lab-portal/uploads",
+          },
+          {
+            n: stats.rejected,
+            label: tx.statRejected,
+            color: "text-red-600",
+            href: "/lab-portal/uploads?filter=rejected",
+          },
+        ].map((c) => (
+          <Link
+            key={c.href}
+            href={c.href}
+            className="bg-white rounded-xl p-4 shadow-sm border text-center hover:border-[#00b4c3] transition-colors"
+          >
+            <div className={`text-2xl font-black ${c.color}`}>{c.n ?? 0}</div>
+            <div className="text-xs text-slate-600">{c.label}</div>
+          </Link>
+        ))}
       </div>
 
       {/* Phase 8A — universal activity feed before quick actions. */}
       <PortalActivityFeed />
 
-      {/* Quick Actions */}
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-8">
+      {/* Quick Actions, in the order of the menu */}
+      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-8">
         {[
           {
-            href: "/lab-portal/upload",
-            icon: "📤",
-            label: tx.quickUploadLabel,
-            desc: tx.quickUploadDesc,
+            href: "/lab-portal/requests",
+            icon: "📬",
+            label: tx.quickRequestsLabel,
+            desc: tx.quickRequestsDescOpen
+              .replace("{pending}", String(stats.pendingApproval ?? 0))
+              .replace("{active}", String(stats.inProgress ?? 0)),
           },
           {
             href: "/lab-portal/uploads",
             icon: "📋",
             label: tx.quickUploadsLabel,
-            desc: tx.quickUploadsDesc,
+            desc: tx.quickUploadsDescNew,
           },
           {
             href: "/lab-portal/catalog",
@@ -95,22 +108,16 @@ export default function LabPortalDashboard() {
             desc: tx.quickCatalogDesc,
           },
           {
-            href: "/lab-portal/requests",
-            icon: "📬",
-            label: tx.quickRequestsLabel,
-            desc: tx.quickRequestsDescPending.replace("{count}", String(stats.pendingRequests)),
+            href: "/lab-portal/profile",
+            icon: "🏢",
+            label: tx.quickProfileLabel,
+            desc: tx.quickProfileDesc,
           },
           {
             href: "/lab-portal/forms",
             icon: "📄",
             label: tx.quickFormsLabel,
             desc: tx.quickFormsDesc,
-          },
-          {
-            href: "/lab-portal/profile",
-            icon: "🏢",
-            label: tx.quickProfileLabel,
-            desc: tx.quickProfileDesc,
           },
         ].map((card) => (
           <button
@@ -125,12 +132,12 @@ export default function LabPortalDashboard() {
         ))}
       </div>
 
-      {/* Recent Requests */}
-      <div className="bg-white rounded-xl shadow-sm border overflow-hidden">
+      {/* Recent Requests, in the Test Requests columns */}
+      <div className="bg-white rounded-xl shadow-sm border overflow-x-auto">
         <div className="px-5 py-4 border-b bg-slate-50">
           <h2 className="font-bold text-slate-900">{tx.recentRequestsHeader}</h2>
         </div>
-        {testRequests.length === 0 ? (
+        {recent.length === 0 ? (
           <div className="text-center py-12 text-slate-400">
             <div className="text-4xl mb-2">📋</div>
             <p className="text-sm">{tx.noRequests}</p>
@@ -139,59 +146,40 @@ export default function LabPortalDashboard() {
           <table className="w-full text-sm">
             <thead>
               <tr className="text-left text-xs text-slate-600 uppercase tracking-wider border-b">
-                <th className="px-5 py-3">{tx.colPoNumber}</th>
+                <th className="px-5 py-3">{tx.colSerial}</th>
                 <th className="px-5 py-3">{tx.colBrand}</th>
                 <th className="px-5 py-3">{tx.colFabric}</th>
                 <th className="px-5 py-3">{tx.colTests}</th>
-                <th className="px-5 py-3">{tx.colStatus}</th>
-                <th className="px-5 py-3 text-right">{tx.colEstCost}</th>
+                <th className="px-5 py-3">{tx.colEstReady}</th>
+                <th className="px-5 py-3">{tx.colReportNo}</th>
               </tr>
             </thead>
             <tbody>
-              {testRequests.slice(0, 10).map((r: any) => {
-                const count = r.lines?.length || 0;
-                return (
-                  <tr
-                    key={r.id}
-                    className="border-t border-slate-100 hover:bg-blue-50 transition-colors"
-                  >
-                    <td className="px-5 py-3 font-mono font-bold text-[#00b4c3] text-xs">
-                      {r.poNumber}
-                    </td>
-                    <td className="px-5 py-3 text-slate-700">{r.brand?.name || "—"}</td>
-                    <td className="px-5 py-3 text-slate-700">
-                      {r.fabric ? `FUZE ${r.fabric.fuzeNumber}` : "—"}
-                      {r.fabric?.construction && (
-                        <span className="text-slate-400 ml-1">({r.fabric.construction})</span>
-                      )}
-                    </td>
-                    <td className="px-5 py-3">
-                      {(count === 1 ? tx.testsCountSingular : tx.testsCountPlural).replace(
-                        "{count}",
-                        String(count),
-                      )}
-                    </td>
-                    <td className="px-5 py-3">
-                      <span
-                        className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                          r.status === "COMPLETE"
-                            ? "bg-green-100 text-green-700"
-                            : r.status === "IN_PROGRESS"
-                              ? "bg-blue-100 text-blue-700"
-                              : r.status === "APPROVED"
-                                ? "bg-emerald-100 text-emerald-700"
-                                : "bg-amber-100 text-amber-700"
-                        }`}
-                      >
-                        {r.status.replace(/_/g, " ")}
-                      </span>
-                    </td>
-                    <td className="px-5 py-3 text-right font-semibold">
-                      {r.estimatedCost ? `$${r.estimatedCost}` : "—"}
-                    </td>
-                  </tr>
-                );
-              })}
+              {recent.map((r: any) => (
+                <tr
+                  key={r.id}
+                  className="border-t border-slate-100 align-top hover:bg-cyan-50/40 transition-colors"
+                >
+                  <td className="px-5 py-3 whitespace-nowrap">
+                    <Link
+                      href={`/lab-portal/requests/${r.id}`}
+                      className="font-mono font-bold text-[#0092a0] text-sm underline-offset-2 hover:underline"
+                    >
+                      {r.serialNumber || r.poNumber}
+                    </Link>
+                  </td>
+                  <td className="px-5 py-3 text-slate-700">{r.brand || dash}</td>
+                  <td className="px-5 py-3 text-slate-700">
+                    <div className="font-semibold">{r.fabric || dash}</div>
+                    {r.mill && <div className="text-xs text-slate-500">{r.mill}</div>}
+                  </td>
+                  <td className="px-5 py-3 text-slate-700">{r.tests || dash}</td>
+                  <td className="px-5 py-3 whitespace-nowrap text-slate-700">
+                    {day(r.estimatedReadyAt, true)}
+                  </td>
+                  <td className="px-5 py-3 text-slate-700">{r.labReportNumber || dash}</td>
+                </tr>
+              ))}
             </tbody>
           </table>
         )}
