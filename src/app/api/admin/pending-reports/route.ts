@@ -17,11 +17,62 @@ const STAFF = ["ADMIN", "EMPLOYEE"];
  * GET /api/admin/pending-reports
  * Every uploaded report PDF that is not a test yet, with what was read from it.
  */
-export async function GET() {
+export async function GET(req: Request) {
   const user = await getCurrentUser().catch(() => null);
   if (!user || !STAFF.includes(user.role))
     return NextResponse.json({ ok: false, error: "Staff access required" }, { status: 403 });
   const reports = await listPendingReports();
+
+  // Tina ticket cmxqwnrcf: the email link carries ?doc=. If that report is no
+  // longer waiting (the lab finished it, or someone removed it), say so and
+  // point at where it went instead of showing an empty list.
+  const docId = new URL(req.url).searchParams.get("doc");
+  let focus = null;
+  if (docId && !reports.some((r) => r.id === docId)) {
+    const d = await prisma.document.findUnique({
+      where: { id: docId },
+      select: {
+        id: true,
+        filename: true,
+        kind: true,
+        deletedAt: true,
+        raw: true,
+        testRun: {
+          select: {
+            id: true,
+            testType: true,
+            testReportNumber: true,
+            createdAt: true,
+            lab: { select: { name: true } },
+          },
+        },
+      },
+    });
+    if (!d || d.kind !== "REPORT") focus = { id: docId, state: "missing" };
+    else if (d.testRun)
+      focus = {
+        id: d.id,
+        state: "imported",
+        filename: d.filename,
+        testRunId: d.testRun.id,
+        testType: d.testRun.testType,
+        testReportNumber: d.testRun.testReportNumber,
+        importedAt: d.testRun.createdAt,
+        labName: d.testRun.lab?.name || null,
+      };
+    else if (d.deletedAt) {
+      const dis = d.raw && typeof d.raw === "object" ? (d.raw as any).dismissed : null;
+      focus = {
+        id: d.id,
+        state: "dismissed",
+        filename: d.filename,
+        by: dis?.byName || null,
+        reason: dis?.reason || null,
+        at: dis?.at || d.deletedAt,
+      };
+    } else focus = { id: d.id, state: "elsewhere", filename: d.filename };
+  }
+
   const weekAgo = new Date(Date.now() - 7 * 86400000);
   const importedThisWeek = await prisma.document.count({
     where: { kind: "REPORT", testRunId: { not: null }, updatedAt: { gte: weekAgo } },
@@ -29,6 +80,7 @@ export async function GET() {
   return NextResponse.json({
     ok: true,
     reports,
+    focus,
     importedThisWeek,
     reviewers: reportReviewerEmails(),
   });

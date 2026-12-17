@@ -59,12 +59,23 @@ export default function PendingReportsPage() {
   const [progress, setProgress] = useState(null);
   const [outcome, setOutcome] = useState(null);
   const [reason, setReason] = useState(DISMISS_REASONS[0]);
+  // What became of the report an email link points at, when it is no longer waiting.
+  const [focusInfo, setFocusInfo] = useState(null);
 
   const load = async () => {
     try {
-      const r = await fetch("/api/admin/pending-reports").then((x) => x.json());
+      const doc =
+        typeof window !== "undefined"
+          ? new URLSearchParams(window.location.search).get("doc")
+          : null;
+      const r = await fetch(
+        "/api/admin/pending-reports" + (doc ? `?doc=${encodeURIComponent(doc)}` : ""),
+      ).then((x) => x.json());
       if (!r.ok) throw new Error(r.error || "Could not load the list");
       setReports(r.reports || []);
+      setFocusInfo(r.focus || null);
+      // The report from the email is not in the queue any more: show the whole list under the note.
+      if (r.focus) setFocusId("");
       setImportedThisWeek(r.importedThisWeek || 0);
       setReviewers(r.reviewers || []);
       setError("");
@@ -78,6 +89,7 @@ export default function PendingReportsPage() {
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     if (p.get("imported")) setFlash("Report imported.");
+    if (p.get("dismissed")) setFlash("Report removed from the queue.");
     if (p.get("doc")) setFocusId(p.get("doc"));
     load();
     Promise.all([
@@ -174,6 +186,13 @@ export default function PendingReportsPage() {
 
   const selected = reports.filter((r) => sel.has(r.id));
   const importable = selected.filter(readyToImport);
+  const selKey = selected.map((r) => r.id).join(",");
+  useEffect(() => {
+    if (!selected.length) return;
+    if (selected.every((r) => r.existingTestId)) setReason("Already in Atlas");
+    else if (selected.every((r) => r.existingTestId || r.repeatOf)) setReason("Duplicate upload");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selKey]);
   const toggle = (id) =>
     setSel((s) => {
       const n = new Set(s);
@@ -445,6 +464,55 @@ export default function PendingReportsPage() {
           </button>
         )}
       </div>
+      {focusInfo && (
+        <div className="mb-3 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-slate-800">
+          {focusInfo.state === "imported" && (
+            <>
+              <span className="font-semibold">{focusInfo.filename}</span> is no longer waiting. It
+              was saved as a test
+              {focusInfo.labName ? ` by ${focusInfo.labName}` : ""}
+              {focusInfo.testReportNumber ? `, report no. ${focusInfo.testReportNumber}` : ""}.{" "}
+              <Link
+                href={`/tests/${focusInfo.testRunId}`}
+                className="font-semibold text-cyan-700 underline"
+              >
+                Open the test
+              </Link>{" "}
+              to check it and set the brand, mill and fabric.
+            </>
+          )}
+          {focusInfo.state === "dismissed" && (
+            <>
+              <span className="font-semibold">{focusInfo.filename}</span> was taken out of the queue
+              {focusInfo.by ? ` by ${focusInfo.by}` : ""}
+              {focusInfo.reason ? ` (${focusInfo.reason})` : ""}.{" "}
+              <button
+                className="font-semibold text-cyan-700 underline"
+                disabled={!!busy}
+                onClick={async () => {
+                  await fetch("/api/admin/pending-reports", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ action: "restore", ids: [focusInfo.id] }),
+                  });
+                  setFocusInfo(null);
+                  setFocusId(focusInfo.id);
+                  load();
+                }}
+              >
+                Put it back in the queue
+              </button>
+            </>
+          )}
+          {(focusInfo.state === "missing" || focusInfo.state === "elsewhere") && (
+            <>
+              The report from your email is not in this queue
+              {focusInfo.filename ? ` (${focusInfo.filename})` : ""}. It may be attached to a fabric
+              submission or statement of work. The whole list is below.
+            </>
+          )}
+        </div>
+      )}
       {focusId && (
         <div className="mb-3 rounded-lg border border-cyan-200 bg-cyan-50 px-3 py-2 text-sm text-slate-800">
           Showing the report from your email.{" "}
@@ -608,9 +676,9 @@ export default function PendingReportsPage() {
                         )
                       }
                       disabled={!!busy}
-                      className="ml-2 rounded-lg border border-slate-300 px-2 py-1.5 text-xs font-semibold text-slate-600 hover:bg-white disabled:opacity-50"
+                      className={`ml-2 rounded-lg border px-2 py-1.5 text-xs font-semibold hover:bg-white disabled:opacity-50 ${r.existingTestId || r.repeatOf ? "border-amber-400 text-amber-800" : "border-slate-300 text-slate-600"}`}
                     >
-                      Dismiss
+                      {r.existingTestId || r.repeatOf ? "Remove duplicate" : "Dismiss"}
                     </button>
                   </td>
                 </tr>
@@ -622,7 +690,9 @@ export default function PendingReportsPage() {
 
       {selected.length > 0 && (
         <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-300 bg-white shadow-[0_-4px_16px_rgba(0,0,0,0.08)]">
-          <div className="mx-auto max-w-7xl p-3 md:px-6">
+          {/* Tina ticket cmxqydwcl: the Dismiss control sat under the floating help and
+              ticket buttons. The extra space at the foot keeps every control above them. */}
+          <div className="mx-auto max-w-7xl p-3 pb-20 md:px-6">
             <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-sm">
               <span className="font-semibold text-slate-800">
                 {selected.length} selected · {importable.length} can be imported as read
@@ -696,7 +766,9 @@ export default function PendingReportsPage() {
                     disabled={!!busy}
                     className="rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-50"
                   >
-                    Dismiss {selected.length}
+                    {selected.every((r) => r.existingTestId || r.repeatOf)
+                      ? `Remove ${selected.length} duplicate${selected.length === 1 ? "" : "s"}`
+                      : `Dismiss ${selected.length}`}
                   </button>
                 </div>
               </div>
