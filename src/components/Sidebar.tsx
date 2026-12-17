@@ -261,10 +261,10 @@ export default function Sidebar() {
   useEffect(() => {
     if (!isLabUser) return;
     const fetchLabCounts = () => {
-      fetch("/api/lab-portal")
+      fetch("/api/lab-portal/test-requests?view=open")
         .then((r) => r.json())
         .then((d) => {
-          if (d.ok) setLabPendingCount(d.stats?.pendingRequests || 0);
+          if (d.ok) setLabPendingCount(d.counts?.pending || 0);
         })
         .catch(() => {});
     };
@@ -586,14 +586,10 @@ export default function Sidebar() {
   } else if (isLabUser) {
     groups = [
       {
+        // Tina's lab portal change request (Dec 2026): reports are uploaded only
+        // from a test request, so "Upload Reports" is gone from the menu.
         label: t.nav.groupLabPortal || "Lab Portal",
         items: [
-          {
-            href: "/lab-portal/catalog",
-            label: "Test Catalog",
-            labelKey: "testCatalog",
-            icon: "🧪",
-          },
           {
             href: "/lab-portal/requests",
             label: "Test Requests",
@@ -602,24 +598,28 @@ export default function Sidebar() {
             badge: labPendingCount,
           },
           {
-            href: "/lab-portal/upload",
-            label: "Upload Reports",
-            labelKey: "uploadReports",
-            icon: "📤",
-          },
-          {
             href: "/lab-portal/uploads",
             label: "Upload History",
             labelKey: "uploadHistory",
             icon: "📊",
           },
+        ],
+      },
+      {
+        label: (t.nav as any).groupSettings || "Settings",
+        items: [
           {
-            href: "/lab-portal/forms",
-            label: "Forms & Documents",
-            labelKey: "formsAndDocuments",
-            icon: "📄",
+            href: "/lab-portal/catalog",
+            label: "Test Catalog",
+            labelKey: "testCatalog",
+            icon: "🧪",
           },
           { href: "/lab-portal/profile", label: "Lab Profile", labelKey: "labProfile", icon: "🏢" },
+          {
+            href: "/lab-portal/forms",
+            label: "Forms & Docs",
+            icon: "📄",
+          },
         ],
       },
       {

@@ -308,7 +308,7 @@ model User {
   redRoverTargets RedRoverTarget[] @relation("RedRoverOwner")
   // Read-only access to the Red Rover exec view for board / management
   // logins who aren't full admins. Admins always have access.
-  canViewRedRover Boolean @default(false)
+  canViewRedRover Boolean          @default(false)
 
   // Phase 55 — meeting project blocks this user is in charge of (owner)
   // + blocks this user created.
@@ -316,9 +316,9 @@ model User {
   createdMeetingProjectBlocks MeetingProjectBlock[] @relation("MeetingProjectBlockCreator")
 
   // My Book / weekly check-in (Nov 2026)
-  checkins           AccountCheckin[] @relation("CheckinUser")
-  helpRequestsMade   HelpRequest[]    @relation("HelpRequester")
-  helpRequestsOwned  HelpRequest[]    @relation("HelpAssignee")
+  checkins          AccountCheckin[] @relation("CheckinUser")
+  helpRequestsMade  HelpRequest[]    @relation("HelpRequester")
+  helpRequestsOwned HelpRequest[]    @relation("HelpAssignee")
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -600,7 +600,7 @@ model Factory {
   // directory rows, not accounts.
   pipelineStage   PipelineStage?
   forecastQuarter String?
-  galaLead        Boolean   @default(false)
+  galaLead        Boolean        @default(false)
   lastActivityAt  DateTime?
 
   contacts             Contact[]
@@ -1821,6 +1821,7 @@ model TestRun {
   documents        Document[]
   sourceRecords    SourceRecord[]
   testRequestLines TestRequestLine[]
+  resultRows       TestResultRow[]
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -1985,6 +1986,10 @@ model Document {
   lab            Lab?              @relation(fields: [labId], references: [id])
   redRoverTarget RedRoverTarget?   @relation(fields: [redRoverTargetId], references: [id], onDelete: Cascade)
 
+  // The test request a lab uploaded this report against (lab portal edit page).
+  testRequestId String?
+  testRequest   TestRequest? @relation("TestRequestReports", fields: [testRequestId], references: [id], onDelete: SetNull)
+
   raw Json?
 
   // Soft-delete column — Charming Industry (Jany Lu) needed to replace
@@ -2000,6 +2005,7 @@ model Document {
   @@index([sowId])
   @@index([deletedAt])
   @@index([redRoverTargetId])
+  @@index([testRequestId])
 }
 
 // ─────────────────────────────────────────────
@@ -2299,6 +2305,15 @@ model TestRequest {
   labRejectedAt      DateTime?
   labRejectionReason String?
 
+  // Lab portal (Dec 2026, Tina's change request). serialNumber is the
+  // system-wide test serial FT-YYYY-NNNNN; a database trigger assigns it on
+  // insert so every creation path gets one. poNumber is kept.
+  serialNumber    String?         @unique
+  labReceivedAt   DateTime? // lab enters: date the samples arrived
+  labReportNumber String? // the lab's own test/report number
+  resultRows      TestResultRow[]
+  reportDocuments Document[]      @relation("TestRequestReports")
+
   // Line items
   lines     TestRequestLine[]
   shipments SampleShipment[]
@@ -2332,6 +2347,39 @@ model TestRequest {
 /// Threaded internal-staff remarks on a TestRequest. Rendered inline
 /// on /test-requests within the expanded detail block. Access gated
 /// server-side to INTERNAL_STAFF_ROLES (never lab-external partners).
+/// One result line of a lab report: one report holds many rows
+/// (organism x wash count, or a single ICP value). Entered by the lab on the
+/// test request edit page; the rows also feed the TestRun records.
+model TestResultRow {
+  id            String      @id @default(cuid())
+  testRequestId String
+  testRequest   TestRequest @relation(fields: [testRequestId], references: [id], onDelete: Cascade)
+  testRunId     String?
+  testRun       TestRun?    @relation(fields: [testRunId], references: [id], onDelete: SetNull)
+
+  sortOrder Int     @default(0)
+  method    String // AATCC 100, ISO 20743, ICP
+  condition String? // organism and/or wash count
+  value     Float?
+  valueText String? // as typed, e.g. "<0.1" or ">99.9"
+  unit      String?
+  verdict   String? // PASS, FAIL, NA
+
+  createdById String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([testRequestId])
+  @@index([testRunId])
+}
+
+/// Last serial issued per year for TestRequest.serialNumber. Written only by
+/// the fuze_assign_test_serial() trigger.
+model TestSerialCounter {
+  year Int @id
+  last Int @default(0)
+}
+
 model TestRequestComment {
   id            String      @id @default(cuid())
   testRequestId String
@@ -4846,15 +4894,15 @@ enum RedRoverTripLeg {
 }
 
 model RedRoverTarget {
-  id           String        @id @default(cuid())
-  name         String
-  rank         Int? // locked priority rank (1..N); null = unranked / parked
-  tier         RedRoverTier  @default(TIER2)
-  companyClass String? // one-line "what they are" (e.g. "Textile-chemical major")
-  geo          String? // country / city
-  stage        RedRoverStage @default(IDENTIFIED)
+  id                String          @id @default(cuid())
+  name              String
+  rank              Int? // locked priority rank (1..N); null = unranked / parked
+  tier              RedRoverTier    @default(TIER2)
+  companyClass      String? // one-line "what they are" (e.g. "Textile-chemical major")
+  geo               String? // country / city
+  stage             RedRoverStage   @default(IDENTIFIED)
   // Which acquisition trip leg this target is worked on (Red Rover trips view).
-  tripLeg      RedRoverTripLeg @default(OTHER)
+  tripLeg           RedRoverTripLeg @default(OTHER)
   // Weighted forecast (Phase 3). projectedValueUsd = deal size; winProbabilityPct
   // is a manual 0–100 override — when null, the stage default is used.
   projectedValueUsd Float?
@@ -4865,13 +4913,13 @@ model RedRoverTarget {
   owner   User?   @relation("RedRoverOwner", fields: [ownerId], references: [id])
 
   // Per-target dossier questionnaire (single-page deep brief per target).
-  initialContact     String? @db.Text // who/when first contact
-  keyMeetings        String? @db.Text // high-impact meetings + dates
-  currentAgreements  String? @db.Text // NDA / MOU / pricing / terms in place
-  currentStatus      String? @db.Text // narrative status
-  nextStep           String? @db.Text // the single next action
-  whoDroveIt         String? @db.Text // credit — who on the FUZE team drove each stage
-  intel              String? @db.Text // receptivity levers, competitive intel, regulatory catalyst
+  initialContact    String? @db.Text // who/when first contact
+  keyMeetings       String? @db.Text // high-impact meetings + dates
+  currentAgreements String? @db.Text // NDA / MOU / pricing / terms in place
+  currentStatus     String? @db.Text // narrative status
+  nextStep          String? @db.Text // the single next action
+  whoDroveIt        String? @db.Text // credit — who on the FUZE team drove each stage
+  intel             String? @db.Text // receptivity levers, competitive intel, regulatory catalyst
 
   lastActivityAt DateTime? // bumped whenever an activity is logged
   createdAt      DateTime  @default(now())
@@ -4903,11 +4951,11 @@ model RedRoverContact {
   title    String?
   email    String?
   // Which side of the table: TARGET (their people) or FUZE (our lead-in).
-  side String @default("TARGET") // TARGET | FUZE
+  side     String         @default("TARGET") // TARGET | FUZE
   // Andrew's structural rule: separate negotiation contacts from
   // technical gatekeepers on every target.
-  role  String  @default("NEGOTIATION") // NEGOTIATION | TECHNICAL_GATEKEEPER
-  notes String? @db.Text
+  role     String         @default("NEGOTIATION") // NEGOTIATION | TECHNICAL_GATEKEEPER
+  notes    String?        @db.Text
 
   createdAt DateTime @default(now())
 
@@ -4915,14 +4963,14 @@ model RedRoverContact {
 }
 
 model RedRoverActivity {
-  id       String         @id @default(cuid())
-  targetId String
-  target   RedRoverTarget @relation(fields: [targetId], references: [id], onDelete: Cascade)
-  userId   String? // who logged it (no FK — keep the feed resilient to user deletion)
-  type     String         @default("NOTE") // NOTE | MEETING | EMAIL | STATUS_CHANGE | MILESTONE
-  body     String         @db.Text
-  occurredAt DateTime     @default(now())
-  createdAt  DateTime     @default(now())
+  id         String         @id @default(cuid())
+  targetId   String
+  target     RedRoverTarget @relation(fields: [targetId], references: [id], onDelete: Cascade)
+  userId     String? // who logged it (no FK — keep the feed resilient to user deletion)
+  type       String         @default("NOTE") // NOTE | MEETING | EMAIL | STATUS_CHANGE | MILESTONE
+  body       String         @db.Text
+  occurredAt DateTime       @default(now())
+  createdAt  DateTime       @default(now())
 
   @@index([targetId, occurredAt])
 }
@@ -4940,22 +4988,22 @@ model RedRoverActivity {
 // ─────────────────────────────────────────────
 
 model OperatingCalendarEvent {
-  id        String   @id @default(cuid())
+  id         String @id @default(cuid())
   ownerEmail String
 
   title     String
   startDate DateTime @db.Date
   endDate   DateTime @db.Date
 
-  lane      String   @default("fuze") // fuze | travel | show | personal | critical
+  lane      String  @default("fuze") // fuze | travel | show | personal | critical
   account   String? // fuze | ledge | null
-  status    String   @default("tentative") // locked | tentative
-  isPrivate Boolean  @default(false) // masks on any shared copy
-  isShow    Boolean  @default(false) // show-floor highlight
-  holds     Boolean  @default(true) // occupies runway; false = informational
+  status    String  @default("tentative") // locked | tentative
+  isPrivate Boolean @default(false) // masks on any shared copy
+  isShow    Boolean @default(false) // show-floor highlight
+  holds     Boolean @default(true) // occupies runway; false = informational
 
-  detail    String?
-  sortHint  Int      @default(0)
+  detail   String?
+  sortHint Int     @default(0)
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
