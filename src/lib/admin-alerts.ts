@@ -61,9 +61,7 @@ export async function getAdminAlerts(): Promise<AdminAlerts> {
     newSubmissions,
     accessRequests,
   ] = await Promise.all([
-    prisma.testRequest
-      .count({ where: { status: "PENDING_APPROVAL" } })
-      .catch(() => 0),
+    prisma.testRequest.count({ where: { status: "PENDING_APPROVAL" } }).catch(() => 0),
     // Mirror /api/admin/sample-requests ACTION_NEEDED. ICP_PENDING is
     // intentionally excluded per the alerts spec — it's a monitoring
     // state, not a "review this now" state.
@@ -83,10 +81,7 @@ export async function getAdminAlerts(): Promise<AdminAlerts> {
       .count({
         where: {
           testDate: { gte: new Date(Date.now() - 1000 * 60 * 60 * 24 * 183) },
-          OR: [
-            { submissionId: null },
-            { raw: { path: ["needsAssociation"], equals: true } },
-          ],
+          OR: [{ submissionId: null }, { raw: { path: ["needsAssociation"], equals: true } }],
         },
       })
       .catch(() => 0),
@@ -94,12 +89,22 @@ export async function getAdminAlerts(): Promise<AdminAlerts> {
     // is String? and carries legacy values ("Submitted" title-case,
     // "active", null) that are NOT actionable. Case-insensitive or
     // includes-null broadening would refill the banner with noise.
+    // Dec 2026: nothing ever moves a submission out of SUBMITTED, so the
+    // unscoped count only grew (43 rows back to March, most already tested
+    // or long dead) and the banner stopped meaning anything. Count what is
+    // actually new: submitted in the last 60 days with no test request and
+    // no test run started against it.
     prisma.fabricSubmission
-      .count({ where: { status: "SUBMITTED" } })
+      .count({
+        where: {
+          status: "SUBMITTED",
+          createdAt: { gte: new Date(Date.now() - 1000 * 60 * 60 * 24 * 60) },
+          testRuns: { none: {} },
+          testRequests: { none: {} },
+        },
+      })
       .catch(() => 0),
-    prisma.accessRequest
-      .count({ where: { status: "PENDING" } })
-      .catch(() => 0),
+    prisma.accessRequest.count({ where: { status: "PENDING" } }).catch(() => 0),
   ]);
 
   const raw: AdminAlertItem[] = [
@@ -131,7 +136,7 @@ export async function getAdminAlerts(): Promise<AdminAlerts> {
     },
     {
       key: "newSubmissions",
-      label: "New fabric submissions to review",
+      label: "New fabric submissions with nothing started (last 60 days)",
       // No dedicated admin submissions review page —
       // /factory-portal/submissions is the canonical list.
       count: newSubmissions,
