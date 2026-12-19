@@ -1,6 +1,7 @@
 // @ts-nocheck
 import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
+import { cache } from "react";
 
 /* ── Config ──────────────────────────────────────────── */
 const JWT_SECRET = new TextEncoder().encode(
@@ -40,6 +41,32 @@ export async function verifyToken(token: string): Promise<SessionUser | null> {
   }
 }
 
+/**
+ * The session token carries the role and status the user had when they
+ * signed in, for up to 7 days. Re-read both from the database so a role
+ * change or a closed account takes effect on the next request instead of
+ * at the next sign-in. Cached per request. If the lookup itself fails the
+ * token's values are used, so a database blip doesn't sign everyone out.
+ */
+const freshSessionUser = cache(async (token: string): Promise<SessionUser | null> => {
+  const user = await verifyToken(token);
+  if (!user?.id) return user;
+  try {
+    const { prisma } = await import("@/lib/prisma");
+    const row = await prisma.user.findUnique({
+      where: { id: user.id },
+      select: {
+        role: true, status: true,
+        brandId: true, factoryId: true, distributorId: true, labId: true,
+      },
+    });
+    if (!row || row.status !== "ACTIVE") return null;
+    return { ...user, ...row };
+  } catch {
+    return user;
+  }
+});
+
 /* ── Cookie helpers ──────────────────────────────────── */
 export async function setSessionCookie(token: string) {
   const cookieStore = await cookies();
@@ -68,7 +95,7 @@ const IMPERSONATE_COOKIE = "fuze-impersonate";
 export async function getCurrentUser(): Promise<SessionUser | null> {
   const token = await getSessionCookie();
   if (!token) return null;
-  const realUser = await verifyToken(token);
+  const realUser = await freshSessionUser(token);
   if (!realUser) return null;
 
   // Check for impersonation — only ADMIN can impersonate
@@ -112,7 +139,7 @@ export async function getCurrentUser(): Promise<SessionUser | null> {
 export async function getRealUser(): Promise<SessionUser | null> {
   const token = await getSessionCookie();
   if (!token) return null;
-  return verifyToken(token);
+  return freshSessionUser(token);
 }
 
 /* ── Password hashing ────────────────────────────────── */
