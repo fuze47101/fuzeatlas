@@ -143,13 +143,13 @@ export const ONBOARDING_CHECKLISTS: Record<Surface, ChecklistItem[]> = {
     {
       id: "pick-up-request",
       label: "Pick up your first test request",
-      hint: "Triage by priority + SLA from the queue.",
+      hint: "Open it from Test Requests, approve it and enter the dates.",
       href: "/lab-portal/requests",
     },
     {
       id: "first-result",
-      label: "Submit your first result with raw data",
-      hint: "Drag-drop the PDF; AI auto-extracts the result fields.",
+      label: "Complete your first test",
+      hint: "Enter the results and upload the report from the test request.",
       href: "/lab-portal/requests",
     },
     {

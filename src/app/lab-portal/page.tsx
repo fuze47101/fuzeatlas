@@ -35,7 +35,7 @@ export default function LabPortalDashboard() {
   const recent: any[] = data.recent || [];
 
   return (
-    <div className="max-w-[1400px] mx-auto px-4 sm:px-0 pb-28 xl:pr-16">
+    <div className="max-w-[1400px] mx-auto px-4 sm:px-0 pb-40 xl:pr-24">
       <OnboardingChecklist surface="lab-portal" items={ONBOARDING_CHECKLISTS["lab-portal"]} />
       <div className="mb-6">
         <h1 className="text-2xl font-black text-slate-900">{tx.pageTitle}</h1>

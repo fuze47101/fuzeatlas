@@ -202,7 +202,7 @@ export default function LabUploadHistoryPage() {
   };
 
   return (
-    <div className="mx-auto max-w-[1400px] pb-28 pr-0 xl:pr-16">
+    <div className="mx-auto max-w-[1400px] pb-40 pr-0 xl:pr-24">
       <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
         <div>
           <h1 className="text-2xl font-black text-slate-900">Upload History</h1>
@@ -301,15 +301,15 @@ export default function LabUploadHistoryPage() {
           <table className="w-full text-sm">
             <thead>
               <tr className="border-b bg-slate-50 text-left text-xs uppercase tracking-wider text-slate-500">
-                <th className="px-4 py-3">FUZE Test Serial No.</th>
-                {staff && <th className="px-4 py-3">Lab</th>}
-                <th className="px-4 py-3">Report #</th>
-                <th className="px-4 py-3">Test</th>
-                <th className="px-4 py-3">Result</th>
-                <th className="px-4 py-3">Brand</th>
-                <th className="px-4 py-3">Mill</th>
-                <th className="px-4 py-3">Fabric</th>
-                <th className="px-4 py-3">Report Date</th>
+                <th className="px-3 py-3">FUZE Test Serial No.</th>
+                {staff && <th className="px-3 py-3">Lab</th>}
+                <th className="px-3 py-3">Report #</th>
+                <th className="px-3 py-3">Test</th>
+                <th className="px-3 py-3">Result</th>
+                <th className="px-3 py-3">Brand</th>
+                <th className="px-3 py-3">Mill</th>
+                <th className="px-3 py-3">Fabric</th>
+                <th className="px-3 py-3">Report Date</th>
                 <th className="w-8 px-2 py-3" />
               </tr>
             </thead>
@@ -320,7 +320,7 @@ export default function LabUploadHistoryPage() {
                 return (
                   <Fragment key={r.key}>
                     <tr className="border-t border-slate-100 align-top hover:bg-cyan-50/40">
-                      <td className="whitespace-nowrap px-4 py-3">
+                      <td className="whitespace-nowrap px-3 py-3">
                         {r.kind === "request" ? (
                           <Link
                             href={`/lab-portal/requests/${r.id}`}
@@ -343,10 +343,10 @@ export default function LabUploadHistoryPage() {
                           </span>
                         )}
                       </td>
-                      {staff && <td className="px-4 py-3 text-slate-700">{r.lab || dash}</td>}
-                      <td className="px-4 py-3 text-slate-700">{r.reportNumber || dash}</td>
-                      <td className="px-4 py-3 text-slate-700">{r.test || dash}</td>
-                      <td className="max-w-[260px] px-4 py-3">
+                      {staff && <td className="px-3 py-3 text-slate-700">{r.lab || dash}</td>}
+                      <td className="px-3 py-3 text-slate-700">{r.reportNumber || dash}</td>
+                      <td className="px-3 py-3 text-slate-700">{r.test || dash}</td>
+                      <td className="max-w-[260px] px-3 py-3">
                         {r.rejected ? (
                           <span className="block truncate text-red-700" title={r.reason || ""}>
                             {r.reason || dash}
@@ -368,10 +368,10 @@ export default function LabUploadHistoryPage() {
                           </button>
                         )}
                       </td>
-                      <td className="px-4 py-3 text-slate-700">{r.brand || dash}</td>
-                      <td className="px-4 py-3 text-slate-700">{r.mill || dash}</td>
-                      <td className="px-4 py-3 font-semibold text-slate-700">{r.fabric || dash}</td>
-                      <td className="whitespace-nowrap px-4 py-3 text-slate-700">
+                      <td className="px-3 py-3 text-slate-700">{r.brand || dash}</td>
+                      <td className="px-3 py-3 text-slate-700">{r.mill || dash}</td>
+                      <td className="px-3 py-3 font-semibold text-slate-700">{r.fabric || dash}</td>
+                      <td className="whitespace-nowrap px-3 py-3 text-slate-700">
                         {day(r.reportDate)}
                       </td>
                       <td className="px-2 py-3 text-right">

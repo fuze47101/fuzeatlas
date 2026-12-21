@@ -57,7 +57,7 @@ export default function LabRequestsPage() {
   const shown = rows.filter((r) => r.stage === tab);
 
   return (
-    <div className="mx-auto max-w-[1400px] pb-28 pr-0 xl:pr-16">
+    <div className="mx-auto max-w-[1400px] pb-40 pr-0 xl:pr-24">
       <div className="mb-5">
         <h1 className="text-2xl font-black text-slate-900">Test Requests</h1>
         <p className="mt-1 text-sm text-slate-500">

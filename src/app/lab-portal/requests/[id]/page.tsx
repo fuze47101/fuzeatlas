@@ -184,7 +184,7 @@ export default function LabRequestEditPage({ params }: { params: Promise<{ id: s
     "w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 disabled:bg-slate-50 disabled:text-slate-500";
 
   return (
-    <div className="mx-auto max-w-[1100px] pb-28 pr-0 xl:pr-16">
+    <div className="mx-auto max-w-[1100px] pb-40 pr-0 xl:pr-24">
       <div className="mb-1 text-sm text-slate-500">
         <Link href="/lab-portal/requests" className="hover:text-[#0092a0]">
           Test Requests
