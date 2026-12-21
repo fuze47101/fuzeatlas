@@ -320,11 +320,11 @@ export default function LabUploadHistoryPage() {
                 return (
                   <Fragment key={r.key}>
                     <tr className="border-t border-slate-100 align-top hover:bg-cyan-50/40">
-                      <td className="whitespace-nowrap px-3 py-3">
+                      <td className="px-3 py-3">
                         {r.kind === "request" ? (
                           <Link
                             href={`/lab-portal/requests/${r.id}`}
-                            className="font-mono text-sm font-bold text-[#0092a0] underline-offset-2 hover:underline"
+                            className="whitespace-nowrap font-mono text-sm font-bold text-[#0092a0] underline-offset-2 hover:underline"
                           >
                             {r.serialNumber}
                           </Link>
@@ -338,7 +338,7 @@ export default function LabUploadHistoryPage() {
                           </button>
                         )}
                         {r.rejected && (
-                          <span className="ml-2 rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-700">
+                          <span className="mt-1 block w-fit rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-700">
                             Rejected
                           </span>
                         )}
@@ -346,9 +346,12 @@ export default function LabUploadHistoryPage() {
                       {staff && <td className="px-3 py-3 text-slate-700">{r.lab || dash}</td>}
                       <td className="px-3 py-3 text-slate-700">{r.reportNumber || dash}</td>
                       <td className="px-3 py-3 text-slate-700">{r.test || dash}</td>
-                      <td className="max-w-[260px] px-3 py-3">
+                      <td className="max-w-[220px] px-3 py-3">
                         {r.rejected ? (
-                          <span className="block truncate text-red-700" title={r.reason || ""}>
+                          <span
+                            className="line-clamp-2 whitespace-normal break-words text-red-700"
+                            title={r.reason || ""}
+                          >
                             {r.reason || dash}
                           </span>
                         ) : r.summary.tone === "none" ? (
