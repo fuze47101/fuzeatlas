@@ -199,7 +199,37 @@ export function organismOf(condition: string | null): string | null {
  * type and wash count (antibacterial runs hold two organisms each, as the
  * existing result table does). Returns the ids created.
  */
+/**
+ * Test records reach the Tests, fabric and brand pages through a
+ * FabricSubmission. Most test requests were made without one (41 of 63 in
+ * Dec 2026), so find the submission for this brand, mill and fabric, or make
+ * it, and keep it on the request. Same matching as /api/tests/confirm.
+ */
+export async function ensureSubmission(tx: any, tr: any): Promise<string | null> {
+  if (tr.submissionId) return tr.submissionId;
+  const brandId = tr.brandId || null;
+  const fabricId = tr.fabricId || null;
+  const factoryId = tr.fabric?.factory?.id || null;
+  if (!brandId && !fabricId && !factoryId) return null;
+  let sub = await tx.fabricSubmission.findFirst({
+    where: { brandId, factoryId, fabricId },
+    orderBy: { createdAt: "desc" },
+    select: { id: true },
+  });
+  if (!sub) {
+    const data: any = {};
+    if (brandId) data.brandId = brandId;
+    if (factoryId) data.factoryId = factoryId;
+    if (fabricId) data.fabricId = fabricId;
+    if (tr.fabric?.fuzeNumber) data.fuzeFabricNumber = tr.fabric.fuzeNumber;
+    sub = await tx.fabricSubmission.create({ data, select: { id: true } });
+  }
+  await tx.testRequest.update({ where: { id: tr.id }, data: { submissionId: sub.id } });
+  return sub.id;
+}
+
 export async function createTestRunsFromRows(tx: any, tr: any, rows: any[], documentId: string) {
+  const submissionId = await ensureSubmission(tx, tr);
   const groups = new Map<string, any[]>();
   for (const r of rows) {
     const type = testTypeOfMethod(r.method);
@@ -224,7 +254,7 @@ export async function createTestRunsFromRows(tx: any, tr: any, rows: any[], docu
     n++;
     const run = await tx.testRun.create({
       data: {
-        submissionId: tr.submissionId || null,
+        submissionId,
         labId: tr.labId || null,
         projectId: tr.projectId || null,
         testType: g.type,
